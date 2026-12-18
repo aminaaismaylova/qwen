@@ -1,0 +1,162 @@
+{
+ "peoples": [
+  {
+   "id": "people:albanians",
+   "name_english": "Albanians",
+   "name_own_language": "Shqiptarë",
+   "also_known_as": [],
+   "language": "Albanian (Gheg and Tosk)",
+   "religion_main": "Islam (Sunni, Bektashi) and Christianity (Orthodox, Catholic)",
+   "history_short": "People of Albania, Kosovo, western North Macedonia and parts of Montenegro and Serbia, with old Arbëreshë communities in Italy and a large modern diaspora.",
+   "food_philosophy": "Mediterranean and Ottoman roots: lamb, yoghurt, olive oil, pies of thin dough and fresh vegetables.",
+   "meal_customs": "Besa (honour) and hospitality to guests; coffee and raki for visitors.",
+   "festival_foods": [
+    "baklava at Bajram and New Year",
+    "flija gatherings in Kosovo and the north"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://u.osu.edu/discoveringalbania/?p=115",
+    "https://www.remitly.com/blog/food/albanian-cuisine",
+    "https://theculturetrip.com/europe/albania/articles/11-delicious-food-to-try-in-albania",
+    "https://travelfoodatlas.com/albanian-food"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tave-kosi",
+   "name_english": "Tavë kosi",
+   "name_local": "tavë kosi",
+   "name_local_script": null,
+   "category": "bake",
+   "occasion": "national dish, Sundays",
+   "story": "Lamb and rice baked under yoghurt and egg; the national dish.",
+   "origin_claimed_by": [
+    "people:albanians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.remitly.com/blog/food/albanian-cuisine",
+    "https://theculturetrip.com/europe/albania/articles/11-delicious-food-to-try-in-albania",
+    "https://travelfoodatlas.com/albanian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fergese",
+   "name_english": "Fërgesë",
+   "name_local": "fërgesë",
+   "name_local_script": null,
+   "category": "bake",
+   "occasion": "everyday",
+   "story": "Peppers, tomatoes and cottage cheese baked together; a Tirana dish, sometimes with liver.",
+   "origin_claimed_by": [
+    "people:albanians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/albania/articles/11-delicious-food-to-try-in-albania",
+    "https://travelfoodatlas.com/albanian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:flija",
+   "name_english": "Flija",
+   "name_local": "flija / fli",
+   "name_local_script": null,
+   "category": "bake",
+   "occasion": "gatherings",
+   "story": "Thin batter layers baked one by one under a lid with embers, brushed with cream; there is a Flija Day.",
+   "origin_claimed_by": [
+    "people:albanians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.remitly.com/blog/food/albanian-cuisine",
+    "https://theculturetrip.com/europe/albania/articles/11-delicious-food-to-try-in-albania"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kofte",
+   "name_english": "Kofta / qofte (meatballs)",
+   "name_local": "qofte",
+   "name_local_script": null,
+   "category": "grill",
+   "occasion": "everyday",
+   "story": "Grilled or fried spiced meatballs, a family of dishes from the Balkans to South Asia.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/albania/articles/11-delicious-food-to-try-in-albania",
+    "https://travelfoodatlas.com/albanian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kadayif",
+   "name_english": "Kadayif",
+   "name_local": "kadaif",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "holidays",
+   "story": "Shredded pastry with walnuts in syrup.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://travelfoodatlas.com/albanian-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tave-kosi",
+   "people_id": "people:albanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:borek",
+   "people_id": "people:albanians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fergese",
+   "people_id": "people:albanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:flija",
+   "people_id": "people:albanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kofte",
+   "people_id": "people:albanians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:baklava",
+   "people_id": "people:albanians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kadayif",
+   "people_id": "people:albanians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

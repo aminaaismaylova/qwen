@@ -1,0 +1,177 @@
+{
+ "peoples": [
+  {
+   "id": "people:azerbaijanis",
+   "name_english": "Azerbaijanis",
+   "name_own_language": "Azərbaycanlılar",
+   "also_known_as": [
+    "Azeris"
+   ],
+   "language": "Azerbaijani",
+   "religion_main": "Islam (mainly Shia)",
+   "history_short": "Turkic people of Azerbaijan and north-western Iran (where more Azerbaijanis live than in Azerbaijan), with communities in Georgia, Russia and Kazakhstan.",
+   "food_philosophy": "Saffron plov, herbs, lamb, chestnuts, pomegranates and fish from the Caspian; tea culture.",
+   "meal_customs": "Tea before and after meals; plov as the crown of the table.",
+   "festival_foods": [
+    "shekerbura, pakhlava and samani at Novruz",
+    "plov at weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Azerbaijani_cuisine",
+    "https://theculturetrip.com/europe/azerbaijan/articles/the-20-best-dishes-in-azerbaijan",
+    "https://www.nationalgeographic.com/travel/article/paid-content-azerbaijan-dishes-food",
+    "https://azertag.az/en/xeber/traditional_culinary_culture_of_azerbaijan-2047313"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dushbara",
+   "name_english": "Dushbara (tiny dumplings)",
+   "name_local": "düşbərə",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "everyday",
+   "story": "Tiny lamb dumplings in broth.",
+   "origin_claimed_by": [
+    "people:azerbaijanis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/azerbaijan/articles/the-20-best-dishes-in-azerbaijan",
+    "https://www.nationalgeographic.com/travel/article/paid-content-azerbaijan-dishes-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:qutab",
+   "name_english": "Qutab",
+   "name_local": "qutab",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Thin folded flatbread filled with meat, cheese or greens.",
+   "origin_claimed_by": [
+    "people:azerbaijanis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Azerbaijani_cuisine",
+    "https://theculturetrip.com/europe/azerbaijan/articles/the-20-best-dishes-in-azerbaijan",
+    "https://www.nationalgeographic.com/travel/article/paid-content-azerbaijan-dishes-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:piti",
+   "name_english": "Piti",
+   "name_local": "piti",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "Sheki",
+   "story": "Lamb, chickpea and chestnut stew cooked in a clay pot.",
+   "origin_claimed_by": [
+    "people:azerbaijanis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/azerbaijan/articles/the-20-best-dishes-in-azerbaijan",
+    "https://www.nationalgeographic.com/travel/article/paid-content-azerbaijan-dishes-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lavangi",
+   "name_english": "Lavangi",
+   "name_local": "ləvəngi",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Lankaran",
+   "story": "Chicken or fish stuffed with walnuts, onion and herbs, from the south.",
+   "origin_claimed_by": [
+    "people:azerbaijanis",
+    "people:talysh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/azerbaijan/articles/the-20-best-dishes-in-azerbaijan",
+    "https://www.nationalgeographic.com/travel/article/paid-content-azerbaijan-dishes-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:shekerbura",
+   "name_english": "Shekerbura",
+   "name_local": "şəkərbura",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "Novruz",
+   "story": "Half-moon pastry filled with nuts and sugar.",
+   "origin_claimed_by": [
+    "people:azerbaijanis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Azerbaijani_cuisine",
+    "https://theculturetrip.com/europe/azerbaijan/articles/the-20-best-dishes-in-azerbaijan",
+    "https://www.nationalgeographic.com/travel/article/paid-content-azerbaijan-dishes-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:plov",
+   "people_id": "people:azerbaijanis",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dushbara",
+   "people_id": "people:azerbaijanis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:qutab",
+   "people_id": "people:azerbaijanis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dolma",
+   "people_id": "people:azerbaijanis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:piti",
+   "people_id": "people:azerbaijanis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lavangi",
+   "people_id": "people:azerbaijanis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:shekerbura",
+   "people_id": "people:azerbaijanis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lavash",
+   "people_id": "people:azerbaijanis",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

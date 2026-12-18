@@ -1,0 +1,162 @@
+{
+ "peoples": [
+  {
+   "id": "people:bulgarians",
+   "name_english": "Bulgarians",
+   "name_own_language": "Bǎlgari (Българи)",
+   "also_known_as": [],
+   "language": "Bulgarian",
+   "religion_main": "Christianity (Bulgarian Orthodox)",
+   "history_short": "South Slavic people of Bulgaria with communities in Moldova, Ukraine (Bessarabia), Serbia and Hungary.",
+   "food_philosophy": "Yoghurt, white brine cheese, vegetables, peppers and pastries; slow-cooked stews in clay pots.",
+   "meal_customs": "Salads with rakia before the meal; Christmas Eve with an odd number of meatless dishes.",
+   "festival_foods": [
+    "meatless sarmi and banitsa with fortunes on Christmas Eve",
+    "kozunak at Easter"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bulgarian_cuisine",
+    "https://www.inyourpocket.com/bulgaria/articles/bulgarian-cuisine",
+    "https://www.willflyforfood.net/bulgarian-food",
+    "https://www.chasingthedonkey.com/bulgarian-foods-of-bulgaria-cuisine/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:banitsa",
+   "name_english": "Banitsa",
+   "name_local": "banitsa",
+   "name_local_script": "баница",
+   "category": "pastry",
+   "occasion": "breakfast, Christmas Eve",
+   "story": "Phyllo pastry with eggs and white cheese, a national dish.",
+   "origin_claimed_by": [
+    "people:bulgarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bulgarian_cuisine",
+    "https://www.inyourpocket.com/bulgaria/articles/bulgarian-cuisine",
+    "https://www.willflyforfood.net/bulgarian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:shopska-salad",
+   "name_english": "Shopska salad",
+   "name_local": "shopska salata",
+   "name_local_script": "шопска салата",
+   "category": "salad",
+   "occasion": "everyday",
+   "story": "Tomato, cucumber, pepper and onion under grated white cheese.",
+   "origin_claimed_by": [
+    "people:bulgarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bulgarian_cuisine",
+    "https://www.inyourpocket.com/bulgaria/articles/bulgarian-cuisine",
+    "https://www.willflyforfood.net/bulgarian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tarator",
+   "name_english": "Tarator",
+   "name_local": "tarator",
+   "name_local_script": "таратор",
+   "category": "soup",
+   "occasion": "summer",
+   "story": "Cold soup of yoghurt, cucumber, dill, garlic and walnuts.",
+   "origin_claimed_by": [
+    "people:bulgarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.inyourpocket.com/bulgaria/articles/bulgarian-cuisine",
+    "https://www.willflyforfood.net/bulgarian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kavarma",
+   "name_english": "Kavarma",
+   "name_local": "kavarma",
+   "name_local_script": "каварма",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Meat and vegetables slow-cooked in a clay pot, often topped with egg.",
+   "origin_claimed_by": [
+    "people:bulgarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.inyourpocket.com/bulgaria/articles/bulgarian-cuisine",
+    "https://www.willflyforfood.net/bulgarian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lyutenitsa",
+   "name_english": "Lyutenitsa",
+   "name_local": "lyutenitsa",
+   "name_local_script": "лютеница",
+   "category": "relish",
+   "occasion": "autumn preserving",
+   "story": "Relish of peppers, tomato and aubergine.",
+   "origin_claimed_by": [
+    "people:bulgarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.inyourpocket.com/bulgaria/articles/bulgarian-cuisine",
+    "https://www.willflyforfood.net/bulgarian-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:banitsa",
+   "people_id": "people:bulgarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:shopska-salad",
+   "people_id": "people:bulgarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tarator",
+   "people_id": "people:bulgarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kavarma",
+   "people_id": "people:bulgarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lyutenitsa",
+   "people_id": "people:bulgarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sarma",
+   "people_id": "people:bulgarians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,109 @@
+{
+ "peoples": [
+  {
+   "id": "people:macedonians",
+   "name_english": "Macedonians",
+   "name_own_language": "Makedonci (Македонци)",
+   "also_known_as": [
+    "ethnic Macedonians"
+   ],
+   "language": "Macedonian",
+   "religion_main": "Christianity (Macedonian Orthodox)",
+   "history_short": "South Slavic people of North Macedonia, with communities in Albania, Bulgaria, Greece and Serbia and a diaspora in Australia.",
+   "food_philosophy": "Balkan and Ottoman cooking: beans, peppers, cheese, pies and grilled meat.",
+   "meal_customs": "Long meals with rakija; fasting days with bean dishes.",
+   "festival_foods": [
+    "tavče gravče on fasting days",
+    "ajvar-making in autumn"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Macedonian_cuisine",
+    "https://www.nationalgeographic.com/travel/article/what-to-eat-north-macedonia",
+    "https://www.gadventures.com/blog/macedonian-food/",
+    "https://travelfoodatlas.com/macedonian-food"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tavce-gravce",
+   "name_english": "Tavče gravče",
+   "name_local": "tavče gravče",
+   "name_local_script": "тавче гравче",
+   "category": "main",
+   "occasion": "Fridays, fasting",
+   "story": "Beans baked in a clay pan with onion, pepper and paprika; the national dish.",
+   "origin_claimed_by": [
+    "people:macedonians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Macedonian_cuisine",
+    "https://www.nationalgeographic.com/travel/article/what-to-eat-north-macedonia",
+    "https://www.gadventures.com/blog/macedonian-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pastrmajlija",
+   "name_english": "Pastrmajlija",
+   "name_local": "pastrmajlija",
+   "name_local_script": "пастрмајлија",
+   "category": "bread",
+   "occasion": "festivals",
+   "story": "Oval bread topped with cubes of cured or fresh meat, from Štip.",
+   "origin_claimed_by": [
+    "people:macedonians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Macedonian_cuisine",
+    "https://www.nationalgeographic.com/travel/article/what-to-eat-north-macedonia"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tavce-gravce",
+   "people_id": "people:macedonians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ajvar",
+   "people_id": "people:macedonians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pastrmajlija",
+   "people_id": "people:macedonians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:borek",
+   "people_id": "people:macedonians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sarma",
+   "people_id": "people:macedonians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:moussaka",
+   "people_id": "people:macedonians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

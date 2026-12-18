@@ -1,0 +1,228 @@
+{
+ "peoples": [
+  {
+   "id": "people:malayalis",
+   "name_english": "Malayalis",
+   "name_own_language": "Malayāḷikaḷ (മലയാളികൾ)",
+   "also_known_as": [
+    "Keralites"
+   ],
+   "language": "Malayalam",
+   "religion_main": "Hinduism, Islam, Christianity",
+   "history_short": "People of Kerala in south-west India, with a large diaspora in the Gulf since the 1970s and in Southeast Asia.",
+   "food_philosophy": "Rice and coconut, coconut oil, spices, fish and seafood; Hindu, Muslim (Mappila) and Syrian Christian kitchens each have their own dishes.",
+   "meal_customs": "Food served on a banana leaf; the sadya feast is served in a fixed order.",
+   "festival_foods": [
+    "Onam sadya",
+    "payasam at festivals"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Kerala",
+    "https://theculturetrip.com/asia/india/articles/11-traditional-dishes-from-kerala-india",
+    "https://www.indianculture.gov.in/food-and-culture/south/kerala-cuisine-melting-pot",
+    "https://theleela.com/travel-diaries/traditional-foods-of-kerala"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sadya",
+   "name_english": "Sadya (banana-leaf feast)",
+   "name_local": "sadya",
+   "name_local_script": "സദ്യ",
+   "category": "meal format",
+   "occasion": "Onam, weddings",
+   "story": "Vegetarian feast of many dishes served on a banana leaf in a strict order.",
+   "origin_claimed_by": [
+    "people:malayalis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Kerala",
+    "https://theculturetrip.com/asia/india/articles/11-traditional-dishes-from-kerala-india",
+    "https://www.indianculture.gov.in/food-and-culture/south/kerala-cuisine-melting-pot"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:avial",
+   "name_english": "Avial",
+   "name_local": "aviyal",
+   "name_local_script": "അവിയൽ",
+   "category": "curry",
+   "occasion": "sadya",
+   "story": "Mixed vegetables in ground coconut, finished with coconut oil.",
+   "origin_claimed_by": [
+    "people:malayalis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Kerala",
+    "https://theculturetrip.com/asia/india/articles/11-traditional-dishes-from-kerala-india"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:appam",
+   "name_english": "Appam",
+   "name_local": "appam",
+   "name_local_script": "അപ്പം",
+   "category": "bread",
+   "occasion": "breakfast",
+   "story": "Lacy fermented rice pancake with a soft centre.",
+   "origin_claimed_by": [
+    "people:malayalis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/asia/india/articles/11-traditional-dishes-from-kerala-india",
+    "https://www.indianculture.gov.in/food-and-culture/south/kerala-cuisine-melting-pot"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kerala-stew",
+   "name_english": "Kerala stew (ishtu)",
+   "name_local": "ishtu",
+   "name_local_script": "ഇഷ്ടു",
+   "category": "curry",
+   "occasion": "Christmas, breakfast with appam",
+   "story": "Mild coconut-milk stew of vegetables, chicken or mutton eaten with appam.",
+   "origin_claimed_by": [
+    "people:malayalis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/asia/india/articles/11-traditional-dishes-from-kerala-india",
+    "https://www.indianculture.gov.in/food-and-culture/south/kerala-cuisine-melting-pot"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:puttu",
+   "name_english": "Puttu",
+   "name_local": "puttu",
+   "name_local_script": "പുട്ട്",
+   "category": "breakfast",
+   "occasion": "breakfast",
+   "story": "Steamed cylinders of rice flour and coconut.",
+   "origin_claimed_by": [
+    "people:malayalis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/asia/india/articles/11-traditional-dishes-from-kerala-india",
+    "https://www.indianculture.gov.in/food-and-culture/south/kerala-cuisine-melting-pot",
+    "https://theleela.com/travel-diaries/traditional-foods-of-kerala"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kadala-curry",
+   "name_english": "Kadala curry",
+   "name_local": "kadala curry",
+   "name_local_script": "കടല കറി",
+   "category": "curry",
+   "occasion": "breakfast with puttu",
+   "story": "Black chickpea curry with coconut.",
+   "origin_claimed_by": [
+    "people:malayalis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/asia/india/articles/11-traditional-dishes-from-kerala-india"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:meen-pollichathu",
+   "name_english": "Meen pollichathu",
+   "name_local": "meen pollichathu",
+   "name_local_script": "മീൻ പൊള്ളിച്ചത്",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Spiced fish (often pearl spot or pomfret) cooked wrapped in banana leaf.",
+   "origin_claimed_by": [
+    "people:malayalis"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://theculturetrip.com/asia/india/articles/11-traditional-dishes-from-kerala-india"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:idiyappam",
+   "name_english": "Idiyappam (string hoppers)",
+   "name_local": "idiyappam / nool puttu",
+   "name_local_script": "ഇടിയപ്പം",
+   "category": "breakfast",
+   "occasion": "breakfast",
+   "story": "Steamed rice-noodle nests.",
+   "origin_claimed_by": [
+    "people:malayalis",
+    "people:tamils"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://theculturetrip.com/asia/india/articles/11-traditional-dishes-from-kerala-india"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sadya",
+   "people_id": "people:malayalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:avial",
+   "people_id": "people:malayalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:appam",
+   "people_id": "people:malayalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kerala-stew",
+   "people_id": "people:malayalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:puttu",
+   "people_id": "people:malayalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kadala-curry",
+   "people_id": "people:malayalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:meen-pollichathu",
+   "people_id": "people:malayalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:idiyappam",
+   "people_id": "people:malayalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

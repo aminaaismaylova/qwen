@@ -1,0 +1,204 @@
+{
+ "peoples": [
+  {
+   "id": "people:japanese",
+   "name_english": "Japanese",
+   "name_own_language": "Nihonjin (日本人)",
+   "also_known_as": [
+    "Yamato"
+   ],
+   "language": "Japanese",
+   "religion_main": "Shinto and Buddhism (often both); many non-religious",
+   "history_short": "The majority people of Japan; long-standing Nikkei communities in Brazil, Peru, the US and Canada.",
+   "food_philosophy": "Washoku: rice with soup and side dishes, seasonality, dashi and umami, and respect for the natural taste of ingredients (UNESCO-listed in 2013).",
+   "meal_customs": "Ichiju sansai (one soup, three dishes); 'itadakimasu' before eating; seasonal and New Year customs.",
+   "festival_foods": [
+    "osechi ryōri and mochi at New Year",
+    "chirashi at Hinamatsuri"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_cuisine",
+    "https://www.kikkoman.com/en/cookbook/washoku/about",
+    "https://www.japan-guide.com/e/e2035.html",
+    "https://www.byfood.com/blog/travel-tips/japanese-traditional-foods",
+    "https://theculturetrip.com/asia/japan/articles/the-10-best-traditional-japanese-dishes"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sushi",
+   "name_english": "Sushi",
+   "name_local": "sushi",
+   "name_local_script": "寿司",
+   "category": "rice",
+   "occasion": "everyday, celebrations",
+   "story": "Vinegared rice with fish or other toppings in many forms.",
+   "origin_claimed_by": [
+    "people:japanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.japan-guide.com/e/e2035.html",
+    "https://www.byfood.com/blog/travel-tips/japanese-traditional-foods",
+    "https://theculturetrip.com/asia/japan/articles/the-10-best-traditional-japanese-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:miso-soup",
+   "name_english": "Miso soup",
+   "name_local": "misoshiru",
+   "name_local_script": "味噌汁",
+   "category": "soup",
+   "occasion": "every meal",
+   "story": "Dashi broth with fermented soybean paste.",
+   "origin_claimed_by": [
+    "people:japanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.kikkoman.com/en/cookbook/washoku/about",
+    "https://www.japan-guide.com/e/e2035.html",
+    "https://www.byfood.com/blog/travel-tips/japanese-traditional-foods"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tempura",
+   "name_english": "Tempura",
+   "name_local": "tenpura",
+   "name_local_script": "天ぷら",
+   "category": "fried",
+   "occasion": "everyday",
+   "story": "Seafood and vegetables in light batter, deep-fried.",
+   "origin_claimed_by": [
+    "people:japanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.japan-guide.com/e/e2035.html",
+    "https://www.byfood.com/blog/travel-tips/japanese-traditional-foods",
+    "https://theculturetrip.com/asia/japan/articles/the-10-best-traditional-japanese-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ramen",
+   "name_english": "Ramen",
+   "name_local": "rāmen",
+   "name_local_script": "ラーメン",
+   "category": "noodle soup",
+   "occasion": "everyday",
+   "story": "Wheat noodles in broth; from Chinese noodle dishes, now a Japanese staple with many regional styles.",
+   "origin_claimed_by": [
+    "people:japanese",
+    "country:CN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.japan-guide.com/e/e2035.html",
+    "https://www.byfood.com/blog/travel-tips/japanese-traditional-foods"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:onigiri",
+   "name_english": "Onigiri (rice balls)",
+   "name_local": "onigiri / omusubi",
+   "name_local_script": "おにぎり",
+   "category": "rice",
+   "occasion": "lunch, travel",
+   "story": "Rice balls with fillings, wrapped in nori.",
+   "origin_claimed_by": [
+    "people:japanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.byfood.com/blog/travel-tips/japanese-traditional-foods"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:osechi",
+   "name_english": "Osechi ryōri",
+   "name_local": "osechi ryōri",
+   "name_local_script": "御節料理",
+   "category": "meal format",
+   "occasion": "New Year",
+   "story": "Boxed New Year dishes, each with an auspicious meaning.",
+   "origin_claimed_by": [
+    "people:japanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.kikkoman.com/en/cookbook/washoku/about"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mochi",
+   "name_english": "Mochi",
+   "name_local": "mochi",
+   "name_local_script": "餅",
+   "category": "rice cake",
+   "occasion": "New Year",
+   "story": "Pounded glutinous rice cakes; also eaten in Korea and China in other forms.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.kikkoman.com/en/cookbook/washoku/about"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sushi",
+   "people_id": "people:japanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:miso-soup",
+   "people_id": "people:japanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tempura",
+   "people_id": "people:japanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ramen",
+   "people_id": "people:japanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:onigiri",
+   "people_id": "people:japanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:osechi",
+   "people_id": "people:japanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mochi",
+   "people_id": "people:japanese",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

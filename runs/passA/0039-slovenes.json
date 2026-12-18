@@ -1,0 +1,180 @@
+{
+ "peoples": [
+  {
+   "id": "people:slovenes",
+   "name_english": "Slovenes",
+   "name_own_language": "Slovenci",
+   "also_known_as": [],
+   "language": "Slovene",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "South Slavic people of Slovenia with old communities in Italy (Friuli-Venezia Giulia), Austria (Carinthia), Hungary and Croatia.",
+   "food_philosophy": "Alpine, Pannonian and Mediterranean cooking: buckwheat, sausages, sour soups, rolled cakes; many dishes have EU protection.",
+   "meal_customs": "Sunday lunch with soup; potica at holidays.",
+   "festival_foods": [
+    "potica at Christmas and Easter",
+    "prekmurska gibanica at celebrations"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slovene_cuisine",
+    "https://www.rtvslo.si/news-in-english/cuisine/top-10-delicious-slovenian-dishes/372078",
+    "https://www.slovenia.info/en/stories/my-own-way-of-trying-out-local-recipes",
+    "https://visitljubljana.com/en/visitors/food-and-drink/slovenian-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:potica",
+   "name_english": "Potica",
+   "name_local": "potica",
+   "name_local_script": null,
+   "category": "cake",
+   "occasion": "Christmas, Easter",
+   "story": "Rolled yeast cake with some 80 known fillings, especially walnut.",
+   "origin_claimed_by": [
+    "people:slovenes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slovene_cuisine",
+    "https://www.rtvslo.si/news-in-english/cuisine/top-10-delicious-slovenian-dishes/372078",
+    "https://www.slovenia.info/en/stories/my-own-way-of-trying-out-local-recipes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kranjska-klobasa",
+   "name_english": "Kranjska klobasa (Carniolan sausage)",
+   "name_local": "kranjska klobasa",
+   "name_local_script": null,
+   "category": "sausage",
+   "occasion": "everyday",
+   "story": "Smoked pork sausage from Carniola with EU PGI status (2016).",
+   "origin_claimed_by": [
+    "people:slovenes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slovene_cuisine",
+    "https://www.rtvslo.si/news-in-english/cuisine/top-10-delicious-slovenian-dishes/372078",
+    "https://www.slovenia.info/en/stories/my-own-way-of-trying-out-local-recipes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:zganci",
+   "name_english": "Žganci",
+   "name_local": "žganci",
+   "name_local_script": null,
+   "category": "porridge",
+   "occasion": "breakfast",
+   "story": "Buckwheat or corn mush topped with cracklings.",
+   "origin_claimed_by": [
+    "people:slovenes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slovene_cuisine",
+    "https://www.rtvslo.si/news-in-english/cuisine/top-10-delicious-slovenian-dishes/372078"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:jota",
+   "name_english": "Jota",
+   "name_local": "jota",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "winter",
+   "story": "Soup of beans, sauerkraut or sour turnip and potato, from the Karst and Primorska.",
+   "origin_claimed_by": [
+    "people:slovenes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slovene_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:idrijski-zlikrofi",
+   "name_english": "Idrijski žlikrofi",
+   "name_local": "idrijski žlikrofi",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "everyday",
+   "story": "Small potato-filled dumplings from the mining town of Idrija.",
+   "origin_claimed_by": [
+    "people:slovenes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slovene_cuisine",
+    "https://www.rtvslo.si/news-in-english/cuisine/top-10-delicious-slovenian-dishes/372078"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:prekmurska-gibanica",
+   "name_english": "Prekmurska gibanica",
+   "name_local": "prekmurska gibanica",
+   "name_local_script": null,
+   "category": "cake",
+   "occasion": "celebrations",
+   "story": "Layered cake of poppy, cottage cheese, walnut and apple; EU TSG since 2010.",
+   "origin_claimed_by": [
+    "people:slovenes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slovene_cuisine",
+    "https://www.rtvslo.si/news-in-english/cuisine/top-10-delicious-slovenian-dishes/372078",
+    "https://www.slovenia.info/en/stories/my-own-way-of-trying-out-local-recipes"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:potica",
+   "people_id": "people:slovenes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kranjska-klobasa",
+   "people_id": "people:slovenes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zganci",
+   "people_id": "people:slovenes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:jota",
+   "people_id": "people:slovenes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:idrijski-zlikrofi",
+   "people_id": "people:slovenes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:prekmurska-gibanica",
+   "people_id": "people:slovenes",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,182 @@
+{
+ "peoples": [
+  {
+   "id": "people:somalis",
+   "name_english": "Somalis",
+   "name_own_language": "Soomaali",
+   "also_known_as": [],
+   "language": "Somali",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Cushitic pastoral people of the Horn of Africa (Somalia, Djibouti, Ethiopia's Somali Region, north-eastern Kenya), with a diaspora in the UK, the Nordic countries, North America and the Gulf.",
+   "food_philosophy": "Pastoral and trading cuisine: camel and goat, rice, flatbreads, spices from Indian Ocean trade, with Italian influence (pasta); halal.",
+   "meal_customs": "Breakfast of canjeero and tea; large lunch; meals shared from one platter; fasting in Ramadan.",
+   "festival_foods": [
+    "xalwo at weddings and Eid",
+    "sambuusa at iftar"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Somali_cuisine",
+    "https://www.k-state.edu/extension-nutrition-program/eat/recipes-around-the-world/Somali%20Cook%20book.pdf",
+    "https://journalofethnicfoods.biomedcentral.com/articles/10.1186/s42779-022-00138-3",
+    "https://www.chefspencil.com/the-top-10-traditional-somali-foods/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:canjeero",
+   "name_english": "Canjeero / laxoox",
+   "name_local": "canjeero, laxoox",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "breakfast",
+   "story": "Fermented pancake-like flatbread, thinner and sweeter than injera.",
+   "origin_claimed_by": [
+    "people:somalis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Somali_cuisine",
+    "https://journalofethnicfoods.biomedcentral.com/articles/10.1186/s42779-022-00138-3"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bariis-iskukaris",
+   "name_english": "Bariis iskukaris",
+   "name_local": "bariis iskukaris",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "everyday, feasts",
+   "story": "Spiced rice with meat, often called the national dish.",
+   "origin_claimed_by": [
+    "people:somalis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Somali_cuisine",
+    "https://www.k-state.edu/extension-nutrition-program/eat/recipes-around-the-world/Somali%20Cook%20book.pdf"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:suqaar",
+   "name_english": "Suqaar",
+   "name_local": "suqaar",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Small cubes of meat sautéed with vegetables and spices.",
+   "origin_claimed_by": [
+    "people:somalis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Somali_cuisine",
+    "https://www.k-state.edu/extension-nutrition-program/eat/recipes-around-the-world/Somali%20Cook%20book.pdf"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:xalwo",
+   "name_english": "Xalwo (Somali halva)",
+   "name_local": "xalwo",
+   "name_local_script": null,
+   "category": "sweet",
+   "occasion": "weddings, Eid",
+   "story": "Gelatinous sweet of sugar, cornstarch, ghee and spices.",
+   "origin_claimed_by": [
+    "people:somalis"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Somali_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:muufo",
+   "name_english": "Muufo (corn flatbread)",
+   "name_local": "muufo",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Cornmeal flatbread baked in a clay oven (tinaar).",
+   "origin_claimed_by": [
+    "people:somalis"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Somali_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hilib-ari",
+   "name_english": "Hilib ari (goat meat)",
+   "name_local": "hilib ari",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "feasts, guests",
+   "story": "Roasted or stewed goat, the dish served to guests.",
+   "origin_claimed_by": [
+    "people:somalis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.k-state.edu/extension-nutrition-program/eat/recipes-around-the-world/Somali%20Cook%20book.pdf",
+    "https://www.chefspencil.com/the-top-10-traditional-somali-foods/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:canjeero",
+   "people_id": "people:somalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bariis-iskukaris",
+   "people_id": "people:somalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:suqaar",
+   "people_id": "people:somalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:samosa",
+   "people_id": "people:somalis",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:xalwo",
+   "people_id": "people:somalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:muufo",
+   "people_id": "people:somalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hilib-ari",
+   "people_id": "people:somalis",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

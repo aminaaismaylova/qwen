@@ -1,0 +1,159 @@
+{
+ "peoples": [
+  {
+   "id": "people:han-hakka",
+   "name_english": "Hakka",
+   "name_own_language": "Hak-ngìn (客家人)",
+   "also_known_as": [
+    "Kejia"
+   ],
+   "language": "Hakka Chinese",
+   "religion_main": "Chinese folk religion, Buddhism; many Christians in the diaspora",
+   "history_short": "Han Chinese who migrated in waves to the hills of Guangdong, Fujian and Jiangxi; large communities in Taiwan, Malaysia, Singapore, Indonesia, Mauritius, India and the Caribbean.",
+   "food_philosophy": "Hill-country cooking of salted, preserved and dried foods, stuffed tofu and pork; thrifty and hearty.",
+   "meal_customs": "Large family meals; ancestral worship meals; lei cha shared in some clans.",
+   "festival_foods": [
+    "abacus seeds and preserved-vegetable pork at Lunar New Year"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hakka_cuisine",
+    "https://culturepaedia.singaporeccc.org.sg/popular-culture/hakka-food-in-singapore/",
+    "https://www.travelchinaguide.com/hakka-cuisine.htm",
+    "https://www.tatlerasia.com/dining/food/the-history-of-hakka-cuisine",
+    "https://guide.michelin.com/sg/en/article/dining-out/hakka-dishes-in-malaysia"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:han"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:salt-baked-chicken",
+   "name_english": "Salt-baked chicken",
+   "name_local": "yìmh guk gāi",
+   "name_local_script": "鹽焗雞",
+   "category": "main",
+   "occasion": "festive",
+   "story": "Whole chicken wrapped and baked in hot salt.",
+   "origin_claimed_by": [
+    "people:han-hakka"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hakka_cuisine",
+    "https://culturepaedia.singaporeccc.org.sg/popular-culture/hakka-food-in-singapore/",
+    "https://www.travelchinaguide.com/hakka-cuisine.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:yong-tau-foo",
+   "name_english": "Yong tau foo (stuffed tofu)",
+   "name_local": "ngiong teu fu",
+   "name_local_script": "釀豆腐",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Tofu and vegetables stuffed with minced pork or fish paste.",
+   "origin_claimed_by": [
+    "people:han-hakka"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hakka_cuisine",
+    "https://culturepaedia.singaporeccc.org.sg/popular-culture/hakka-food-in-singapore/",
+    "https://www.tatlerasia.com/dining/food/the-history-of-hakka-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:abacus-seeds",
+   "name_english": "Abacus seeds",
+   "name_local": "suàn pán zǐ",
+   "name_local_script": "算盤子",
+   "category": "main",
+   "occasion": "Lunar New Year",
+   "story": "Taro and tapioca dumplings shaped like abacus beads, stir-fried.",
+   "origin_claimed_by": [
+    "people:han-hakka"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://culturepaedia.singaporeccc.org.sg/popular-culture/hakka-food-in-singapore/",
+    "https://biblioasia.nlb.gov.sg/all-sections/video-hakka-abacus-seeds/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lei-cha",
+   "name_english": "Lei cha (thunder tea rice)",
+   "name_local": "lui cha",
+   "name_local_script": "擂茶",
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "Rice with greens and nuts under a ground tea-and-herb soup; from the Hopo Hakka.",
+   "origin_claimed_by": [
+    "people:han-hakka"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://culturepaedia.singaporeccc.org.sg/popular-culture/hakka-food-in-singapore/",
+    "https://www.travelchinaguide.com/hakka-cuisine.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mei-cai-kou-rou",
+   "name_english": "Pork belly with preserved mustard greens",
+   "name_local": "mui choy kau yuk",
+   "name_local_script": "梅菜扣肉",
+   "category": "main",
+   "occasion": "festive",
+   "story": "Pork belly steamed over preserved mustard greens.",
+   "origin_claimed_by": [
+    "people:han-hakka"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.travelchinaguide.com/hakka-cuisine.htm",
+    "https://www.tatlerasia.com/dining/food/the-history-of-hakka-cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:salt-baked-chicken",
+   "people_id": "people:han-hakka",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:yong-tau-foo",
+   "people_id": "people:han-hakka",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:abacus-seeds",
+   "people_id": "people:han-hakka",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lei-cha",
+   "people_id": "people:han-hakka",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mei-cai-kou-rou",
+   "people_id": "people:han-hakka",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

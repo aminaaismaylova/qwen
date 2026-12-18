@@ -1,0 +1,215 @@
+{
+ "peoples": [
+  {
+   "id": "people:palestinians",
+   "name_english": "Palestinians",
+   "name_own_language": "Al-Filasṭīniyyūn (الفلسطينيون)",
+   "also_known_as": [],
+   "language": "Arabic (Palestinian Arabic)",
+   "religion_main": "Islam (Sunni) and Christianity",
+   "history_short": "Arab people of historic Palestine, living in the West Bank, Gaza, East Jerusalem and Israel, with large refugee and diaspora communities in Jordan, Lebanon, Syria, Chile and beyond.",
+   "food_philosophy": "Olive oil, wheat (freekeh, bulgur), za'atar, sumac and taboon bread; village dishes of the olive harvest and of the cities (Nablus, Hebron, Jerusalem).",
+   "meal_customs": "Shared platters eaten by hand with bread; hospitality to guests; olive harvest gatherings.",
+   "festival_foods": [
+    "knafeh and ma'amoul at Eid and Easter",
+    "musakhan after the olive harvest"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Palestinian_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Palestinian_dishes",
+    "https://www.travelpalestine.ps/en/Category/2/Cuisine",
+    "https://www.outlooktraveller.com/explore/story/69152/8-palestinian-food-items-you-need-to-know-about",
+    "https://www.newarab.com/features/odyssey-palestinian-dishes-west-bank"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:musakhan",
+   "name_english": "Musakhan",
+   "name_local": "musakhan",
+   "name_local_script": "مسخن",
+   "category": "main",
+   "occasion": "olive harvest, gatherings",
+   "story": "Roast chicken with onions, sumac and pine nuts on taboon bread, eaten by hand; often called the national dish.",
+   "origin_claimed_by": [
+    "people:palestinians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Palestinian_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Palestinian_dishes",
+    "https://www.outlooktraveller.com/explore/story/69152/8-palestinian-food-items-you-need-to-know-about"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:maqluba",
+   "name_english": "Maqluba",
+   "name_local": "maqlūba",
+   "name_local_script": "مقلوبة",
+   "category": "rice",
+   "occasion": "Fridays, gatherings",
+   "story": "Rice layered with meat and fried vegetables, turned upside down to serve.",
+   "origin_claimed_by": [
+    "people:palestinians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Palestinian_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Palestinian_dishes",
+    "https://gulfnews.com/food/palestinian-cuisine-its-time-for-maqluba-and-freekeh-to-reach-tables-worldwide-1.1621944763667"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mansaf",
+   "name_english": "Mansaf",
+   "name_local": "mansaf",
+   "name_local_script": "منسف",
+   "category": "main",
+   "occasion": "weddings, feasts",
+   "story": "Lamb in fermented dried yoghurt (jameed) sauce over rice and bread; rooted in Bedouin tradition and the national dish of Jordan.",
+   "origin_claimed_by": [
+    "country:JO"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Palestinian_dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:maftoul",
+   "name_english": "Maftoul",
+   "name_local": "maftūl",
+   "name_local_script": "مفتول",
+   "category": "grain",
+   "occasion": "everyday",
+   "story": "Hand-rolled pearls of bulgur and flour, cooked with chicken and chickpeas.",
+   "origin_claimed_by": [
+    "people:palestinians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Palestinian_dishes",
+    "https://www.travelpalestine.ps/en/Category/2/Cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:taboon-bread",
+   "name_english": "Taboon bread",
+   "name_local": "khubz ṭābūn",
+   "name_local_script": "خبز طابون",
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Bread baked on hot stones in a taboon oven, the base of musakhan.",
+   "origin_claimed_by": [
+    "people:palestinians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Palestinian_dishes",
+    "https://www.travelpalestine.ps/en/Category/2/Cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fatayer",
+   "name_english": "Fatayer",
+   "name_local": "faṭāyir",
+   "name_local_script": "فطاير",
+   "category": "pastry",
+   "occasion": "everyday",
+   "story": "Pastries filled with spinach, cheese or za'atar.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Palestinian_dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:falafel",
+   "name_english": "Falafel",
+   "name_local": "falāfil / ṭaʿmiyya",
+   "name_local_script": "فلافل",
+   "category": "street food",
+   "occasion": "everyday",
+   "story": "Fried balls of chickpeas or fava beans; its origin is claimed by Egyptians and by several Levantine peoples.",
+   "origin_claimed_by": [
+    "country:EG",
+    "people:palestinians",
+    "people:lebanese",
+    "people:israelis-jewish"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.outlooktraveller.com/explore/story/69152/8-palestinian-food-items-you-need-to-know-about"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:musakhan",
+   "people_id": "people:palestinians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:maqluba",
+   "people_id": "people:palestinians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:knafeh",
+   "people_id": "people:palestinians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mansaf",
+   "people_id": "people:palestinians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:maftoul",
+   "people_id": "people:palestinians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:taboon-bread",
+   "people_id": "people:palestinians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fatayer",
+   "people_id": "people:palestinians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hummus",
+   "people_id": "people:palestinians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:falafel",
+   "people_id": "people:palestinians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

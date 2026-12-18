@@ -83,3 +83,4 @@ umbrella (needs_split) entries last. Queue is capped: newly found peoples go to 
 | Batch | Peoples | Rows | Unconfirmed | Unconfirmed % | Notes |
 |---|---|---|---|---|---|
 | A1 | Roma, Lebanese, Armenians, Ashkenazi Jews, Ukrainians, Portuguese, Russians, Greeks, Poles, Serbs, Punjabis, Turks, Bosniaks, Germans, Croats, Koreans, Assyrians, Cantonese, Uzbeks, Kinh (Vietnamese) | 313 | 5 | 2% | setup: prompt.txt Pass A, prompt_full.txt, dish_people + later tables |
+| A2 | Hungarians, Belarusians, Baloch, Albanians, Gujaratis, Malayalis, Sephardi Jews, Palestinians, Kazakhs, Tajiks, Macedonians, Bulgarians, Slovaks, Japanese, Basques, Hakka, Somalis, Romanians, Slovenes, Azerbaijanis | 266 | 4 | 2% | save now refuses files for peoples already done |

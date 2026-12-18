@@ -1,0 +1,246 @@
+{
+ "peoples": [
+  {
+   "id": "people:gujaratis",
+   "name_english": "Gujaratis",
+   "name_own_language": "Gujarātī (ગુજરાતી)",
+   "also_known_as": [],
+   "language": "Gujarati",
+   "religion_main": "Hinduism, Jainism, Islam",
+   "history_short": "People of Gujarat in western India, merchants with a long trading diaspora in East Africa, Britain, North America and the Gulf.",
+   "food_philosophy": "Largely vegetarian (Jain and Vaishnava influence); sweet, salty, sour and spicy tastes together; many steamed and fried snacks (farsan).",
+   "meal_customs": "The thali with a dozen items; snacks with tea; fasting days with special foods.",
+   "festival_foods": [
+    "fafda and jalebi at Dussehra",
+    "undhiyu at Uttarayan (kite festival)",
+    "sweets at Diwali"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gujarati_cuisine",
+    "https://www.outlookindia.com/traveller/cuisine/indias-culinary-heritage-gujarati-cuisine/",
+    "https://blog.swiggy.com/food/gujarat-traditional-food/",
+    "https://www.tourmyindia.com/states/gujarat/cuisines.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dhokla",
+   "name_english": "Dhokla",
+   "name_local": "dhokla",
+   "name_local_script": "ઢોકળા",
+   "category": "snack",
+   "occasion": "breakfast, snacks",
+   "story": "Steamed fermented cake of rice and chickpea flour.",
+   "origin_claimed_by": [
+    "people:gujaratis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gujarati_cuisine",
+    "https://www.outlookindia.com/traveller/cuisine/indias-culinary-heritage-gujarati-cuisine/",
+    "https://blog.swiggy.com/food/gujarat-traditional-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:undhiyu",
+   "name_english": "Undhiyu",
+   "name_local": "undhiyu",
+   "name_local_script": "ઊંધિયું",
+   "category": "main",
+   "occasion": "winter, Uttarayan",
+   "story": "Mixed winter vegetables cooked in an upturned clay pot (undhu), eaten with puri and shrikhand.",
+   "origin_claimed_by": [
+    "people:gujaratis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.outlookindia.com/traveller/cuisine/indias-culinary-heritage-gujarati-cuisine/",
+    "https://blog.swiggy.com/food/gujarat-traditional-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:thepla",
+   "name_english": "Thepla",
+   "name_local": "thepla",
+   "name_local_script": "થેપલા",
+   "category": "bread",
+   "occasion": "travel, breakfast",
+   "story": "Spiced flatbread, usually with fenugreek leaves.",
+   "origin_claimed_by": [
+    "people:gujaratis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.outlookindia.com/traveller/cuisine/indias-culinary-heritage-gujarati-cuisine/",
+    "https://blog.swiggy.com/food/gujarat-traditional-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:khandvi",
+   "name_english": "Khandvi",
+   "name_local": "khandvi",
+   "name_local_script": "ખાંડવી",
+   "category": "snack",
+   "occasion": "snacks",
+   "story": "Rolls of gram flour cooked with buttermilk.",
+   "origin_claimed_by": [
+    "people:gujaratis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.outlookindia.com/traveller/cuisine/indias-culinary-heritage-gujarati-cuisine/",
+    "https://blog.swiggy.com/food/gujarat-traditional-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kadhi",
+   "name_english": "Kadhi",
+   "name_local": "kadhi",
+   "name_local_script": "કઢી",
+   "category": "curry",
+   "occasion": "everyday",
+   "story": "Yoghurt and gram-flour curry; Gujarati kadhi is sweet-sour, Punjabi kadhi has fritters.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.outlookindia.com/traveller/cuisine/indias-culinary-heritage-gujarati-cuisine/",
+    "https://blog.swiggy.com/food/gujarat-traditional-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fafda",
+   "name_english": "Fafda",
+   "name_local": "fafda",
+   "name_local_script": "ફાફડા",
+   "category": "snack",
+   "occasion": "Dussehra",
+   "story": "Crisp fried gram-flour strips, eaten with jalebi.",
+   "origin_claimed_by": [
+    "people:gujaratis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.outlookindia.com/traveller/cuisine/indias-culinary-heritage-gujarati-cuisine/",
+    "https://blog.swiggy.com/food/gujarat-traditional-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:jalebi",
+   "name_english": "Jalebi",
+   "name_local": "jalebi",
+   "name_local_script": "જલેબી",
+   "category": "sweet",
+   "occasion": "festivals",
+   "story": "Fried spirals of batter soaked in syrup, eaten across South Asia and the Middle East (zalabiya).",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.outlookindia.com/traveller/cuisine/indias-culinary-heritage-gujarati-cuisine/",
+    "https://blog.swiggy.com/food/gujarat-traditional-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:thali",
+   "name_english": "Thali",
+   "name_local": "thali",
+   "name_local_script": "થાળી",
+   "category": "meal format",
+   "occasion": "everyday, feasts",
+   "story": "A plate of many small dishes served together.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gujarati_cuisine",
+    "https://www.outlookindia.com/traveller/cuisine/indias-culinary-heritage-gujarati-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:shrikhand",
+   "name_english": "Shrikhand",
+   "name_local": "shrikhand",
+   "name_local_script": "શ્રીખંડ",
+   "category": "dessert",
+   "occasion": "festivals",
+   "story": "Strained sweetened yoghurt with saffron and cardamom.",
+   "origin_claimed_by": [
+    "people:gujaratis",
+    "people:marathis"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.outlookindia.com/traveller/cuisine/indias-culinary-heritage-gujarati-cuisine/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dhokla",
+   "people_id": "people:gujaratis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:undhiyu",
+   "people_id": "people:gujaratis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:thepla",
+   "people_id": "people:gujaratis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khandvi",
+   "people_id": "people:gujaratis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kadhi",
+   "people_id": "people:gujaratis",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fafda",
+   "people_id": "people:gujaratis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:jalebi",
+   "people_id": "people:gujaratis",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:thali",
+   "people_id": "people:gujaratis",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:shrikhand",
+   "people_id": "people:gujaratis",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

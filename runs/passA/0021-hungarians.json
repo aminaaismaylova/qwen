@@ -1,0 +1,192 @@
+{
+ "peoples": [
+  {
+   "id": "people:hungarians",
+   "name_english": "Hungarians",
+   "name_own_language": "Magyarok",
+   "also_known_as": [
+    "Magyars"
+   ],
+   "language": "Hungarian",
+   "religion_main": "Christianity (Catholic, Reformed)",
+   "history_short": "Finno-Ugric-speaking people who settled the Carpathian Basin in the 9th century; large Hungarian communities live in Romania, Slovakia, Serbia and Ukraine.",
+   "food_philosophy": "Paprika, onion, lard and sour cream; meat stews, freshwater fish, noodles and rich pastries.",
+   "meal_customs": "Soup at the start of the main meal; Sunday family lunch; wine and pálinka with guests.",
+   "festival_foods": [
+    "halászlé on Christmas Eve",
+    "bejgli (poppy and walnut rolls) at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hungarian_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Hungarian_dishes",
+    "https://www.nationalgeographic.com/travel/article/flavours-hungary",
+    "https://www.lonelyplanet.com/articles/six-secrets-of-hungarian-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:porkolt",
+   "name_english": "Pörkölt",
+   "name_local": "pörkölt",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Thick paprika and onion meat stew served with nokedli; abroad it is often called goulash.",
+   "origin_claimed_by": [
+    "people:hungarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hungarian_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Hungarian_dishes",
+    "https://www.nationalgeographic.com/travel/article/flavours-hungary"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:paprikas-csirke",
+   "name_english": "Chicken paprikash",
+   "name_local": "paprikás csirke",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Sunday",
+   "story": "Chicken in paprika sauce finished with sour cream.",
+   "origin_claimed_by": [
+    "people:hungarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hungarian_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Hungarian_dishes",
+    "https://www.nationalgeographic.com/travel/article/flavours-hungary"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:halaszle",
+   "name_english": "Halászlé (fisherman's soup)",
+   "name_local": "halászlé",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "Christmas Eve",
+   "story": "Spicy paprika soup of carp, catfish or pike.",
+   "origin_claimed_by": [
+    "people:hungarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/flavours-hungary",
+    "https://www.lonelyplanet.com/articles/six-secrets-of-hungarian-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:langos",
+   "name_english": "Lángos",
+   "name_local": "lángos",
+   "name_local_script": null,
+   "category": "street food",
+   "occasion": "markets, beaches",
+   "story": "Deep-fried flatbread with garlic, sour cream and cheese.",
+   "origin_claimed_by": [
+    "people:hungarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Hungarian_dishes",
+    "https://www.nationalgeographic.com/travel/article/flavours-hungary"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kurtoskalacs",
+   "name_english": "Kürtőskalács (chimney cake)",
+   "name_local": "kürtőskalács",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "fairs, Christmas markets",
+   "story": "Sweet dough wound on a spit and baked over embers, especially among Székely Hungarians of Transylvania.",
+   "origin_claimed_by": [
+    "people:hungarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Hungarian_dishes"
+   ],
+   "basis": "general_knowledge"
+  },
+  {
+   "id": "dish:dobos-torte",
+   "name_english": "Dobos torte",
+   "name_local": "Dobos torta",
+   "name_local_script": null,
+   "category": "cake",
+   "occasion": "celebrations",
+   "story": "Sponge layers with chocolate buttercream under a caramel top, created by József Dobos in 1885.",
+   "origin_claimed_by": [
+    "people:hungarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Hungarian_dishes"
+   ],
+   "basis": "general_knowledge"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:goulash",
+   "people_id": "people:hungarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:porkolt",
+   "people_id": "people:hungarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:paprikas-csirke",
+   "people_id": "people:hungarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:halaszle",
+   "people_id": "people:hungarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:langos",
+   "people_id": "people:hungarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:golabki",
+   "people_id": "people:hungarians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kurtoskalacs",
+   "people_id": "people:hungarians",
+   "is_origin_claim": true,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:dobos-torte",
+   "people_id": "people:hungarians",
+   "is_origin_claim": true,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

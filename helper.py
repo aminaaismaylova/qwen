@@ -469,6 +469,9 @@ def cmd_save(path, queue_id=None):
             current = match
     if not current:
         sys.exit("No pending queue item to mark done.")
+    if current[1] == "PEOPLE" and pids and current[2] not in pids:
+        sys.exit(f"File is for {pids}, which is not a pending PEOPLE item "
+                 f"(already done?). Nothing saved.")
     if current[1] == "COUNTRY":
         names = [c.get("name") for c in data.get("countries", [])]
         if names and current[2] not in names:

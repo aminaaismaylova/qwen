@@ -1,0 +1,155 @@
+{
+ "peoples": [
+  {
+   "id": "people:slovaks",
+   "name_english": "Slovaks",
+   "name_own_language": "Slováci",
+   "also_known_as": [],
+   "language": "Slovak",
+   "religion_main": "Christianity (Catholic, Lutheran)",
+   "history_short": "West Slavic people of Slovakia with old communities in Hungary, Serbia (Vojvodina), Romania and Croatia.",
+   "food_philosophy": "Potatoes, sheep cheese (bryndza), cabbage and pork; shepherd traditions of the mountains.",
+   "meal_customs": "Christmas Eve dinner with kapustnica and oplátky wafers.",
+   "festival_foods": [
+    "kapustnica at Christmas",
+    "lokše at St Martin's"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slovak_cuisine",
+    "https://slovakia.travel/en/slovak-gastronomy",
+    "https://theculturetrip.com/europe/slovakia/articles/10-traditional-slovak-dishes-you-must-try",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-slovakia"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bryndzove-halusky",
+   "name_english": "Bryndzové halušky",
+   "name_local": "bryndzové halušky",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "national dish",
+   "story": "Potato dumplings with bryndza sheep cheese and bacon.",
+   "origin_claimed_by": [
+    "people:slovaks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slovak_cuisine",
+    "https://slovakia.travel/en/slovak-gastronomy",
+    "https://theculturetrip.com/europe/slovakia/articles/10-traditional-slovak-dishes-you-must-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bryndzove-pirohy",
+   "name_english": "Bryndzové pirohy",
+   "name_local": "pirohy",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "everyday",
+   "story": "Dumplings filled with bryndza and potato.",
+   "origin_claimed_by": [
+    "people:slovaks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/slovakia/articles/10-traditional-slovak-dishes-you-must-try",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-slovakia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kapustnica",
+   "name_english": "Kapustnica (sauerkraut soup)",
+   "name_local": "kapustnica",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "Christmas Eve",
+   "story": "Sauerkraut soup with smoked sausage and mushrooms.",
+   "origin_claimed_by": [
+    "people:slovaks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://slovakia.travel/en/slovak-gastronomy",
+    "https://theculturetrip.com/europe/slovakia/articles/10-traditional-slovak-dishes-you-must-try",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-slovakia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lokse",
+   "name_english": "Lokše (potato flatbread)",
+   "name_local": "lokše",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "St Martin's, fairs",
+   "story": "Potato flatbread filled with goose fat or poppy seed.",
+   "origin_claimed_by": [
+    "people:slovaks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/slovakia/articles/10-traditional-slovak-dishes-you-must-try",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-slovakia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:zemiakove-placky",
+   "name_english": "Zemiakové placky (potato pancakes)",
+   "name_local": "zemiakové placky",
+   "name_local_script": null,
+   "category": "fried",
+   "occasion": "snacks",
+   "story": "Fried potato pancakes with garlic and marjoram.",
+   "origin_claimed_by": [
+    "people:slovaks"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://theculturetrip.com/europe/slovakia/articles/10-traditional-slovak-dishes-you-must-try"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bryndzove-halusky",
+   "people_id": "people:slovaks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bryndzove-pirohy",
+   "people_id": "people:slovaks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kapustnica",
+   "people_id": "people:slovaks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lokse",
+   "people_id": "people:slovaks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zemiakove-placky",
+   "people_id": "people:slovaks",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

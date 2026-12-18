@@ -1,0 +1,165 @@
+{
+ "peoples": [
+  {
+   "id": "people:romanians",
+   "name_english": "Romanians",
+   "name_own_language": "Români",
+   "also_known_as": [],
+   "language": "Romanian",
+   "religion_main": "Christianity (Romanian Orthodox)",
+   "history_short": "Romance-speaking people of Romania, with communities in Moldova, Ukraine, Serbia and Hungary and a large modern diaspora in Italy and Spain.",
+   "food_philosophy": "Pork, corn (mămăligă), sour soups (ciorbă), cabbage and dairy; Balkan, Ottoman and Central European influences.",
+   "meal_customs": "Sour soup to start; pig slaughter (Ignat) before Christmas; long fasts with plant dishes.",
+   "festival_foods": [
+    "sarmale and cozonac at Christmas",
+    "cozonac and lamb at Easter"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romanian_cuisine",
+    "https://theculturetrip.com/europe/romania/articles/a-guide-to-romanias-national-cuisine",
+    "https://www.inyourpocket.com/romania/bucharest/articles/traditional-romanian-food-8-must-try-dishes-in",
+    "https://travelfoodatlas.com/romanian-food"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mamaliga",
+   "name_english": "Mămăligă",
+   "name_local": "mămăligă",
+   "name_local_script": null,
+   "category": "porridge",
+   "occasion": "everyday",
+   "story": "Cornmeal porridge served with cheese, sour cream or sarmale; Romanians and Moldovans both see it as national.",
+   "origin_claimed_by": [
+    "people:romanians",
+    "people:moldovans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romanian_cuisine",
+    "https://theculturetrip.com/europe/romania/articles/a-guide-to-romanias-national-cuisine",
+    "https://www.inyourpocket.com/romania/bucharest/articles/traditional-romanian-food-8-must-try-dishes-in"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ciorba-de-burta",
+   "name_english": "Ciorbă de burtă (tripe soup)",
+   "name_local": "ciorbă de burtă",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Soured tripe soup with garlic, vinegar and sour cream.",
+   "origin_claimed_by": [
+    "people:romanians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romanian_cuisine",
+    "https://theculturetrip.com/europe/romania/articles/a-guide-to-romanias-national-cuisine",
+    "https://www.inyourpocket.com/romania/bucharest/articles/traditional-romanian-food-8-must-try-dishes-in"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mici",
+   "name_english": "Mici (grilled rolls)",
+   "name_local": "mici / mititei",
+   "name_local_script": null,
+   "category": "grill",
+   "occasion": "barbecues, street food",
+   "story": "Skinless grilled minced-meat rolls with mustard.",
+   "origin_claimed_by": [
+    "people:romanians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romanian_cuisine",
+    "https://theculturetrip.com/europe/romania/articles/a-guide-to-romanias-national-cuisine",
+    "https://www.inyourpocket.com/romania/bucharest/articles/traditional-romanian-food-8-must-try-dishes-in"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cozonac",
+   "name_english": "Cozonac",
+   "name_local": "cozonac",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "Christmas, Easter",
+   "story": "Sweet yeast bread with walnut or poppy fillings.",
+   "origin_claimed_by": [
+    "people:romanians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romanian_cuisine",
+    "https://theculturetrip.com/europe/romania/articles/a-guide-to-romanias-national-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:papanasi",
+   "name_english": "Papanași",
+   "name_local": "papanași",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "everyday",
+   "story": "Fried cheese doughnuts with sour cream and jam.",
+   "origin_claimed_by": [
+    "people:romanians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/romania/articles/a-guide-to-romanias-national-cuisine",
+    "https://www.inyourpocket.com/romania/bucharest/articles/traditional-romanian-food-8-must-try-dishes-in",
+    "https://travelfoodatlas.com/romanian-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sarma",
+   "people_id": "people:romanians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mamaliga",
+   "people_id": "people:romanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ciorba-de-burta",
+   "people_id": "people:romanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mici",
+   "people_id": "people:romanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cozonac",
+   "people_id": "people:romanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:papanasi",
+   "people_id": "people:romanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

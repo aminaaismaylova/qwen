@@ -1,0 +1,177 @@
+{
+ "peoples": [
+  {
+   "id": "people:kazakhs",
+   "name_english": "Kazakhs",
+   "name_own_language": "Qazaqtar (Қазақтар)",
+   "also_known_as": [],
+   "language": "Kazakh",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Turkic people of the Kazakh steppe, with communities in China, Mongolia, Uzbekistan and Russia.",
+   "food_philosophy": "Nomadic pastoral heritage: horse meat, mutton, dairy in many fermented forms, and bread.",
+   "meal_customs": "Dastarkhan (laden table) for guests; meat portions given by rank and honour; tea with milk.",
+   "festival_foods": [
+    "beshbarmak at gatherings",
+    "nauryz kozhe at Nauryz"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kazakh_cuisine",
+    "https://www.advantour.com/kazakhstan/dishes.htm",
+    "https://www.nationalgeographic.com/travel/article/breaking-bread-black-tea-beshbarmak-southern-kazakhstan",
+    "https://asocialnomad.com/kazakhstan/food-and-drink-in-kazakhstan/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:beshbarmak",
+   "name_english": "Beshbarmak",
+   "name_local": "beshbarmaq",
+   "name_local_script": "бешбармақ",
+   "category": "main",
+   "occasion": "gatherings, guests",
+   "story": "Boiled horse meat or mutton on broad noodles with onion broth, eaten by hand; Kazakhs and Kyrgyz both claim it.",
+   "origin_claimed_by": [
+    "people:kazakhs",
+    "people:kyrgyz"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kazakh_cuisine",
+    "https://www.advantour.com/kazakhstan/dishes.htm",
+    "https://www.nationalgeographic.com/travel/article/breaking-bread-black-tea-beshbarmak-southern-kazakhstan"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kazy",
+   "name_english": "Kazy (horse sausage)",
+   "name_local": "qazy",
+   "name_local_script": "қазы",
+   "category": "sausage",
+   "occasion": "festive tables",
+   "story": "Horse-meat sausage served cold or with beshbarmak.",
+   "origin_claimed_by": [
+    "people:kazakhs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kazakh_cuisine",
+    "https://www.advantour.com/kazakhstan/dishes.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:baursak",
+   "name_english": "Baursak",
+   "name_local": "bauyrsaq",
+   "name_local_script": "бауырсақ",
+   "category": "bread",
+   "occasion": "tea, celebrations",
+   "story": "Small pieces of fried dough served with tea.",
+   "origin_claimed_by": [
+    "people:kazakhs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.advantour.com/kazakhstan/dishes.htm",
+    "https://www.nationalgeographic.com/travel/article/breaking-bread-black-tea-beshbarmak-southern-kazakhstan",
+    "https://asocialnomad.com/kazakhstan/food-and-drink-in-kazakhstan/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kumis",
+   "name_english": "Kumis (fermented mare's milk)",
+   "name_local": "qymyz",
+   "name_local_script": "қымыз",
+   "category": "drink",
+   "occasion": "summer",
+   "story": "Mildly alcoholic fermented mare's milk of the steppe.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kazakh_cuisine",
+    "https://www.advantour.com/kazakhstan/dishes.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kurt",
+   "name_english": "Kurt (dried yoghurt balls)",
+   "name_local": "qurt",
+   "name_local_script": "құрт",
+   "category": "dairy",
+   "occasion": "travel, snacks",
+   "story": "Salted dried balls of fermented milk.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kazakh_cuisine",
+    "https://www.advantour.com/kazakhstan/dishes.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:shubat",
+   "name_english": "Shubat (fermented camel milk)",
+   "name_local": "shubat",
+   "name_local_script": "шұбат",
+   "category": "drink",
+   "occasion": "everyday",
+   "story": "Fermented camel's milk.",
+   "origin_claimed_by": [
+    "people:kazakhs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kazakh_cuisine",
+    "https://www.advantour.com/kazakhstan/dishes.htm"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:beshbarmak",
+   "people_id": "people:kazakhs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kazy",
+   "people_id": "people:kazakhs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:baursak",
+   "people_id": "people:kazakhs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kumis",
+   "people_id": "people:kazakhs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kurt",
+   "people_id": "people:kazakhs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:shubat",
+   "people_id": "people:kazakhs",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

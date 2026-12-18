@@ -1,0 +1,123 @@
+{
+ "peoples": [
+  {
+   "id": "people:tajiks",
+   "name_english": "Tajiks",
+   "name_own_language": "Tojikon (Тоҷикон)",
+   "also_known_as": [],
+   "language": "Tajik (Persian)",
+   "religion_main": "Islam (Sunni; Ismaili in Pamir)",
+   "history_short": "Persian-speaking people of Tajikistan, northern Afghanistan and Uzbekistan's old cities (Samarkand, Bukhara).",
+   "food_philosophy": "Rice, mutton, bread, dairy and tea; Persian and Central Asian traditions shared with Uzbek neighbours.",
+   "meal_customs": "Bread is never wasted; tea served first; dastarkhan for guests.",
+   "festival_foods": [
+    "oshi palov at weddings",
+    "sumalak at Navruz"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tajik_cuisine",
+    "https://www.advantour.com/tajikistan/dishes.htm",
+    "https://www.journalofnomads.com/tasty-tajikistan-food-to-try/",
+    "https://www.orexca.com/tajikistan/cuisine.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:qurutob",
+   "name_english": "Qurutob",
+   "name_local": "qurutob",
+   "name_local_script": "қурутоб",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Flatbread pieces soaked in dissolved dried-yoghurt (qurut) sauce with onions and herbs, eaten by hand.",
+   "origin_claimed_by": [
+    "people:tajiks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tajik_cuisine",
+    "https://www.advantour.com/tajikistan/dishes.htm",
+    "https://www.journalofnomads.com/tasty-tajikistan-food-to-try/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:samosa",
+   "name_english": "Samosa / sambusa",
+   "name_local": "sambusa, samsa, sambuusa",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "everyday",
+   "story": "Filled pastry triangles baked or fried, eaten from Central Asia to the Horn of Africa and South Asia.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tajik_cuisine",
+    "https://www.advantour.com/tajikistan/dishes.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:shirchoy",
+   "name_english": "Shirchoy (salted milk tea)",
+   "name_local": "shirchoy",
+   "name_local_script": "ширчой",
+   "category": "drink",
+   "occasion": "breakfast",
+   "story": "Salted milk tea with butter and bread, central to Pamiri breakfast.",
+   "origin_claimed_by": [
+    "people:tajiks",
+    "people:pamiris"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tajik_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:plov",
+   "people_id": "people:tajiks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:qurutob",
+   "people_id": "people:tajiks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:samosa",
+   "people_id": "people:tajiks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:shirchoy",
+   "people_id": "people:tajiks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:manti",
+   "people_id": "people:tajiks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:non",
+   "people_id": "people:tajiks",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

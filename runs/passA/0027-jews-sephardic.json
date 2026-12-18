@@ -1,0 +1,162 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-sephardic",
+   "name_english": "Sephardi Jews",
+   "name_own_language": "Sefaradim (ספרדים)",
+   "also_known_as": [
+    "Sephardic Jews"
+   ],
+   "language": "Judeo-Spanish (Ladino), Hebrew and local languages",
+   "religion_main": "Judaism",
+   "history_short": "Jews of medieval Iberia, expelled in 1492–1497, who settled in the Ottoman Empire, North Africa, the Netherlands and the Americas; most now live in Israel, France and the Americas.",
+   "food_philosophy": "Iberian roots blended with Ottoman and North African cooking; olive oil, vegetables, pastries, slow-cooked Sabbath dishes, within kashrut.",
+   "meal_customs": "Sabbath meals with bourekas and haminados; desayuno (Sabbath morning spread).",
+   "festival_foods": [
+    "adafina/hamin on the Sabbath",
+    "huevos haminados at Passover"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sephardic_Jewish_cuisine",
+    "https://www.myjewishlearning.com/article/sephardic-cuisine-how-it-emerged-evolved-and-persisted/",
+    "https://jwa.org/encyclopedia/article/sephardic-food",
+    "https://jewishstudies.washington.edu/converso-cookbook/adafina"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:adafina",
+   "name_english": "Adafina / hamin (Sabbath stew)",
+   "name_local": "adafina, hamin",
+   "name_local_script": "חמין",
+   "category": "stew",
+   "occasion": "Sabbath",
+   "story": "Overnight Sabbath stew of meat, chickpeas and eggs from medieval Spain; the Sephardi counterpart of cholent.",
+   "origin_claimed_by": [
+    "people:jews-sephardic"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sephardic_Jewish_cuisine",
+    "https://jewishstudies.washington.edu/converso-cookbook/adafina"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:huevos-haminados",
+   "name_english": "Huevos haminados",
+   "name_local": "huevos haminados",
+   "name_local_script": null,
+   "category": "eggs",
+   "occasion": "Sabbath, Passover",
+   "story": "Eggs slow-cooked with onion skins until brown, once placed on top of the adafina.",
+   "origin_claimed_by": [
+    "people:jews-sephardic"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sephardic_Jewish_cuisine",
+    "https://www.myjewishlearning.com/article/sephardic-cuisine-how-it-emerged-evolved-and-persisted/",
+    "https://jwa.org/encyclopedia/article/sephardic-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:boyos",
+   "name_english": "Boyos",
+   "name_local": "boyos de keso",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "Sabbath breakfast",
+   "story": "Cheese pastries with cheese in the dough.",
+   "origin_claimed_by": [
+    "people:jews-sephardic"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sephardic_Jewish_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sofrito-sephardi",
+   "name_english": "Sofrito (Sephardi meat and potatoes)",
+   "name_local": "sofrito",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Sabbath",
+   "story": "Meat braised with potatoes; not the Latin tomato sauce base.",
+   "origin_claimed_by": [
+    "people:jews-sephardic"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sephardic_Jewish_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bulemas",
+   "name_english": "Bulemas",
+   "name_local": "bulemas",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "Sabbath",
+   "story": "Coiled pastries of cheese and spinach.",
+   "origin_claimed_by": [
+    "people:jews-sephardic"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sephardic_Jewish_cuisine",
+    "https://www.myjewishlearning.com/the-nosher/the-flakiest-cheese-and-spinach-bulemas-recipe/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:borek",
+   "people_id": "people:jews-sephardic",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:adafina",
+   "people_id": "people:jews-sephardic",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:huevos-haminados",
+   "people_id": "people:jews-sephardic",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:boyos",
+   "people_id": "people:jews-sephardic",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sofrito-sephardi",
+   "people_id": "people:jews-sephardic",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bulemas",
+   "people_id": "people:jews-sephardic",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

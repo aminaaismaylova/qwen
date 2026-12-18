@@ -1,0 +1,228 @@
+{
+ "peoples": [
+  {
+   "id": "people:basques",
+   "name_english": "Basques",
+   "name_own_language": "Euskaldunak",
+   "also_known_as": [
+    "Euskal Herritarrak"
+   ],
+   "language": "Basque (Euskara), Spanish, French",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the Basque Country on both sides of the western Pyrenees (Spain and France); emigrant communities in Argentina, Chile, Uruguay, Mexico and the US West.",
+   "food_philosophy": "Sea and mountain: cod, tuna, peppers, beans, sheep's cheese; food societies (txokos) where members cook together.",
+   "meal_customs": "Pintxos crawls in bars; gastronomic societies; cider houses (sagardotegiak).",
+   "festival_foods": [
+    "talo at Santo Tomás fair",
+    "cider-house menu in spring"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Basque_cuisine",
+    "https://www.spain.info/en/discover-spain/traditional-dishes-basque-country/",
+    "https://theculturetrip.com/europe/spain/articles/16-delicious-dishes-you-cant-leave-the-basque-country-without-trying",
+    "https://turismo.euskadi.eus/en/blog/5-typical-dishes-from-euskadi-you-should-try/webtur00-contfichapost/en/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bacalao-al-pil-pil",
+   "name_english": "Bacalao al pil-pil",
+   "name_local": "bakailaoa pil-pilean",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday, festive",
+   "story": "Salt cod cooked in olive oil and garlic until its gelatin emulsifies the sauce.",
+   "origin_claimed_by": [
+    "people:basques"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Basque_cuisine",
+    "https://www.spain.info/en/discover-spain/traditional-dishes-basque-country/",
+    "https://theculturetrip.com/europe/spain/articles/16-delicious-dishes-you-cant-leave-the-basque-country-without-trying",
+    "https://turismo.euskadi.eus/en/blog/5-typical-dishes-from-euskadi-you-should-try/webtur00-contfichapost/en/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:marmitako",
+   "name_english": "Marmitako",
+   "name_local": "marmitakoa",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "fishermen, summer",
+   "story": "Tuna and potato stew of the fishing boats.",
+   "origin_claimed_by": [
+    "people:basques"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Basque_cuisine",
+    "https://www.spain.info/en/discover-spain/traditional-dishes-basque-country/",
+    "https://theculturetrip.com/europe/spain/articles/16-delicious-dishes-you-cant-leave-the-basque-country-without-trying"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pintxos",
+   "name_english": "Pintxos",
+   "name_local": "pintxoak",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "bar outings",
+   "story": "Small bites, often on bread, served at the bar.",
+   "origin_claimed_by": [
+    "people:basques"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.spain.info/en/discover-spain/traditional-dishes-basque-country/",
+    "https://theculturetrip.com/europe/spain/articles/16-delicious-dishes-you-cant-leave-the-basque-country-without-trying"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:txangurro",
+   "name_english": "Txangurro (stuffed spider crab)",
+   "name_local": "txangurroa",
+   "name_local_script": null,
+   "category": "seafood",
+   "occasion": "festive",
+   "story": "Spider crab meat baked in its shell.",
+   "origin_claimed_by": [
+    "people:basques"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.spain.info/en/discover-spain/traditional-dishes-basque-country/",
+    "https://theculturetrip.com/europe/spain/articles/16-delicious-dishes-you-cant-leave-the-basque-country-without-trying"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:piperade",
+   "name_english": "Piperade",
+   "name_local": "piperrada",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Peppers, tomato and onion cooked together, often with egg or ham.",
+   "origin_claimed_by": [
+    "people:basques"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Basque_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:talo",
+   "name_english": "Talo (corn flatbread)",
+   "name_local": "taloa",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "fairs",
+   "story": "Corn flatbread cooked on a griddle, often with chorizo.",
+   "origin_claimed_by": [
+    "people:basques"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.spain.info/en/discover-spain/traditional-dishes-basque-country/",
+    "https://theculturetrip.com/europe/spain/articles/16-delicious-dishes-you-cant-leave-the-basque-country-without-trying"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gateau-basque",
+   "name_english": "Gâteau basque / pastel vasco",
+   "name_local": "etxeko bixkotxa",
+   "name_local_script": null,
+   "category": "cake",
+   "occasion": "everyday",
+   "story": "Tart of buttery pastry filled with cream or black cherry jam.",
+   "origin_claimed_by": [
+    "people:basques"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://theculturetrip.com/europe/spain/articles/16-delicious-dishes-you-cant-leave-the-basque-country-without-trying"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:porrusalda",
+   "name_english": "Porrusalda (leek soup)",
+   "name_local": "porrusalda",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Leek and potato soup, sometimes with cod.",
+   "origin_claimed_by": [
+    "people:basques"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Basque_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bacalao-al-pil-pil",
+   "people_id": "people:basques",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:marmitako",
+   "people_id": "people:basques",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pintxos",
+   "people_id": "people:basques",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:txangurro",
+   "people_id": "people:basques",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:piperade",
+   "people_id": "people:basques",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:talo",
+   "people_id": "people:basques",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gateau-basque",
+   "people_id": "people:basques",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:porrusalda",
+   "people_id": "people:basques",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

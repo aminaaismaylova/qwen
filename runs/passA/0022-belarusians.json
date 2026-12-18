@@ -1,0 +1,177 @@
+{
+ "peoples": [
+  {
+   "id": "people:belarusians",
+   "name_english": "Belarusians",
+   "name_own_language": "Bielarusy (Беларусы)",
+   "also_known_as": [],
+   "language": "Belarusian, Russian",
+   "religion_main": "Christianity (Orthodox, Catholic)",
+   "history_short": "East Slavic people of Belarus, with communities in Poland, Lithuania, Latvia, Russia and Ukraine.",
+   "food_philosophy": "Potato-centred cooking with pork, mushrooms, rye and dairy; old recipes are being revived.",
+   "meal_customs": "Hearty home meals; Kaliady (Christmas) and Kupalle traditions.",
+   "festival_foods": [
+    "kućcia at Kaliady (Christmas Eve)",
+    "draniki at gatherings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belarusian_cuisine",
+    "https://belarus.by/en/about-belarus/cuisine",
+    "https://belarus.by/en/about-belarus/cuisine/draniki",
+    "https://www.2foodtrippers.com/belarusian-food-dishes/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:draniki",
+   "name_english": "Draniki (potato pancakes)",
+   "name_local": "dranіki",
+   "name_local_script": "дранікі",
+   "category": "fried",
+   "occasion": "everyday",
+   "story": "Grated potato pancakes, the best-known Belarusian dish.",
+   "origin_claimed_by": [
+    "people:belarusians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://belarus.by/en/about-belarus/cuisine",
+    "https://belarus.by/en/about-belarus/cuisine/draniki",
+    "https://www.2foodtrippers.com/belarusian-food-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:machanka",
+   "name_english": "Machanka (pork stew for dipping)",
+   "name_local": "mačanka",
+   "name_local_script": "мачанка",
+   "category": "stew",
+   "occasion": "everyday, guests",
+   "story": "Pork and sausage stewed in a gravy into which pancakes are dipped.",
+   "origin_claimed_by": [
+    "people:belarusians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belarusian_cuisine",
+    "https://www.2foodtrippers.com/belarusian-food-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kalduny",
+   "name_english": "Kalduny (dumplings)",
+   "name_local": "kalduny",
+   "name_local_script": "калдуны",
+   "category": "dumplings",
+   "occasion": "everyday",
+   "story": "Dumplings stuffed with meat or mushrooms, later of potato dough.",
+   "origin_claimed_by": [
+    "people:belarusians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belarusian_cuisine",
+    "https://belarus.by/en/about-belarus/cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:potato-babka",
+   "name_english": "Potato babka",
+   "name_local": "bul'bianaja babka",
+   "name_local_script": "бульбяная бабка",
+   "category": "bake",
+   "occasion": "everyday",
+   "story": "Grated potato baked with bacon, meat and onion.",
+   "origin_claimed_by": [
+    "people:belarusians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belarusian_cuisine",
+    "https://belarus.by/en/about-belarus/cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kletski",
+   "name_english": "Kletski (dumpling soup)",
+   "name_local": "klocki",
+   "name_local_script": "клёцкі",
+   "category": "dumplings",
+   "occasion": "everyday",
+   "story": "Flour or potato dumplings, sometimes filled with meat.",
+   "origin_claimed_by": [
+    "people:belarusians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belarusian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kulaga",
+   "name_english": "Kulaga (berry pudding)",
+   "name_local": "kulaha",
+   "name_local_script": "кулага",
+   "category": "dessert",
+   "occasion": "summer",
+   "story": "Sweet pudding of berries and malted flour.",
+   "origin_claimed_by": [
+    "people:belarusians"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.2foodtrippers.com/belarusian-food-dishes/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:draniki",
+   "people_id": "people:belarusians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:machanka",
+   "people_id": "people:belarusians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kalduny",
+   "people_id": "people:belarusians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:potato-babka",
+   "people_id": "people:belarusians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kletski",
+   "people_id": "people:belarusians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kulaga",
+   "people_id": "people:belarusians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

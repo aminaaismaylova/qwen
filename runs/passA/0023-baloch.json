@@ -1,0 +1,134 @@
+{
+ "peoples": [
+  {
+   "id": "people:baloch",
+   "name_english": "Baloch",
+   "name_own_language": "Balóch (بلوچ)",
+   "also_known_as": [
+    "Balochi",
+    "Baluch"
+   ],
+   "language": "Balochi (also Brahui among some)",
+   "religion_main": "Islam (mainly Sunni; Zikri minority)",
+   "history_short": "People of Balochistan, divided between Pakistan, Iran and Afghanistan, with old communities in Oman and the Gulf.",
+   "food_philosophy": "Pastoral cooking of lamb roasted with little more than salt, breads baked over fire, and dried meat for winter; fish on the Makran coast.",
+   "meal_customs": "Hospitality is a duty; guests are honoured with sajji; food shared from one platter.",
+   "festival_foods": [
+    "sajji for guests and feasts",
+    "landhi in winter"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Balochi_cuisine",
+    "https://en.wikipedia.org/wiki/Sajji",
+    "https://artsandculture.google.com/story/zgXhlqPgLx42aA",
+    "https://artsandculture.google.com/story/PwUxSiLvVzX_wg",
+    "https://jdss.org.pk/issues/v1/4/traditional-food-delicacies-across-the-balochistan.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sajji",
+   "name_english": "Sajji",
+   "name_local": "sajji",
+   "name_local_script": "سجی",
+   "category": "roast",
+   "occasion": "guests, feasts",
+   "story": "Lamb or chicken marinated mainly in salt and roasted on skewers around a fire.",
+   "origin_claimed_by": [
+    "people:baloch"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Balochi_cuisine",
+    "https://en.wikipedia.org/wiki/Sajji",
+    "https://artsandculture.google.com/story/zgXhlqPgLx42aA"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kaak",
+   "name_english": "Kaak (stone-baked bread)",
+   "name_local": "kaak",
+   "name_local_script": "کاک",
+   "category": "bread",
+   "occasion": "with sajji",
+   "story": "Dough wrapped around a hot stone and baked by a fire.",
+   "origin_claimed_by": [
+    "people:baloch"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Balochi_cuisine",
+    "https://artsandculture.google.com/story/PwUxSiLvVzX_wg"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:landhi",
+   "name_english": "Landhi (dried lamb)",
+   "name_local": "landhi / tabahiq",
+   "name_local_script": null,
+   "category": "preserve",
+   "occasion": "winter",
+   "story": "Salt-rubbed lamb dried in summer for winter; called tabahiq on the coast.",
+   "origin_claimed_by": [
+    "people:baloch"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Balochi_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dampukht",
+   "name_english": "Dampukht (slow-cooked meat)",
+   "name_local": "dampukht",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "feasts",
+   "story": "Meat cooked slowly in its own fat in a sealed pot.",
+   "origin_claimed_by": [
+    "people:baloch"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Balochi_cuisine",
+    "https://jdss.org.pk/issues/v1/4/traditional-food-delicacies-across-the-balochistan.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sajji",
+   "people_id": "people:baloch",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kaak",
+   "people_id": "people:baloch",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:landhi",
+   "people_id": "people:baloch",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dampukht",
+   "people_id": "people:baloch",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
