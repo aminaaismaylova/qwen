@@ -1856,3 +1856,101 @@ people:burghers,country:LK,Colombo and Batticaloa,minority,source
 people:sri-lankan-malays,country:LK,Colombo and Hambantota,minority,source
 people:vedda,country:LK,Uva and Eastern Province (Dambana),indigenous,source
 people:chetties-colombo,country:LK,Colombo,minority,source
+people:arabs-sudanese-riverine,country:SD,"Nile valley: River Nile, Northern and Khartoum states (Ja'alin, Shaigiya and others)",majority,source
+people:baggara,country:SD,"Darfur and Kordofan; also Abyei (disputed between Sudan and South Sudan) (Misseriya, Rizeigat, Ta'isha, Habbaniya)",majority,source
+people:fur,country:SD,"Central Darfur (Jebel Marra) and North, South, West Darfur",indigenous,source
+people:masalit,country:SD,West Darfur (Geneina),indigenous,source
+people:zaghawa,country:SD,North Darfur,indigenous,source
+people:nuba,country:SD,"Nuba Mountains, South Kordofan (50+ communities)",indigenous,source
+people:beja,country:SD,"Red Sea, Kassala; also Hala'ib Triangle (administered by Egypt; claimed by Sudan)",indigenous,source
+people:nubians,country:SD,"Northern state (Halfa, Dongola; Nobiin and Dongolawi)",indigenous,source
+people:dinka,country:SD,Ngok Dinka in Abyei (disputed between Sudan and South Sudan),indigenous,general_knowledge
+people:funj,country:SD,Blue Nile and Sennar,indigenous,general_knowledge
+people:rashaida,country:SD,Kassala and Red Sea,minority,source
+people:copts,country:SD,"Khartoum, Omdurman",minority,general_knowledge
+people:indo-surinamese,country:SR,"Paramaribo, Nickerie, Saramacca, Wanica",majority,source
+people:maroons-surinamese,country:SR,"Interior (Saramaka, Ndyuka, Paramaka, Aluku, Matawai, Kwinti) and Paramaribo",indigenous,source
+people:surinamese-creoles,country:SR,Paramaribo and coast,majority,source
+people:javanese-surinamese,country:SR,"Commewijne, Wanica, Paramaribo",minority,source
+people:kalina,country:SR,Coast and Marowijne (Caribs),indigenous,source
+people:lokono,country:SR,Coast and savanna (Arawak),indigenous,source
+people:wayana,country:SR,South-east interior (Lawa and Tapanahony rivers),indigenous,source
+people:tiriyo,country:SR,Southern interior,indigenous,source
+people:han-hakka,country:SR,"Paramaribo (Chinese Surinamese, mostly Hakka origin)",minority,source
+people:lebanese,country:SR,Paramaribo,minority,general_knowledge
+people:jews-sephardic,country:SR,Paramaribo (since the 17th century),minority,general_knowledge
+people:swedes,country:SE,Whole country,majority,source
+people:sami,country:SE,"Sápmi (Norrbotten, Västerbotten, Jämtland)",indigenous,source
+people:tornedalians,country:SE,Torne valley (Norrbotten),minority,source
+people:sweden-finns,country:SE,"Stockholm, Mälardalen, Norrbotten (since before the Swedish state; post-war labour migration)",minority,source
+people:jews-ashkenazi,country:SE,"Stockholm, Gothenburg, Malmö",minority,source
+people:roma,country:SE,Across the country,minority,source
+people:assyrians,country:SE,Södertälje (since the 1960s–70s),diaspora,general_knowledge
+people:syriacs,country:SE,Södertälje,diaspora,general_knowledge
+people:swiss-german,country:CH,"German-speaking cantons (north, centre, east)",majority,source
+people:swiss-romands,country:CH,"French-speaking cantons (Geneva, Vaud, Neuchâtel, Jura, parts of Fribourg and Valais)",majority,source
+people:swiss-italians,country:CH,Ticino and southern Graubünden,majority,source
+people:romansh,country:CH,Graubünden,indigenous,source
+people:italians,country:CH,Across Switzerland (post-war labour migration),diaspora,general_knowledge
+people:portuguese,country:CH,Romandy and cities,diaspora,general_knowledge
+people:yenish,country:CH,Across Switzerland (traveller community; recognised national minority),minority,general_knowledge
+people:syrians,country:SY,Whole country (Sunni Arab majority),majority,source
+people:kurds-kurmanji,country:SY,"Al-Hasakah, Kobani, Afrin, Damascus (Rukn al-Din)",minority,source
+people:alawites,country:SY,"Coastal mountains (Latakia, Tartus), Homs, Hama",minority,source
+people:druze,country:SY,"Suwayda (Jabal al-Arab), Jaramana; also Golan Heights (occupied by Israel since 1967; annexation not internationally recognised)",minority,source
+people:ismailis,country:SY,Salamiyah and Masyaf (Hama),minority,source
+people:assyrians,country:SY,"Khabur valley, Qamishli, Al-Hasakah",indigenous,source
+people:syriacs,country:SY,"Qamishli, Aleppo, Damascus",minority,general_knowledge
+people:armenians,country:SY,"Aleppo, Damascus, Kessab",minority,source
+people:turkmens,country:SY,"Aleppo, Latakia countryside, Homs",minority,source
+people:circassians,country:SY,"Quneitra area, Damascus, Homs",minority,source
+people:palestinians,country:SY,"Damascus (Yarmouk), Aleppo, Homs",minority,source
+people:tajiks,country:TJ,Whole country,majority,source
+people:uzbeks,country:TJ,Sughd (north) and Khatlon (south-west),minority,source
+people:pamiris,country:TJ,"Gorno-Badakhshan (Shughni, Rushani, Wakhi, Ishkashimi and others)",indigenous,source
+people:kyrgyz,country:TJ,Murghab (eastern Pamir) and Jirgatal,minority,source
+people:yaghnobi,country:TJ,Yaghnob valley and Zafarobod,indigenous,general_knowledge
+people:russians,country:TJ,Dushanbe,minority,source
+people:sukuma,country:TZ,"Mwanza, Shinyanga, Simiyu (south of Lake Victoria)",majority,source
+people:nyamwezi,country:TZ,Tabora,majority,source
+people:chagga,country:TZ,Kilimanjaro,minority,source
+people:haya,country:TZ,Kagera (west of Lake Victoria),minority,source
+people:makonde,country:TZ,Mtwara (Makonde plateau),minority,source
+people:maasai,country:TZ,Arusha and Manyara,indigenous,source
+people:hadza,country:TZ,Lake Eyasi,indigenous,source
+people:barabaig,country:TZ,Manyara (Hanang),indigenous,source
+people:iraqw,country:TZ,Manyara and Arusha (Mbulu),minority,general_knowledge
+people:swahili,country:TZ,"Zanzibar, Pemba and the coast (Dar es Salaam, Tanga, Kilwa)",majority,source
+people:indian-tanzanians,country:TZ,"Dar es Salaam, Zanzibar, Arusha (Gujarati, Khoja and Bohra communities)",minority,source
+people:arabs-omani,country:TZ,Zanzibar and Pemba,minority,general_knowledge
+people:thais-central,country:TH,Central plains and Bangkok,majority,source
+people:isan,country:TH,North-east (Khorat plateau; Lao-speaking),majority,source
+people:thais-northern,country:TH,"North (Lanna: Chiang Mai, Lampang, Nan)",majority,source
+people:thais-southern,country:TH,South (Nakhon Si Thammarat to Songkhla),majority,source
+people:malays-pattani,country:TH,"Pattani, Yala, Narathiwat",minority,source
+people:thai-chinese,country:TH,Bangkok (Yaowarat) and cities nationwide (mostly Teochew origin),minority,source
+people:karen,country:TH,"Western hills (Tak, Mae Hong Son)",indigenous,source
+people:hmong,country:TH,"Northern hills (Nan, Chiang Rai, Tak)",indigenous,source
+people:akha,country:TH,Chiang Rai,indigenous,source
+people:lahu,country:TH,"Chiang Mai, Chiang Rai",indigenous,source
+people:lisu,country:TH,"Chiang Mai, Mae Hong Son",indigenous,source
+people:mien,country:TH,"Nan, Chiang Rai",indigenous,source
+people:khmer,country:TH,"Surin, Buriram, Sisaket (northern Khmer)",minority,general_knowledge
+people:mon,country:TH,"Ratchaburi, Kanchanaburi, Samut Prakan",minority,general_knowledge
+people:moken,country:TH,"Andaman coast (Phang Nga, Ranong)",indigenous,general_knowledge
+people:tetum,country:TL,Dili and central and border districts,majority,source
+people:mambai,country:TL,"Aileu, Ainaro, Ermera, Manufahi",majority,source
+people:makasae,country:TL,Baucau and Viqueque,minority,source
+people:bunak,country:TL,Bobonaro and Cova Lima,minority,source
+people:kemak,country:TL,Bobonaro and Ermera,minority,source
+people:fataluku,country:TL,Lautém (eastern tip),minority,source
+people:baikeno,country:TL,Oecusse exclave,minority,source
+people:chinese-timorese,country:TL,Dili (Hakka-origin),minority,general_knowledge
+people:ewe,country:TG,South (Maritime and Plateaux regions),majority,source
+people:mina-guin,country:TG,Lomé and Aného (coast),minority,general_knowledge
+people:kabye,country:TG,Kara region (north),majority,source
+people:tem,country:TG,Centrale region (Sokodé),minority,general_knowledge
+people:moba,country:TG,Savanes region (Dapaong),minority,source
+people:gourmantche,country:TG,Savanes region,minority,general_knowledge
+people:bassar,country:TG,Bassar (Kara region),minority,source
+people:fulani,country:TG,Across the north,minority,general_knowledge

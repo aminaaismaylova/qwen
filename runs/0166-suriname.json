@@ -1,0 +1,141 @@
+{
+ "countries": [
+  {
+   "id": "country:SR",
+   "name": "Suriname",
+   "region": "South America (Guianas)",
+   "staples": [
+    "rice",
+    "cassava",
+    "plantain",
+    "roti and dal (Hindustani)",
+    "fish and shrimp",
+    "chicken"
+   ],
+   "key_flavours": [
+    "Madame Jeanette pepper",
+    "masala and curry",
+    "ketjap and trassi (Javanese)",
+    "sopropo (bitter melon)",
+    "cassava (kasiri)"
+   ],
+   "food_customs": "No group is a majority, and food is shared across communities: Hindustani roti and moksi alesi, Creole pom (taro-chicken oven dish, served at birthdays), Javanese bami, nasi and saoto, Chinese moksi meti, Maroon and Indigenous cassava bread and fish. Keti Koti (1 July), Phagwa, Eid and Chinese New Year bring their own foods.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Demographics_of_Suriname",
+    "https://zenodo.org/records/8024931",
+    "https://minorityrights.org/communities/maroons/",
+    "https://en.wikipedia.org/wiki/Surinamese_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:indo-surinamese",
+   "country_id": "country:SR",
+   "region_in_country": "Paramaribo, Nickerie, Saramacca, Wanica",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maroons-surinamese",
+   "country_id": "country:SR",
+   "region_in_country": "Interior (Saramaka, Ndyuka, Paramaka, Aluku, Matawai, Kwinti) and Paramaribo",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:surinamese-creoles",
+   "country_id": "country:SR",
+   "region_in_country": "Paramaribo and coast",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:javanese-surinamese",
+   "country_id": "country:SR",
+   "region_in_country": "Commewijne, Wanica, Paramaribo",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kalina",
+   "country_id": "country:SR",
+   "region_in_country": "Coast and Marowijne (Caribs)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lokono",
+   "country_id": "country:SR",
+   "region_in_country": "Coast and savanna (Arawak)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wayana",
+   "country_id": "country:SR",
+   "region_in_country": "South-east interior (Lawa and Tapanahony rivers)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tiriyo",
+   "country_id": "country:SR",
+   "region_in_country": "Southern interior",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-hakka",
+   "country_id": "country:SR",
+   "region_in_country": "Paramaribo (Chinese Surinamese, mostly Hakka origin)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:SR",
+   "region_in_country": "Paramaribo",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-sephardic",
+   "country_id": "country:SR",
+   "region_in_country": "Paramaribo (since the 17th century)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:maroons-surinamese",
+   "reason": "indigenous people in Suriname",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kalina",
+   "reason": "indigenous people in Suriname"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lokono",
+   "reason": "indigenous people in Suriname"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:wayana",
+   "reason": "indigenous people in Suriname"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tiriyo",
+   "reason": "indigenous people in Suriname"
+  }
+ ]
+}

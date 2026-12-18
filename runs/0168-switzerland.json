@@ -1,0 +1,108 @@
+{
+ "countries": [
+  {
+   "id": "country:CH",
+   "name": "Switzerland",
+   "region": "Western/Central Europe (Alps)",
+   "staples": [
+    "cheese (Gruyère, Emmental, raclette)",
+    "potatoes (rösti)",
+    "bread",
+    "dairy and cream",
+    "polenta (Ticino)",
+    "chocolate"
+   ],
+   "key_flavours": [
+    "cream and butter",
+    "nutmeg",
+    "white wine (fondue)",
+    "herbs of the Alps"
+   ],
+   "food_customs": "Cuisine follows the language regions: rösti in German-speaking areas, fondue and raclette from Romandy, polenta and risotto in Ticino, capuns and pizzoccheri in Romansh Graubünden. Älplermagronen and alpine cheese-making accompany the summer pastures; Fasnacht, Escalade (Geneva) and Christmas have special breads and sweets.",
+   "sources": [
+    "https://www.aboutswitzerland.eda.admin.ch/en/swiss-cuisine",
+    "https://www.aboutswitzerland.eda.admin.ch/en/regional-specialities",
+    "https://en.wikipedia.org/wiki/Swiss_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:swiss-german",
+   "country_id": "country:CH",
+   "region_in_country": "German-speaking cantons (north, centre, east)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:swiss-romands",
+   "country_id": "country:CH",
+   "region_in_country": "French-speaking cantons (Geneva, Vaud, Neuchâtel, Jura, parts of Fribourg and Valais)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:swiss-italians",
+   "country_id": "country:CH",
+   "region_in_country": "Ticino and southern Graubünden",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:romansh",
+   "country_id": "country:CH",
+   "region_in_country": "Graubünden",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:CH",
+   "region_in_country": "Across Switzerland (post-war labour migration)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:CH",
+   "region_in_country": "Romandy and cities",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:yenish",
+   "country_id": "country:CH",
+   "region_in_country": "Across Switzerland (traveller community; recognised national minority)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:swiss-german",
+   "reason": "majority people in Switzerland",
+   "parent_id": "people:swiss"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:swiss-romands",
+   "reason": "majority people in Switzerland",
+   "parent_id": "people:swiss"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:swiss-italians",
+   "reason": "majority people in Switzerland",
+   "parent_id": "people:swiss"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:romansh",
+   "reason": "indigenous people in Switzerland"
+  }
+ ]
+}

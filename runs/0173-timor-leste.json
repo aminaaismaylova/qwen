@@ -1,0 +1,133 @@
+{
+ "countries": [
+  {
+   "id": "country:TL",
+   "name": "Timor-Leste",
+   "region": "South-East Asia",
+   "staples": [
+    "rice",
+    "maize",
+    "cassava and sweet potato",
+    "fish",
+    "pork and chicken",
+    "greens and pumpkin leaves"
+   ],
+   "key_flavours": [
+    "chilli (ai-manas)",
+    "tamarind",
+    "coconut",
+    "lime"
+   ],
+   "food_customs": "Rice and maize with vegetables, fish or meat are daily foods; batar da'an (maize, mung beans, pumpkin) and ikan sabuko are well known. Food is central to lia (customary) ceremonies — funerals, marriages and house blessings — where buffalo, pigs and goats are exchanged between families. Portuguese heritage gives bread and Christmas sweets.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20240424203451mp_/https://www.refworld.org/docid/4954ce2cc.html",
+    "https://culturalatlas.sbs.com.au/east-timorese-culture/core-concepts",
+    "https://worldatlas.com/articles/what-is-the-ethnic-composition-of-timor-leste.html",
+    "https://en.wikipedia.org/wiki/Timorese_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:tetum",
+   "country_id": "country:TL",
+   "region_in_country": "Dili and central and border districts",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mambai",
+   "country_id": "country:TL",
+   "region_in_country": "Aileu, Ainaro, Ermera, Manufahi",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:makasae",
+   "country_id": "country:TL",
+   "region_in_country": "Baucau and Viqueque",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bunak",
+   "country_id": "country:TL",
+   "region_in_country": "Bobonaro and Cova Lima",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kemak",
+   "country_id": "country:TL",
+   "region_in_country": "Bobonaro and Ermera",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fataluku",
+   "country_id": "country:TL",
+   "region_in_country": "Lautém (eastern tip)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:baikeno",
+   "country_id": "country:TL",
+   "region_in_country": "Oecusse exclave",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-timorese",
+   "country_id": "country:TL",
+   "region_in_country": "Dili (Hakka-origin)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:tetum",
+   "reason": "majority people in Timor-Leste"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mambai",
+   "reason": "majority people in Timor-Leste"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:makasae",
+   "reason": "minority people in Timor-Leste"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bunak",
+   "reason": "minority people in Timor-Leste"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kemak",
+   "reason": "minority people in Timor-Leste"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:fataluku",
+   "reason": "minority people in Timor-Leste"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:baikeno",
+   "reason": "minority people in Timor-Leste"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-timorese",
+   "reason": "minority people in Timor-Leste"
+  }
+ ]
+}

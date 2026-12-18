@@ -1,0 +1,163 @@
+{
+ "countries": [
+  {
+   "id": "country:TZ",
+   "name": "Tanzania",
+   "region": "East Africa",
+   "staples": [
+    "maize (ugali)",
+    "rice (pilau, wali)",
+    "cassava",
+    "plantain (matoke, Kagera and Kilimanjaro)",
+    "beans",
+    "fish (Lake Victoria, coast)"
+   ],
+   "key_flavours": [
+    "coconut milk (coast)",
+    "cardamom, cinnamon, clove (Zanzibar)",
+    "pilau masala",
+    "chilli",
+    "tamarind"
+   ],
+   "food_customs": "Ugali with mboga, beans or fish is the everyday meal; pilau and biryani mark coastal feasts, Eid and weddings, and Zanzibar's spice cuisine (urojo, Zanzibar pizza) reflects Swahili, Omani and Indian heritage. Chagga plantain and mbege beer on Kilimanjaro, Haya matoke, Maasai milk and meat, and Hadza foraging are distinct traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_ethnic_groups_in_Tanzania",
+    "https://minorityrights.org/country/united-republic-of-tanzania/",
+    "https://www.ifad.org/web/knowledge/publication/asset/40224790",
+    "https://en.wikipedia.org/wiki/Tanzanian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:sukuma",
+   "country_id": "country:TZ",
+   "region_in_country": "Mwanza, Shinyanga, Simiyu (south of Lake Victoria)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nyamwezi",
+   "country_id": "country:TZ",
+   "region_in_country": "Tabora",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chagga",
+   "country_id": "country:TZ",
+   "region_in_country": "Kilimanjaro",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:haya",
+   "country_id": "country:TZ",
+   "region_in_country": "Kagera (west of Lake Victoria)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:makonde",
+   "country_id": "country:TZ",
+   "region_in_country": "Mtwara (Makonde plateau)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maasai",
+   "country_id": "country:TZ",
+   "region_in_country": "Arusha and Manyara",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hadza",
+   "country_id": "country:TZ",
+   "region_in_country": "Lake Eyasi",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:barabaig",
+   "country_id": "country:TZ",
+   "region_in_country": "Manyara (Hanang)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:iraqw",
+   "country_id": "country:TZ",
+   "region_in_country": "Manyara and Arusha (Mbulu)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:swahili",
+   "country_id": "country:TZ",
+   "region_in_country": "Zanzibar, Pemba and the coast (Dar es Salaam, Tanga, Kilwa)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indian-tanzanians",
+   "country_id": "country:TZ",
+   "region_in_country": "Dar es Salaam, Zanzibar, Arusha (Gujarati, Khoja and Bohra communities)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arabs-omani",
+   "country_id": "country:TZ",
+   "region_in_country": "Zanzibar and Pemba",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:sukuma",
+   "reason": "majority people in Tanzania"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nyamwezi",
+   "reason": "majority people in Tanzania"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chagga",
+   "reason": "minority people in Tanzania"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:haya",
+   "reason": "minority people in Tanzania"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hadza",
+   "reason": "indigenous people in Tanzania"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:barabaig",
+   "reason": "indigenous people in Tanzania"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:iraqw",
+   "reason": "minority people in Tanzania"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indian-tanzanians",
+   "reason": "minority people in Tanzania",
+   "needs_split": true
+  }
+ ]
+}

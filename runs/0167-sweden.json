@@ -1,0 +1,110 @@
+{
+ "countries": [
+  {
+   "id": "country:SE",
+   "name": "Sweden",
+   "region": "Northern Europe (Scandinavia)",
+   "staples": [
+    "potatoes",
+    "rye and crispbread",
+    "fish (herring, salmon)",
+    "pork and meatballs",
+    "dairy",
+    "berries (lingonberry)"
+   ],
+   "key_flavours": [
+    "dill",
+    "allspice",
+    "cardamom (buns)",
+    "pickled and cured flavours",
+    "juniper"
+   ],
+   "food_customs": "Husmanskost (home cooking: köttbullar, pea soup on Thursdays, herring and potatoes) and the julbord and midsommar tables with sill and snaps are central. Fika with cinnamon or cardamom buns is a daily social ritual; crayfish parties mark August. Sámi reindeer and fish traditions in Sápmi and Tornedalian and Sweden-Finnish dishes in the north are national minority heritage.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/National_minorities_in_Sweden",
+    "https://www.lansstyrelsen.se/english/society/social-sustainability/national-minorities-and-national-minority-languages.html",
+    "https://webarchive.archive.unhcr.org/20240420015111mp_/https://www.refworld.org/docid/4954ce00c.html",
+    "https://en.wikipedia.org/wiki/Swedish_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:swedes",
+   "country_id": "country:SE",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sami",
+   "country_id": "country:SE",
+   "region_in_country": "Sápmi (Norrbotten, Västerbotten, Jämtland)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tornedalians",
+   "country_id": "country:SE",
+   "region_in_country": "Torne valley (Norrbotten)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sweden-finns",
+   "country_id": "country:SE",
+   "region_in_country": "Stockholm, Mälardalen, Norrbotten (since before the Swedish state; post-war labour migration)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:SE",
+   "region_in_country": "Stockholm, Gothenburg, Malmö",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:SE",
+   "region_in_country": "Across the country",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:assyrians",
+   "country_id": "country:SE",
+   "region_in_country": "Södertälje (since the 1960s–70s)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:syriacs",
+   "country_id": "country:SE",
+   "region_in_country": "Södertälje",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:swedes",
+   "reason": "majority people in Sweden"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tornedalians",
+   "reason": "minority people in Sweden"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sweden-finns",
+   "reason": "minority people in Sweden",
+   "parent_id": "people:finns"
+  }
+ ]
+}

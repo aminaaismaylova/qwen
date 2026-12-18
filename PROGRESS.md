@@ -39,6 +39,8 @@ One row per batch. Links = people_country rows for those countries (current valu
 - Somalia: Somalis are linked as one people, not split by clan. Northern areas get "Somaliland (self-declared independent since 1991; not internationally recognised)", with no separate row. Bantu Somalis, Benadiri and Bajuni are separate minorities.
 - Spain: peoples follow self-identification, with official region names and no mention of independence politics. Castilians have regional children. Catalans, Valencians, Basques, Galicians and others are separate peoples.
 - Sri Lanka: Sinhalese, Sri Lankan Tamils, Malaiyaha Tamils and Sri Lankan Moors are linked separately with no shared parent. Regions read "Northern and Eastern Provinces", with no "Eelam" wording.
+- Sudan: Abyei gets "disputed between Sudan and South Sudan". Hala'ib Triangle gets "administered by Egypt; claimed by Sudan". Darfur uses official state names.
+- Syria: the Golan Heights get "occupied by Israel since 1967; annexation not internationally recognised". Kurdish areas use place names only, with no AANES or Rojava label. Druze, Alawites and Ismailis are linked as self-identified peoples.
 
 ## Batch log (continued)
 
@@ -62,3 +64,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 23 | Russia | 64 | 10 | 16% |  |
 | 24 | Saint Lucia, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone | 60 | 9 | 15% |  |
 | 25 | Singapore, Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka | 90 | 21 | 23% | re-checked 5 links before save (29% to 23%) |
+| 26 | Sudan, Suriname, Sweden, Switzerland, Syria, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo | 98 | 22 | 22% |  |

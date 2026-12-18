@@ -1,0 +1,127 @@
+{
+ "countries": [
+  {
+   "id": "country:SY",
+   "name": "Syria",
+   "region": "Western Asia (Levant)",
+   "staples": [
+    "wheat (bread, bulgur, freekeh)",
+    "lamb",
+    "chickpeas and lentils",
+    "olive oil and olives",
+    "vegetables (aubergine, peppers)",
+    "dairy (labneh, cheese)"
+   ],
+   "key_flavours": [
+    "Aleppo pepper",
+    "cumin and allspice",
+    "pomegranate molasses",
+    "sumac and za'atar",
+    "mahlab and rosewater (sweets)"
+   ],
+   "food_customs": "Aleppo and Damascus have celebrated urban cuisines (kibbeh in dozens of forms, muhammara, fatteh, sweets); mezze and hospitality are central, with coffee offered to every guest. Ramadan iftar (tamarind and licorice drinks, maamoul at Eid), Christmas and Easter (maamoul, kaak) are main occasions. Kurdish, Armenian, Assyrian, Circassian and Druze communities keep their own dishes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Syria",
+    "https://en.wikipedia.org/wiki/Religion_in_Syria",
+    "https://www.euaa.europa.eu/syria-country-focus/27-ethno-religious-minorities",
+    "https://webarchive.archive.unhcr.org/20230518170140oe_/https://www.refworld.org/docid/4954ce5ac.html",
+    "https://en.wikipedia.org/wiki/Syrian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:syrians",
+   "country_id": "country:SY",
+   "region_in_country": "Whole country (Sunni Arab majority)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kurds-kurmanji",
+   "country_id": "country:SY",
+   "region_in_country": "Al-Hasakah, Kobani, Afrin, Damascus (Rukn al-Din)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:alawites",
+   "country_id": "country:SY",
+   "region_in_country": "Coastal mountains (Latakia, Tartus), Homs, Hama",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:druze",
+   "country_id": "country:SY",
+   "region_in_country": "Suwayda (Jabal al-Arab), Jaramana; also Golan Heights (occupied by Israel since 1967; annexation not internationally recognised)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ismailis",
+   "country_id": "country:SY",
+   "region_in_country": "Salamiyah and Masyaf (Hama)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:assyrians",
+   "country_id": "country:SY",
+   "region_in_country": "Khabur valley, Qamishli, Al-Hasakah",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:syriacs",
+   "country_id": "country:SY",
+   "region_in_country": "Qamishli, Aleppo, Damascus",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:SY",
+   "region_in_country": "Aleppo, Damascus, Kessab",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turkmens",
+   "country_id": "country:SY",
+   "region_in_country": "Aleppo, Latakia countryside, Homs",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:circassians",
+   "country_id": "country:SY",
+   "region_in_country": "Quneitra area, Damascus, Homs",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:palestinians",
+   "country_id": "country:SY",
+   "region_in_country": "Damascus (Yarmouk), Aleppo, Homs",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:syrians",
+   "reason": "majority people in Syria",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ismailis",
+   "reason": "minority people in Syria"
+  }
+ ]
+}

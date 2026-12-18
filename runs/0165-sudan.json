@@ -1,0 +1,152 @@
+{
+ "countries": [
+  {
+   "id": "country:SD",
+   "name": "Sudan",
+   "region": "North-East Africa (Nile)",
+   "staples": [
+    "sorghum (kisra, asida)",
+    "fava beans (ful)",
+    "wheat bread",
+    "millet (west)",
+    "milk and meat (pastoralists)",
+    "okra and dried okra (weika)"
+   ],
+   "key_flavours": [
+    "cumin and garlic",
+    "sesame (tahini, dakwa peanut paste)",
+    "dried okra and dried meat (sharmout)",
+    "lime",
+    "chilli (shatta)"
+   ],
+   "food_customs": "Kisra or asida with stews (mullah) of okra, dried meat or greens are the daily meal; ful medames is breakfast across the country. Coffee (jebena) and tea are shared socially, and hospitality is a strong duty. Ramadan brings hilu-mur (abreh) drink and Eid feasts; weddings have long food celebrations. Riverine, Darfur, Beja and Nuba regions keep distinct traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sudanese_cuisine",
+    "https://en.wikipedia.org/wiki/Sudanese_Arabs",
+    "https://en.wikipedia.org/wiki/Baggara_Arabs",
+    "https://www.refworld.org/node/33607",
+    "https://webarchive.archive.unhcr.org/20240328112001mp_/https://www.refworld.org/docid/4954ce2dc.html",
+    "https://www.euaa.europa.eu/print/pdf/node/32511"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:arabs-sudanese-riverine",
+   "country_id": "country:SD",
+   "region_in_country": "Nile valley: River Nile, Northern and Khartoum states (Ja'alin, Shaigiya and others)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:baggara",
+   "country_id": "country:SD",
+   "region_in_country": "Darfur and Kordofan; also Abyei (disputed between Sudan and South Sudan) (Misseriya, Rizeigat, Ta'isha, Habbaniya)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fur",
+   "country_id": "country:SD",
+   "region_in_country": "Central Darfur (Jebel Marra) and North, South, West Darfur",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:masalit",
+   "country_id": "country:SD",
+   "region_in_country": "West Darfur (Geneina)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:zaghawa",
+   "country_id": "country:SD",
+   "region_in_country": "North Darfur",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nuba",
+   "country_id": "country:SD",
+   "region_in_country": "Nuba Mountains, South Kordofan (50+ communities)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:beja",
+   "country_id": "country:SD",
+   "region_in_country": "Red Sea, Kassala; also Hala'ib Triangle (administered by Egypt; claimed by Sudan)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nubians",
+   "country_id": "country:SD",
+   "region_in_country": "Northern state (Halfa, Dongola; Nobiin and Dongolawi)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dinka",
+   "country_id": "country:SD",
+   "region_in_country": "Ngok Dinka in Abyei (disputed between Sudan and South Sudan)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:funj",
+   "country_id": "country:SD",
+   "region_in_country": "Blue Nile and Sennar",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:rashaida",
+   "country_id": "country:SD",
+   "region_in_country": "Kassala and Red Sea",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:copts",
+   "country_id": "country:SD",
+   "region_in_country": "Khartoum, Omdurman",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-sudanese-riverine",
+   "reason": "majority people in Sudan",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:baggara",
+   "reason": "majority people in Sudan",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:fur",
+   "reason": "indigenous people in Sudan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nuba",
+   "reason": "indigenous people in Sudan",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:funj",
+   "reason": "indigenous people in Sudan"
+  }
+ ]
+}

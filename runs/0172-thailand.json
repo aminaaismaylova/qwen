@@ -1,0 +1,188 @@
+{
+ "countries": [
+  {
+   "id": "country:TH",
+   "name": "Thailand",
+   "region": "South-East Asia",
+   "staples": [
+    "jasmine rice",
+    "sticky rice (north and north-east)",
+    "fish and seafood",
+    "pork and chicken",
+    "noodles",
+    "vegetables and herbs"
+   ],
+   "key_flavours": [
+    "fish sauce (nam pla)",
+    "chilli",
+    "lemongrass, galangal, kaffir lime",
+    "palm sugar",
+    "shrimp paste (kapi)",
+    "fermented fish (pla ra, Isan)"
+   ],
+   "food_customs": "Thai meals balance sour, sweet, salty, spicy and bitter, shared family-style with rice. Regional cuisines are strong: Central Thai curries and tom yum, Isan sticky rice, som tam and larb, Northern (Lanna) khao soi and nam prik ong, Southern Thai and Malay curries. Songkran, Loy Krathong and merit-making with monks are food occasions; Thai Chinese New Year and the vegetarian festival are widely observed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Thailand",
+    "https://minorityrights.org/communities/indigenous-peoples-thailand/",
+    "https://webarchive.archive.unhcr.org/20240419033758mp_/https://www.refworld.org/docid/4954ce64c.html",
+    "https://en.wikipedia.org/wiki/Thai_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:thais-central",
+   "country_id": "country:TH",
+   "region_in_country": "Central plains and Bangkok",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:isan",
+   "country_id": "country:TH",
+   "region_in_country": "North-east (Khorat plateau; Lao-speaking)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:thais-northern",
+   "country_id": "country:TH",
+   "region_in_country": "North (Lanna: Chiang Mai, Lampang, Nan)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:thais-southern",
+   "country_id": "country:TH",
+   "region_in_country": "South (Nakhon Si Thammarat to Songkhla)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:malays-pattani",
+   "country_id": "country:TH",
+   "region_in_country": "Pattani, Yala, Narathiwat",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:thai-chinese",
+   "country_id": "country:TH",
+   "region_in_country": "Bangkok (Yaowarat) and cities nationwide (mostly Teochew origin)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:karen",
+   "country_id": "country:TH",
+   "region_in_country": "Western hills (Tak, Mae Hong Son)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hmong",
+   "country_id": "country:TH",
+   "region_in_country": "Northern hills (Nan, Chiang Rai, Tak)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:akha",
+   "country_id": "country:TH",
+   "region_in_country": "Chiang Rai",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lahu",
+   "country_id": "country:TH",
+   "region_in_country": "Chiang Mai, Chiang Rai",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lisu",
+   "country_id": "country:TH",
+   "region_in_country": "Chiang Mai, Mae Hong Son",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mien",
+   "country_id": "country:TH",
+   "region_in_country": "Nan, Chiang Rai",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:khmer",
+   "country_id": "country:TH",
+   "region_in_country": "Surin, Buriram, Sisaket (northern Khmer)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:mon",
+   "country_id": "country:TH",
+   "region_in_country": "Ratchaburi, Kanchanaburi, Samut Prakan",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:moken",
+   "country_id": "country:TH",
+   "region_in_country": "Andaman coast (Phang Nga, Ranong)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:thais-central",
+   "reason": "majority people in Thailand",
+   "parent_id": "people:thais"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:isan",
+   "reason": "majority people in Thailand"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:thais-northern",
+   "reason": "majority people in Thailand",
+   "parent_id": "people:thais"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:thais-southern",
+   "reason": "majority people in Thailand",
+   "parent_id": "people:thais"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:malays-pattani",
+   "reason": "minority people in Thailand",
+   "parent_id": "people:malays"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:thai-chinese",
+   "reason": "minority people in Thailand"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mien",
+   "reason": "indigenous people in Thailand"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:moken",
+   "reason": "indigenous people in Thailand"
+  }
+ ]
+}

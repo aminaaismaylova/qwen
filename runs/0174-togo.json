@@ -1,0 +1,119 @@
+{
+ "countries": [
+  {
+   "id": "country:TG",
+   "name": "Togo",
+   "region": "West Africa",
+   "staples": [
+    "maize (akoumé)",
+    "yam (fufu)",
+    "cassava (gari)",
+    "sorghum and millet (north)",
+    "fish",
+    "groundnuts"
+   ],
+   "key_flavours": [
+    "palm oil",
+    "chilli",
+    "smoked fish",
+    "adémé (jute leaves)",
+    "sesame"
+   ],
+   "food_customs": "Akoumé (maize dough) and fufu with sauces of groundnut, palm nut or adémé leaves are the daily meal; north Togo relies on sorghum and millet with tchoukoutou (sorghum beer). Kabyé Evala wrestling and initiation festivals, the Ewe Agbogbo-za and the Guin Epe-Ekpe new-year festival feature large communal meals.",
+   "sources": [
+    "https://minorityrights.org/5352/togo/togo-overview.html",
+    "https://www.refworld.org/reference/countryrep/mrgi/2018/en/64939",
+    "https://webarchive.archive.unhcr.org/20221003202012mp_/https://www.refworld.org/publisher,MRGI,,TGO,4954ce5cc,0.html",
+    "https://en.wikipedia.org/wiki/Togolese_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:ewe",
+   "country_id": "country:TG",
+   "region_in_country": "South (Maritime and Plateaux regions)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mina-guin",
+   "country_id": "country:TG",
+   "region_in_country": "Lomé and Aného (coast)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kabye",
+   "country_id": "country:TG",
+   "region_in_country": "Kara region (north)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tem",
+   "country_id": "country:TG",
+   "region_in_country": "Centrale region (Sokodé)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:moba",
+   "country_id": "country:TG",
+   "region_in_country": "Savanes region (Dapaong)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gourmantche",
+   "country_id": "country:TG",
+   "region_in_country": "Savanes region",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:bassar",
+   "country_id": "country:TG",
+   "region_in_country": "Bassar (Kara region)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:TG",
+   "region_in_country": "Across the north",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:mina-guin",
+   "reason": "minority people in Togo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kabye",
+   "reason": "majority people in Togo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tem",
+   "reason": "minority people in Togo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:moba",
+   "reason": "minority people in Togo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bassar",
+   "reason": "minority people in Togo"
+  }
+ ]
+}

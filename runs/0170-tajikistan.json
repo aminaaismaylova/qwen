@@ -1,0 +1,91 @@
+{
+ "countries": [
+  {
+   "id": "country:TJ",
+   "name": "Tajikistan",
+   "region": "Central Asia",
+   "staples": [
+    "wheat bread (non, chapati)",
+    "rice (osh)",
+    "mutton and beef",
+    "dairy (qurutob, chakka)",
+    "onions and carrots",
+    "apricots and mulberries"
+   ],
+   "key_flavours": [
+    "cumin",
+    "black pepper",
+    "coriander",
+    "sesame and nigella (bread)",
+    "dried fruit"
+   ],
+   "food_customs": "Osh (plov) is the festive dish cooked by men for weddings, funerals and Navruz; qurutob (bread with dried yogurt sauce) is the national dish. Bread is sacred and never thrown away. Tea is served to every guest with a dastarkhan of fruit, nuts and sweets. Pamiri communities in Gorno-Badakhshan have their own mountain dairy and bread traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_ethnic_groups_in_Tajikistan",
+    "https://minorityrights.org/app/uploads/2024/10/mrg-tajik-en-1-updated.pdf",
+    "https://webarchive.archive.unhcr.org/20171005021034mp_/http://www.refworld.org/type,COUNTRYPROF,,TJK,4954ce14c,0.html",
+    "https://en.wikipedia.org/wiki/Tajik_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:tajiks",
+   "country_id": "country:TJ",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:uzbeks",
+   "country_id": "country:TJ",
+   "region_in_country": "Sughd (north) and Khatlon (south-west)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pamiris",
+   "country_id": "country:TJ",
+   "region_in_country": "Gorno-Badakhshan (Shughni, Rushani, Wakhi, Ishkashimi and others)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kyrgyz",
+   "country_id": "country:TJ",
+   "region_in_country": "Murghab (eastern Pamir) and Jirgatal",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yaghnobi",
+   "country_id": "country:TJ",
+   "region_in_country": "Yaghnob valley and Zafarobod",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:TJ",
+   "region_in_country": "Dushanbe",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:pamiris",
+   "reason": "indigenous people in Tajikistan",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yaghnobi",
+   "reason": "indigenous people in Tajikistan"
+  }
+ ]
+}
