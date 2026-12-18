@@ -54,3 +54,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 20 | Pakistan | 21 | 2 | 10% |  |
 | 21 | Netherlands, New Zealand, Nicaragua, Niger, North Korea, North Macedonia, Norway, Oman, Palau, Panama | 86 | 14 | 16% |  |
 | 22 | Papua New Guinea, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Kitts and Nevis | 89 | 13 | 15% |  |
+| 23 | Russia | 64 | 10 | 16% |  |

@@ -1642,3 +1642,67 @@ people:afro-kittitians-nevisians,country:KN,Whole federation,majority,source
 people:indo-kittitians,country:KN,St Kitts,minority,source
 people:portuguese-caribbean,country:KN,St Kitts (Madeiran-origin),minority,source
 people:lebanese,country:KN,Basseterre (merchant families),minority,source
+people:russians,country:RU,Whole country,majority,source
+people:pomors,country:RU,"White Sea coast (Arkhangelsk, Murmansk, Karelia)",minority,general_knowledge
+people:russians-old-believers,country:RU,"Altai, Siberia, Volga and northern Russia",minority,source
+people:tatars-volga,country:RU,"Tatarstan, Bashkortostan, Volga and Urals",indigenous,source
+people:tatars-siberian,country:RU,"Tyumen, Omsk, Tomsk and Novosibirsk regions",indigenous,general_knowledge
+people:bashkirs,country:RU,Bashkortostan and southern Urals,indigenous,source
+people:chuvash,country:RU,Chuvashia and Volga region,indigenous,source
+people:mordvins,country:RU,Mordovia and Volga region (Erzya and Moksha),indigenous,source
+people:udmurts,country:RU,Udmurtia,indigenous,source
+people:mari,country:RU,Mari El and Bashkortostan,indigenous,source
+people:komi,country:RU,Komi Republic and Perm Krai (Komi-Zyryans and Komi-Permyaks),indigenous,source
+people:karelians,country:RU,Republic of Karelia and Tver region,indigenous,source
+people:veps,country:RU,"Karelia, Leningrad and Vologda regions",indigenous,general_knowledge
+people:chechens,country:RU,Chechnya,indigenous,source
+people:ingush,country:RU,Ingushetia,indigenous,source
+people:avars,country:RU,Dagestan (mountain west),indigenous,source
+people:dargins,country:RU,Dagestan (central),indigenous,source
+people:kumyks,country:RU,Dagestan (coastal plain),indigenous,source
+people:lezgins,country:RU,Southern Dagestan,indigenous,source
+people:laks,country:RU,"Dagestan (Lak highlands, Makhachkala)",indigenous,source
+people:tabasarans,country:RU,Southern Dagestan,indigenous,source
+people:nogais,country:RU,"Dagestan, Stavropol and Karachay-Cherkessia",indigenous,source
+people:jews-mountain,country:RU,Dagestan (Derbent) and North Caucasus cities,minority,source
+people:ossetians,country:RU,North Ossetia–Alania,indigenous,source
+people:kabardians,country:RU,Kabardino-Balkaria,indigenous,source
+people:circassians,country:RU,"Adygea, Kabardino-Balkaria and Karachay-Cherkessia (Adyghe)",indigenous,source
+people:karachays,country:RU,Karachay-Cherkessia,indigenous,source
+people:balkars,country:RU,Kabardino-Balkaria,indigenous,source
+people:abazins,country:RU,Karachay-Cherkessia,indigenous,general_knowledge
+people:kalmyks,country:RU,Kalmykia,indigenous,source
+people:buryats,country:RU,"Buryatia, Irkutsk and Zabaykalsky regions",indigenous,source
+people:yakuts,country:RU,Sakha Republic (Yakutia),indigenous,source
+people:tuvans,country:RU,Tuva,indigenous,source
+people:altaians,country:RU,Altai Republic,indigenous,source
+people:khakas,country:RU,Khakassia,indigenous,source
+people:shors,country:RU,Kemerovo region (Gornaya Shoriya),indigenous,general_knowledge
+people:nenets,country:RU,"Yamal-Nenets, Nenets Okrug, Taymyr",indigenous,source
+people:khanty,country:RU,Khanty-Mansi and Yamal-Nenets okrugs,indigenous,source
+people:mansi,country:RU,Khanty-Mansi Okrug,indigenous,source
+people:selkups,country:RU,"Yamal-Nenets Okrug, Tomsk region",indigenous,source
+people:evenks,country:RU,"Krasnoyarsk, Yakutia, Amur and Buryatia",indigenous,source
+people:evens,country:RU,"Yakutia, Magadan, Kamchatka",indigenous,source
+people:dolgans,country:RU,Taymyr (Krasnoyarsk Krai),indigenous,source
+people:chukchi,country:RU,Chukotka,indigenous,source
+people:yupik-siberian,country:RU,Chukotka coast,indigenous,general_knowledge
+people:koryaks,country:RU,Kamchatka (Koryak Okrug),indigenous,source
+people:itelmens,country:RU,Western Kamchatka,indigenous,source
+people:nivkh,country:RU,Northern Sakhalin and lower Amur,indigenous,source
+people:nanai,country:RU,Khabarovsk Krai (Amur river),indigenous,source
+people:udege,country:RU,Primorye and Khabarovsk,indigenous,general_knowledge
+people:sami,country:RU,Kola Peninsula (Murmansk region),indigenous,source
+people:ukrainians,country:RU,"Across Russia, esp. Siberia, Far East and cities",minority,source
+people:armenians,country:RU,"Krasnodar, Stavropol, Rostov, Moscow",minority,source
+people:azerbaijanis,country:RU,"Dagestan, Moscow and cities",minority,source
+people:kazakhs,country:RU,"Astrakhan, Orenburg, Altai Krai",minority,source
+people:germans-volga,country:RU,"Altai Krai, Omsk, Novosibirsk (deported Volga German descendants)",minority,source
+people:belarusians,country:RU,Across Russia,minority,source
+people:koryo-saram,country:RU,"Primorye, Rostov, Volgograd, Moscow",minority,source
+people:koreans-sakhalin,country:RU,Sakhalin,minority,source
+people:jews-ashkenazi,country:RU,"Moscow, Saint Petersburg, Jewish Autonomous Oblast",minority,source
+people:roma,country:RU,Across the country,minority,source
+people:georgians,country:RU,Moscow and cities,diaspora,general_knowledge
+people:uzbeks,country:RU,Moscow and cities,diaspora,general_knowledge
+people:tajiks,country:RU,Moscow and cities,diaspora,general_knowledge

@@ -1,0 +1,691 @@
+{
+ "countries": [
+  {
+   "id": "country:RU",
+   "name": "Russia",
+   "region": "Eastern Europe and North Asia",
+   "staples": [
+    "rye and wheat bread",
+    "potatoes",
+    "buckwheat (kasha)",
+    "cabbage and beets",
+    "dairy (smetana, tvorog, kefir)",
+    "fish (rivers, Arctic, Pacific)",
+    "reindeer, horse and mutton (Siberia, steppe)"
+   ],
+   "key_flavours": [
+    "dill",
+    "sour (fermented cabbage, kvass)",
+    "smetana",
+    "horseradish and mustard",
+    "herbs and walnuts (Caucasus)"
+   ],
+   "food_customs": "Russian home cooking centres on soups (shchi, borscht, ukha), pirogi and blini, kasha and preserved vegetables, with Maslenitsa (blini), Easter (kulich, paskha) and New Year (olivier, herring under a fur coat) as main food occasions. Russia's many peoples keep distinct cuisines: Tatar and Bashkir pastries and honey sweets, Caucasian khinkal and chudu, Kalmyk and Buryat meat dumplings and milk tea, Yakut frozen fish (stroganina) and mare's milk, and reindeer and fish diets of Arctic peoples. Crimea and other Russian-occupied Ukrainian territories are not included here; their peoples are linked at Ukraine.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Russia",
+    "https://en.wikipedia.org/wiki/2021_Russian_census",
+    "https://rferl.org/a/russia-census-ethnic-minorities-undercounted/32256506.html",
+    "https://en.wikipedia.org/wiki/Northern_indigenous_peoples_of_Russia",
+    "https://arcticportal.org/the-arctic-portlet/people/arctic-portlet-people-russia",
+    "https://www.rbth.com/russian-kitchen/334307-russian-regions-unique-cuisines",
+    "https://en.wikipedia.org/wiki/Koryo-saram",
+    "https://en.wikipedia.org/wiki/Russian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:russians",
+   "country_id": "country:RU",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pomors",
+   "country_id": "country:RU",
+   "region_in_country": "White Sea coast (Arkhangelsk, Murmansk, Karelia)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:russians-old-believers",
+   "country_id": "country:RU",
+   "region_in_country": "Altai, Siberia, Volga and northern Russia",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tatars-volga",
+   "country_id": "country:RU",
+   "region_in_country": "Tatarstan, Bashkortostan, Volga and Urals",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tatars-siberian",
+   "country_id": "country:RU",
+   "region_in_country": "Tyumen, Omsk, Tomsk and Novosibirsk regions",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:bashkirs",
+   "country_id": "country:RU",
+   "region_in_country": "Bashkortostan and southern Urals",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chuvash",
+   "country_id": "country:RU",
+   "region_in_country": "Chuvashia and Volga region",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mordvins",
+   "country_id": "country:RU",
+   "region_in_country": "Mordovia and Volga region (Erzya and Moksha)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:udmurts",
+   "country_id": "country:RU",
+   "region_in_country": "Udmurtia",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mari",
+   "country_id": "country:RU",
+   "region_in_country": "Mari El and Bashkortostan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:komi",
+   "country_id": "country:RU",
+   "region_in_country": "Komi Republic and Perm Krai (Komi-Zyryans and Komi-Permyaks)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:karelians",
+   "country_id": "country:RU",
+   "region_in_country": "Republic of Karelia and Tver region",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:veps",
+   "country_id": "country:RU",
+   "region_in_country": "Karelia, Leningrad and Vologda regions",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:chechens",
+   "country_id": "country:RU",
+   "region_in_country": "Chechnya",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ingush",
+   "country_id": "country:RU",
+   "region_in_country": "Ingushetia",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:avars",
+   "country_id": "country:RU",
+   "region_in_country": "Dagestan (mountain west)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dargins",
+   "country_id": "country:RU",
+   "region_in_country": "Dagestan (central)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kumyks",
+   "country_id": "country:RU",
+   "region_in_country": "Dagestan (coastal plain)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lezgins",
+   "country_id": "country:RU",
+   "region_in_country": "Southern Dagestan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:laks",
+   "country_id": "country:RU",
+   "region_in_country": "Dagestan (Lak highlands, Makhachkala)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tabasarans",
+   "country_id": "country:RU",
+   "region_in_country": "Southern Dagestan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nogais",
+   "country_id": "country:RU",
+   "region_in_country": "Dagestan, Stavropol and Karachay-Cherkessia",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-mountain",
+   "country_id": "country:RU",
+   "region_in_country": "Dagestan (Derbent) and North Caucasus cities",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ossetians",
+   "country_id": "country:RU",
+   "region_in_country": "North Ossetia–Alania",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kabardians",
+   "country_id": "country:RU",
+   "region_in_country": "Kabardino-Balkaria",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:circassians",
+   "country_id": "country:RU",
+   "region_in_country": "Adygea, Kabardino-Balkaria and Karachay-Cherkessia (Adyghe)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:karachays",
+   "country_id": "country:RU",
+   "region_in_country": "Karachay-Cherkessia",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:balkars",
+   "country_id": "country:RU",
+   "region_in_country": "Kabardino-Balkaria",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:abazins",
+   "country_id": "country:RU",
+   "region_in_country": "Karachay-Cherkessia",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kalmyks",
+   "country_id": "country:RU",
+   "region_in_country": "Kalmykia",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:buryats",
+   "country_id": "country:RU",
+   "region_in_country": "Buryatia, Irkutsk and Zabaykalsky regions",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yakuts",
+   "country_id": "country:RU",
+   "region_in_country": "Sakha Republic (Yakutia)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tuvans",
+   "country_id": "country:RU",
+   "region_in_country": "Tuva",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:altaians",
+   "country_id": "country:RU",
+   "region_in_country": "Altai Republic",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:khakas",
+   "country_id": "country:RU",
+   "region_in_country": "Khakassia",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:shors",
+   "country_id": "country:RU",
+   "region_in_country": "Kemerovo region (Gornaya Shoriya)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:nenets",
+   "country_id": "country:RU",
+   "region_in_country": "Yamal-Nenets, Nenets Okrug, Taymyr",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:khanty",
+   "country_id": "country:RU",
+   "region_in_country": "Khanty-Mansi and Yamal-Nenets okrugs",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mansi",
+   "country_id": "country:RU",
+   "region_in_country": "Khanty-Mansi Okrug",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:selkups",
+   "country_id": "country:RU",
+   "region_in_country": "Yamal-Nenets Okrug, Tomsk region",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:evenks",
+   "country_id": "country:RU",
+   "region_in_country": "Krasnoyarsk, Yakutia, Amur and Buryatia",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:evens",
+   "country_id": "country:RU",
+   "region_in_country": "Yakutia, Magadan, Kamchatka",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dolgans",
+   "country_id": "country:RU",
+   "region_in_country": "Taymyr (Krasnoyarsk Krai)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chukchi",
+   "country_id": "country:RU",
+   "region_in_country": "Chukotka",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yupik-siberian",
+   "country_id": "country:RU",
+   "region_in_country": "Chukotka coast",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:koryaks",
+   "country_id": "country:RU",
+   "region_in_country": "Kamchatka (Koryak Okrug)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:itelmens",
+   "country_id": "country:RU",
+   "region_in_country": "Western Kamchatka",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nivkh",
+   "country_id": "country:RU",
+   "region_in_country": "Northern Sakhalin and lower Amur",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nanai",
+   "country_id": "country:RU",
+   "region_in_country": "Khabarovsk Krai (Amur river)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:udege",
+   "country_id": "country:RU",
+   "region_in_country": "Primorye and Khabarovsk",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:sami",
+   "country_id": "country:RU",
+   "region_in_country": "Kola Peninsula (Murmansk region)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:RU",
+   "region_in_country": "Across Russia, esp. Siberia, Far East and cities",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:RU",
+   "region_in_country": "Krasnodar, Stavropol, Rostov, Moscow",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:azerbaijanis",
+   "country_id": "country:RU",
+   "region_in_country": "Dagestan, Moscow and cities",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kazakhs",
+   "country_id": "country:RU",
+   "region_in_country": "Astrakhan, Orenburg, Altai Krai",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans-volga",
+   "country_id": "country:RU",
+   "region_in_country": "Altai Krai, Omsk, Novosibirsk (deported Volga German descendants)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:belarusians",
+   "country_id": "country:RU",
+   "region_in_country": "Across Russia",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:koryo-saram",
+   "country_id": "country:RU",
+   "region_in_country": "Primorye, Rostov, Volgograd, Moscow",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:koreans-sakhalin",
+   "country_id": "country:RU",
+   "region_in_country": "Sakhalin",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:RU",
+   "region_in_country": "Moscow, Saint Petersburg, Jewish Autonomous Oblast",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:RU",
+   "region_in_country": "Across the country",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:georgians",
+   "country_id": "country:RU",
+   "region_in_country": "Moscow and cities",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:uzbeks",
+   "country_id": "country:RU",
+   "region_in_country": "Moscow and cities",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tajiks",
+   "country_id": "country:RU",
+   "region_in_country": "Moscow and cities",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:pomors",
+   "reason": "minority people in Russia",
+   "parent_id": "people:russians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tatars-siberian",
+   "reason": "indigenous people in Russia",
+   "parent_id": "people:tatars"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bashkirs",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chuvash",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mordvins",
+   "reason": "indigenous people in Russia",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:udmurts",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mari",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:komi",
+   "reason": "indigenous people in Russia",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:veps",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ingush",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dargins",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kumyks",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:laks",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tabasarans",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nogais",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kabardians",
+   "reason": "indigenous people in Russia",
+   "parent_id": "people:circassians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:karachays",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:balkars",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:abazins",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kalmyks",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yakuts",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:altaians",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:khakas",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:shors",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nenets",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:khanty",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mansi",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:selkups",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:evenks",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:evens",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dolgans",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chukchi",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yupik-siberian",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:koryaks",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:itelmens",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nivkh",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nanai",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:udege",
+   "reason": "indigenous people in Russia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:koreans-sakhalin",
+   "reason": "minority people in Russia"
+  }
+ ]
+}
