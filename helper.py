@@ -140,7 +140,7 @@ def cmd_next():
     print("KNOWN_DISHES: " + json.dumps(known(con, "dishes")))
 
 
-PATCH_KEYS = ("remove_people_country", "remove_queue", "set_needs_split", "set_basis",
+PATCH_KEYS = ("add_country_sources", "remove_people_country", "remove_queue", "set_needs_split", "set_basis",
               "set_parent", "merge_people")
 
 
@@ -397,6 +397,16 @@ def cmd_patch(path):
                                 (b["basis"], b["id"])).rowcount
             if not n:
                 print("WARN: set_basis matched nothing:", b)
+        for a in data.get("add_country_sources", []):
+            row = con.execute("SELECT sources FROM countries WHERE id=?",
+                              (a["country_id"],)).fetchone()
+            if not row:
+                print("WARN: add_country_sources: unknown country", a["country_id"])
+                continue
+            cur = json.loads(row[0] or "[]")
+            cur += [u for u in a["sources"] if u not in cur]
+            con.execute("UPDATE countries SET sources=? WHERE id=?",
+                        (json.dumps(cur, ensure_ascii=False), a["country_id"]))
         for m in data.get("merge_people", []):
             merge_people(con, m["from"], m["into"])
         for sp in data.get("set_parent", []):

@@ -263,30 +263,30 @@ people:brazilians,country:BR,nationwide; very diverse regional cultures,majority
 people:afro-brazilians,country:BR,"nationwide, esp. Bahia, Rio, Minas, Maranhão",majority,source
 people:quilombolas,country:BR,quilombo communities nationwide,minority,source
 people:guarani,country:BR,"Mato Grosso do Sul, south and south-east",indigenous,source
-people:tikuna,country:BR,Upper Solimões (Amazonas),indigenous,general_knowledge
-people:kaingang,country:BR,"south (Paraná, Santa Catarina, Rio Grande do Sul, São Paulo)",indigenous,general_knowledge
-people:terena,country:BR,Mato Grosso do Sul,indigenous,general_knowledge
-people:guajajara,country:BR,Maranhão,indigenous,general_knowledge
-people:yanomami,country:BR,"Roraima, Amazonas",indigenous,general_knowledge
-people:kayapo,country:BR,"Pará, Mato Grosso",indigenous,general_knowledge
-people:xavante,country:BR,Mato Grosso,indigenous,general_knowledge
-people:macuxi,country:BR,Roraima,indigenous,general_knowledge
-people:potiguara,country:BR,Paraíba,indigenous,general_knowledge
-people:pataxo,country:BR,"southern Bahia, Minas Gerais",indigenous,general_knowledge
+people:tikuna,country:BR,Upper Solimões (Amazonas),indigenous,source
+people:kaingang,country:BR,"south (Paraná, Santa Catarina, Rio Grande do Sul, São Paulo)",indigenous,source
+people:terena,country:BR,Mato Grosso do Sul,indigenous,source
+people:guajajara,country:BR,Maranhão,indigenous,source
+people:yanomami,country:BR,"Roraima, Amazonas",indigenous,source
+people:kayapo,country:BR,"Pará, Mato Grosso",indigenous,source
+people:xavante,country:BR,Mato Grosso,indigenous,source
+people:macuxi,country:BR,Roraima,indigenous,source
+people:potiguara,country:BR,Paraíba,indigenous,source
+people:pataxo,country:BR,"southern Bahia, Minas Gerais",indigenous,source
 people:portuguese,country:BR,nationwide; colonial and later migration,diaspora,general_knowledge
 people:italians,country:BR,"São Paulo, south, Espírito Santo",diaspora,source
 people:germans,country:BR,"south (Santa Catarina, Rio Grande do Sul, Paraná)",diaspora,source
-people:pomeranians,country:BR,"Espírito Santo, Santa Catarina, Rio Grande do Sul",diaspora,general_knowledge
+people:pomeranians,country:BR,"Espírito Santo, Santa Catarina, Rio Grande do Sul",diaspora,source
 people:japanese,country:BR,"São Paulo (Liberdade), Paraná; 1.4 million+ of Japanese descent",diaspora,source
-people:okinawans,country:BR,"São Paulo (Vila Carrão), Campo Grande",diaspora,general_knowledge
+people:okinawans,country:BR,"São Paulo (Vila Carrão), Campo Grande",diaspora,source
 people:lebanese,country:BR,"São Paulo, nationwide; since late 19th century",diaspora,source
 people:syrians,country:BR,"São Paulo, nationwide; since late 19th century",diaspora,source
-people:ukrainians,country:BR,Paraná (Prudentópolis),diaspora,general_knowledge
-people:poles,country:BR,"Paraná, Rio Grande do Sul",diaspora,general_knowledge
-people:jews-ashkenazi,country:BR,"São Paulo (Bom Retiro, Higienópolis), Rio",diaspora,general_knowledge
-people:koreans,country:BR,São Paulo (Bom Retiro); since 1960s,diaspora,general_knowledge
-people:armenians,country:BR,São Paulo,diaspora,general_knowledge
-people:bolivians,country:BR,São Paulo; since 1980s,diaspora,general_knowledge
+people:ukrainians,country:BR,Paraná (Prudentópolis),diaspora,source
+people:poles,country:BR,"Paraná, Rio Grande do Sul",diaspora,source
+people:jews-ashkenazi,country:BR,"São Paulo (Bom Retiro, Higienópolis), Rio",diaspora,source
+people:koreans,country:BR,São Paulo (Bom Retiro); since 1960s,diaspora,source
+people:armenians,country:BR,São Paulo,diaspora,source
+people:bolivians,country:BR,São Paulo; since 1980s,diaspora,source
 people:malays-bruneian,country:BN,"nationwide, Kampong Ayer",majority,source
 people:kedayan,country:BN,"Brunei-Muara, Temburong, Tutong",indigenous,source
 people:tutong,country:BN,Tutong district,indigenous,source
@@ -346,56 +346,56 @@ people:duala,country:CM,Littoral (Douala),minority,source
 people:bassa,country:CM,Littoral and Centre,minority,source
 people:manyu,country:CM,South-West (Mamfe),minority,source
 people:fulani,country:CM,"Adamawa, North, Far North",minority,source
-people:ngemba,country:CM,"North-West (Bamenda, Bafut, Mankon)",minority,general_knowledge
-people:bamum,country:CM,West (Foumban),minority,general_knowledge
-people:tikar,country:CM,Adamawa and Centre,minority,general_knowledge
-people:gbaya,country:CM,East region,minority,general_knowledge
-people:baka,country:CM,East and South forests,indigenous,general_knowledge
-people:bakweri,country:CM,South-West (Mount Cameroon),minority,general_knowledge
-people:mafa,country:CM,Far North (Mandara mountains),minority,general_knowledge
-people:tupuri,country:CM,Far North (Mayo-Danay),minority,general_knowledge
-people:massa,country:CM,Far North (Logone),minority,general_knowledge
-people:kotoko,country:CM,Far North (Logone-Chari),minority,general_knowledge
-people:arabs-shuwa,country:CM,Far North (Logone-Chari),minority,general_knowledge
-people:kanuri,country:CM,Far North,minority,general_knowledge
-people:hausa,country:CM,"North, trading towns",minority,general_knowledge
+people:ngemba,country:CM,"North-West (Bamenda, Bafut, Mankon)",minority,source
+people:bamum,country:CM,West (Foumban),minority,source
+people:tikar,country:CM,Adamawa and Centre,minority,source
+people:gbaya,country:CM,East region,minority,source
+people:baka,country:CM,East and South forests,indigenous,source
+people:bakweri,country:CM,South-West (Mount Cameroon),minority,source
+people:mafa,country:CM,Far North (Mandara mountains),minority,source
+people:tupuri,country:CM,Far North (Mayo-Danay),minority,source
+people:massa,country:CM,Far North (Logone),minority,source
+people:kotoko,country:CM,Far North (Logone-Chari),minority,source
+people:arabs-shuwa,country:CM,Far North (Logone-Chari),minority,source
+people:kanuri,country:CM,Far North,minority,source
+people:hausa,country:CM,"North, trading towns",minority,source
 people:anglo-canadians,country:CA,"nationwide (English, Scottish, Irish heritage)",majority,source
 people:quebecois,country:CA,Quebec,majority,source
 people:acadians,country:CA,"New Brunswick, Nova Scotia, PEI",minority,source
 people:newfoundlanders,country:CA,Newfoundland and Labrador,minority,source
 people:metis,country:CA,"Prairies, Ontario, BC",indigenous,source
 people:inuit,country:CA,"Nunavut, Nunavik, Nunatsiavut, NWT",indigenous,source
-people:cree,country:CA,"Prairies, northern Ontario and Quebec",indigenous,general_knowledge
-people:anishinaabe,country:CA,"Ontario, Manitoba (Ojibwe, Odawa, Algonquin)",indigenous,general_knowledge
-people:haudenosaunee,country:CA,"Ontario, Quebec (Six Nations, Akwesasne, Kahnawake)",indigenous,general_knowledge
-people:mikmaq,country:CA,"Nova Scotia, New Brunswick, PEI, Newfoundland",indigenous,general_knowledge
-people:dene,country:CA,"NWT, northern Prairies",indigenous,general_knowledge
-people:blackfoot,country:CA,"southern Alberta (Siksika, Kainai, Piikani)",indigenous,general_knowledge
-people:coast-salish,country:CA,southern British Columbia,indigenous,general_knowledge
-people:haida,country:CA,Haida Gwaii (BC),indigenous,general_knowledge
+people:cree,country:CA,"Prairies, northern Ontario and Quebec",indigenous,source
+people:anishinaabe,country:CA,"Ontario, Manitoba (Ojibwe, Odawa, Algonquin)",indigenous,source
+people:haudenosaunee,country:CA,"Ontario, Quebec (Six Nations, Akwesasne, Kahnawake)",indigenous,source
+people:mikmaq,country:CA,"Nova Scotia, New Brunswick, PEI, Newfoundland",indigenous,source
+people:dene,country:CA,"NWT, northern Prairies",indigenous,source
+people:blackfoot,country:CA,"southern Alberta (Siksika, Kainai, Piikani)",indigenous,source
+people:coast-salish,country:CA,southern British Columbia,indigenous,source
+people:haida,country:CA,Haida Gwaii (BC),indigenous,source
 people:ukrainians,country:CA,"Prairies (Manitoba, Saskatchewan, Alberta), Toronto; since 1891",diaspora,source
 people:germans,country:CA,"Prairies, Ontario (Kitchener-Waterloo)",diaspora,source
 people:poles,country:CA,"Prairies, Ontario",diaspora,source
-people:mennonites-low-german,country:CA,"Manitoba, Ontario, Saskatchewan",minority,general_knowledge
+people:mennonites-low-german,country:CA,"Manitoba, Ontario, Saskatchewan",minority,source
 people:han-cantonese,country:CA,"Vancouver, Toronto; since 1850s, large Hong Kong wave 1980s-90s",diaspora,source
-people:han-northern,country:CA,"Toronto, Vancouver; since 1990s",diaspora,general_knowledge
-people:punjabis,country:CA,"Greater Vancouver (Surrey), Brampton",diaspora,general_knowledge
-people:tamils,country:CA,"Toronto (Scarborough, Markham); since 1980s",diaspora,general_knowledge
-people:gujaratis,country:CA,"Toronto, Montreal",diaspora,general_knowledge
-people:filipinos,country:CA,"Winnipeg, Toronto, Vancouver",diaspora,general_knowledge
+people:han-northern,country:CA,"Toronto, Vancouver; since 1990s",diaspora,source
+people:punjabis,country:CA,"Greater Vancouver (Surrey), Brampton",diaspora,source
+people:tamils,country:CA,"Toronto (Scarborough, Markham); since 1980s",diaspora,source
+people:gujaratis,country:CA,"Toronto, Montreal",diaspora,source
+people:filipinos,country:CA,"Winnipeg, Toronto, Vancouver",diaspora,source
 people:jamaicans,country:CA,Toronto (Ontario holds over 4 in 5 Jamaican-Canadians),diaspora,source
 people:haitians,country:CA,Montreal,diaspora,source
-people:trinidadians,country:CA,Toronto,diaspora,general_knowledge
-people:italians,country:CA,"Toronto, Montreal",diaspora,general_knowledge
-people:portuguese,country:CA,"Toronto, Montreal (mostly Azorean)",diaspora,general_knowledge
-people:greeks,country:CA,"Toronto (Danforth), Montreal",diaspora,general_knowledge
+people:trinidadians,country:CA,Toronto,diaspora,source
+people:italians,country:CA,"Toronto, Montreal",diaspora,source
+people:portuguese,country:CA,"Toronto, Montreal (mostly Azorean)",diaspora,source
+people:greeks,country:CA,"Toronto (Danforth), Montreal",diaspora,source
 people:jews-ashkenazi,country:CA,"Montreal, Toronto, Winnipeg",diaspora,general_knowledge
-people:lebanese,country:CA,"Montreal, Ottawa",diaspora,general_knowledge
-people:kinh,country:CA,"Montreal, Toronto, Vancouver",diaspora,general_knowledge
-people:koreans,country:CA,"Toronto, Vancouver",diaspora,general_knowledge
-people:japanese,country:CA,"Vancouver, Toronto",diaspora,general_knowledge
-people:icelanders,country:CA,Manitoba (Gimli),diaspora,general_knowledge
-people:dutch,country:CA,"Ontario, Alberta",diaspora,general_knowledge
+people:lebanese,country:CA,"Montreal, Ottawa",diaspora,source
+people:kinh,country:CA,"Montreal, Toronto, Vancouver",diaspora,source
+people:koreans,country:CA,"Toronto, Vancouver",diaspora,source
+people:japanese,country:CA,"Vancouver, Toronto",diaspora,source
+people:icelanders,country:CA,Manitoba (Gimli),diaspora,source
+people:dutch,country:CA,"Ontario, Alberta",diaspora,source
 people:gbaya,country:CF,west; c. 29%,majority,source
 people:banda,country:CF,centre and east; c. 23-27%,majority,source
 people:mandja,country:CF,"centre (Kémo, Ombella-M'Poko)",minority,source

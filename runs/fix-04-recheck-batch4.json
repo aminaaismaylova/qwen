@@ -1,0 +1,325 @@
+{
+ "set_basis": [
+  {
+   "people_id": "people:cree",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:anishinaabe",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:haudenosaunee",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mikmaq",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dene",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:blackfoot",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:coast-salish",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:haida",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mennonites-low-german",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-northern",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:punjabis",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tamils",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gujaratis",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:filipinos",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:trinidadians",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kinh",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:koreans",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:japanese",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:icelanders",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dutch",
+   "country_id": "country:CA",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tikuna",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kaingang",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:terena",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:guajajara",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yanomami",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kayapo",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:xavante",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:macuxi",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:potiguara",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pataxo",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pomeranians",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:okinawans",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:koreans",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bolivians",
+   "country_id": "country:BR",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ngemba",
+   "country_id": "country:CM",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bamum",
+   "country_id": "country:CM",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tikar",
+   "country_id": "country:CM",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gbaya",
+   "country_id": "country:CM",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:baka",
+   "country_id": "country:CM",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bakweri",
+   "country_id": "country:CM",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mafa",
+   "country_id": "country:CM",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tupuri",
+   "country_id": "country:CM",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:massa",
+   "country_id": "country:CM",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kotoko",
+   "country_id": "country:CM",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arabs-shuwa",
+   "country_id": "country:CM",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kanuri",
+   "country_id": "country:CM",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hausa",
+   "country_id": "country:CM",
+   "basis": "source"
+  }
+ ],
+ "add_country_sources": [
+  {
+   "country_id": "country:CA",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_First_Nations_peoples",
+    "https://www.ebsco.com/research-starters/social-sciences-and-humanities/indigenous-peoples-ontario",
+    "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2025004-eng.htm",
+    "https://www150.statcan.gc.ca/n1/daily-quotidien/250122/t001b-eng.htm",
+    "https://pier21.ca/research/immigration-history/settling-west-immigration-to-prairies",
+    "https://thecanadianencyclopedia.ca/en/article/icelanders",
+    "https://thecanadianencyclopedia.ca/en/article/portuguese",
+    "https://thecanadianencyclopedia.ca/en/article/dutch",
+    "https://www.wikiwand.com/en/articles/Lebanese_Canadian",
+    "https://www.canada.ca/en/canadian-heritage/campaigns/asian-heritage-month/important-events.html",
+    "https://en.wikipedia.org/wiki/Koreatown,_Toronto",
+    "https://en.wikipedia.org/wiki/Greektown,_Toronto",
+    "https://www.statcan.gc.ca/o1/en/plus/8342-toronto-caribbean-carnival-let-music-play-backed-data"
+   ]
+  },
+  {
+   "country_id": "country:BR",
+   "sources": [
+    "https://agenciadenoticias.ibge.gov.br/en/agencia-news/44866-2022-census-brazil-has-391-indigenous-ethnicities-and-295-indigenous-languages.html",
+    "https://iclnoticias.com.br/censo-mostra-brasil-tem-295-linguas-indigenas/",
+    "https://www.migrationpolicy.org/article/migration-brazil-making-multicultural-society",
+    "https://en.wikipedia.org/wiki/Polish_Brazilians",
+    "https://www.encyclopediaofukraine.com/pages%5CB%5CR%5CBrazil.htm",
+    "https://en.wikipedia.org/wiki/Santa_Maria_de_Jetib%C3%A1",
+    "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sao-paulo",
+    "https://en.wikipedia.org/wiki/Armenian_Brazilians",
+    "https://catracalivre.com.br/geral/muito-mais-sao-paulo/indicacao/feira-kantuta-conheca-cultura-e-culinaria-boliviana-em-sp/"
+   ]
+  },
+  {
+   "country_id": "country:CM",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20240417113527mp_/https://www.refworld.org/docid/4954ce5f23.html",
+    "https://en.wikipedia.org/wiki/Tikar_people",
+    "https://minorityrights.org/communities/montagnards/",
+    "https://www.crisisgroup.org/node/23354",
+    "https://en.wikipedia.org/wiki/Far_North_Region_(Cameroon)",
+    "https://everyculture.com/Bo-Co/Cameroon.html",
+    "https://www.joshuaproject.net/index.php/people_groups/12509/CM"
+   ]
+  }
+ ]
+}
