@@ -1014,3 +1014,22 @@ people:mandar,country:ID,West Sulawesi,indigenous,general_knowledge
 people:chinese-indonesians,country:ID,"Jakarta, Medan, West Kalimantan (Pontianak, Singkawang), Riau Islands, Java towns; incl. Peranakan and totok communities",minority,source
 people:arab-indonesians,country:ID,"Kampung Arab quarters in Jakarta, Surabaya, Pekalongan, Palembang, Gresik (mostly Hadhrami descent)",minority,source
 people:tamils,country:ID,"Medan (Kampung Madras), North Sumatra",diaspora,source
+people:persians,country:IR,"Central plateau, Tehran, Fars, Isfahan, Khorasan, Kerman, Yazd",majority,source
+people:azerbaijanis,country:IR,"East and West Azerbaijan, Ardabil, Zanjan (northwest), Tehran",minority,source
+people:kurds,country:IR,"Kurdistan, Kermanshah, West Azerbaijan, Ilam provinces; North Khorasan (Kurmanji)",minority,source
+people:lurs,country:IR,"Lorestan, Kohgiluyeh and Boyer-Ahmad, Ilam (west and southwest)",minority,source
+people:bakhtiari,country:IR,"Zagros: Chaharmahal and Bakhtiari, north Khuzestan",minority,general_knowledge
+people:gilaks,country:IR,Gilan (Caspian coast),minority,source
+people:mazandaranis,country:IR,Mazandaran (Caspian coast),minority,source
+people:talysh,country:IR,Western Gilan (Talysh mountains),minority,general_knowledge
+people:baloch,country:IR,Sistan and Baluchestan (southeast),minority,source
+people:arabs-khuzestani,country:IR,Khuzestan (southwest),minority,source
+people:turkmens,country:IR,"Golestan (Turkmen Sahra), North Khorasan",minority,source
+people:qashqai,country:IR,"Fars (around Shiraz), south Isfahan, Khuzestan",minority,source
+people:armenians,country:IR,"Tehran, New Julfa (Isfahan), Tabriz, Urmia",minority,source
+people:assyrians,country:IR,"Tehran, Urmia and surrounding villages",minority,source
+people:jews-persian,country:IR,"Tehran, Shiraz, Isfahan",minority,source
+people:zoroastrians-iranian,country:IR,"Yazd, Kerman, Tehran",minority,source
+people:georgians-fereydani,country:IR,Fereydunshahr and villages of Fereydan (Isfahan province),minority,source
+people:mandaeans,country:IR,Ahvaz and Khuzestan,minority,general_knowledge
+people:hazaras,country:IR,"Mashhad, Tehran, Qom, Isfahan (Afghan arrivals from late 19th c. and since 1979)",diaspora,source

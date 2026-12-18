@@ -1,0 +1,236 @@
+{
+ "countries": [
+  {
+   "id": "country:IR",
+   "name": "Iran",
+   "region": "Western Asia (Iranian plateau)",
+   "staples": [
+    "rice (chelow, polow, kateh)",
+    "wheat flatbreads (sangak, lavash, barbari, taftoon)",
+    "lamb and mutton",
+    "legumes",
+    "yogurt",
+    "fresh herbs",
+    "dried fruits and nuts",
+    "fish and rice (Caspian, Persian Gulf)"
+   ],
+   "key_flavours": [
+    "sour notes (pomegranate molasses, dried lime, verjuice, barberry, sour plum)",
+    "saffron",
+    "sweet-sour balance",
+    "herbs (sabzi)",
+    "turmeric",
+    "rosewater",
+    "garlic and walnuts (Caspian)"
+   ],
+   "food_customs": "Meals centre on rice with stews (khoresh), served on a sofreh cloth spread on the floor or table; the crusty tahdig is prized. A traditional hot/cold (garm/sard) food-temperament system guides pairings. Hospitality (taarof) means guests are urged to eat more. Nowruz (sabzi polo ba mahi, the haft-sin table), Yalda night (pomegranate, watermelon), Ramadan iftar (sholeh zard, ash reshteh) and nazri vow-food shared in Muharram are key food occasions. Caspian, southern, Kurdish, Azerbaijani, Baloch and Arab regions have distinct cuisines.",
+   "sources": [
+    "https://iranprimer.usip.org/node/828",
+    "https://en.wikipedia.org/wiki/Ethnicities_in_Iran",
+    "https://www.cfr.org/backgrounder/irans-ethnic-groups",
+    "https://www.worldatlas.com/articles/largest-ethnic-groups-in-iran.html",
+    "https://en.wikipedia.org/wiki/Caspian_cuisine",
+    "https://www.iranicaonline.org/articles/gilan-xxi-cooking/",
+    "https://theculturetrip.com/middle-east/iran/articles/the-most-popular-iranian-dishes-around-the-country",
+    "https://www.iranicaonline.org/articles/armenians-of-modern-iran",
+    "https://en.wikipedia.org/wiki/Assyrians_in_Iran",
+    "https://tol.org/client/article/georgians-in-iran-plead-for-help.html",
+    "https://www.migrationpolicy.org/article/iran-vast-diaspora-abroad-and-millions-refugees-home",
+    "https://resolve.cambridge.org/core/journals/iranian-studies/article/communitarian-neighborhoods-and-religious-minorities-in-iran-a-comparative-analysis/40D82415AD6244668C5CDCBA6DEF7640"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:persians",
+   "country_id": "country:IR",
+   "region_in_country": "Central plateau, Tehran, Fars, Isfahan, Khorasan, Kerman, Yazd",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:azerbaijanis",
+   "country_id": "country:IR",
+   "region_in_country": "East and West Azerbaijan, Ardabil, Zanjan (northwest), Tehran",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kurds",
+   "country_id": "country:IR",
+   "region_in_country": "Kurdistan, Kermanshah, West Azerbaijan, Ilam provinces; North Khorasan (Kurmanji)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lurs",
+   "country_id": "country:IR",
+   "region_in_country": "Lorestan, Kohgiluyeh and Boyer-Ahmad, Ilam (west and southwest)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bakhtiari",
+   "country_id": "country:IR",
+   "region_in_country": "Zagros: Chaharmahal and Bakhtiari, north Khuzestan",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:gilaks",
+   "country_id": "country:IR",
+   "region_in_country": "Gilan (Caspian coast)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mazandaranis",
+   "country_id": "country:IR",
+   "region_in_country": "Mazandaran (Caspian coast)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:talysh",
+   "country_id": "country:IR",
+   "region_in_country": "Western Gilan (Talysh mountains)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:baloch",
+   "country_id": "country:IR",
+   "region_in_country": "Sistan and Baluchestan (southeast)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arabs-khuzestani",
+   "country_id": "country:IR",
+   "region_in_country": "Khuzestan (southwest)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turkmens",
+   "country_id": "country:IR",
+   "region_in_country": "Golestan (Turkmen Sahra), North Khorasan",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:qashqai",
+   "country_id": "country:IR",
+   "region_in_country": "Fars (around Shiraz), south Isfahan, Khuzestan",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:IR",
+   "region_in_country": "Tehran, New Julfa (Isfahan), Tabriz, Urmia",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:assyrians",
+   "country_id": "country:IR",
+   "region_in_country": "Tehran, Urmia and surrounding villages",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-persian",
+   "country_id": "country:IR",
+   "region_in_country": "Tehran, Shiraz, Isfahan",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:zoroastrians-iranian",
+   "country_id": "country:IR",
+   "region_in_country": "Yazd, Kerman, Tehran",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:georgians-fereydani",
+   "country_id": "country:IR",
+   "region_in_country": "Fereydunshahr and villages of Fereydan (Isfahan province)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mandaeans",
+   "country_id": "country:IR",
+   "region_in_country": "Ahvaz and Khuzestan",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:hazaras",
+   "country_id": "country:IR",
+   "region_in_country": "Mashhad, Tehran, Qom, Isfahan (Afghan arrivals from late 19th c. and since 1979)",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:persians",
+   "reason": "majority people in Iran"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lurs",
+   "reason": "minority people in Iran"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bakhtiari",
+   "reason": "minority people in Iran"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gilaks",
+   "reason": "minority people in Iran"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mazandaranis",
+   "reason": "minority people in Iran"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-khuzestani",
+   "reason": "minority people in Iran",
+   "parent_id": "people:arabs"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:qashqai",
+   "reason": "minority people in Iran"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-persian",
+   "reason": "minority people in Iran",
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:zoroastrians-iranian",
+   "reason": "minority people in Iran"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:georgians-fereydani",
+   "reason": "minority people in Iran",
+   "parent_id": "people:georgians"
+  }
+ ]
+}
