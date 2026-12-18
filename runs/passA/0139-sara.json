@@ -1,0 +1,54 @@
+{
+ "peoples": [
+  {
+   "id": "people:sara",
+   "name_english": "Sara",
+   "name_own_language": "Sara",
+   "also_known_as": [],
+   "language": "Sara languages (Ngambay, Mbay)",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Central Sudanic farming people of southern Chad (Moundou, Sarh) and the north of the Central African Republic, the largest group in Chad.",
+   "food_philosophy": "Millet, sorghum and cassava boule with okra and peanut sauces; Sara-specific dishes not documented in the sources found.",
+   "meal_customs": "Shared boule with sauce.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chadian_cuisine",
+    "https://en.wikipedia.org/wiki/Sara_people",
+    "https://en.wikibooks.org/wiki/Cookbook:La_Boule_(Steamed_Millet_Bread)"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:boule",
+   "name_english": "Boule (millet porridge)",
+   "name_local": "boule",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Firm paste of millet, sorghum, maize or (in the south) cassava flour with okra or peanut sauce.",
+   "origin_claimed_by": [
+    "country:TD"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chadian_cuisine",
+    "https://en.wikibooks.org/wiki/Cookbook:La_Boule_(Steamed_Millet_Bread)"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:boule",
+   "people_id": "people:sara",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

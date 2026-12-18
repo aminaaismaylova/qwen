@@ -1,0 +1,138 @@
+{
+ "peoples": [
+  {
+   "id": "people:arabs-algerian",
+   "name_english": "Algerian Arabs",
+   "name_own_language": "Al-Jazāʾiriyyūn (الجزائريون)",
+   "also_known_as": [
+    "Algerians (Arabic-speaking)"
+   ],
+   "language": "Algerian Arabic (Darja)",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Arabic-speaking Algerians; Algerian cuisine is shared with Amazigh (Kabyle, Chaoui, Mozabite) and Andalusian traditions; large diaspora in France.",
+   "food_philosophy": "Couscous, semolina breads and pastries, soups of green wheat, olive oil, lamb and spices.",
+   "meal_customs": "Breaking the Ramadan fast with chorba and bourek; couscous on Fridays.",
+   "festival_foods": [
+    "chorba frik in Ramadan",
+    "rechta at Mawlid, Ashura, Eid and weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Algerian_cuisine",
+    "https://en.wikipedia.org/wiki/Chakhchoukha",
+    "https://willflyforfood.net/algerian-food",
+    "https://zoomalgerie.com/cuisine-algerienne-plats-algeriens-traditionnels/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:arabs"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:chorba-frik",
+   "name_english": "Chorba frik",
+   "name_local": "shorbat frik",
+   "name_local_script": "شربة فريك",
+   "category": "soup",
+   "occasion": "Ramadan",
+   "story": "Soup of roasted green wheat with lamb, tomato and chickpeas.",
+   "origin_claimed_by": [
+    "country:DZ"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Algerian_cuisine",
+    "https://willflyforfood.net/algerian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rechta",
+   "name_english": "Rechta",
+   "name_local": "rechta",
+   "name_local_script": "رشتة",
+   "category": "noodles",
+   "occasion": "Mawlid, Eid, weddings",
+   "story": "Thin hand-made noodles in white chicken and turnip sauce, from Algiers.",
+   "origin_claimed_by": [
+    "people:arabs-algerian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Algerian_cuisine",
+    "https://willflyforfood.net/algerian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chakhchoukha",
+   "name_english": "Chakhchoukha",
+   "name_local": "chakhchoukha",
+   "name_local_script": "شخشوخة",
+   "category": "bread",
+   "occasion": "celebrations",
+   "story": "Torn semolina flatbread in a tomato and lamb sauce, created by the Chaoui of the Aurès.",
+   "origin_claimed_by": [
+    "people:amazigh-chaoui"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chakhchoukha"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mhadjeb",
+   "name_english": "Mhadjeb (stuffed semolina flatbread)",
+   "name_local": "mhajeb",
+   "name_local_script": "محاجب",
+   "category": "bread",
+   "occasion": "street food",
+   "story": "Folded semolina flatbread filled with onion and tomato.",
+   "origin_claimed_by": [
+    "country:DZ"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://willflyforfood.net/algerian-food",
+    "https://zoomalgerie.com/cuisine-algerienne-plats-algeriens-traditionnels/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:couscous",
+   "people_id": "people:arabs-algerian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chorba-frik",
+   "people_id": "people:arabs-algerian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rechta",
+   "people_id": "people:arabs-algerian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chakhchoukha",
+   "people_id": "people:arabs-algerian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mhadjeb",
+   "people_id": "people:arabs-algerian",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

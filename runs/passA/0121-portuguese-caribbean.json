@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:portuguese-caribbean",
+   "name_english": "Portuguese Caribbeans (Madeiran descent)",
+   "name_own_language": "Portugueses / Madeirenses",
+   "also_known_as": [
+    "Portuguese Creoles"
+   ],
+   "language": "English, English Creoles (Portuguese lost)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Descendants of Madeiran indentured labourers who came to Guyana, Trinidad, St Vincent, Antigua and St Kitts from 1835.",
+   "food_philosophy": "Madeiran Christmas dishes and baking kept within Creole Caribbean food.",
+   "meal_customs": "Christmas breakfast of garlic pork with bread.",
+   "festival_foods": [
+    "garlic pork at Christmas breakfast"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carne_de_vinha_d%27alhos",
+    "https://www.ttportuguese.com/single-post/exploring-the-madeiran-legacy-in-trinidad",
+    "https://uwispace.sta.uwi.edu/bitstreams/841e8b3e-3375-4996-b9bf-18a9db56bc6e/download"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:garlic-pork",
+   "name_english": "Garlic pork (carne de vinha d'alhos)",
+   "name_local": "carne de vinha d'alhos",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Christmas",
+   "story": "Pork soaked for days in vinegar, garlic and thyme, then fried; Madeiran Christmas dish brought to Guyana and Trinidad.",
+   "origin_claimed_by": [
+    "people:portuguese",
+    "country:PT"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carne_de_vinha_d%27alhos",
+    "https://www.ttportuguese.com/single-post/exploring-the-madeiran-legacy-in-trinidad"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:garlic-pork",
+   "people_id": "people:portuguese-caribbean",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

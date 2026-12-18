@@ -1,0 +1,137 @@
+{
+ "peoples": [
+  {
+   "id": "people:georgians",
+   "name_english": "Georgians",
+   "name_own_language": "Kartvelebi (ქართველები)",
+   "also_known_as": [],
+   "language": "Georgian",
+   "religion_main": "Christianity (Georgian Orthodox)",
+   "history_short": "Kartvelian people of Georgia in the South Caucasus, with regional groups such as Imeretians, Megrelians, Svans, Kakhetians and Adjarians; communities in Russia, Turkey (Chveneburi) and Iran (Fereydan).",
+   "food_philosophy": "Walnuts, herbs, cheese, bread and wine; regional breads and dumplings; vegetables pureed with walnuts.",
+   "meal_customs": "The supra feast led by a tamada with long toasts; hospitality as sacred.",
+   "festival_foods": [
+    "satsivi at New Year and Christmas",
+    "churchkhela and gozinaki at New Year"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://georgia.travel/en/why-georgia-delicious-cuisine",
+    "https://theculturetrip.com/asia/georgia/articles/15-dishes-that-are-worth-travelling-to-georgia-for",
+    "https://www.nationalgeographic.com/travel/article/rediscovering-khachapuri-georgias-must-try-classic",
+    "https://www.willflyforfood.net/food-in-georgia/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:khachapuri",
+   "name_english": "Khachapuri",
+   "name_local": "khachapuri",
+   "name_local_script": "ხაჭაპური",
+   "category": "bread",
+   "occasion": "every day, supra",
+   "story": "Cheese-filled bread; regional forms include Imeruli, Megruli and boat-shaped Adjaruli with egg.",
+   "origin_claimed_by": [
+    "people:georgians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/asia/georgia/articles/15-dishes-that-are-worth-travelling-to-georgia-for",
+    "https://www.nationalgeographic.com/travel/article/rediscovering-khachapuri-georgias-must-try-classic",
+    "https://www.willflyforfood.net/food-in-georgia/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:khinkali",
+   "name_english": "Khinkali",
+   "name_local": "khinkali",
+   "name_local_script": "ხინკალი",
+   "category": "dumplings",
+   "occasion": "everyday",
+   "story": "Twisted dumplings with juicy spiced meat, mushrooms or cheese, from the mountains.",
+   "origin_claimed_by": [
+    "people:georgians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/asia/georgia/articles/15-dishes-that-are-worth-travelling-to-georgia-for",
+    "https://www.willflyforfood.net/food-in-georgia/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pkhali",
+   "name_english": "Pkhali",
+   "name_local": "pkhali",
+   "name_local_script": "ფხალი",
+   "category": "appetiser",
+   "occasion": "supra",
+   "story": "Cooked vegetables minced with walnuts, garlic and herbs.",
+   "origin_claimed_by": [
+    "people:georgians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/asia/georgia/articles/15-dishes-that-are-worth-travelling-to-georgia-for",
+    "https://www.willflyforfood.net/food-in-georgia/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:satsivi",
+   "name_english": "Satsivi",
+   "name_local": "satsivi",
+   "name_local_script": "საცივი",
+   "category": "main",
+   "occasion": "New Year, Christmas",
+   "story": "Turkey or chicken in thick walnut sauce.",
+   "origin_claimed_by": [
+    "people:georgians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/asia/georgia/articles/15-dishes-that-are-worth-travelling-to-georgia-for",
+    "https://www.willflyforfood.net/food-in-georgia/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:khachapuri",
+   "people_id": "people:georgians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khinkali",
+   "people_id": "people:georgians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pkhali",
+   "people_id": "people:georgians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:satsivi",
+   "people_id": "people:georgians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lavash",
+   "people_id": "people:georgians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

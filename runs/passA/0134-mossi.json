@@ -1,0 +1,92 @@
+{
+ "peoples": [
+  {
+   "id": "people:mossi",
+   "name_english": "Mossi",
+   "name_own_language": "Moose",
+   "also_known_as": [],
+   "language": "Mooré",
+   "religion_main": "Islam, Christianity, traditional religion",
+   "history_short": "Largest people of Burkina Faso, heirs of the Mossi kingdoms of Ouagadougou and Yatenga (Mogho Naaba); diaspora in Côte d'Ivoire.",
+   "food_philosophy": "Millet and sorghum tô with leaf and okra sauces; soumbala; dolo beer.",
+   "meal_customs": "Tô daily; riz gras at parties in town.",
+   "festival_foods": [
+    "riz gras at urban celebrations"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+    "https://www.afrik.com/babenda-de-l-oubli-a-l-icone-culinaire-du-burkina-faso",
+    "https://en.wikipedia.org/wiki/Riz_gras"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:babenda",
+   "name_english": "Babenda",
+   "name_local": "babenda",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Stew of bitter wild greens with broken rice or cereals and soumbala; a Mossi dish now a national icon.",
+   "origin_claimed_by": [
+    "people:mossi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+    "https://www.afrik.com/babenda-de-l-oubli-a-l-icone-culinaire-du-burkina-faso"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:riz-gras",
+   "name_english": "Riz gras",
+   "name_local": "riz gras",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "parties",
+   "story": "Rice cooked in rich tomato and meat sauce; party dish in urban Burkina Faso.",
+   "origin_claimed_by": [
+    "country:BF"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Riz_gras",
+    "https://en.wikipedia.org/wiki/Burkinabe_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:to",
+   "people_id": "people:mossi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:babenda",
+   "people_id": "people:mossi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:riz-gras",
+   "people_id": "people:mossi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dolo",
+   "people_id": "people:mossi",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

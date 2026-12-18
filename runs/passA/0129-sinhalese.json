@@ -1,0 +1,151 @@
+{
+ "peoples": [
+  {
+   "id": "people:sinhalese",
+   "name_english": "Sinhalese",
+   "name_own_language": "Siṁhala (සිංහල)",
+   "also_known_as": [],
+   "language": "Sinhala",
+   "religion_main": "Buddhism (Theravada)",
+   "history_short": "Indo-Aryan majority people of Sri Lanka, with communities in Australia, the UK and the Middle East.",
+   "food_philosophy": "Rice and many curries, coconut, chilli and spice; Dutch Burgher and Malay influences.",
+   "meal_customs": "Rice and curry at lunch; kiribath at auspicious moments; sweets shared with neighbours at New Year.",
+   "festival_foods": [
+    "kiribath, kokis, kavum and athirasa at Sinhala and Tamil New Year (Avurudu)"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sri_Lankan_cuisine",
+    "https://sbs.com.au/food/article/about-sri-lankan-food/sa5s2crnl",
+    "https://factsanddetails.com/south-asia/Srilanka/Life_Srilanka/entry-7996.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kiribath",
+   "name_english": "Kiribath (milk rice)",
+   "name_local": "kiribath",
+   "name_local_script": "කිරිබත්",
+   "category": "rice",
+   "occasion": "New Year, birthdays, first of the month",
+   "story": "Rice cooked in coconut milk, cut in diamonds and served with lunu miris.",
+   "origin_claimed_by": [
+    "people:sinhalese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sri_Lankan_cuisine",
+    "https://sbs.com.au/food/article/about-sri-lankan-food/sa5s2crnl",
+    "https://factsanddetails.com/south-asia/Srilanka/Life_Srilanka/entry-7996.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hoppers",
+   "name_english": "Hoppers (appa)",
+   "name_local": "appa",
+   "name_local_script": "ආප්ප",
+   "category": "pancake",
+   "occasion": "breakfast, evening",
+   "story": "Bowl-shaped fermented rice-flour pancakes, often with an egg; also Tamil appam.",
+   "origin_claimed_by": [
+    "people:sinhalese",
+    "people:tamils"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sri_Lankan_cuisine",
+    "https://sbs.com.au/food/article/about-sri-lankan-food/sa5s2crnl"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pol-sambol",
+   "name_english": "Pol sambol",
+   "name_local": "pol sambola",
+   "name_local_script": "පොල් සම්බෝල",
+   "category": "condiment",
+   "occasion": "every meal",
+   "story": "Grated coconut with chilli, shallot, lime and salt.",
+   "origin_claimed_by": [
+    "people:sinhalese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sri_Lankan_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lamprais",
+   "name_english": "Lamprais",
+   "name_local": "lamprais",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "special occasions",
+   "story": "Rice in stock with frikkadels, curry and sambol baked in a banana leaf; Dutch Burgher origin.",
+   "origin_claimed_by": [
+    "people:burghers"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sri_Lankan_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kokis",
+   "name_english": "Kokis",
+   "name_local": "kokis",
+   "name_local_script": "කොකිස්",
+   "category": "sweet",
+   "occasion": "Avurudu",
+   "story": "Crisp fried rice-flour and coconut-milk cookie from a mould.",
+   "origin_claimed_by": [
+    "people:sinhalese"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://factsanddetails.com/south-asia/Srilanka/Life_Srilanka/entry-7996.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kiribath",
+   "people_id": "people:sinhalese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hoppers",
+   "people_id": "people:sinhalese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pol-sambol",
+   "people_id": "people:sinhalese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lamprais",
+   "people_id": "people:sinhalese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kokis",
+   "people_id": "people:sinhalese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

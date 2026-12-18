@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:gbaya",
+   "name_english": "Gbaya",
+   "name_own_language": "Gbaya",
+   "also_known_as": [
+    "Baya"
+   ],
+   "language": "Gbaya",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Ubangian people of western Central African Republic, eastern Cameroon and northern Congo.",
+   "food_philosophy": "Cassava pounded in mortars as stiff porridge or couscous with vegetable or meat sauce; maize, yams and peanuts.",
+   "meal_customs": "Women pound cassava in mortars; kuri beer at gatherings.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gbaya_people",
+    "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "https://www.countryreports.org/country/CentralAfricanRepublic/recipes.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:gozo",
+   "name_english": "Gozo (cassava paste)",
+   "name_local": "gozo",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Paste of fermented, sun-dried cassava flour and water, eaten with sauces.",
+   "origin_claimed_by": [
+    "country:CF"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "https://www.countryreports.org/country/CentralAfricanRepublic/recipes.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kam",
+   "name_english": "Kam (cassava porridge)",
+   "name_local": "kam",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Stiff cassava porridge eaten with vegetable or meat sauce.",
+   "origin_claimed_by": [
+    "people:gbaya"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gbaya_people"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:gozo",
+   "people_id": "people:gbaya",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kam",
+   "people_id": "people:gbaya",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

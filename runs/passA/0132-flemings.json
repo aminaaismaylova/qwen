@@ -1,0 +1,127 @@
+{
+ "peoples": [
+  {
+   "id": "people:flemings",
+   "name_english": "Flemings",
+   "name_own_language": "Vlamingen",
+   "also_known_as": [],
+   "language": "Dutch (Flemish)",
+   "religion_main": "Christianity (Catholic); many non-religious",
+   "history_short": "Dutch-speaking people of Flanders (northern Belgium) and French Flanders.",
+   "food_philosophy": "Beer-braised meats, North Sea fish and shellfish, fries, chicory; a revived regional cuisine.",
+   "meal_customs": "Fries from a frituur; beer chosen to match food.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.expatica.com/be/lifestyle/food-drink/top-belgian-foods-with-recipes-108654/",
+    "https://en.wikipedia.org/wiki/Belgian_cuisine",
+    "https://www.tasteatlas.com/best-rated-dishes-in-flanders",
+    "https://www.roughguides.com/belgium/eating-drinking/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:stoofvlees",
+   "name_english": "Stoofvlees (beer stew)",
+   "name_local": "stoverij / carbonade flamande",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Beef stewed in brown beer with onions, thyme, bay and mustard bread, served with fries.",
+   "origin_claimed_by": [
+    "people:flemings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.expatica.com/be/lifestyle/food-drink/top-belgian-foods-with-recipes-108654/",
+    "https://en.wikipedia.org/wiki/Belgian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:waterzooi",
+   "name_english": "Gentse waterzooi",
+   "name_local": "waterzooi",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Creamy stew of chicken or fish with vegetables, from Ghent.",
+   "origin_claimed_by": [
+    "people:flemings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.expatica.com/be/lifestyle/food-drink/top-belgian-foods-with-recipes-108654/",
+    "https://en.wikipedia.org/wiki/Belgian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:moules-frites",
+   "name_english": "Moules-frites",
+   "name_local": "mosselen met friet",
+   "name_local_script": null,
+   "category": "seafood",
+   "occasion": "autumn-winter",
+   "story": "Mussels steamed with celery, onion or white wine, with double-fried chips; called Belgium's national dish.",
+   "origin_claimed_by": [
+    "country:BE"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.expatica.com/be/lifestyle/food-drink/top-belgian-foods-with-recipes-108654/",
+    "https://en.wikipedia.org/wiki/Belgian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:paling-in-t-groen",
+   "name_english": "Paling in 't groen",
+   "name_local": "paling in 't groen",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "spring-summer",
+   "story": "Eel in a green herb sauce.",
+   "origin_claimed_by": [
+    "people:flemings"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.expatica.com/be/lifestyle/food-drink/top-belgian-foods-with-recipes-108654/",
+    "https://www.roughguides.com/belgium/eating-drinking/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:stoofvlees",
+   "people_id": "people:flemings",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:waterzooi",
+   "people_id": "people:flemings",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:moules-frites",
+   "people_id": "people:flemings",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:paling-in-t-groen",
+   "people_id": "people:flemings",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

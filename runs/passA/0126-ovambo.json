@@ -1,0 +1,86 @@
+{
+ "peoples": [
+  {
+   "id": "people:ovambo",
+   "name_english": "Ovambo",
+   "name_own_language": "Aawambo",
+   "also_known_as": [
+    "Owambo"
+   ],
+   "language": "Oshiwambo (Oshindonga, Oshikwanyama)",
+   "religion_main": "Christianity (Lutheran)",
+   "history_short": "Bantu people of northern Namibia and southern Angola, the largest group in Namibia.",
+   "food_philosophy": "Mahangu (pearl millet) as the staple, with wild spinach, beans, mopane worms and fish; eaten by hand.",
+   "meal_customs": "Right hand only for eating and serving; desserts rarely served.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://gondwana-collection.com/blog/mahangu-manna-of-the-north",
+    "https://theculturetrip.com/africa/namibia/articles/a-guide-to-the-aawambo-people-of-namibia",
+    "https://nomadparadise.com/namibian-food"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:oshifima",
+   "name_english": "Oshifima (millet porridge)",
+   "name_local": "oshifima",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Stiff porridge of mahangu flour, the most important food of the north.",
+   "origin_claimed_by": [
+    "people:ovambo"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://gondwana-collection.com/blog/mahangu-manna-of-the-north",
+    "https://theculturetrip.com/africa/namibia/articles/a-guide-to-the-aawambo-people-of-namibia",
+    "https://nomadparadise.com/namibian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:oshikundu",
+   "name_english": "Oshikundu (fermented millet drink)",
+   "name_local": "oshikundu / ontaku",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "everyday",
+   "story": "Refreshing fermented mahangu drink.",
+   "origin_claimed_by": [
+    "people:ovambo"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://gondwana-collection.com/blog/mahangu-manna-of-the-north"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:oshifima",
+   "people_id": "people:ovambo",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mopane-worms",
+   "people_id": "people:ovambo",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:oshikundu",
+   "people_id": "people:ovambo",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

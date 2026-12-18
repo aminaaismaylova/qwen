@@ -1,0 +1,131 @@
+{
+ "peoples": [
+  {
+   "id": "people:jamaicans",
+   "name_english": "Jamaicans",
+   "name_own_language": "Jamaicans / Jamiekan",
+   "also_known_as": [],
+   "language": "English, Jamaican Patois",
+   "religion_main": "Christianity (Protestant), Rastafari",
+   "history_short": "People of Jamaica, largely of African descent with Taíno, British, Indian, Chinese and Lebanese strands; large diaspora in the UK, Canada (Toronto) and the US.",
+   "food_philosophy": "Bold seasoning of Scotch bonnet, allspice and thyme; jerk from Maroon smoking traditions; Ital vegetarian food of Rastafari.",
+   "meal_customs": "Sunday dinner of rice and peas with chicken; ackee and saltfish for breakfast.",
+   "festival_foods": [
+    "curry goat at celebrations",
+    "black cake at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jamaican_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Jamaican_dishes",
+    "https://visitjamaica.com/discover-jamaica/cuisine/iconic-meals",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-jamaica"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ackee-and-saltfish",
+   "name_english": "Ackee and saltfish",
+   "name_local": "ackee an saltfish",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "breakfast",
+   "story": "Ackee fruit sautéed with salt cod, onion and pepper; national dish.",
+   "origin_claimed_by": [
+    "people:jamaicans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jamaican_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Jamaican_dishes",
+    "https://visitjamaica.com/discover-jamaica/cuisine/iconic-meals"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:jerk-chicken",
+   "name_english": "Jerk chicken",
+   "name_local": "jerk",
+   "name_local_script": null,
+   "category": "grilled meat",
+   "occasion": "everyday",
+   "story": "Chicken marinated in Scotch bonnet, allspice and thyme, slow-cooked over pimento wood or charcoal.",
+   "origin_claimed_by": [
+    "people:jamaicans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jamaican_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-jamaica"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rice-and-peas",
+   "name_english": "Rice and peas",
+   "name_local": "rice an peas",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "Sunday",
+   "story": "Rice cooked with kidney beans and coconut milk.",
+   "origin_claimed_by": [
+    "people:jamaicans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jamaican_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Jamaican_dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:jamaican-patty",
+   "name_english": "Jamaican patty",
+   "name_local": "patty",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "snack",
+   "story": "Turmeric-gold pastry filled with spiced beef or curried chicken.",
+   "origin_claimed_by": [
+    "people:jamaicans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Jamaican_dishes",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-jamaica"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ackee-and-saltfish",
+   "people_id": "people:jamaicans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:jerk-chicken",
+   "people_id": "people:jamaicans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rice-and-peas",
+   "people_id": "people:jamaicans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:jamaican-patty",
+   "people_id": "people:jamaicans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

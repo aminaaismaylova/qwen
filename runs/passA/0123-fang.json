@@ -1,0 +1,101 @@
+{
+ "peoples": [
+  {
+   "id": "people:fang",
+   "name_english": "Fang",
+   "name_own_language": "Fang / Pahouin",
+   "also_known_as": [
+    "Pamue"
+   ],
+   "language": "Fang",
+   "religion_main": "Christianity, Bwiti",
+   "history_short": "Bantu people of northern Gabon, mainland Equatorial Guinea (Río Muni) and southern Cameroon.",
+   "food_philosophy": "Forest cooking: cassava leaves, palm oil, plantains, peanuts and pumpkin seeds, game and fish, much cooked wrapped in leaves.",
+   "meal_customs": "Shared dishes wrapped in banana leaves.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Equatorial_Guinea",
+    "https://en.wikipedia.org/wiki/Gabonese_cuisine",
+    "https://www.internationalcuisine.com/about-food-and-culture-of-equatorial-guinea-and-gabon/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bambucha",
+   "name_english": "Bambucha (cassava leaf sauce)",
+   "name_local": "bambucha",
+   "name_local_script": null,
+   "category": "sauce",
+   "occasion": "everyday",
+   "story": "Green sauce of cassava leaves, palm oil and chilli; traditional Fang meal.",
+   "origin_claimed_by": [
+    "people:fang"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Equatorial_Guinea"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:nyembwe-chicken",
+   "name_english": "Poulet nyembwe",
+   "name_local": "nyembwe",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "celebrations",
+   "story": "Chicken in palm-nut sauce; Gabon's national dish.",
+   "origin_claimed_by": [
+    "country:GA"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gabonese_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:envueltos",
+   "name_english": "Envueltos (leaf-wrapped dishes)",
+   "name_local": "envueltos",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Fish, meat or nut pastes wrapped in banana leaves and cooked.",
+   "origin_claimed_by": [
+    "country:GQ"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Equatorial_Guinea"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bambucha",
+   "people_id": "people:fang",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:nyembwe-chicken",
+   "people_id": "people:fang",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:envueltos",
+   "people_id": "people:fang",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

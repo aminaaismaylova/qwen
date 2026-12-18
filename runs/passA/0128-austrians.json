@@ -1,0 +1,125 @@
+{
+ "peoples": [
+  {
+   "id": "people:austrians",
+   "name_english": "Austrians",
+   "name_own_language": "Österreicher",
+   "also_known_as": [],
+   "language": "German (Austrian)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "German-speaking people of Austria, heirs of the Habsburg capital Vienna, whose cuisine absorbed Bohemian, Hungarian and Italian dishes.",
+   "food_philosophy": "Imperial Viennese cuisine with Alpine farm food: veal and beef, dumplings, pastries and coffee-house culture.",
+   "meal_customs": "Coffee house (Kaffeehaus) culture; Jause snack; Sunday lunch with soup first.",
+   "festival_foods": [
+    "Vanillekipferl at Christmas",
+    "Krapfen at Fasching"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Austrian_cuisine",
+    "https://en.wikipedia.org/wiki/Viennese_cuisine",
+    "https://www.austria.info/en/inspiration/food-and-drink/",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-austria"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tafelspitz",
+   "name_english": "Tafelspitz",
+   "name_local": "Tafelspitz",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Sunday",
+   "story": "Boiled beef with apple-horseradish, chive sauce and broth; Emperor Franz Joseph's favourite.",
+   "origin_claimed_by": [
+    "people:austrians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Viennese_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-austria"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kaiserschmarrn",
+   "name_english": "Kaiserschmarrn",
+   "name_local": "Kaiserschmarrn",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "everyday",
+   "story": "Torn caramelised pancake with plum compote.",
+   "origin_claimed_by": [
+    "people:austrians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Austrian_cuisine",
+    "https://en.wikipedia.org/wiki/Viennese_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-austria"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sachertorte",
+   "name_english": "Sachertorte",
+   "name_local": "Sachertorte",
+   "name_local_script": null,
+   "category": "cake",
+   "occasion": "coffee house",
+   "story": "Chocolate cake with apricot jam, with whipped cream.",
+   "origin_claimed_by": [
+    "people:austrians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.austria.info/en/inspiration/food-and-drink/",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-austria"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:schnitzel",
+   "people_id": "people:austrians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tafelspitz",
+   "people_id": "people:austrians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kaiserschmarrn",
+   "people_id": "people:austrians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sachertorte",
+   "people_id": "people:austrians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:goulash",
+   "people_id": "people:austrians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:spaetzle",
+   "people_id": "people:austrians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

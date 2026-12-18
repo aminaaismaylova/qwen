@@ -1,0 +1,85 @@
+{
+ "peoples": [
+  {
+   "id": "people:bassa",
+   "name_english": "Bassa",
+   "name_own_language": "Bassa",
+   "also_known_as": [],
+   "language": "Bassa (Kru)",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Kru-speaking people of central coastal Liberia (Grand Bassa, Montserrado); Bassa of Cameroon (Basaa) are a separate Bantu people sharing the name.",
+   "food_philosophy": "Rice, cassava and palm oil; pounded cassava with soups; smoked fish.",
+   "meal_customs": "Shared soup with dumboy; rice at every main meal.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Liberian_cuisine",
+    "https://togetherwomenrise.org/?p=42699",
+    "https://www.untourism.int/africa/african-gastronomy/liberia"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dumboy",
+   "name_english": "Dumboy (pounded cassava)",
+   "name_local": "dumboy",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Boiled cassava pounded into a smooth ball, eaten with pepper soup or palm butter; especially favoured by Bassa, Mano and Gio.",
+   "origin_claimed_by": [
+    "people:bassa"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Liberian_cuisine",
+    "https://togetherwomenrise.org/?p=42699"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:palm-butter",
+   "name_english": "Palm butter",
+   "name_local": "palm butter",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "Sunday",
+   "story": "Rich stew of palm-fruit pulp with meat or smoked fish over rice; Liberia's national sauce.",
+   "origin_claimed_by": [
+    "country:LR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Liberian_cuisine",
+    "https://togetherwomenrise.org/?p=42699",
+    "https://www.untourism.int/africa/african-gastronomy/liberia"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dumboy",
+   "people_id": "people:bassa",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:palm-butter",
+   "people_id": "people:bassa",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cassava-leaf-stew",
+   "people_id": "people:bassa",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

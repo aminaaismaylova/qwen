@@ -1,0 +1,129 @@
+{
+ "peoples": [
+  {
+   "id": "people:biharis",
+   "name_english": "Biharis",
+   "name_own_language": "Bihārī (बिहारी)",
+   "also_known_as": [],
+   "language": "Bhojpuri, Maithili, Magahi, Hindi; Urdu among Biharis of Bangladesh",
+   "religion_main": "Hinduism, Islam",
+   "history_short": "People of Bihar in India; also the Urdu-speaking Bihari Muslim community in Bangladesh, many still in camps since 1971.",
+   "food_philosophy": "Simple, wholesome food of wheat, rice, lentils, sattu (roasted gram flour), mustard oil and seasonal vegetables.",
+   "meal_customs": "Home-made sweets for festivals; litti roasted on cow-dung fire in villages.",
+   "festival_foods": [
+    "thekua at Chhath Puja",
+    "tilkut at Makar Sankranti"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bihari_cuisine",
+    "https://indianculture.gov.in/food-and-culture/east/land-bihar-and-its-wholesome-food",
+    "https://tourism.bihar.gov.in/en/experiences/food-and-cuisine/main-course/litti-chokha"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:litti-chokha",
+   "name_english": "Litti chokha",
+   "name_local": "litti chokha",
+   "name_local_script": "लिट्टी चोखा",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Wheat balls stuffed with spiced sattu roasted and dipped in ghee, with mashed roasted aubergine, tomato and potato.",
+   "origin_claimed_by": [
+    "people:biharis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bihari_cuisine",
+    "https://indianculture.gov.in/food-and-culture/east/land-bihar-and-its-wholesome-food",
+    "https://tourism.bihar.gov.in/en/experiences/food-and-cuisine/main-course/litti-chokha"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sattu",
+   "name_english": "Sattu",
+   "name_local": "sattu",
+   "name_local_script": "सत्तू",
+   "category": "staple",
+   "occasion": "everyday, summer",
+   "story": "Roasted gram flour eaten as drink, paratha filling or litti stuffing.",
+   "origin_claimed_by": [
+    "people:biharis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bihari_cuisine",
+    "https://indianculture.gov.in/food-and-culture/east/land-bihar-and-its-wholesome-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:thekua",
+   "name_english": "Thekua",
+   "name_local": "thekua",
+   "name_local_script": "ठेकुआ",
+   "category": "sweet",
+   "occasion": "Chhath Puja",
+   "story": "Fried wheat, jaggery and ghee cookie offered to the sun at Chhath.",
+   "origin_claimed_by": [
+    "people:biharis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bihari_cuisine",
+    "https://indianculture.gov.in/food-and-culture/east/land-bihar-and-its-wholesome-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:champaran-mutton",
+   "name_english": "Champaran mutton",
+   "name_local": "ahuna mutton",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "celebrations",
+   "story": "Mutton slow-cooked in sealed clay pots with mustard oil and whole garlic.",
+   "origin_claimed_by": [
+    "people:biharis"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bihari_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:litti-chokha",
+   "people_id": "people:biharis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sattu",
+   "people_id": "people:biharis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:thekua",
+   "people_id": "people:biharis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:champaran-mutton",
+   "people_id": "people:biharis",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

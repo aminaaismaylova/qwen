@@ -1,0 +1,126 @@
+{
+ "peoples": [
+  {
+   "id": "people:basotho",
+   "name_english": "Basotho",
+   "name_own_language": "Basotho",
+   "also_known_as": [
+    "Sotho"
+   ],
+   "language": "Sesotho",
+   "religion_main": "Christianity, ancestor veneration",
+   "history_short": "Bantu people of Lesotho and South Africa's Free State, united as a nation by Moshoeshoe I in the 1820s.",
+   "food_philosophy": "Mild highland food of maize, sorghum, greens and beans; few spices.",
+   "meal_customs": "Papa with moroho as the everyday meal; sorghum beer at gatherings.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Lesotho",
+    "https://travelfoodatlas.com/food-of-lesotho-10-traditional-dishes",
+    "https://www.chefspencil.com/most-popular-foods-in-lesotho/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:papa",
+   "name_english": "Papa (maize porridge)",
+   "name_local": "papa",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Stiff maize porridge, base of most meals, closest to a national dish with moroho.",
+   "origin_claimed_by": [
+    "people:basotho"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Lesotho",
+    "https://travelfoodatlas.com/food-of-lesotho-10-traditional-dishes",
+    "https://www.chefspencil.com/most-popular-foods-in-lesotho/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:moroho-sotho",
+   "name_english": "Moroho (cooked greens)",
+   "name_local": "moroho",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Spinach, rape, cabbage or nettles cooked as relish for papa.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Lesotho",
+    "https://travelfoodatlas.com/food-of-lesotho-10-traditional-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:likhobe",
+   "name_english": "Likhobe (beans and maize)",
+   "name_local": "likhobe",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Dried beans cooked with maize kernels or sorghum.",
+   "origin_claimed_by": [
+    "people:basotho"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://travelfoodatlas.com/food-of-lesotho-10-traditional-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:motoho",
+   "name_english": "Motoho (fermented sorghum porridge)",
+   "name_local": "motoho",
+   "name_local_script": null,
+   "category": "porridge",
+   "occasion": "breakfast",
+   "story": "Sour fermented sorghum porridge.",
+   "origin_claimed_by": [
+    "people:basotho"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Lesotho",
+    "https://travelfoodatlas.com/food-of-lesotho-10-traditional-dishes"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:papa",
+   "people_id": "people:basotho",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:moroho-sotho",
+   "people_id": "people:basotho",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:likhobe",
+   "people_id": "people:basotho",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:motoho",
+   "people_id": "people:basotho",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

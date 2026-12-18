@@ -1,0 +1,130 @@
+{
+ "peoples": [
+  {
+   "id": "people:icelanders",
+   "name_english": "Icelanders",
+   "name_own_language": "Íslendingar",
+   "also_known_as": [],
+   "language": "Icelandic",
+   "religion_main": "Christianity (Lutheran)",
+   "history_short": "Nordic people of Iceland, settled from Norway and the British Isles from the 9th century; descendants in Manitoba (New Iceland) and Utah.",
+   "food_philosophy": "Fish, lamb and dairy preserved by smoking, drying, souring and fermenting for long winters.",
+   "meal_customs": "Þorrablót midwinter feasts; hangikjöt at Christmas.",
+   "festival_foods": [
+    "þorramatur at Þorrablót (January–February)",
+    "hangikjöt and laufabrauð at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Icelandic_cuisine",
+    "https://en.wikipedia.org/wiki/Þorramatur",
+    "https://www.visiticeland.com/article/traditional-icelandic-food-guide",
+    "https://www.re.is/blog/traditional-icelandic-food"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:thorramatur",
+   "name_english": "Þorramatur",
+   "name_local": "þorramatur",
+   "name_local_script": null,
+   "category": "meal format",
+   "occasion": "Þorrablót",
+   "story": "Midwinter buffet of cured, soured and fermented meats and fish with rye bread and brennivín.",
+   "origin_claimed_by": [
+    "people:icelanders"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Icelandic_cuisine",
+    "https://en.wikipedia.org/wiki/Þorramatur"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:skyr",
+   "name_english": "Skyr",
+   "name_local": "skyr",
+   "name_local_script": null,
+   "category": "dairy",
+   "occasion": "everyday",
+   "story": "Thick strained cultured milk product made for centuries.",
+   "origin_claimed_by": [
+    "people:icelanders"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Icelandic_cuisine",
+    "https://www.re.is/blog/traditional-icelandic-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hangikjot",
+   "name_english": "Hangikjöt (smoked lamb)",
+   "name_local": "hangikjöt",
+   "name_local_script": null,
+   "category": "meat",
+   "occasion": "Christmas",
+   "story": "Smoked lamb or mutton, boiled and sliced with potatoes in white sauce and peas.",
+   "origin_claimed_by": [
+    "people:icelanders"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visiticeland.com/article/traditional-icelandic-food-guide",
+    "https://www.re.is/blog/traditional-icelandic-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:plokkfiskur",
+   "name_english": "Plokkfiskur (fish stew)",
+   "name_local": "plokkfiskur",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "White fish mashed with potatoes, onion and white sauce, with rye bread.",
+   "origin_claimed_by": [
+    "people:icelanders"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visiticeland.com/article/traditional-icelandic-food-guide",
+    "https://www.re.is/blog/traditional-icelandic-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:thorramatur",
+   "people_id": "people:icelanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:skyr",
+   "people_id": "people:icelanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hangikjot",
+   "people_id": "people:icelanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:plokkfiskur",
+   "people_id": "people:icelanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

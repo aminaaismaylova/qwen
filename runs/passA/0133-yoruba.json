@@ -1,0 +1,128 @@
+{
+ "peoples": [
+  {
+   "id": "people:yoruba",
+   "name_english": "Yoruba",
+   "name_own_language": "Yorùbá",
+   "also_known_as": [],
+   "language": "Yoruba",
+   "religion_main": "Christianity, Islam, Yoruba religion (Ìṣẹ̀ṣe)",
+   "history_short": "West African people of south-western Nigeria, Benin and Togo; Yoruba culture shaped Afro-Brazilian, Cuban and Trinidadian traditions.",
+   "food_philosophy": "Swallows (amala, iyan) with leafy and bean soups, palm oil, pepper, locust beans; much street food.",
+   "meal_customs": "Swallows eaten by hand; large owambe parties with jollof and moin moin.",
+   "festival_foods": [
+    "jollof, moin moin and fried meat at owambe parties"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yoruba_cuisine",
+    "https://en.wikipedia.org/wiki/Amala_(food)",
+    "https://en.wikipedia.org/wiki/Efo_riro",
+    "https://www.legit.ng/ask-legit/top/1144103-top-yoruba-foods-names/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:amala",
+   "name_english": "Amala",
+   "name_local": "àmàlà",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Dark swallow of yam (or cassava, plantain) flour, eaten with ewedu and gbegiri; Oyo speciality.",
+   "origin_claimed_by": [
+    "people:yoruba"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yoruba_cuisine",
+    "https://en.wikipedia.org/wiki/Amala_(food)"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ewedu",
+   "name_english": "Ewedu (jute leaf soup)",
+   "name_local": "ewédú",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Slimy jute-leaf soup with locust beans; with gbegiri and amala it makes abula.",
+   "origin_claimed_by": [
+    "people:yoruba"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yoruba_cuisine",
+    "https://en.wikipedia.org/wiki/Amala_(food)"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:efo-riro",
+   "name_english": "Efo riro",
+   "name_local": "ẹ̀fọ́ rírò",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday, ceremonies",
+   "story": "Leafy vegetable stew with palm oil, peppers, meat and fish.",
+   "origin_claimed_by": [
+    "people:yoruba"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Efo_riro"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:moin-moin",
+   "name_english": "Moin moin",
+   "name_local": "mọ́ín-mọ́ín",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "parties, everyday",
+   "story": "Steamed pudding of peeled black-eyed peas, peppers and onion in leaves.",
+   "origin_claimed_by": [
+    "people:yoruba"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yoruba_cuisine",
+    "https://www.legit.ng/ask-legit/top/1144103-top-yoruba-foods-names/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:amala",
+   "people_id": "people:yoruba",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ewedu",
+   "people_id": "people:yoruba",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:efo-riro",
+   "people_id": "people:yoruba",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:moin-moin",
+   "people_id": "people:yoruba",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

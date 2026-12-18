@@ -1,0 +1,119 @@
+{
+ "peoples": [
+  {
+   "id": "people:pashtuns",
+   "name_english": "Pashtuns",
+   "name_own_language": "Pəx̌tānə (پښتانه)",
+   "also_known_as": [
+    "Pathans",
+    "Afghans (historic)"
+   ],
+   "language": "Pashto",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Iranian-speaking people of southern and eastern Afghanistan and Khyber Pakhtunkhwa and Balochistan in Pakistan, organised by tribes and the code of Pashtunwali; large diaspora in the Gulf, Karachi and UK.",
+   "food_philosophy": "Meat-centred, mildly spiced cooking: lamb and mutton, rice pulao, grilled and pan-cooked meat, bread; hospitality (melmastia) as a duty.",
+   "meal_customs": "Guests fed generously in the hujra; men's feasts of meat cooked in the open.",
+   "festival_foods": [
+    "kabuli palaw at weddings and Eid",
+    "lamb dishes at Eid al-Adha"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pashtun_cuisine",
+    "https://artsandculture.google.com/story/WgXR7l3Qjqqpxg",
+    "https://en.wikipedia.org/wiki/Afghan_cuisine",
+    "https://dawn.com/news/1146518"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:chapli-kebab",
+   "name_english": "Chapli kebab",
+   "name_local": "chaplī kabāb",
+   "name_local_script": "چپلي کباب",
+   "category": "grilled meat",
+   "occasion": "street food",
+   "story": "Flat minced-meat patty with spices, tomato and pomegranate seed fried in fat; Peshawar and eastern Afghanistan.",
+   "origin_claimed_by": [
+    "people:pashtuns"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pashtun_cuisine",
+    "https://artsandculture.google.com/story/WgXR7l3Qjqqpxg"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kabuli-palaw",
+   "name_english": "Kabuli palaw",
+   "name_local": "qābilī palaw",
+   "name_local_script": "قابلي پلو",
+   "category": "rice",
+   "occasion": "celebrations",
+   "story": "Rice with lamb, carrots and raisins; Afghanistan's national dish.",
+   "origin_claimed_by": [
+    "country:AF"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Afghan_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:shinwari-karahi",
+   "name_english": "Shinwari karahi",
+   "name_local": "karahi",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "feasts",
+   "story": "Lamb cooked in a wok with ghee, tomatoes and green chillies, with few spices.",
+   "origin_claimed_by": [
+    "people:pashtuns"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://artsandculture.google.com/story/WgXR7l3Qjqqpxg"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:chapli-kebab",
+   "people_id": "people:pashtuns",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kabuli-palaw",
+   "people_id": "people:pashtuns",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:shinwari-karahi",
+   "people_id": "people:pashtuns",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:landhi",
+   "people_id": "people:pashtuns",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dampukht",
+   "people_id": "people:pashtuns",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

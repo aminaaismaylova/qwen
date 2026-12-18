@@ -1,0 +1,108 @@
+{
+ "peoples": [
+  {
+   "id": "people:indo-guyanese",
+   "name_english": "Indo-Guyanese",
+   "name_own_language": "East Indians",
+   "also_known_as": [
+    "Indo-Caribbeans"
+   ],
+   "language": "English, Guyanese Creole, (Caribbean Hindustani)",
+   "religion_main": "Hinduism, Christianity, Islam",
+   "history_short": "Descendants of indentured labourers brought from India to British Guiana from 1838; largest group in Guyana, with communities in New York, Toronto and Barbados.",
+   "food_philosophy": "Curries and roti adapted to Caribbean produce; many vegetarian dishes for Hindu religious functions.",
+   "meal_customs": "Seven curry served on a water-lily leaf at Hindu weddings and pujas.",
+   "festival_foods": [
+    "seven curry at weddings and Hindu functions",
+    "sweets at Diwali and Phagwah"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Guyanese_cuisine",
+    "https://kaieteurnewsonline.com/2025/01/17/cuisine-of-the-indentured-labourers-seven-curries",
+    "https://guyanachronicle.com/2022/06/27/the-seven-curry-tour/",
+    "https://guyanatimesinternational.com/the-evolution-of-indian-cuisine-in-guyana/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:guyanese"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:seven-curry",
+   "name_english": "Seven curry",
+   "name_local": "seven curry",
+   "name_local_script": null,
+   "category": "curry",
+   "occasion": "Hindu weddings, festivals",
+   "story": "Seven vegetarian curries (pumpkin, eddo, mango, baigan, katahar, bhaji, channa and aloo) eaten with rice or roti.",
+   "origin_claimed_by": [
+    "people:indo-guyanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Guyanese_cuisine",
+    "https://kaieteurnewsonline.com/2025/01/17/cuisine-of-the-indentured-labourers-seven-curries",
+    "https://guyanachronicle.com/2022/06/27/the-seven-curry-tour/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dhal-puri",
+   "name_english": "Dhal puri",
+   "name_local": "dhalpuri",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Roti filled with ground yellow split peas, for scooping curry.",
+   "origin_claimed_by": [
+    "people:indo-guyanese",
+    "people:indo-trinidadians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Guyanese_cuisine",
+    "https://guyanatimesinternational.com/the-evolution-of-indian-cuisine-in-guyana/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:oil-roti",
+   "name_english": "Paratha (oil roti)",
+   "name_local": "oil roti",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Layered, flaky griddle bread clapped to make it soft.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Guyanese_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:seven-curry",
+   "people_id": "people:indo-guyanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dhal-puri",
+   "people_id": "people:indo-guyanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:oil-roti",
+   "people_id": "people:indo-guyanese",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

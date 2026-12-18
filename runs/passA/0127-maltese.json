@@ -1,0 +1,132 @@
+{
+ "peoples": [
+  {
+   "id": "people:maltese",
+   "name_english": "Maltese",
+   "name_own_language": "Maltin",
+   "also_known_as": [],
+   "language": "Maltese, English",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Malta and Gozo, speaking a Semitic language written in Latin script, with emigrant communities in Australia, the UK, Canada and the US.",
+   "food_philosophy": "Mediterranean island food with Sicilian, Arab and British influences: rabbit, bread, pastries, fish and vegetables.",
+   "meal_customs": "Sunday family lunch; village festa food.",
+   "festival_foods": [
+    "rabbit stew at festas",
+    "figolli at Easter"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Maltese_dishes",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-malta",
+    "https://www.sbs.com.au/food/article/about-maltese-food/n2j72tho4",
+    "https://academy.europa.eu/mod/page/view.php?id=18564"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:stuffat-tal-fenek",
+   "name_english": "Stuffat tal-fenek (rabbit stew)",
+   "name_local": "stuffat tal-fenek",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "Sunday, festas",
+   "story": "Rabbit braised in red wine, tomato, garlic and bay; called the national dish.",
+   "origin_claimed_by": [
+    "people:maltese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Maltese_dishes",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-malta",
+    "https://www.sbs.com.au/food/article/about-maltese-food/n2j72tho4"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pastizzi",
+   "name_english": "Pastizzi",
+   "name_local": "pastizzi",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "snack",
+   "story": "Flaky pastry filled with ricotta or mushy peas, sold in pastizzerijas.",
+   "origin_claimed_by": [
+    "people:maltese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Maltese_dishes",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-malta"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ftira",
+   "name_english": "Ftira",
+   "name_local": "ftira",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Ring-shaped flatbread filled with tuna, olives and tomato; its making is UNESCO-listed (2020).",
+   "origin_claimed_by": [
+    "people:maltese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Maltese_dishes",
+    "https://academy.europa.eu/mod/page/view.php?id=18564"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:timpana",
+   "name_english": "Timpana",
+   "name_local": "timpana",
+   "name_local_script": null,
+   "category": "pie",
+   "occasion": "Sunday",
+   "story": "Baked macaroni with meat sauce and eggs in pastry.",
+   "origin_claimed_by": [
+    "people:maltese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Maltese_dishes",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-malta",
+    "https://www.sbs.com.au/food/article/about-maltese-food/n2j72tho4"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:stuffat-tal-fenek",
+   "people_id": "people:maltese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pastizzi",
+   "people_id": "people:maltese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ftira",
+   "people_id": "people:maltese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:timpana",
+   "people_id": "people:maltese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
