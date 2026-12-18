@@ -595,3 +595,74 @@ people:kinh,country:CZ,"Prague, Cheb, border markets",diaspora,source
 people:ukrainians,country:CZ,"Prague, Brno",minority,source
 people:germans,country:CZ,Sudeten border regions,minority,source
 people:greeks,country:CZ,"Krnov, Ostrava",minority,source
+people:danes,country:DK,nationwide,majority,source
+people:germans-south-jutland,country:DK,South Jutland (Sonderjylland),minority,source
+people:inuit-kalaallit,country:DK,Copenhagen and cities (from Greenland),diaspora,source
+people:faroese,country:DK,Copenhagen and cities,diaspora,source
+people:roma,country:DK,cities,minority,source
+people:turks,country:DK,"Copenhagen, Odense, Aarhus",diaspora,source
+people:punjabis,country:DK,"Copenhagen (Pakistani Danes, Kharian area)",diaspora,source
+people:somalis,country:DJ,"south and Djibouti city (Issa, Gadabuursi, Isaaq)",majority,source
+people:afar,country:DJ,north and west,majority,source
+people:arabs-yemeni,country:DJ,Djibouti city,diaspora,source
+people:french,country:DJ,Djibouti city,diaspora,source
+people:dominicans-dm,country:DM,nationwide (Afro-Creole Dominicans),majority,source
+people:kalinago,country:DM,Kalinago Territory (east coast),indigenous,source
+people:dominicans-dr,country:DO,nationwide,majority,source
+people:haitians,country:DO,"border regions, bateyes, Santo Domingo",minority,source
+people:cocolos,country:DO,"San Pedro de Macoris, La Romana",minority,source
+people:samana-americans,country:DO,Samana peninsula,minority,general_knowledge
+people:lebanese,country:DO,"Santo Domingo, San Francisco de Macoris",diaspora,source
+people:han-cantonese,country:DO,Santo Domingo (Barrio Chino),diaspora,general_knowledge
+people:japanese,country:DO,"Constanza, Jarabacoa",diaspora,source
+people:ecuadorians,country:EC,nationwide (mestizo majority),majority,source
+people:kichwa-ecuador,country:EC,Sierra and Amazon,indigenous,source
+people:shuar,country:EC,"Morona Santiago, Zamora",indigenous,source
+people:achuar,country:EC,"Pastaza, Morona Santiago",indigenous,source
+people:waorani,country:EC,"Orellana, Pastaza",indigenous,source
+people:cofan,country:EC,Sucumbios,indigenous,source
+people:siona,country:EC,Sucumbios,indigenous,source
+people:secoya,country:EC,Sucumbios,indigenous,source
+people:shiwiar,country:EC,Pastaza,indigenous,source
+people:zapara,country:EC,Pastaza,indigenous,source
+people:andoa,country:EC,Pastaza,indigenous,source
+people:tsachila,country:EC,Santo Domingo de los Tsachilas,indigenous,source
+people:chachi,country:EC,Esmeraldas,indigenous,source
+people:awa,country:EC,"Carchi, Esmeraldas, Imbabura",indigenous,source
+people:epera,country:EC,Esmeraldas,indigenous,source
+people:afro-ecuadorians,country:EC,"Esmeraldas, Chota valley, Guayaquil",minority,source
+people:montubios,country:EC,"coastal countryside (Manabi, Los Rios, Guayas)",minority,source
+people:egyptians,country:EG,Nile valley and Delta,majority,source
+people:copts,country:EG,"Cairo, Alexandria, Upper Egypt",minority,source
+people:nubians,country:EG,Aswan and resettled villages (Kom Ombo),indigenous,source
+people:bedouin-sinai,country:EG,Sinai and Eastern Desert,minority,source
+people:amazigh-siwi,country:EG,Siwa Oasis,indigenous,source
+people:beja,country:EG,Eastern Desert (south),minority,source
+people:greeks,country:EG,"Alexandria, Cairo",diaspora,general_knowledge
+people:salvadorans,country:SV,nationwide,majority,source
+people:pipil,country:SV,"west (Sonsonate, Izalco)",indigenous,source
+people:lenca,country:SV,east (Morazan),indigenous,source
+people:cacaopera,country:SV,Morazan,indigenous,source
+people:maya-chorti,country:SV,north-west border,indigenous,source
+people:palestinians,country:SV,"San Salvador, Santa Tecla",diaspora,source
+people:fang,country:GQ,Rio Muni (mainland),majority,source
+people:bubi,country:GQ,Bioko,indigenous,source
+people:annobonese,country:GQ,Annobon,minority,source
+people:ndowe,country:GQ,coastal Rio Muni,minority,general_knowledge
+people:fernandinos,country:GQ,Malabo,minority,general_knowledge
+people:tigrinya,country:ER,highlands (Asmara),majority,source
+people:tigre,country:ER,western lowlands and north,minority,source
+people:saho,country:ER,south-east escarpment,minority,source
+people:afar,country:ER,Danakil coast,minority,source
+people:bilen,country:ER,Keren,minority,source
+people:kunama,country:ER,Gash-Barka,minority,source
+people:nara,country:ER,Gash-Barka,minority,source
+people:hedareb,country:ER,north-west,minority,source
+people:rashaida,country:ER,northern coast,minority,source
+people:estonians,country:EE,nationwide,majority,source
+people:russians,country:EE,"Ida-Viru, Tallinn",minority,source
+people:ukrainians,country:EE,"Tallinn, Ida-Viru",minority,source
+people:belarusians,country:EE,"Tallinn, Ida-Viru",minority,source
+people:finns,country:EE,Tallinn,minority,source
+people:setos,country:EE,Setomaa (south-east),indigenous,source
+people:russians-old-believers,country:EE,western shore of Lake Peipus,minority,general_knowledge

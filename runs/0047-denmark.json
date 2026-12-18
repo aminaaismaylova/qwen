@@ -1,0 +1,113 @@
+{
+ "countries": [
+  {
+   "id": "country:DK",
+   "name": "Denmark",
+   "region": "Northern Europe (Scandinavia)",
+   "staples": [
+    "rye bread",
+    "pork",
+    "potatoes",
+    "herring and other fish",
+    "dairy and butter",
+    "cabbage"
+   ],
+   "key_flavours": [
+    "dill",
+    "pickled and cured",
+    "mustard",
+    "caramelised (brunede kartofler)",
+    "smoked"
+   ],
+   "food_customs": "Lunch is smorrebrod, open sandwiches on dark rye bread. Stegt flaesk (crisp pork belly with parsley sauce) was voted the national dish in 2014. Frikadeller meatballs, pickled herring and the Christmas table (roast pork or duck, risalamande) are central.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20240419233758mp_/https://www.refworld.org/docid/4954ce0433.html",
+    "https://denmark.dk/People-and-Culture/History/The-German-minority",
+    "https://en.wikipedia.org/wiki/Minority_languages_of_Denmark",
+    "https://en.wikipedia.org/wiki/Immigration_to_Denmark",
+    "https://en.wikipedia.org/wiki/Pakistanis_in_Denmark",
+    "https://dergipark.org.tr/en/download/article-file/2253337",
+    "https://denmark.dk/people-and-culture/cuisine/",
+    "https://www.visitdenmark.com/denmark/things-do/eat-drink/traditional-danish-food"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:danes",
+   "country_id": "country:DK",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans-south-jutland",
+   "country_id": "country:DK",
+   "region_in_country": "South Jutland (Sonderjylland)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:inuit-kalaallit",
+   "country_id": "country:DK",
+   "region_in_country": "Copenhagen and cities (from Greenland)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:faroese",
+   "country_id": "country:DK",
+   "region_in_country": "Copenhagen and cities",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:DK",
+   "region_in_country": "cities",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turks",
+   "country_id": "country:DK",
+   "region_in_country": "Copenhagen, Odense, Aarhus",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:punjabis",
+   "country_id": "country:DK",
+   "region_in_country": "Copenhagen (Pakistani Danes, Kharian area)",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:danes",
+   "reason": "majority people in Denmark"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:germans-south-jutland",
+   "reason": "minority people in Denmark",
+   "parent_id": "people:germans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:inuit-kalaallit",
+   "reason": "diaspora people in Denmark",
+   "parent_id": "people:inuit"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:faroese",
+   "reason": "diaspora people in Denmark"
+  }
+ ]
+}

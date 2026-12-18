@@ -1,0 +1,141 @@
+{
+ "countries": [
+  {
+   "id": "country:ER",
+   "name": "Eritrea",
+   "region": "Horn of Africa",
+   "staples": [
+    "teff and sorghum (injera / taita)",
+    "barley",
+    "lentils and chickpeas",
+    "berbere-spiced stews",
+    "fish (coast)",
+    "pasta"
+   ],
+   "key_flavours": [
+    "berbere",
+    "tesmi (spiced butter)",
+    "shiro chickpea flour",
+    "coffee"
+   ],
+   "food_customs": "Meals of tsebhi (stews) on injera are shared from a common platter, and the coffee ceremony is central to hospitality. Eritrean cooking has more seafood and Italian influence (pasta, bread) than Ethiopian. Each of the nine recognised peoples keeps its own food traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eritrea",
+    "https://en.wikipedia.org/wiki/Eritreans",
+    "https://en.wikipedia.org/wiki/Eritrean_cuisine",
+    "https://en.wikipedia.org/wiki/Culture_of_Eritrea",
+    "https://allafrica.com/stories/202512290442.html"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:tigrinya",
+   "country_id": "country:ER",
+   "region_in_country": "highlands (Asmara)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tigre",
+   "country_id": "country:ER",
+   "region_in_country": "western lowlands and north",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:saho",
+   "country_id": "country:ER",
+   "region_in_country": "south-east escarpment",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afar",
+   "country_id": "country:ER",
+   "region_in_country": "Danakil coast",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bilen",
+   "country_id": "country:ER",
+   "region_in_country": "Keren",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kunama",
+   "country_id": "country:ER",
+   "region_in_country": "Gash-Barka",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nara",
+   "country_id": "country:ER",
+   "region_in_country": "Gash-Barka",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hedareb",
+   "country_id": "country:ER",
+   "region_in_country": "north-west",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rashaida",
+   "country_id": "country:ER",
+   "region_in_country": "northern coast",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:tigrinya",
+   "reason": "majority people in Eritrea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tigre",
+   "reason": "minority people in Eritrea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:saho",
+   "reason": "minority people in Eritrea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bilen",
+   "reason": "minority people in Eritrea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kunama",
+   "reason": "minority people in Eritrea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nara",
+   "reason": "minority people in Eritrea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hedareb",
+   "reason": "minority people in Eritrea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rashaida",
+   "reason": "minority people in Eritrea"
+  }
+ ]
+}

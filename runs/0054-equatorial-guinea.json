@@ -1,0 +1,96 @@
+{
+ "countries": [
+  {
+   "id": "country:GQ",
+   "name": "Equatorial Guinea",
+   "region": "Central Africa (Gulf of Guinea)",
+   "staples": [
+    "cassava",
+    "plantain",
+    "malanga",
+    "fish",
+    "palm oil",
+    "bushmeat"
+   ],
+   "key_flavours": [
+    "palm nut",
+    "chili (picante)",
+    "smoked fish",
+    "cassava leaf"
+   ],
+   "food_customs": "Bambucha, a Fang dish of cassava leaves with palm oil and chili, is typical of the mainland. Bioko and Annobon have fish- and palm-based cooking. On Annobon, pissoj bread is baked for Christmas. Spanish colonial influence shows in bread and stews.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Equatorial_Guinea",
+    "https://app.sophia.org/tutorials/la-cultura-equatorial-guinea-2",
+    "https://www.internationalcuisine.com/about-food-and-culture-of-equatorial-guinea-and-gabon/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:fang",
+   "country_id": "country:GQ",
+   "region_in_country": "Rio Muni (mainland)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bubi",
+   "country_id": "country:GQ",
+   "region_in_country": "Bioko",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:annobonese",
+   "country_id": "country:GQ",
+   "region_in_country": "Annobon",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ndowe",
+   "country_id": "country:GQ",
+   "region_in_country": "coastal Rio Muni",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:fernandinos",
+   "country_id": "country:GQ",
+   "region_in_country": "Malabo",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:fang",
+   "reason": "majority people in Equatorial Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bubi",
+   "reason": "indigenous people in Equatorial Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:annobonese",
+   "reason": "minority people in Equatorial Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ndowe",
+   "reason": "minority people in Equatorial Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:fernandinos",
+   "reason": "minority people in Equatorial Guinea"
+  }
+ ]
+}

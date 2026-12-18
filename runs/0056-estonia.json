@@ -1,0 +1,108 @@
+{
+ "countries": [
+  {
+   "id": "country:EE",
+   "name": "Estonia",
+   "region": "Northern Europe (Baltic)",
+   "staples": [
+    "rye bread",
+    "potatoes",
+    "pork",
+    "Baltic herring and sprat",
+    "dairy (kama, curd)",
+    "cabbage"
+   ],
+   "key_flavours": [
+    "sour (fermented rye, sauerkraut)",
+    "dill",
+    "smoked",
+    "caraway"
+   ],
+   "food_customs": "Estonian food follows the four seasons: black rye bread, verivorst blood sausage and sauerkraut at Christmas, and kama, a roasted grain flour mixed into dairy. In Setomaa, Orthodox fasting means less meat and more dairy, mushrooms and fish; soir cheese is the best-known Seto food. Russian-speaking communities keep Russian cooking traditions, especially in Ida-Viru.",
+   "sources": [
+    "https://rahvaloendus.ee/en/results/demographic-and-ethno-cultural-characteristics-of-the-population",
+    "https://stat.ee/en/news/there-are-people-of-224-different-ethnic-nationalities-living-in-estonia",
+    "https://visitestonia.com/en/estonian-food",
+    "https://visitsetomaa.ee/en/cuisine",
+    "https://en.wikipedia.org/wiki/Setos"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:estonians",
+   "country_id": "country:EE",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:EE",
+   "region_in_country": "Ida-Viru, Tallinn",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:EE",
+   "region_in_country": "Tallinn, Ida-Viru",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:belarusians",
+   "country_id": "country:EE",
+   "region_in_country": "Tallinn, Ida-Viru",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:finns",
+   "country_id": "country:EE",
+   "region_in_country": "Tallinn",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:setos",
+   "country_id": "country:EE",
+   "region_in_country": "Setomaa (south-east)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians-old-believers",
+   "country_id": "country:EE",
+   "region_in_country": "western shore of Lake Peipus",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:estonians",
+   "reason": "majority people in Estonia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:finns",
+   "reason": "minority people in Estonia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:setos",
+   "reason": "indigenous people in Estonia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:russians-old-believers",
+   "reason": "minority people in Estonia",
+   "parent_id": "people:russians"
+  }
+ ]
+}

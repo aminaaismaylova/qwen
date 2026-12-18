@@ -1,0 +1,105 @@
+{
+ "countries": [
+  {
+   "id": "country:SV",
+   "name": "El Salvador",
+   "region": "Central America",
+   "staples": [
+    "maize",
+    "beans",
+    "rice",
+    "cheese and cream",
+    "plantain",
+    "loroco"
+   ],
+   "key_flavours": [
+    "curtido (fermented cabbage)",
+    "tomato salsa",
+    "loroco flower",
+    "alguashte (ground squash seed)"
+   ],
+   "food_customs": "The pupusa (a thick stuffed maize tortilla served with curtido) is the national dish by law and has its own national day. Maize-based foods, such as tamales and atol, go back to Pipil, Lenca and Cacaopera traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salvadoran_cuisine",
+    "https://en.wikipedia.org/wiki/Palestinian_Salvadorans",
+    "https://www.middleeasteye.net/discover/el-salvador-palestinian-community-peddlers-presidents",
+    "https://en.wikipedia.org/wiki/National_dish"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:salvadorans",
+   "country_id": "country:SV",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pipil",
+   "country_id": "country:SV",
+   "region_in_country": "west (Sonsonate, Izalco)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lenca",
+   "country_id": "country:SV",
+   "region_in_country": "east (Morazan)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cacaopera",
+   "country_id": "country:SV",
+   "region_in_country": "Morazan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maya-chorti",
+   "country_id": "country:SV",
+   "region_in_country": "north-west border",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:palestinians",
+   "country_id": "country:SV",
+   "region_in_country": "San Salvador, Santa Tecla",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:salvadorans",
+   "reason": "majority people in El Salvador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pipil",
+   "reason": "indigenous people in El Salvador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lenca",
+   "reason": "indigenous people in El Salvador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:cacaopera",
+   "reason": "indigenous people in El Salvador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maya-chorti",
+   "reason": "indigenous people in El Salvador",
+   "parent_id": "people:maya"
+  }
+ ]
+}

@@ -389,6 +389,13 @@ def cmd_save(path, queue_id=None):
     else:
         current = con.execute("SELECT id, mode, item FROM queue WHERE status='pending' "
                               "ORDER BY id LIMIT 1").fetchone()
+        names = [c.get("name") for c in data.get("countries", [])]
+        if current and current[1] == "COUNTRY" and names and current[2] not in names:
+            # file is for a country further down the queue (e.g. a big one skipped)
+            match = con.execute("SELECT id, mode, item FROM queue WHERE status='pending' "
+                                "AND mode='COUNTRY' AND item=?", (names[0],)).fetchone()
+            if match:
+                current = match
     if not current:
         sys.exit("No pending queue item to mark done.")
     if current[1] == "COUNTRY":

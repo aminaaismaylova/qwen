@@ -1,0 +1,249 @@
+{
+ "countries": [
+  {
+   "id": "country:EC",
+   "name": "Ecuador",
+   "region": "South America (Andes)",
+   "staples": [
+    "potatoes",
+    "maize (mote, choclo)",
+    "rice",
+    "plantain",
+    "yuca",
+    "seafood (coast)",
+    "guinea pig (Sierra)"
+   ],
+   "key_flavours": [
+    "achiote",
+    "coconut (Esmeraldas)",
+    "citrus",
+    "aji",
+    "peanut"
+   ],
+   "food_customs": "Ecuador is usually described in three food regions. The Costa has encebollado (fish and yuca soup), ceviche and coconut encocado in Esmeraldas. The Sierra has hornado (roast pork), locro de papa and cuy. The Oriente (Amazon) has palm-heart, chontacuro grubs and maito (food wrapped in leaves). Fanesca is the Holy Week soup.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/CONAIE",
+    "https://minorityrights.org/country/Ecuador",
+    "https://iwgia.org/en/ecuador/5985-iw-2026-ecuador.html",
+    "https://en.wikipedia.org/wiki/Indigenous_peoples_in_Ecuador",
+    "https://en.wikipedia.org/wiki/List_of_Ecuadorian_dishes_and_foods",
+    "https://ecuador.travel/en/what-to-eat",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-ecuador"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:ecuadorians",
+   "country_id": "country:EC",
+   "region_in_country": "nationwide (mestizo majority)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kichwa-ecuador",
+   "country_id": "country:EC",
+   "region_in_country": "Sierra and Amazon",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:shuar",
+   "country_id": "country:EC",
+   "region_in_country": "Morona Santiago, Zamora",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:achuar",
+   "country_id": "country:EC",
+   "region_in_country": "Pastaza, Morona Santiago",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:waorani",
+   "country_id": "country:EC",
+   "region_in_country": "Orellana, Pastaza",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cofan",
+   "country_id": "country:EC",
+   "region_in_country": "Sucumbios",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:siona",
+   "country_id": "country:EC",
+   "region_in_country": "Sucumbios",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:secoya",
+   "country_id": "country:EC",
+   "region_in_country": "Sucumbios",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:shiwiar",
+   "country_id": "country:EC",
+   "region_in_country": "Pastaza",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:zapara",
+   "country_id": "country:EC",
+   "region_in_country": "Pastaza",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:andoa",
+   "country_id": "country:EC",
+   "region_in_country": "Pastaza",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tsachila",
+   "country_id": "country:EC",
+   "region_in_country": "Santo Domingo de los Tsachilas",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chachi",
+   "country_id": "country:EC",
+   "region_in_country": "Esmeraldas",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:awa",
+   "country_id": "country:EC",
+   "region_in_country": "Carchi, Esmeraldas, Imbabura",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:epera",
+   "country_id": "country:EC",
+   "region_in_country": "Esmeraldas",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-ecuadorians",
+   "country_id": "country:EC",
+   "region_in_country": "Esmeraldas, Chota valley, Guayaquil",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:montubios",
+   "country_id": "country:EC",
+   "region_in_country": "coastal countryside (Manabi, Los Rios, Guayas)",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:ecuadorians",
+   "reason": "majority people in Ecuador",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kichwa-ecuador",
+   "reason": "indigenous people in Ecuador",
+   "needs_split": true,
+   "parent_id": "people:quechua"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:shuar",
+   "reason": "indigenous people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:achuar",
+   "reason": "indigenous people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:waorani",
+   "reason": "indigenous people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:cofan",
+   "reason": "indigenous people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:siona",
+   "reason": "indigenous people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:secoya",
+   "reason": "indigenous people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:shiwiar",
+   "reason": "indigenous people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:zapara",
+   "reason": "indigenous people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:andoa",
+   "reason": "indigenous people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tsachila",
+   "reason": "indigenous people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chachi",
+   "reason": "indigenous people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:awa",
+   "reason": "indigenous people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:epera",
+   "reason": "indigenous people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-ecuadorians",
+   "reason": "minority people in Ecuador"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:montubios",
+   "reason": "minority people in Ecuador"
+  }
+ ]
+}

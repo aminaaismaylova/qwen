@@ -1,0 +1,81 @@
+{
+ "countries": [
+  {
+   "id": "country:DJ",
+   "name": "Djibouti",
+   "region": "Horn of Africa",
+   "staples": [
+    "rice",
+    "flatbreads (lahoh / canjeero)",
+    "goat and lamb",
+    "dates",
+    "lentils",
+    "fish"
+   ],
+   "key_flavours": [
+    "xawaash spice blend",
+    "cardamom and clove",
+    "chili",
+    "ghee"
+   ],
+   "food_customs": "Djiboutian cooking blends Somali, Afar, Yemeni and French traditions, with Indian touches. Skoudehkaris (spiced rice with meat) is the national dish. Lahoh, a spongy fermented pancake shared with Somali and Yemeni cooking, is eaten at breakfast. Meals end with spiced tea, and afternoons are for khat gatherings.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Djiboutians",
+    "https://en.wikipedia.org/wiki/Djiboutian_cuisine",
+    "https://en.wikipedia.org/wiki/Culture_of_Djibouti",
+    "https://www.ebsco.com/research-starters/geography-and-cartography/djibouti"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:somalis",
+   "country_id": "country:DJ",
+   "region_in_country": "south and Djibouti city (Issa, Gadabuursi, Isaaq)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afar",
+   "country_id": "country:DJ",
+   "region_in_country": "north and west",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arabs-yemeni",
+   "country_id": "country:DJ",
+   "region_in_country": "Djibouti city",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:french",
+   "country_id": "country:DJ",
+   "region_in_country": "Djibouti city",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:somalis",
+   "reason": "majority people in Djibouti"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afar",
+   "reason": "majority people in Djibouti"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-yemeni",
+   "reason": "diaspora people in Djibouti",
+   "parent_id": "people:arabs"
+  }
+ ]
+}

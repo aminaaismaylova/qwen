@@ -1,0 +1,60 @@
+{
+ "countries": [
+  {
+   "id": "country:DM",
+   "name": "Dominica",
+   "region": "Caribbean (Lesser Antilles)",
+   "staples": [
+    "dasheen and other ground provisions",
+    "green banana (figs)",
+    "breadfruit",
+    "plantain",
+    "fish",
+    "coconut"
+   ],
+   "key_flavours": [
+    "Creole seasoning (chive, thyme, garlic)",
+    "hot pepper",
+    "coconut milk"
+   ],
+   "food_customs": "Callaloo soup, often with crab, is now the national dish. It replaced crapaud ('mountain chicken', a frog that is now endangered). Saltfish with ground provisions and Kalinago cassava bread are everyday foods.",
+   "sources": [
+    "https://www.refworld.org/reference/countryrep/mrgi/2008/en/65036",
+    "https://en.wikipedia.org/wiki/Kalinago_Territory",
+    "https://www.worldbank.org/en/news/feature/2022/08/05/the-importance-of-dominica-s-indigenous-kalinago-community-in-the-protection-and-sustainable-management-of-the-fragile-t",
+    "https://www.responsibletravel.com/holidays/dominica/travel-guide"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:dominicans-dm",
+   "country_id": "country:DM",
+   "region_in_country": "nationwide (Afro-Creole Dominicans)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kalinago",
+   "country_id": "country:DM",
+   "region_in_country": "Kalinago Territory (east coast)",
+   "type": "indigenous",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:dominicans-dm",
+   "reason": "majority people in Dominica"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kalinago",
+   "reason": "indigenous people in Dominica"
+  }
+ ]
+}

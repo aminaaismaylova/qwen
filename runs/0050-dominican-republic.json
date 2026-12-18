@@ -1,0 +1,98 @@
+{
+ "countries": [
+  {
+   "id": "country:DO",
+   "name": "Dominican Republic",
+   "region": "Caribbean (Greater Antilles)",
+   "staples": [
+    "rice",
+    "beans",
+    "plantain",
+    "yuca",
+    "pork, chicken and goat",
+    "root vegetables"
+   ],
+   "key_flavours": [
+    "sofrito / sazon",
+    "oregano",
+    "sour orange",
+    "coconut (Samana)"
+   ],
+   "food_customs": "La bandera (rice, red beans and stewed meat) is the daily lunch. Sancocho (a seven-meat stew) is the festive dish, and mangu (mashed green plantain) is the breakfast. Samana has coconut-based fish dishes; the east has Cocolo fungi and Johnny cakes.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20240424132843mp_/https://www.refworld.org/docid/4954ce1923.html",
+    "https://minorityrights.org/minorities/dominico-haitians",
+    "https://en.wikipedia.org/wiki/Haitians_in_the_Dominican_Republic",
+    "https://en.wikipedia.org/wiki/Mixed_Dominicans",
+    "https://en.wikipedia.org/wiki/Afro-Dominicans",
+    "https://en.wikipedia.org/wiki/National_dish"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:dominicans-dr",
+   "country_id": "country:DO",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:haitians",
+   "country_id": "country:DO",
+   "region_in_country": "border regions, bateyes, Santo Domingo",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cocolos",
+   "country_id": "country:DO",
+   "region_in_country": "San Pedro de Macoris, La Romana",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:samana-americans",
+   "country_id": "country:DO",
+   "region_in_country": "Samana peninsula",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:DO",
+   "region_in_country": "Santo Domingo, San Francisco de Macoris",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-cantonese",
+   "country_id": "country:DO",
+   "region_in_country": "Santo Domingo (Barrio Chino)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:japanese",
+   "country_id": "country:DO",
+   "region_in_country": "Constanza, Jarabacoa",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:cocolos",
+   "reason": "minority people in Dominican Republic"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:samana-americans",
+   "reason": "minority people in Dominican Republic"
+  }
+ ]
+}

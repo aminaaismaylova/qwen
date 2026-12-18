@@ -1,0 +1,122 @@
+{
+ "countries": [
+  {
+   "id": "country:EG",
+   "name": "Egypt",
+   "region": "North Africa / Middle East",
+   "staples": [
+    "fava beans",
+    "bread (aish baladi)",
+    "rice",
+    "lentils",
+    "wheat",
+    "vegetables",
+    "dates"
+   ],
+   "key_flavours": [
+    "cumin and coriander",
+    "garlic",
+    "tahini",
+    "vinegar-garlic dressings",
+    "onion"
+   ],
+   "food_customs": "The dishes said to be national are ful medames (stewed fava beans, the standard breakfast), koshari (rice, lentils and pasta) and molokhia (jute-mallow stew). Fiteer is a layered pastry. Coptic Christians keep long vegan fasting periods. Nubian, Siwan and Bedouin communities have their own breads and festival foods.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20240424124855mp_/https://www.refworld.org/docid/4954ce291c.html",
+    "https://minorityrights.org/communities/nubians/",
+    "https://bakerinstitute.org/research/ethnicreligious-communities-egypt-grievances-and-inclusive-prospects",
+    "https://minorityrights.org/trends2022/egypt/",
+    "https://en.wikipedia.org/wiki/Egyptian_cuisine",
+    "https://www.lonelyplanet.com/articles/egypts-best-foods-and-where-to-find-them",
+    "https://www.sbs.com.au/food/article/about-egyptian-food/1o8dh36n2"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:egyptians",
+   "country_id": "country:EG",
+   "region_in_country": "Nile valley and Delta",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:copts",
+   "country_id": "country:EG",
+   "region_in_country": "Cairo, Alexandria, Upper Egypt",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nubians",
+   "country_id": "country:EG",
+   "region_in_country": "Aswan and resettled villages (Kom Ombo)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bedouin-sinai",
+   "country_id": "country:EG",
+   "region_in_country": "Sinai and Eastern Desert",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:amazigh-siwi",
+   "country_id": "country:EG",
+   "region_in_country": "Siwa Oasis",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:beja",
+   "country_id": "country:EG",
+   "region_in_country": "Eastern Desert (south)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks",
+   "country_id": "country:EG",
+   "region_in_country": "Alexandria, Cairo",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:egyptians",
+   "reason": "majority people in Egypt"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:copts",
+   "reason": "minority people in Egypt"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nubians",
+   "reason": "indigenous people in Egypt"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bedouin-sinai",
+   "reason": "minority people in Egypt"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:amazigh-siwi",
+   "reason": "indigenous people in Egypt",
+   "parent_id": "people:amazigh"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:beja",
+   "reason": "minority people in Egypt"
+  }
+ ]
+}
