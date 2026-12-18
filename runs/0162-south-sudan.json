@@ -1,0 +1,172 @@
+{
+ "countries": [
+  {
+   "id": "country:SS",
+   "name": "South Sudan",
+   "region": "East Africa (Nile basin)",
+   "staples": [
+    "sorghum",
+    "maize",
+    "milk and dairy (pastoralists)",
+    "fish (Sudd and Nile)",
+    "groundnuts",
+    "cassava and beans (south)"
+   ],
+   "key_flavours": [
+    "groundnut paste",
+    "okra",
+    "sesame",
+    "dried fish"
+   ],
+   "food_customs": "Sorghum porridge (asida, kisra) with stews of okra, greens or fish is the everyday meal. Cattle are at the centre of Dinka, Nuer and Mundari life: milk and butter are prized foods and cattle are slaughtered for weddings and ceremonies, not daily eating. Equatoria farming peoples grow cassava, beans and groundnuts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_ethnic_groups_in_South_Sudan",
+    "https://www.cia.gov/the-world-factbook/about/archives/2024/static/3ea89037d10068aed959e6359408a01a/OD_South_Sudan_atlas.pdf",
+    "https://www.refworld.org/reference/annualreport/mrgi/2016/111225",
+    "https://riftvalley.net/wp-content/uploads/2020/06/South-Sudans-Changing-Tastes-RVI-X-Border-Project-2020_0.pdf",
+    "https://en.wikipedia.org/wiki/South_Sudanese_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:dinka",
+   "country_id": "country:SS",
+   "region_in_country": "Bahr el Ghazal, Jonglei, Upper Nile",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nuer",
+   "country_id": "country:SS",
+   "region_in_country": "Upper Nile, Unity, Jonglei",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:shilluk",
+   "country_id": "country:SS",
+   "region_in_country": "Upper Nile (Chollo kingdom, Malakal)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:azande",
+   "country_id": "country:SS",
+   "region_in_country": "Western Equatoria",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bari",
+   "country_id": "country:SS",
+   "region_in_country": "Central Equatoria (Juba)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:murle",
+   "country_id": "country:SS",
+   "region_in_country": "Pibor (Jonglei)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:toposa",
+   "country_id": "country:SS",
+   "region_in_country": "Eastern Equatoria",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:acholi",
+   "country_id": "country:SS",
+   "region_in_country": "Eastern Equatoria (Magwi)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:moru",
+   "country_id": "country:SS",
+   "region_in_country": "Western Equatoria",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:didinga",
+   "country_id": "country:SS",
+   "region_in_country": "Eastern Equatoria (Didinga hills)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:anuak",
+   "country_id": "country:SS",
+   "region_in_country": "Jonglei (Akobo, Pochalla)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mundari",
+   "country_id": "country:SS",
+   "region_in_country": "Central Equatoria (Terekeka)",
+   "type": "indigenous",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:dinka",
+   "reason": "majority people in South Sudan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:shilluk",
+   "reason": "indigenous people in South Sudan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:azande",
+   "reason": "indigenous people in South Sudan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bari",
+   "reason": "indigenous people in South Sudan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:murle",
+   "reason": "indigenous people in South Sudan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:toposa",
+   "reason": "indigenous people in South Sudan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:acholi",
+   "reason": "indigenous people in South Sudan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:moru",
+   "reason": "indigenous people in South Sudan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:didinga",
+   "reason": "indigenous people in South Sudan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mundari",
+   "reason": "indigenous people in South Sudan"
+  }
+ ]
+}

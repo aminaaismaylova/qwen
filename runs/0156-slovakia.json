@@ -1,0 +1,93 @@
+{
+ "countries": [
+  {
+   "id": "country:SK",
+   "name": "Slovakia",
+   "region": "Central Europe",
+   "staples": [
+    "potatoes",
+    "wheat flour (dumplings, pastries)",
+    "sheep cheese (bryndza)",
+    "pork",
+    "cabbage (kapustnica)",
+    "dairy"
+   ],
+   "key_flavours": [
+    "paprika",
+    "caraway",
+    "garlic",
+    "smoked meat",
+    "sour cream"
+   ],
+   "food_customs": "Bryndzové halušky (potato dumplings with sheep cheese) is the national dish; kapustnica (sauerkraut soup) is central to Christmas Eve, with oplátky and carp. Southern Slovakia shares Hungarian dishes (lángos, guláš), the east Rusyn traditions, and Roma communities their own cooking.",
+   "sources": [
+    "https://enrsi.stvr.sk/articles/news/280698/census-hungarians-largest-ethnic-minority",
+    "https://www.scitanie.sk/en/results-in-mutual-combination",
+    "https://hungarytoday.hu/slovakian-census-almost-half-a-million-people-declare-to-be-hungarians/",
+    "https://en.wikipedia.org/wiki/Slovak_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:slovaks",
+   "country_id": "country:SK",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hungarians",
+   "country_id": "country:SK",
+   "region_in_country": "Southern Slovakia (Komárno, Dunajská Streda, Rimavská Sobota)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:SK",
+   "region_in_country": "East and south (Košice, Prešov, Banská Bystrica regions)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rusyns",
+   "country_id": "country:SK",
+   "region_in_country": "North-east (Prešov region)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:czechs",
+   "country_id": "country:SK",
+   "region_in_country": "Bratislava and western Slovakia",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:SK",
+   "region_in_country": "North-east (Prešov region)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans-carpathian",
+   "country_id": "country:SK",
+   "region_in_country": "Spiš, Hauerland (central Slovakia)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:germans-carpathian",
+   "reason": "minority people in Slovakia",
+   "parent_id": "people:germans"
+  }
+ ]
+}

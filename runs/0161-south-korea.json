@@ -1,0 +1,71 @@
+{
+ "countries": [
+  {
+   "id": "country:KR",
+   "name": "South Korea",
+   "region": "East Asia",
+   "staples": [
+    "rice",
+    "kimchi vegetables (napa cabbage, radish)",
+    "soybeans (doenjang, tofu)",
+    "pork and beef",
+    "seafood",
+    "noodles"
+   ],
+   "key_flavours": [
+    "gochujang and gochugaru",
+    "garlic",
+    "sesame oil",
+    "fermented seafood (jeotgal)",
+    "ginger"
+   ],
+   "food_customs": "Meals are built of bap (rice), guk (soup) and banchan side dishes; kimjang (communal winter kimchi making) is on UNESCO's intangible heritage list. Seollal (tteokguk) and Chuseok (songpyeon) are the main family food festivals, with jesa ancestral tables. Regional cuisines (Jeolla, Gyeongsang, Jeju) are distinct, and jajangmyeon came from the long-standing Chinese community of Incheon.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Korean_cuisine",
+    "https://en.wikipedia.org/wiki/Chinese_people_in_Korea",
+    "https://en.wikipedia.org/wiki/Minorities_in_Korea",
+    "https://www.scmp.com/lifestyle/food-drink/article/3283217/korean-chinatown-set-path-chinese-food-korea",
+    "https://www.icjg.go.kr/eng/cttu0102a08"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:koreans",
+   "country_id": "country:KR",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jeju-islanders",
+   "country_id": "country:KR",
+   "region_in_country": "Jeju island",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:chinese-south-korean",
+   "country_id": "country:KR",
+   "region_in_country": "Incheon Chinatown, Seoul (hwagyo community, many of Shandong origin)",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:jeju-islanders",
+   "reason": "minority people in South Korea",
+   "parent_id": "people:koreans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-south-korean",
+   "reason": "diaspora people in South Korea"
+  }
+ ]
+}

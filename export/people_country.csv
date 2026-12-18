@@ -1766,3 +1766,93 @@ people:sherbro,country:SL,Bonthe and the south coast,indigenous,source
 people:krio,country:SL,Freetown and the Western Area,minority,source
 people:kissi,country:SL,Kailahun (east),minority,source
 people:lebanese,country:SL,"Freetown, Bo, Kenema",diaspora,general_knowledge
+people:han-hokkien,country:SG,Whole country (largest Chinese dialect group),majority,source
+people:han-teochew,country:SG,Whole country,majority,source
+people:han-cantonese,country:SG,Chinatown and across Singapore,majority,source
+people:han-hakka,country:SG,Across Singapore,minority,general_knowledge
+people:han-hainanese,country:SG,"Across Singapore (chicken rice, kopitiam tradition)",minority,general_knowledge
+people:malays,country:SG,"Whole country (Geylang Serai, Kampong Glam)",minority,source
+people:tamils,country:SG,Little India and across Singapore,minority,source
+people:malayalis,country:SG,Across Singapore,minority,source
+people:punjabis,country:SG,Across Singapore (Sikh community),minority,source
+people:peranakan-chinese,country:SG,"Katong, Joo Chiat",minority,general_knowledge
+people:eurasians-singapore,country:SG,Katong and across Singapore,minority,general_knowledge
+people:slovaks,country:SK,Whole country,majority,source
+people:hungarians,country:SK,"Southern Slovakia (Komárno, Dunajská Streda, Rimavská Sobota)",minority,source
+people:roma,country:SK,"East and south (Košice, Prešov, Banská Bystrica regions)",minority,source
+people:rusyns,country:SK,North-east (Prešov region),minority,source
+people:czechs,country:SK,Bratislava and western Slovakia,minority,source
+people:ukrainians,country:SK,North-east (Prešov region),minority,source
+people:germans-carpathian,country:SK,"Spiš, Hauerland (central Slovakia)",minority,general_knowledge
+people:slovenes,country:SI,Whole country,majority,source
+people:italians-istrian,country:SI,"Slovenian Istria (Koper, Izola, Piran)",indigenous,source
+people:hungarians,country:SI,Prekmurje (Lendava),indigenous,source
+people:roma,country:SI,Prekmurje and Dolenjska,minority,source
+people:croats,country:SI,Across the country,minority,general_knowledge
+people:serbs,country:SI,Ljubljana and cities,minority,general_knowledge
+people:bosniaks,country:SI,Ljubljana and cities,minority,general_knowledge
+people:solomon-islanders-melanesian,country:SB,"Whole country (many island peoples: Malaita, Guadalcanal, Western Province and others)",majority,source
+people:tikopians,country:SB,Tikopia and Anuta (Polynesian outliers),indigenous,source
+people:rennellese-bellonese,country:SB,Rennell and Bellona Province (Polynesian outliers),indigenous,source
+people:gilbertese,country:SB,"Western Province (Gizo, Wagina) and Choiseul",minority,general_knowledge
+people:chinese-solomon-islanders,country:SB,Honiara Chinatown,minority,general_knowledge
+people:somalis,country:SO,"Whole country, including Somaliland (self-declared independent since 1991; not internationally recognised) (all clan families)",majority,source
+people:somali-bantu,country:SO,Juba and Shabelle river valleys (Jareer),minority,source
+people:benadiri,country:SO,"Benadir coast (Mogadishu, Merka, Barawa)",minority,source
+people:bravanese,country:SO,Barawa (Brava),minority,source
+people:bajuni,country:SO,Kismayo coast and Bajuni islands,minority,source
+people:zulu,country:ZA,KwaZulu-Natal and Gauteng,majority,source
+people:xhosa,country:ZA,Eastern Cape and Western Cape,majority,source
+people:pedi,country:ZA,"Limpopo (Bapedi, Northern Sotho)",majority,source
+people:tswana,country:ZA,North West province,majority,source
+people:basotho,country:ZA,Free State and Gauteng,majority,source
+people:tsonga,country:ZA,Limpopo and Mpumalanga,minority,source
+people:swazi,country:ZA,Mpumalanga,minority,source
+people:venda,country:ZA,Limpopo (Vhembe),minority,source
+people:ndebele-southern,country:ZA,Mpumalanga and Gauteng,minority,source
+people:afrikaners,country:ZA,"Whole country, esp. Western Cape, Free State, Gauteng",minority,source
+people:english-south-africans,country:ZA,"KwaZulu-Natal, Eastern and Western Cape",minority,general_knowledge
+people:coloureds-cape,country:ZA,Western and Northern Cape (self-identified community; census term),minority,source
+people:cape-malays,country:ZA,Cape Town (Bo-Kaap),minority,source
+people:indian-south-africans,country:ZA,Durban and KwaZulu-Natal,minority,source
+people:nama,country:ZA,Northern Cape (Richtersveld),indigenous,general_knowledge
+people:griqua,country:ZA,Northern Cape and KwaZulu-Natal (Kokstad),indigenous,general_knowledge
+people:san,country:ZA,Northern Cape (‡Khomani),indigenous,general_knowledge
+people:portuguese,country:ZA,Johannesburg and Gauteng (Madeiran and Mozambican-Portuguese),diaspora,general_knowledge
+people:jews-ashkenazi,country:ZA,Johannesburg and Cape Town (Lithuanian-origin),diaspora,general_knowledge
+people:koreans,country:KR,Whole country,majority,source
+people:jeju-islanders,country:KR,Jeju island,minority,general_knowledge
+people:chinese-south-korean,country:KR,"Incheon Chinatown, Seoul (hwagyo community, many of Shandong origin)",diaspora,source
+people:dinka,country:SS,"Bahr el Ghazal, Jonglei, Upper Nile",majority,source
+people:nuer,country:SS,"Upper Nile, Unity, Jonglei",majority,source
+people:shilluk,country:SS,"Upper Nile (Chollo kingdom, Malakal)",indigenous,source
+people:azande,country:SS,Western Equatoria,indigenous,source
+people:bari,country:SS,Central Equatoria (Juba),indigenous,source
+people:murle,country:SS,Pibor (Jonglei),indigenous,source
+people:toposa,country:SS,Eastern Equatoria,indigenous,source
+people:acholi,country:SS,Eastern Equatoria (Magwi),indigenous,source
+people:moru,country:SS,Western Equatoria,indigenous,source
+people:didinga,country:SS,Eastern Equatoria (Didinga hills),indigenous,source
+people:anuak,country:SS,"Jonglei (Akobo, Pochalla)",indigenous,source
+people:mundari,country:SS,Central Equatoria (Terekeka),indigenous,source
+people:castilians,country:ES,"Castile and León, Castilla–La Mancha, Madrid",majority,source
+people:andalusians,country:ES,Andalusia,majority,source
+people:catalans,country:ES,Catalonia,majority,source
+people:valencians,country:ES,Valencian Community,majority,source
+people:balearic-islanders,country:ES,Balearic Islands,majority,general_knowledge
+people:basques,country:ES,Basque Country and Navarre,majority,source
+people:galicians,country:ES,Galicia,majority,source
+people:asturians,country:ES,Asturias,majority,source
+people:aragonese,country:ES,Aragon,majority,general_knowledge
+people:canarians,country:ES,Canary Islands,majority,source
+people:gitanos,country:ES,"Across Spain, esp. Andalusia, Madrid, Catalonia",minority,source
+people:amazigh-riffian,country:ES,"Catalonia, Andalusia, Madrid, Ceuta and Melilla",diaspora,general_knowledge
+people:arabs-moroccan,country:ES,"Across Spain, Ceuta and Melilla",diaspora,general_knowledge
+people:sinhalese,country:LK,"Whole country, esp. south, west and centre",majority,source
+people:sri-lankan-tamils,country:LK,"Northern and Eastern Provinces, Colombo",minority,source
+people:malaiyaha-tamils,country:LK,"Central hill country (Nuwara Eliya, Badulla)",minority,source
+people:sri-lankan-moors,country:LK,"Eastern Province, Colombo, Kandy, Puttalam",minority,source
+people:burghers,country:LK,Colombo and Batticaloa,minority,source
+people:sri-lankan-malays,country:LK,Colombo and Hambantota,minority,source
+people:vedda,country:LK,Uva and Eastern Province (Dambana),indigenous,source
+people:chetties-colombo,country:LK,Colombo,minority,source

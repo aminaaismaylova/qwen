@@ -1,0 +1,86 @@
+{
+ "countries": [
+  {
+   "id": "country:SI",
+   "name": "Slovenia",
+   "region": "Central Europe",
+   "staples": [
+    "buckwheat (žganci)",
+    "wheat (potica, struklji)",
+    "potatoes",
+    "pork and sausages (kranjska klobasa)",
+    "dairy",
+    "beans and turnips"
+   ],
+   "key_flavours": [
+    "tarragon",
+    "caraway",
+    "pumpkin seed oil (Prekmurje)",
+    "horseradish",
+    "Mediterranean herbs (coast)"
+   ],
+   "food_customs": "Slovenian cuisine is regional: Alpine štruklji and žganci, Prekmurje gibanica (Hungarian-influenced), Karst prosciutto and teran wine on the coast. Potica is baked for Easter and Christmas. The Italian community on the coast (Koper, Izola, Piran) and the Hungarian community in Prekmurje keep their own traditions.",
+   "sources": [
+    "https://www.gov.si/en/policies/state-and-society/human-rights-and-equal-opportunities/national-minorities-and-roma-community-protection/",
+    "https://rm.coe.int/5th-op-slovenia-en/1680a830d8",
+    "https://en.wikipedia.org/wiki/Romani_people_in_Slovenia",
+    "https://en.wikipedia.org/wiki/Slovenian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:slovenes",
+   "country_id": "country:SI",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians-istrian",
+   "country_id": "country:SI",
+   "region_in_country": "Slovenian Istria (Koper, Izola, Piran)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hungarians",
+   "country_id": "country:SI",
+   "region_in_country": "Prekmurje (Lendava)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:SI",
+   "region_in_country": "Prekmurje and Dolenjska",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:croats",
+   "country_id": "country:SI",
+   "region_in_country": "Across the country",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:serbs",
+   "country_id": "country:SI",
+   "region_in_country": "Ljubljana and cities",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:bosniaks",
+   "country_id": "country:SI",
+   "region_in_country": "Ljubljana and cities",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": []
+}

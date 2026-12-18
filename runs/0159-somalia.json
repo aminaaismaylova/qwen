@@ -1,0 +1,92 @@
+{
+ "countries": [
+  {
+   "id": "country:SO",
+   "name": "Somalia",
+   "region": "Horn of Africa",
+   "staples": [
+    "camel, goat and sheep",
+    "milk (camel milk)",
+    "rice (bariis)",
+    "maize and sorghum (south)",
+    "flatbreads (canjeero, muufo)",
+    "bananas"
+   ],
+   "key_flavours": [
+    "xawaash spice mix",
+    "cardamom and cumin",
+    "ghee (subag)",
+    "garlic"
+   ],
+   "food_customs": "Pastoral herding gives camel milk and meat central importance, and hosting guests with tea and meat is a duty of honour. Bariis iskukaris (spiced rice), suqaar, canjeero and muufo are everyday; Italian influence added pasta (baasto). Eid and weddings bring halwo. Southern farming communities along the Juba and Shabelle rivers grow maize and sorghum.",
+   "sources": [
+    "https://minorityrights.org/communities/benadiri/",
+    "https://www.euaa.europa.eu/coi/somalia/2025/country-focus/14-minorities/142-ethnic-minorities",
+    "https://www.refworld.org/reference/countryrep/mrgi/2018/64976",
+    "https://en.wikipedia.org/wiki/Somali_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:somalis",
+   "country_id": "country:SO",
+   "region_in_country": "Whole country, including Somaliland (self-declared independent since 1991; not internationally recognised) (all clan families)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:somali-bantu",
+   "country_id": "country:SO",
+   "region_in_country": "Juba and Shabelle river valleys (Jareer)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:benadiri",
+   "country_id": "country:SO",
+   "region_in_country": "Benadir coast (Mogadishu, Merka, Barawa)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bravanese",
+   "country_id": "country:SO",
+   "region_in_country": "Barawa (Brava)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bajuni",
+   "country_id": "country:SO",
+   "region_in_country": "Kismayo coast and Bajuni islands",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:somali-bantu",
+   "reason": "minority people in Somalia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:benadiri",
+   "reason": "minority people in Somalia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bravanese",
+   "reason": "minority people in Somalia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bajuni",
+   "reason": "minority people in Somalia"
+  }
+ ]
+}

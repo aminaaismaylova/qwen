@@ -1,0 +1,127 @@
+{
+ "countries": [
+  {
+   "id": "country:SG",
+   "name": "Singapore",
+   "region": "South-East Asia",
+   "staples": [
+    "rice",
+    "noodles",
+    "seafood",
+    "chicken and pork",
+    "coconut (santan)",
+    "spices and sambal"
+   ],
+   "key_flavours": [
+    "sambal belacan",
+    "soy and garlic",
+    "pandan",
+    "curry spices",
+    "tamarind",
+    "laksa leaf"
+   ],
+   "food_customs": "Hawker centres (on UNESCO's intangible heritage list since 2020) are the heart of daily eating: Hainanese chicken rice, laksa, nasi lemak, roti prata, char kway teow. Chinese New Year (yusheng, pineapple tarts), Hari Raya (rendang, ketupat), Deepavali (murukku) and Christmas are shared across communities; Peranakan and Eurasian cuisines are distinct heritage traditions.",
+   "sources": [
+    "https://www.singstat.gov.sg/-/media/files/publications/cop2020/sr1/findings.pdf",
+    "https://data.gov.sg/datasets/d_cde207636c5c3a4e76b796fa9ba17971/view",
+    "https://www.mti.gov.sg/newsroom/written-reply-to-pqs-on-census-of-population-2020-report/",
+    "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:han-hokkien",
+   "country_id": "country:SG",
+   "region_in_country": "Whole country (largest Chinese dialect group)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-teochew",
+   "country_id": "country:SG",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-cantonese",
+   "country_id": "country:SG",
+   "region_in_country": "Chinatown and across Singapore",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-hakka",
+   "country_id": "country:SG",
+   "region_in_country": "Across Singapore",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:han-hainanese",
+   "country_id": "country:SG",
+   "region_in_country": "Across Singapore (chicken rice, kopitiam tradition)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:malays",
+   "country_id": "country:SG",
+   "region_in_country": "Whole country (Geylang Serai, Kampong Glam)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tamils",
+   "country_id": "country:SG",
+   "region_in_country": "Little India and across Singapore",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:malayalis",
+   "country_id": "country:SG",
+   "region_in_country": "Across Singapore",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:punjabis",
+   "country_id": "country:SG",
+   "region_in_country": "Across Singapore (Sikh community)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:peranakan-chinese",
+   "country_id": "country:SG",
+   "region_in_country": "Katong, Joo Chiat",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:eurasians-singapore",
+   "country_id": "country:SG",
+   "region_in_country": "Katong and across Singapore",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-hainanese",
+   "reason": "minority people in Singapore",
+   "parent_id": "people:han"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:eurasians-singapore",
+   "reason": "minority people in Singapore"
+  }
+ ]
+}

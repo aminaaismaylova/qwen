@@ -36,6 +36,9 @@ One row per batch. Links = people_country rows for those countries (current valu
 - Russia/Ukraine: Crimea and the Russian-occupied Ukrainian regions stay out of country:RU. Crimea's peoples are linked at country:UA with "Crimea (annexed by Russia in 2014; internationally recognised as part of Ukraine)".
 - Serbia/Kosovo: country:RS excludes Kosovo, and Kosovo's peoples are linked only at country:XK. Both rows carry the note "Kosovo declared independence in 2008; recognised by about half of UN members, not by Serbia".
 - Taiwan: own country:TW row with the note "self-governing; status disputed; claimed by the PRC". Its peoples are linked only at TW.
+- Somalia: Somalis are linked as one people, not split by clan. Northern areas get "Somaliland (self-declared independent since 1991; not internationally recognised)", with no separate row. Bantu Somalis, Benadiri and Bajuni are separate minorities.
+- Spain: peoples follow self-identification, with official region names and no mention of independence politics. Castilians have regional children. Catalans, Valencians, Basques, Galicians and others are separate peoples.
+- Sri Lanka: Sinhalese, Sri Lankan Tamils, Malaiyaha Tamils and Sri Lankan Moors are linked separately with no shared parent. Regions read "Northern and Eastern Provinces", with no "Eelam" wording.
 
 ## Batch log (continued)
 
@@ -58,3 +61,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 22 | Papua New Guinea, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Kitts and Nevis | 89 | 13 | 15% |  |
 | 23 | Russia | 64 | 10 | 16% |  |
 | 24 | Saint Lucia, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone | 60 | 9 | 15% |  |
+| 25 | Singapore, Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka | 90 | 21 | 23% | re-checked 5 links before save (29% to 23%) |

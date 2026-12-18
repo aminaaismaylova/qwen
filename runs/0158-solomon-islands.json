@@ -1,0 +1,98 @@
+{
+ "countries": [
+  {
+   "id": "country:SB",
+   "name": "Solomon Islands",
+   "region": "Oceania (Melanesia)",
+   "staples": [
+    "sweet potato",
+    "taro",
+    "cassava",
+    "coconut",
+    "fish and shellfish",
+    "sago and Ngali nuts"
+   ],
+   "key_flavours": [
+    "coconut cream",
+    "smoke (motu earth oven)",
+    "lime",
+    "greens (slippery cabbage)"
+   ],
+   "food_customs": "Garden crops and fish are the basis of daily food; the motu (stone earth oven) is used for feasts, bride-price and church celebrations, often with pork. Coconut cream dishes and puddings (taro or cassava with coconut) are widely shared. Food exchange underpins village kastom.",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/countries/solomon-islands/summaries",
+    "https://en.wikipedia.org/wiki/Solomon_Islands",
+    "https://en.wikipedia.org/wiki/Solomon_Islands_cuisine",
+    "https://en.wikipedia.org/wiki/Polynesian_outlier"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:solomon-islanders-melanesian",
+   "country_id": "country:SB",
+   "region_in_country": "Whole country (many island peoples: Malaita, Guadalcanal, Western Province and others)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tikopians",
+   "country_id": "country:SB",
+   "region_in_country": "Tikopia and Anuta (Polynesian outliers)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rennellese-bellonese",
+   "country_id": "country:SB",
+   "region_in_country": "Rennell and Bellona Province (Polynesian outliers)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gilbertese",
+   "country_id": "country:SB",
+   "region_in_country": "Western Province (Gizo, Wagina) and Choiseul",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:chinese-solomon-islanders",
+   "country_id": "country:SB",
+   "region_in_country": "Honiara Chinatown",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:solomon-islanders-melanesian",
+   "reason": "majority people in Solomon Islands",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tikopians",
+   "reason": "indigenous people in Solomon Islands"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rennellese-bellonese",
+   "reason": "indigenous people in Solomon Islands"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gilbertese",
+   "reason": "minority people in Solomon Islands"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-solomon-islanders",
+   "reason": "minority people in Solomon Islands"
+  }
+ ]
+}

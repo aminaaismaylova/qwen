@@ -1,0 +1,219 @@
+{
+ "countries": [
+  {
+   "id": "country:ZA",
+   "name": "South Africa",
+   "region": "Southern Africa",
+   "staples": [
+    "maize (pap, mealie meal)",
+    "beef and lamb (braai)",
+    "beans and greens (morogo, imifino)",
+    "sorghum",
+    "rice (Cape Malay and Indian)",
+    "fish (Cape)"
+   ],
+   "key_flavours": [
+    "curry spices (Durban)",
+    "cinnamon, cardamom and clove (Cape Malay)",
+    "chakalaka chilli",
+    "smoke (braai)",
+    "coriander (boerewors)"
+   ],
+   "food_customs": "Shared foods cross communities: pap with stews and chakalaka, braai on weekends and Heritage Day (24 September), bunny chow from Durban's Indian community, bobotie and bredie from Cape Malay cooking, biltong and boerewors, and umngqusho (samp and beans). Weddings, funerals and initiation feasts with ritual slaughter matter in many African communities; Eid, Diwali and Christmas are major food occasions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2022_South_African_census",
+    "https://statssa.gov.za/publications/Census2022inBrief/Census2022inBriefJune2024.pdf",
+    "https://iol.co.za/news/south-africa/2023-10-10-isizulu-still-the-dominant-language-in-south-africa/",
+    "https://www.southafrica.net/uk/en/travel/article/cape-malay-cuisine-food-that-feeds-the-soul",
+    "https://www.nationalgeographic.com/travel/article/eat-drink-durban",
+    "https://en.wikipedia.org/wiki/South_African_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:zulu",
+   "country_id": "country:ZA",
+   "region_in_country": "KwaZulu-Natal and Gauteng",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:xhosa",
+   "country_id": "country:ZA",
+   "region_in_country": "Eastern Cape and Western Cape",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pedi",
+   "country_id": "country:ZA",
+   "region_in_country": "Limpopo (Bapedi, Northern Sotho)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tswana",
+   "country_id": "country:ZA",
+   "region_in_country": "North West province",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:basotho",
+   "country_id": "country:ZA",
+   "region_in_country": "Free State and Gauteng",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tsonga",
+   "country_id": "country:ZA",
+   "region_in_country": "Limpopo and Mpumalanga",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:swazi",
+   "country_id": "country:ZA",
+   "region_in_country": "Mpumalanga",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:venda",
+   "country_id": "country:ZA",
+   "region_in_country": "Limpopo (Vhembe)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ndebele-southern",
+   "country_id": "country:ZA",
+   "region_in_country": "Mpumalanga and Gauteng",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afrikaners",
+   "country_id": "country:ZA",
+   "region_in_country": "Whole country, esp. Western Cape, Free State, Gauteng",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:english-south-africans",
+   "country_id": "country:ZA",
+   "region_in_country": "KwaZulu-Natal, Eastern and Western Cape",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:coloureds-cape",
+   "country_id": "country:ZA",
+   "region_in_country": "Western and Northern Cape (self-identified community; census term)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cape-malays",
+   "country_id": "country:ZA",
+   "region_in_country": "Cape Town (Bo-Kaap)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indian-south-africans",
+   "country_id": "country:ZA",
+   "region_in_country": "Durban and KwaZulu-Natal",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nama",
+   "country_id": "country:ZA",
+   "region_in_country": "Northern Cape (Richtersveld)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:griqua",
+   "country_id": "country:ZA",
+   "region_in_country": "Northern Cape and KwaZulu-Natal (Kokstad)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:san",
+   "country_id": "country:ZA",
+   "region_in_country": "Northern Cape (‡Khomani)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:ZA",
+   "region_in_country": "Johannesburg and Gauteng (Madeiran and Mozambican-Portuguese)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:ZA",
+   "region_in_country": "Johannesburg and Cape Town (Lithuanian-origin)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:zulu",
+   "reason": "majority people in South Africa"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pedi",
+   "reason": "majority people in South Africa"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:venda",
+   "reason": "minority people in South Africa"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ndebele-southern",
+   "reason": "minority people in South Africa"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:english-south-africans",
+   "reason": "minority people in South Africa"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:coloureds-cape",
+   "reason": "minority people in South Africa"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:cape-malays",
+   "reason": "minority people in South Africa"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indian-south-africans",
+   "reason": "minority people in South Africa",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:griqua",
+   "reason": "indigenous people in South Africa"
+  }
+ ]
+}

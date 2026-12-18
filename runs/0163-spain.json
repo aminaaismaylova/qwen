@@ -1,0 +1,161 @@
+{
+ "countries": [
+  {
+   "id": "country:ES",
+   "name": "Spain",
+   "region": "Southern Europe (Iberia)",
+   "staples": [
+    "olive oil",
+    "bread",
+    "rice (Valencia)",
+    "pork (jamón, embutidos)",
+    "legumes (chickpeas, beans)",
+    "fish and seafood"
+   ],
+   "key_flavours": [
+    "garlic",
+    "pimentón (smoked paprika)",
+    "saffron",
+    "olive oil",
+    "parsley and bay"
+   ],
+   "food_customs": "Meals are long and social, with tapas culture, late lunches and dinners. Cuisine is strongly regional: Valencian paella, Andalusian gazpacho and fried fish, Basque pintxos and txokos, Catalan pa amb tomàquet and calçotada, Galician pulpo and empanada, Asturian fabada, Castilian cocido and roast lamb, Canarian papas arrugadas with mojo. Christmas, Semana Santa and local fiestas each have their own foods.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spanish_cuisine",
+    "https://en.wikipedia.org/wiki/Nationalities_and_regions_of_Spain",
+    "https://en.wikipedia.org/wiki/Romani_people_in_Spain",
+    "https://en.wikipedia.org/wiki/Demographics_of_Spain"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:castilians",
+   "country_id": "country:ES",
+   "region_in_country": "Castile and León, Castilla–La Mancha, Madrid",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:andalusians",
+   "country_id": "country:ES",
+   "region_in_country": "Andalusia",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:catalans",
+   "country_id": "country:ES",
+   "region_in_country": "Catalonia",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:valencians",
+   "country_id": "country:ES",
+   "region_in_country": "Valencian Community",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:balearic-islanders",
+   "country_id": "country:ES",
+   "region_in_country": "Balearic Islands",
+   "type": "majority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:basques",
+   "country_id": "country:ES",
+   "region_in_country": "Basque Country and Navarre",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:galicians",
+   "country_id": "country:ES",
+   "region_in_country": "Galicia",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:asturians",
+   "country_id": "country:ES",
+   "region_in_country": "Asturias",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:aragonese",
+   "country_id": "country:ES",
+   "region_in_country": "Aragon",
+   "type": "majority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:canarians",
+   "country_id": "country:ES",
+   "region_in_country": "Canary Islands",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gitanos",
+   "country_id": "country:ES",
+   "region_in_country": "Across Spain, esp. Andalusia, Madrid, Catalonia",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:amazigh-riffian",
+   "country_id": "country:ES",
+   "region_in_country": "Catalonia, Andalusia, Madrid, Ceuta and Melilla",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:arabs-moroccan",
+   "country_id": "country:ES",
+   "region_in_country": "Across Spain, Ceuta and Melilla",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:castilians",
+   "reason": "majority people in Spain",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:andalusians",
+   "reason": "majority people in Spain",
+   "parent_id": "people:castilians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:valencians",
+   "reason": "majority people in Spain"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:balearic-islanders",
+   "reason": "majority people in Spain"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:aragonese",
+   "reason": "majority people in Spain"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gitanos",
+   "reason": "minority people in Spain"
+  }
+ ]
+}

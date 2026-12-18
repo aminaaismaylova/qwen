@@ -1,0 +1,131 @@
+{
+ "countries": [
+  {
+   "id": "country:LK",
+   "name": "Sri Lanka",
+   "region": "South Asia",
+   "staples": [
+    "rice",
+    "coconut",
+    "fish (fresh and dried, Maldive fish)",
+    "lentils (parippu)",
+    "jackfruit and breadfruit",
+    "hoppers and string hoppers (rice flour)"
+   ],
+   "key_flavours": [
+    "curry leaves",
+    "pandan (rampe)",
+    "cinnamon (Ceylon)",
+    "goraka",
+    "chilli and pepper",
+    "coconut milk"
+   ],
+   "food_customs": "Rice and curry with many small curries and sambols is the daily meal; hoppers and kiribath (milk rice) mark mornings and auspicious moments. Sinhala and Tamil New Year (April) brings kiribath, kavum and kokis; Thai Pongal, Deepavali, Eid and Christmas are shared through food. Jaffna cuisine of the north, Moor biryani and watalappan, Burgher lamprais and Malay achcharu are distinct traditions.",
+   "sources": [
+    "https://www.statistics.gov.lk/qlink/PressReleases/CPH2024_Press_Release_Eng",
+    "https://www.statistics.gov.lk/abstract2024/CHAP2/2.10.pdf",
+    "https://en.wikipedia.org/wiki/Sri_Lankan_Moors",
+    "https://en.wikipedia.org/wiki/Demographics_of_Sri_Lanka",
+    "https://en.wikipedia.org/wiki/Sri_Lankan_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:sinhalese",
+   "country_id": "country:LK",
+   "region_in_country": "Whole country, esp. south, west and centre",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sri-lankan-tamils",
+   "country_id": "country:LK",
+   "region_in_country": "Northern and Eastern Provinces, Colombo",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:malaiyaha-tamils",
+   "country_id": "country:LK",
+   "region_in_country": "Central hill country (Nuwara Eliya, Badulla)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sri-lankan-moors",
+   "country_id": "country:LK",
+   "region_in_country": "Eastern Province, Colombo, Kandy, Puttalam",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:burghers",
+   "country_id": "country:LK",
+   "region_in_country": "Colombo and Batticaloa",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sri-lankan-malays",
+   "country_id": "country:LK",
+   "region_in_country": "Colombo and Hambantota",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:vedda",
+   "country_id": "country:LK",
+   "region_in_country": "Uva and Eastern Province (Dambana)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chetties-colombo",
+   "country_id": "country:LK",
+   "region_in_country": "Colombo",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:sri-lankan-tamils",
+   "reason": "minority people in Sri Lanka"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:malaiyaha-tamils",
+   "reason": "minority people in Sri Lanka"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sri-lankan-moors",
+   "reason": "minority people in Sri Lanka"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:burghers",
+   "reason": "minority people in Sri Lanka"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sri-lankan-malays",
+   "reason": "minority people in Sri Lanka"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:vedda",
+   "reason": "indigenous people in Sri Lanka"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chetties-colombo",
+   "reason": "minority people in Sri Lanka"
+  }
+ ]
+}
