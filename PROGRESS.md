@@ -25,3 +25,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | Batch | Countries | Links | Unconfirmed | Unconfirmed % | Notes |
 |---|---|---|---|---|---|
 | 8 | Eswatini, Fiji, Finland, France, Gabon, Gambia, Georgia, Germany, Ghana, Greece | 121 | 17 | 14% |  |
+| 9 | Ethiopia | 29 | 3 | 10% |  |

@@ -1,0 +1,383 @@
+{
+ "countries": [
+  {
+   "id": "country:ET",
+   "name": "Ethiopia",
+   "region": "Horn of Africa",
+   "staples": [
+    "teff (injera)",
+    "enset (kocho, south)",
+    "sorghum and maize",
+    "barley",
+    "pulses (shiro, misir)",
+    "beef and lamb",
+    "coffee"
+   ],
+   "key_flavours": [
+    "berbere",
+    "mitmita",
+    "niter kibbeh (spiced butter)",
+    "fermented sour (injera, kocho)"
+   ],
+   "food_customs": "Wat (stew) on injera, shared from one platter, is the national meal; doro wat is the festival dish. Orthodox Christians fast more than 180 days a year with vegan dishes, so pulse stews are everyday food. Kitfo (minced raw beef with mitmita) is eaten with kocho, the fermented enset bread of the Gurage and Sidama. Oromo food has its own dishes and no pork. The coffee ceremony is central across the country, including among the agropastoral peoples of the Omo valley.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_ethnic_groups_in_Ethiopia",
+    "https://en.wikipedia.org/wiki/Oromo_people",
+    "https://www.ecoi.net/en/document/2081244.html",
+    "https://minorityrights.org/country/ethiopia/",
+    "https://www.refworld.org/node/106124",
+    "https://news.mongabay.com/2023/05/dams-and-plantations-upend-livelihoods-in-ethiopias-lower-omo-river-valley/",
+    "https://www.brilliant-ethiopia.com/omo-valley-tribes",
+    "https://en.wikipedia.org/wiki/Ethiopian_cuisine",
+    "https://www.sbs.com.au/food/article/about-ethiopian-food/r3yc1w9cf"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:oromo",
+   "country_id": "country:ET",
+   "region_in_country": "Oromia",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:amhara",
+   "country_id": "country:ET",
+   "region_in_country": "Amhara region (north-west highlands)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:somalis",
+   "country_id": "country:ET",
+   "region_in_country": "Somali region",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tigrayans",
+   "country_id": "country:ET",
+   "region_in_country": "Tigray",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sidama",
+   "country_id": "country:ET",
+   "region_in_country": "Sidama region",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gurage",
+   "country_id": "country:ET",
+   "region_in_country": "Gurage zone",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:welayta",
+   "country_id": "country:ET",
+   "region_in_country": "Wolaita",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hadiya",
+   "country_id": "country:ET",
+   "region_in_country": "Hadiya zone",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afar",
+   "country_id": "country:ET",
+   "region_in_country": "Afar region",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gamo",
+   "country_id": "country:ET",
+   "region_in_country": "Gamo highlands",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gedeo",
+   "country_id": "country:ET",
+   "region_in_country": "Gedeo zone",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:silte",
+   "country_id": "country:ET",
+   "region_in_country": "Silte zone",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kafficho",
+   "country_id": "country:ET",
+   "region_in_country": "Kaffa",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:agaw",
+   "country_id": "country:ET",
+   "region_in_country": "Awi and Wag Hemra (Amhara region)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:harari",
+   "country_id": "country:ET",
+   "region_in_country": "Harar",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:argobba",
+   "country_id": "country:ET",
+   "region_in_country": "north-east and east",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:anuak",
+   "country_id": "country:ET",
+   "region_in_country": "Gambella",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nuer",
+   "country_id": "country:ET",
+   "region_in_country": "Gambella",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:majang",
+   "country_id": "country:ET",
+   "region_in_country": "Gambella / south-west",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:berta",
+   "country_id": "country:ET",
+   "region_in_country": "Benishangul-Gumuz",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gumuz",
+   "country_id": "country:ET",
+   "region_in_country": "Benishangul-Gumuz",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:konso",
+   "country_id": "country:ET",
+   "region_in_country": "Konso",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hamar",
+   "country_id": "country:ET",
+   "region_in_country": "Lower Omo",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mursi",
+   "country_id": "country:ET",
+   "region_in_country": "Lower Omo",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dassanech",
+   "country_id": "country:ET",
+   "region_in_country": "Omo delta",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kara",
+   "country_id": "country:ET",
+   "region_in_country": "Lower Omo",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nyangatom",
+   "country_id": "country:ET",
+   "region_in_country": "Lower Omo",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bodi",
+   "country_id": "country:ET",
+   "region_in_country": "Lower Omo",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:beta-israel",
+   "country_id": "country:ET",
+   "region_in_country": "Gondar region",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:oromo",
+   "reason": "majority people in Ethiopia",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:amhara",
+   "reason": "majority people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tigrayans",
+   "reason": "minority people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sidama",
+   "reason": "minority people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gurage",
+   "reason": "minority people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:welayta",
+   "reason": "minority people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hadiya",
+   "reason": "minority people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gamo",
+   "reason": "minority people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gedeo",
+   "reason": "minority people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:silte",
+   "reason": "minority people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kafficho",
+   "reason": "minority people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:agaw",
+   "reason": "minority people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:harari",
+   "reason": "minority people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:argobba",
+   "reason": "minority people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:anuak",
+   "reason": "indigenous people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nuer",
+   "reason": "indigenous people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:majang",
+   "reason": "indigenous people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:berta",
+   "reason": "indigenous people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gumuz",
+   "reason": "indigenous people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:konso",
+   "reason": "indigenous people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hamar",
+   "reason": "indigenous people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mursi",
+   "reason": "indigenous people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dassanech",
+   "reason": "indigenous people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kara",
+   "reason": "indigenous people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nyangatom",
+   "reason": "indigenous people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bodi",
+   "reason": "indigenous people in Ethiopia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:beta-israel",
+   "reason": "minority people in Ethiopia",
+   "parent_id": "people:jews"
+  }
+ ]
+}

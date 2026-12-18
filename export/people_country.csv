@@ -812,3 +812,32 @@ people:armenians,country:GR,"Athens, Thessaloniki",minority,source
 people:jews-sephardic,country:GR,"Thessaloniki, Athens",minority,source
 people:jews-romaniote,country:GR,"Ioannina, Athens",minority,source
 people:sarakatsani,country:GR,"Epirus, Macedonia, Thrace",minority,general_knowledge
+people:oromo,country:ET,Oromia,majority,source
+people:amhara,country:ET,Amhara region (north-west highlands),majority,source
+people:somalis,country:ET,Somali region,minority,source
+people:tigrayans,country:ET,Tigray,minority,source
+people:sidama,country:ET,Sidama region,minority,source
+people:gurage,country:ET,Gurage zone,minority,source
+people:welayta,country:ET,Wolaita,minority,source
+people:hadiya,country:ET,Hadiya zone,minority,source
+people:afar,country:ET,Afar region,minority,source
+people:gamo,country:ET,Gamo highlands,minority,source
+people:gedeo,country:ET,Gedeo zone,minority,source
+people:silte,country:ET,Silte zone,minority,general_knowledge
+people:kafficho,country:ET,Kaffa,minority,source
+people:agaw,country:ET,Awi and Wag Hemra (Amhara region),minority,source
+people:harari,country:ET,Harar,minority,source
+people:argobba,country:ET,north-east and east,minority,source
+people:anuak,country:ET,Gambella,indigenous,source
+people:nuer,country:ET,Gambella,indigenous,source
+people:majang,country:ET,Gambella / south-west,indigenous,general_knowledge
+people:berta,country:ET,Benishangul-Gumuz,indigenous,source
+people:gumuz,country:ET,Benishangul-Gumuz,indigenous,general_knowledge
+people:konso,country:ET,Konso,indigenous,source
+people:hamar,country:ET,Lower Omo,indigenous,source
+people:mursi,country:ET,Lower Omo,indigenous,source
+people:dassanech,country:ET,Omo delta,indigenous,source
+people:kara,country:ET,Lower Omo,indigenous,source
+people:nyangatom,country:ET,Lower Omo,indigenous,source
+people:bodi,country:ET,Lower Omo,indigenous,source
+people:beta-israel,country:ET,Gondar region,minority,source
