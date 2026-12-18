@@ -19,6 +19,7 @@ One row per batch. Links = people_country rows for those countries (current valu
 - DR Congo: Banyamulenge, Banyarwanda, Hema, Lendu linked as minority; region notes contested status.
 - Georgia: Abkhaz and Ossetians linked to country:GE as indigenous, region marked "disputed status"; no separate country rows.
 - Greece: self-identification. Turks, Pomaks, Roma linked separately (region notes "officially recognised Muslim minority"); ethnic Macedonians linked as self-identified, not officially recognised.
+- Iraq: self-identification. Assyrians, Chaldeans, Syriacs separate (no shared parent); Yazidis, Shabak, Kaka'i separate from Kurds; Kirkuk, Sinjar, Nineveh Plains marked "(disputed territory)".
 
 ## Batch log (continued)
 
@@ -26,3 +27,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 |---|---|---|---|---|---|
 | 8 | Eswatini, Fiji, Finland, France, Gabon, Gambia, Georgia, Germany, Ghana, Greece | 121 | 17 | 14% |  |
 | 9 | Ethiopia | 29 | 3 | 10% |  |
+| 10 | Grenada, Guatemala, Guinea, Guinea-Bissau, Guyana, Haiti, Honduras, Hungary, Iceland, Iraq | 78 | 6 | 8% |  |

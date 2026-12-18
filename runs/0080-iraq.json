@@ -1,0 +1,199 @@
+{
+ "countries": [
+  {
+   "id": "country:IQ",
+   "name": "Iraq",
+   "region": "Middle East (Mesopotamia)",
+   "staples": [
+    "rice",
+    "wheat bread (khubz, samoon)",
+    "dates",
+    "lamb",
+    "fish (Tigris and Euphrates)",
+    "pulses"
+   ],
+   "key_flavours": [
+    "dried lime (noomi basrah)",
+    "baharat",
+    "date syrup (dibis)",
+    "pomegranate (north)",
+    "turmeric"
+   ],
+   "food_customs": "Iraqi cooking is regional. The north adds pomegranate to dolma; the south has fish and date dishes, including the Marsh Arabs' cooking; Baghdad is known for rice dishes and sweets. Stews over rice are the daily meal. Masgouf (butterflied carp grilled by the fire) is the signature dish. Kurdish, Assyrian, Chaldean, Turkmen and Yazidi communities keep their own festival foods.",
+   "sources": [
+    "https://minorityrights.org/country/iraq/",
+    "https://www.refworld.org/node/100269",
+    "https://www.euaa.europa.eu/country-origin-information-report/232-treatment-ethnic-and-religious-minorities",
+    "https://www.ecoi.net/en/file/local/1452160/1930_1542967497_int-cerd-ngo-irq-32981-e.doc",
+    "https://iraq.un.org/en/node/186269",
+    "https://en.wikipedia.org/wiki/Iraqi_cuisine",
+    "https://en.wikipedia.org/wiki/Assyrian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:arabs-iraqi",
+   "country_id": "country:IQ",
+   "region_in_country": "centre and south",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kurds",
+   "country_id": "country:IQ",
+   "region_in_country": "Kurdistan Region; Kirkuk (disputed territory)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:faili-kurds",
+   "country_id": "country:IQ",
+   "region_in_country": "Baghdad, Diyala, east border",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turkmen-iraqi",
+   "country_id": "country:IQ",
+   "region_in_country": "Kirkuk (disputed territory), Tal Afar, Tuz Khurmatu",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:assyrians",
+   "country_id": "country:IQ",
+   "region_in_country": "Nineveh Plains (disputed territory), Duhok, Baghdad",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chaldeans",
+   "country_id": "country:IQ",
+   "region_in_country": "Nineveh Plains (disputed territory), Baghdad, Erbil",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:syriacs",
+   "country_id": "country:IQ",
+   "region_in_country": "Nineveh Plains (disputed territory), Qaraqosh",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yazidis",
+   "country_id": "country:IQ",
+   "region_in_country": "Sinjar (disputed territory), Shekhan, Duhok",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:shabak",
+   "country_id": "country:IQ",
+   "region_in_country": "Nineveh Plains (disputed territory)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kakai",
+   "country_id": "country:IQ",
+   "region_in_country": "Kirkuk (disputed territory), Nineveh, Halabja",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mandaeans",
+   "country_id": "country:IQ",
+   "region_in_country": "Baghdad, Basra, Maysan",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:IQ",
+   "region_in_country": "Baghdad, Duhok, Zakho",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:marsh-arabs",
+   "country_id": "country:IQ",
+   "region_in_country": "southern marshes (Maysan, Dhi Qar, Basra)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-iraqis",
+   "country_id": "country:IQ",
+   "region_in_country": "Basra",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:IQ",
+   "region_in_country": "scattered",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-iraqi",
+   "reason": "majority people in Iraq",
+   "parent_id": "people:arabs"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:faili-kurds",
+   "reason": "minority people in Iraq",
+   "parent_id": "people:kurds"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:turkmen-iraqi",
+   "reason": "minority people in Iraq"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chaldeans",
+   "reason": "indigenous people in Iraq"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:syriacs",
+   "reason": "indigenous people in Iraq"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:shabak",
+   "reason": "minority people in Iraq"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kakai",
+   "reason": "minority people in Iraq"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mandaeans",
+   "reason": "minority people in Iraq"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:marsh-arabs",
+   "reason": "indigenous people in Iraq",
+   "parent_id": "people:arabs"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-iraqis",
+   "reason": "minority people in Iraq"
+  }
+ ]
+}

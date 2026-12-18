@@ -1,0 +1,92 @@
+{
+ "countries": [
+  {
+   "id": "country:GY",
+   "name": "Guyana",
+   "region": "South America (Caribbean coast)",
+   "staples": [
+    "rice",
+    "cassava",
+    "plantain",
+    "flour (roti)",
+    "fish",
+    "chicken",
+    "coconut"
+   ],
+   "key_flavours": [
+    "cassareep",
+    "wiri-wiri pepper",
+    "curry (masala)",
+    "coconut milk",
+    "thyme and scallion"
+   ],
+   "food_customs": "Pepperpot (meat stewed with cassareep, a bitter-cassava syrup), chicken curry and cook-up rice are the national dishes. Pepperpot with plait bread is Christmas breakfast. Indo-Guyanese curries and roti, Afro-Guyanese cook-up and metemgee, and Amerindian cassava foods are all everyday food.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Demographics_of_Guyana",
+    "https://statisticsguyana.gov.gy/wp-content/uploads/2019/10/Final_2012_Census_Compendium2.pdf",
+    "https://www.refworld.org/node/111484",
+    "https://en.wikipedia.org/wiki/Guyanese_pepperpot",
+    "https://en.wikipedia.org/wiki/Guyanese_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:indo-guyanese",
+   "country_id": "country:GY",
+   "region_in_country": "coast (Berbice, Demerara, Essequibo coast)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-guyanese",
+   "country_id": "country:GY",
+   "region_in_country": "Georgetown, Linden, coastal villages",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:amerindians-guyana",
+   "country_id": "country:GY",
+   "region_in_country": "hinterland regions (Rupununi, Pakaraimas, north-west)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:GY",
+   "region_in_country": "Georgetown",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-chinese-guyanese",
+   "country_id": "country:GY",
+   "region_in_country": "Georgetown",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-guyanese",
+   "reason": "majority people in Guyana"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:amerindians-guyana",
+   "reason": "indigenous people in Guyana",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-chinese-guyanese",
+   "reason": "minority people in Guyana",
+   "parent_id": "people:han"
+  }
+ ]
+}

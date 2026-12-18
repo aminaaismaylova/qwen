@@ -1,0 +1,60 @@
+{
+ "countries": [
+  {
+   "id": "country:GD",
+   "name": "Grenada",
+   "region": "Caribbean (Lesser Antilles)",
+   "staples": [
+    "breadfruit",
+    "ground provisions (dasheen, yam)",
+    "salted meat and fish",
+    "coconut",
+    "nutmeg and other spices"
+   ],
+   "key_flavours": [
+    "coconut milk",
+    "nutmeg",
+    "turmeric",
+    "Creole herbs"
+   ],
+   "food_customs": "Oil down, the national dish, is breadfruit, salted meat or chicken and dumplings cooked in coconut milk until all the liquid is absorbed. Every parish and household has its own version. Indo-Grenadian roti and cou cou are also common. Grenada is called the 'spice isle' for its nutmeg.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Culture_of_Grenada",
+    "https://en.wikipedia.org/wiki/Oil_down",
+    "https://www.ebsco.com/research-starters/geography-and-cartography/grenada",
+    "https://www.nationalgeographic.com/travel/article/feast-your-eyes-on-the-food-culture-of-this-caribbean-spice-isle-grenada"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:afro-grenadians",
+   "country_id": "country:GD",
+   "region_in_country": "nationwide, Carriacou",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indo-grenadians",
+   "country_id": "country:GD",
+   "region_in_country": "St Andrew, St Patrick",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-grenadians",
+   "reason": "majority people in Grenada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indo-grenadians",
+   "reason": "minority people in Grenada"
+  }
+ ]
+}

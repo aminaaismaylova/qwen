@@ -1,0 +1,155 @@
+{
+ "countries": [
+  {
+   "id": "country:HU",
+   "name": "Hungary",
+   "region": "Central Europe",
+   "staples": [
+    "wheat (bread, noodles, nokedli)",
+    "pork",
+    "beef",
+    "freshwater fish",
+    "paprika peppers",
+    "potatoes",
+    "sour cream"
+   ],
+   "key_flavours": [
+    "paprika",
+    "caraway",
+    "sour cream",
+    "lard",
+    "pickles"
+   ],
+   "food_customs": "Paprika is the base of gulyas (herdsman's soup, the national dish), porkolt (meat stew with nokedli), paprikas csirke and halaszle (river-fish soup, traditional on Christmas Eve). These dishes are traditionally cooked outdoors in a bogracs cauldron. Langos (fried flatbread) is the street food.",
+   "sources": [
+    "https://eurydice.eacea.ec.europa.eu/national-education-systems/hungary/population-demographic-situation-languages-and-religions",
+    "https://real.mtak.hu/231224/1/regio-2025-3-02-morauszki.pdf",
+    "https://rm.coe.int/acfc-op-vi-2025-4-6th-acfc-opinion-on-hungary-en/48802ac9eb",
+    "https://bta.bg/en/news/531166-3-770-people-define-themselves-as-bulgarians-during-2022-hungarian-census",
+    "https://www.lonelyplanet.com/articles/six-secrets-of-hungarian-cuisine",
+    "https://en.wikipedia.org/wiki/Hungarian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:hungarians",
+   "country_id": "country:HU",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:HU",
+   "region_in_country": "nationwide, esp. north-east",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans-danube-swabian",
+   "country_id": "country:HU",
+   "region_in_country": "Baranya, Tolna, Buda hills",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:slovaks",
+   "country_id": "country:HU",
+   "region_in_country": "Bekes, Pest, Nograd",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:romanians",
+   "country_id": "country:HU",
+   "region_in_country": "Bekes, Hajdu-Bihar",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:croats",
+   "country_id": "country:HU",
+   "region_in_country": "south and west border",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:serbs",
+   "country_id": "country:HU",
+   "region_in_country": "south (Szeged area), Szentendre",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:HU",
+   "region_in_country": "nationwide",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rusyns",
+   "country_id": "country:HU",
+   "region_in_country": "north-east",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:HU",
+   "region_in_country": "Budapest",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bulgarians",
+   "country_id": "country:HU",
+   "region_in_country": "Budapest",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks",
+   "country_id": "country:HU",
+   "region_in_country": "Budapest, Beloiannisz",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:HU",
+   "region_in_country": "Budapest",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:slovenes",
+   "country_id": "country:HU",
+   "region_in_country": "Raba valley (Vas)",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:germans-danube-swabian",
+   "reason": "minority people in Hungary",
+   "parent_id": "people:germans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:romanians",
+   "reason": "minority people in Hungary"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rusyns",
+   "reason": "minority people in Hungary"
+  }
+ ]
+}

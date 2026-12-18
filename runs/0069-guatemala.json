@@ -1,0 +1,151 @@
+{
+ "countries": [
+  {
+   "id": "country:GT",
+   "name": "Guatemala",
+   "region": "Central America",
+   "staples": [
+    "maize (tortillas, tamales)",
+    "black beans",
+    "squash",
+    "chile",
+    "turkey and chicken",
+    "cacao"
+   ],
+   "key_flavours": [
+    "recado (roasted chile and seed sauces)",
+    "achiote",
+    "toasted pumpkin seed",
+    "miltomate"
+   ],
+   "food_customs": "Maize, beans and chile are the base, and the -ik ending in many dish names comes from a Maya word for chile. Pepian, kak'ik, jocon and platanos en mole were declared national intangible heritage in 2007. Kak'ik, a turkey soup with achiote and chiles, is tied to Q'eqchi' Alta Verapaz; pepian's origin is disputed. Garifuna coconut cooking on the Caribbean coast is a separate tradition.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indigenous_peoples_in_Guatemala",
+    "https://en.wikipedia.org/wiki/Guatemalans",
+    "https://www.refworld.org/reference/countryrep/mrgi/2018/en/119723",
+    "https://www.riotimesonline.com/guatemala-population-ethnic-groups-explained-2026/",
+    "https://en.wikipedia.org/wiki/Guatemalan_cuisine",
+    "https://www.riotimesonline.com/guatemalan-food-guide-dishes/",
+    "https://www.sevencorners.com/blog/travel-destinations/10-local-dishes-you-must-try-on-a-trip-to-guatemala"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:ladinos",
+   "country_id": "country:GT",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maya-kiche",
+   "country_id": "country:GT",
+   "region_in_country": "El Quiche, Totonicapan, Quetzaltenango",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maya-qeqchi",
+   "country_id": "country:GT",
+   "region_in_country": "Alta Verapaz, Peten, Izabal",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maya-kaqchikel",
+   "country_id": "country:GT",
+   "region_in_country": "Chimaltenango, Sacatepequez, Solola",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maya-mam",
+   "country_id": "country:GT",
+   "region_in_country": "San Marcos, Huehuetenango",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maya-tzutujil",
+   "country_id": "country:GT",
+   "region_in_country": "Lake Atitlan",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:maya-ixil",
+   "country_id": "country:GT",
+   "region_in_country": "El Quiche (Ixil triangle)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:maya-chorti",
+   "country_id": "country:GT",
+   "region_in_country": "Chiquimula",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:xinca",
+   "country_id": "country:GT",
+   "region_in_country": "Santa Rosa, Jutiapa",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:garifuna",
+   "country_id": "country:GT",
+   "region_in_country": "Livingston (Izabal)",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:ladinos",
+   "reason": "majority people in Guatemala",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maya-kiche",
+   "reason": "indigenous people in Guatemala",
+   "parent_id": "people:maya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maya-kaqchikel",
+   "reason": "indigenous people in Guatemala",
+   "parent_id": "people:maya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maya-mam",
+   "reason": "indigenous people in Guatemala",
+   "parent_id": "people:maya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maya-tzutujil",
+   "reason": "indigenous people in Guatemala",
+   "parent_id": "people:maya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maya-ixil",
+   "reason": "indigenous people in Guatemala",
+   "parent_id": "people:maya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:xinca",
+   "reason": "indigenous people in Guatemala"
+  }
+ ]
+}

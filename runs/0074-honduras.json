@@ -1,0 +1,144 @@
+{
+ "countries": [
+  {
+   "id": "country:HN",
+   "name": "Honduras",
+   "region": "Central America",
+   "staples": [
+    "maize",
+    "red beans",
+    "rice",
+    "plantain",
+    "cassava",
+    "seafood (coast)",
+    "coconut (coast)"
+   ],
+   "key_flavours": [
+    "coconut milk",
+    "cilantro",
+    "achiote",
+    "pickled onion and chile"
+   ],
+   "food_customs": "Baleadas (flour tortillas with refried beans and cream) are the everyday breakfast and dinner. On the Caribbean coast, Garifuna cooking uses coconut: sopa de caracol (conch in coconut milk with cassava and green banana), tapado and cassava bread. The Lenca highlands cook with maize.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20170621203244mp_/http://www.refworld.org/type,COUNTRYPROF,,HND,4954ce1a23,0.html",
+    "https://en.wikipedia.org/wiki/Indigenous_peoples_of_Honduras",
+    "https://minorityrights.org/communities/garifuna-2/",
+    "https://en.wikipedia.org/wiki/Honduran_cuisine",
+    "https://en.wikipedia.org/wiki/Sopa_de_Caracol"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:hondurans",
+   "country_id": "country:HN",
+   "region_in_country": "nationwide (mestizo majority)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lenca",
+   "country_id": "country:HN",
+   "region_in_country": "western highlands (Intibuca, La Paz, Lempira)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:miskito",
+   "country_id": "country:HN",
+   "region_in_country": "La Mosquitia (Gracias a Dios)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:garifuna",
+   "country_id": "country:HN",
+   "region_in_country": "Caribbean coast",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maya-chorti",
+   "country_id": "country:HN",
+   "region_in_country": "Copan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tolupan",
+   "country_id": "country:HN",
+   "region_in_country": "Yoro, Francisco Morazan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bay-islanders",
+   "country_id": "country:HN",
+   "region_in_country": "Bay Islands (English-speaking Creoles)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nahua-honduras",
+   "country_id": "country:HN",
+   "region_in_country": "Olancho",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pech",
+   "country_id": "country:HN",
+   "region_in_country": "Olancho, Colon",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tawahka",
+   "country_id": "country:HN",
+   "region_in_country": "Patuca river",
+   "type": "indigenous",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:hondurans",
+   "reason": "majority people in Honduras"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:miskito",
+   "reason": "indigenous people in Honduras"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tolupan",
+   "reason": "indigenous people in Honduras"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bay-islanders",
+   "reason": "minority people in Honduras"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nahua-honduras",
+   "reason": "indigenous people in Honduras"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pech",
+   "reason": "indigenous people in Honduras"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tawahka",
+   "reason": "indigenous people in Honduras"
+  }
+ ]
+}

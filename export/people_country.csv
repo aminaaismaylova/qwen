@@ -841,3 +841,81 @@ people:kara,country:ET,Lower Omo,indigenous,source
 people:nyangatom,country:ET,Lower Omo,indigenous,source
 people:bodi,country:ET,Lower Omo,indigenous,source
 people:beta-israel,country:ET,Gondar region,minority,source
+people:afro-grenadians,country:GD,"nationwide, Carriacou",majority,source
+people:indo-grenadians,country:GD,"St Andrew, St Patrick",minority,source
+people:ladinos,country:GT,nationwide,majority,source
+people:maya-kiche,country:GT,"El Quiche, Totonicapan, Quetzaltenango",indigenous,source
+people:maya-qeqchi,country:GT,"Alta Verapaz, Peten, Izabal",indigenous,source
+people:maya-kaqchikel,country:GT,"Chimaltenango, Sacatepequez, Solola",indigenous,source
+people:maya-mam,country:GT,"San Marcos, Huehuetenango",indigenous,source
+people:maya-tzutujil,country:GT,Lake Atitlan,indigenous,general_knowledge
+people:maya-ixil,country:GT,El Quiche (Ixil triangle),indigenous,general_knowledge
+people:maya-chorti,country:GT,Chiquimula,indigenous,general_knowledge
+people:xinca,country:GT,"Santa Rosa, Jutiapa",indigenous,source
+people:garifuna,country:GT,Livingston (Izabal),minority,source
+people:fulani,country:GN,Fouta Djallon (Middle Guinea),majority,source
+people:malinke,country:GN,Upper Guinea (Kankan),majority,source
+people:susu,country:GN,"coast (Conakry, Kindia, Forecariah)",minority,source
+people:kpelle,country:GN,Forest Region (Nzerekore),minority,source
+people:kissi,country:GN,Forest Region (Gueckedou),minority,source
+people:loma,country:GN,Forest Region (Macenta),minority,source
+people:baga,country:GN,coast,minority,source
+people:landuma,country:GN,coast,minority,source
+people:bassari,country:GN,north-west (Koundara),minority,source
+people:coniagui,country:GN,north-west (Koundara),minority,source
+people:balanta,country:GW,southern and central coast,majority,source
+people:fulani,country:GW,"north-east (Gabu, Bafata)",majority,source
+people:manjago,country:GW,Cacheu,minority,source
+people:mandinka,country:GW,north and north-east,minority,source
+people:papel,country:GW,"Bissau island, Geba estuary",minority,source
+people:bijago,country:GW,Bijagos archipelago,minority,general_knowledge
+people:kriol-bissau,country:GW,"Bissau, Cacheu",minority,general_knowledge
+people:indo-guyanese,country:GY,"coast (Berbice, Demerara, Essequibo coast)",majority,source
+people:afro-guyanese,country:GY,"Georgetown, Linden, coastal villages",majority,source
+people:amerindians-guyana,country:GY,"hinterland regions (Rupununi, Pakaraimas, north-west)",indigenous,source
+people:portuguese,country:GY,Georgetown,minority,source
+people:han-chinese-guyanese,country:GY,Georgetown,minority,general_knowledge
+people:haitians,country:HT,nationwide,majority,source
+people:arab-haitians,country:HT,"Port-au-Prince (Lebanese, Syrian, Palestinian descent)",minority,source
+people:polish-haitians,country:HT,Cazale,minority,source
+people:hondurans,country:HN,nationwide (mestizo majority),majority,source
+people:lenca,country:HN,"western highlands (Intibuca, La Paz, Lempira)",indigenous,source
+people:miskito,country:HN,La Mosquitia (Gracias a Dios),indigenous,source
+people:garifuna,country:HN,Caribbean coast,minority,source
+people:maya-chorti,country:HN,Copan,indigenous,source
+people:tolupan,country:HN,"Yoro, Francisco Morazan",indigenous,source
+people:bay-islanders,country:HN,Bay Islands (English-speaking Creoles),minority,source
+people:nahua-honduras,country:HN,Olancho,indigenous,source
+people:pech,country:HN,"Olancho, Colon",indigenous,source
+people:tawahka,country:HN,Patuca river,indigenous,source
+people:hungarians,country:HU,nationwide,majority,source
+people:roma,country:HU,"nationwide, esp. north-east",minority,source
+people:germans-danube-swabian,country:HU,"Baranya, Tolna, Buda hills",minority,source
+people:slovaks,country:HU,"Bekes, Pest, Nograd",minority,source
+people:romanians,country:HU,"Bekes, Hajdu-Bihar",minority,source
+people:croats,country:HU,south and west border,minority,source
+people:serbs,country:HU,"south (Szeged area), Szentendre",minority,source
+people:ukrainians,country:HU,nationwide,minority,source
+people:rusyns,country:HU,north-east,minority,source
+people:poles,country:HU,Budapest,minority,source
+people:bulgarians,country:HU,Budapest,minority,source
+people:greeks,country:HU,"Budapest, Beloiannisz",minority,source
+people:armenians,country:HU,Budapest,minority,source
+people:slovenes,country:HU,Raba valley (Vas),minority,source
+people:icelanders,country:IS,nationwide,majority,source
+people:poles,country:IS,"Reykjavik, fishing towns",diaspora,source
+people:arabs-iraqi,country:IQ,centre and south,majority,source
+people:kurds,country:IQ,Kurdistan Region; Kirkuk (disputed territory),minority,source
+people:faili-kurds,country:IQ,"Baghdad, Diyala, east border",minority,source
+people:turkmen-iraqi,country:IQ,"Kirkuk (disputed territory), Tal Afar, Tuz Khurmatu",minority,source
+people:assyrians,country:IQ,"Nineveh Plains (disputed territory), Duhok, Baghdad",indigenous,source
+people:chaldeans,country:IQ,"Nineveh Plains (disputed territory), Baghdad, Erbil",indigenous,source
+people:syriacs,country:IQ,"Nineveh Plains (disputed territory), Qaraqosh",indigenous,source
+people:yazidis,country:IQ,"Sinjar (disputed territory), Shekhan, Duhok",indigenous,source
+people:shabak,country:IQ,Nineveh Plains (disputed territory),minority,source
+people:kakai,country:IQ,"Kirkuk (disputed territory), Nineveh, Halabja",minority,source
+people:mandaeans,country:IQ,"Baghdad, Basra, Maysan",minority,source
+people:armenians,country:IQ,"Baghdad, Duhok, Zakho",minority,source
+people:marsh-arabs,country:IQ,"southern marshes (Maysan, Dhi Qar, Basra)",indigenous,source
+people:afro-iraqis,country:IQ,Basra,minority,source
+people:roma,country:IQ,scattered,minority,source

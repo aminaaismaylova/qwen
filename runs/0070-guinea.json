@@ -1,0 +1,149 @@
+{
+ "countries": [
+  {
+   "id": "country:GN",
+   "name": "Guinea",
+   "region": "West Africa",
+   "staples": [
+    "rice",
+    "fonio",
+    "cassava",
+    "groundnuts",
+    "okra",
+    "fish"
+   ],
+   "key_flavours": [
+    "palm oil",
+    "groundnut",
+    "chili",
+    "onion-lemon (yassa)"
+   ],
+   "food_customs": "Rice with sauce is the everyday meal: sauce feuille (cassava leaves) or sauce gombo (okra), and groundnut sauce. Guinea grows most of the world's fonio, eaten as porridge and side dishes. The Fula of Fouta Djallon are cattle-keepers with a strong dairy tradition, and the forest region uses palm oil and rice.",
+   "sources": [
+    "https://www.ebsco.com/research-starters/geography-and-cartography/guinea",
+    "https://www.worldatlas.com/articles/ethnic-groups-of-guinea-conakry.html",
+    "https://minorityrights.org/country/Guinea",
+    "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/guinea-0",
+    "https://en.wikipedia.org/wiki/Cuisine_of_Guinea",
+    "https://travelfoodatlas.com/africa/guinea"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:GN",
+   "region_in_country": "Fouta Djallon (Middle Guinea)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:malinke",
+   "country_id": "country:GN",
+   "region_in_country": "Upper Guinea (Kankan)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:susu",
+   "country_id": "country:GN",
+   "region_in_country": "coast (Conakry, Kindia, Forecariah)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kpelle",
+   "country_id": "country:GN",
+   "region_in_country": "Forest Region (Nzerekore)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kissi",
+   "country_id": "country:GN",
+   "region_in_country": "Forest Region (Gueckedou)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:loma",
+   "country_id": "country:GN",
+   "region_in_country": "Forest Region (Macenta)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:baga",
+   "country_id": "country:GN",
+   "region_in_country": "coast",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:landuma",
+   "country_id": "country:GN",
+   "region_in_country": "coast",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bassari",
+   "country_id": "country:GN",
+   "region_in_country": "north-west (Koundara)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:coniagui",
+   "country_id": "country:GN",
+   "region_in_country": "north-west (Koundara)",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:susu",
+   "reason": "minority people in Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kpelle",
+   "reason": "minority people in Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kissi",
+   "reason": "minority people in Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:loma",
+   "reason": "minority people in Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:baga",
+   "reason": "minority people in Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:landuma",
+   "reason": "minority people in Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bassari",
+   "reason": "minority people in Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:coniagui",
+   "reason": "minority people in Guinea"
+  }
+ ]
+}

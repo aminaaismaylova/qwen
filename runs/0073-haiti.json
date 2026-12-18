@@ -1,0 +1,71 @@
+{
+ "countries": [
+  {
+   "id": "country:HT",
+   "name": "Haiti",
+   "region": "Caribbean (Greater Antilles)",
+   "staples": [
+    "rice",
+    "beans",
+    "plantain",
+    "maize",
+    "pork and goat",
+    "breadfruit",
+    "pumpkin"
+   ],
+   "key_flavours": [
+    "epis (herb-pepper base)",
+    "pikliz (spicy pickle)",
+    "scotch bonnet",
+    "sour orange"
+   ],
+   "food_customs": "Diri kole ak pwa (rice and beans) is the daily base. Griot (fried pork) with pikliz is the celebration plate, and diri ak djon djon (black-mushroom rice) is for holidays. Soup joumou, eaten every 1 January to mark independence in 1804, was added to UNESCO's intangible heritage list in 2021.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haitians",
+    "https://haitiantimes.com/2022/05/19/a-brief-history-of-haiti-as-a-destination-for-groups-seeking-refuge/",
+    "https://wikiwand.com/EN/Polish_Haitians",
+    "https://newlinesmag.com/reportage/freedom-soup-and-the-liberation-of-haiti/",
+    "https://www.tastingtable.com/2144810/haitian-dishes-try-once/",
+    "https://www.worldatlas.com/articles/the-haitian-people-cultures-of-the-world.html"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:haitians",
+   "country_id": "country:HT",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arab-haitians",
+   "country_id": "country:HT",
+   "region_in_country": "Port-au-Prince (Lebanese, Syrian, Palestinian descent)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:polish-haitians",
+   "country_id": "country:HT",
+   "region_in_country": "Cazale",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:arab-haitians",
+   "reason": "minority people in Haiti"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:polish-haitians",
+   "reason": "minority people in Haiti"
+  }
+ ]
+}

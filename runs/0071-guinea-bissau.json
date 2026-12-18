@@ -1,0 +1,105 @@
+{
+ "countries": [
+  {
+   "id": "country:GW",
+   "name": "Guinea-Bissau",
+   "region": "West Africa",
+   "staples": [
+    "rice (coast)",
+    "millet (interior)",
+    "cassava",
+    "yams and sweet potato",
+    "fish and shellfish",
+    "cashew"
+   ],
+   "key_flavours": [
+    "palm oil",
+    "Guinea pepper (melegueta)",
+    "groundnut",
+    "lime"
+   ],
+   "food_customs": "Rice is the staple on the coast and millet inland, eaten with soups and stews of fish, groundnut or palm oil. The cashew harvest (and cashew wine) marks the year. Balanta, Papel and Manjaco rice-farming communities, and the Muslim Fula and Mandinga of the north-east, have different food customs.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20170627204358oe_/http://www.refworld.org/docid/4954ce5fc.html",
+    "https://en.wikipedia.org/wiki/Guinea-Bissauan_cuisine",
+    "https://www.internationalcuisine.com/about-food-and-culture-of-gambia-guinea-bissau-and-guinea/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:balanta",
+   "country_id": "country:GW",
+   "region_in_country": "southern and central coast",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:GW",
+   "region_in_country": "north-east (Gabu, Bafata)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:manjago",
+   "country_id": "country:GW",
+   "region_in_country": "Cacheu",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mandinka",
+   "country_id": "country:GW",
+   "region_in_country": "north and north-east",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:papel",
+   "country_id": "country:GW",
+   "region_in_country": "Bissau island, Geba estuary",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bijago",
+   "country_id": "country:GW",
+   "region_in_country": "Bijagos archipelago",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kriol-bissau",
+   "country_id": "country:GW",
+   "region_in_country": "Bissau, Cacheu",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:balanta",
+   "reason": "majority people in Guinea-Bissau"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:papel",
+   "reason": "minority people in Guinea-Bissau"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bijago",
+   "reason": "minority people in Guinea-Bissau"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kriol-bissau",
+   "reason": "minority people in Guinea-Bissau"
+  }
+ ]
+}

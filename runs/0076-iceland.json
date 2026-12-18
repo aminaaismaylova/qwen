@@ -1,0 +1,50 @@
+{
+ "countries": [
+  {
+   "id": "country:IS",
+   "name": "Iceland",
+   "region": "Northern Europe (Nordic)",
+   "staples": [
+    "lamb",
+    "fish (cod, haddock)",
+    "dairy (skyr)",
+    "potatoes",
+    "rye bread"
+   ],
+   "key_flavours": [
+    "smoked",
+    "fermented",
+    "dried fish",
+    "sour (soured whey)"
+   ],
+   "food_customs": "Traditional food was preserved by smoking, drying, fermenting or souring. Thorramatur, eaten at the midwinter Thorrablot feast, includes hakarl (fermented shark), svid (sheep's head) and hangikjot (smoked lamb). Hangikjot is now a Christmas dish. Lamb, fish and skyr are points of national pride.",
+   "sources": [
+    "https://statice.is/publications/news-archive/inhabitants/population-by-origin-1-january-2025",
+    "https://statice.is/publications/news-archive/inhabitants/population-by-origin-1-january-2021",
+    "https://en.wikipedia.org/wiki/Poles_in_Iceland",
+    "https://en.wikipedia.org/wiki/Icelandic_cuisine",
+    "https://www.visiticeland.com/article/traditional-icelandic-food-guide"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:icelanders",
+   "country_id": "country:IS",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:IS",
+   "region_in_country": "Reykjavik, fishing towns",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": []
+}
