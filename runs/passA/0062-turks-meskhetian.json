@@ -1,0 +1,102 @@
+{
+ "peoples": [
+  {
+   "id": "people:turks-meskhetian",
+   "name_english": "Meskhetian Turks",
+   "name_own_language": "Ahıska Türkleri",
+   "also_known_as": [
+    "Ahiska Turks",
+    "Meskhetians"
+   ],
+   "language": "Turkish (Eastern Anatolian dialect), Russian",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Muslim community of Meskheti in southern Georgia, deported by Stalin to Central Asia in 1944; now in Kazakhstan, Kyrgyzstan, Uzbekistan, Azerbaijan, Russia, Turkey, Ukraine and the US. Most self-identify as Turks; some prefer 'Meskhetians'.",
+   "food_philosophy": "Dough and fire: pastries and dumplings, shaped by the mountain cuisine of Meskheti and by exile.",
+   "meal_customs": "Large family gatherings around shared dumplings; food keeps memory of the homeland.",
+   "festival_foods": [
+    "hinkal at community gatherings"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.turkiyetoday.com/world/hinkal-brings-meskhetian-turks-together-in-kyrgyzstan-80-years-after-deportation-3218967",
+    "https://www.ceeol.com/search/article-detail?id=816815",
+    "https://georgia.travel/meskhetian-dishes"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:turks"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:hinkal",
+   "name_english": "Hinkal (dumplings)",
+   "name_local": "hingal",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "gatherings",
+   "story": "Dough with minced meat and onion boiled in large pots; cooked at community events marking 80 years since deportation.",
+   "origin_claimed_by": [
+    "people:turks-meskhetian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.turkiyetoday.com/world/hinkal-brings-meskhetian-turks-together-in-kyrgyzstan-80-years-after-deportation-3218967",
+    "https://www.ceeol.com/search/article-detail?id=816815"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tutmaji",
+   "name_english": "Tutmaji (dough soup)",
+   "name_local": "tutmaç",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Soup with small pieces of dough and yogurt; also known in Meskheti.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://georgia.travel/meskhetian-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tatarberaki",
+   "name_english": "Tatarberaki",
+   "name_local": "tatarberaki",
+   "name_local_script": null,
+   "category": "pasta",
+   "occasion": "everyday",
+   "story": "Wheat dough pieces with caramelised onions and butter, from Meskheti.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://georgia.travel/meskhetian-dishes"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:hinkal",
+   "people_id": "people:turks-meskhetian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tutmaji",
+   "people_id": "people:turks-meskhetian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tatarberaki",
+   "people_id": "people:turks-meskhetian",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,145 @@
+{
+ "peoples": [
+  {
+   "id": "people:hausa",
+   "name_english": "Hausa",
+   "name_own_language": "Hausawa",
+   "also_known_as": [],
+   "language": "Hausa",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Chadic-speaking people of northern Nigeria and southern Niger (Hausa city-states such as Kano and Katsina), with communities across West Africa and Sudan.",
+   "food_philosophy": "Grains (millet, sorghum, maize, rice) as tuwo with leaf soups; grilled and dried spiced meat; groundnuts.",
+   "meal_customs": "Men often eat apart from women; breakfast of kunu and masa sold in the old city.",
+   "festival_foods": [
+    "meat dishes at Sallah (Eid)"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hausa_cuisine",
+    "https://artsandculture.google.com/story/three-delicious-delicacies-north-of-the-niger/NwXRvl_Nzd1jLw",
+    "https://guardian.ng/?p=2922792",
+    "https://en.wikipedia.org/wiki/Miyar_kuka"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tuwo",
+   "name_english": "Tuwo (stiff porridge)",
+   "name_local": "tuwo",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Stiff 'swallow' of maize, millet, sorghum or rice flour, eaten with soup.",
+   "origin_claimed_by": [
+    "people:hausa"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hausa_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:suya",
+   "name_english": "Suya",
+   "name_local": "tsire",
+   "name_local_script": null,
+   "category": "grilled meat",
+   "occasion": "evening street food",
+   "story": "Skewered beef coated in groundnut and chilli spice (yaji) and grilled.",
+   "origin_claimed_by": [
+    "people:hausa"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hausa_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:masa",
+   "name_english": "Masa (rice cakes)",
+   "name_local": "waina",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "breakfast",
+   "story": "Fermented rice cakes fried in a special pan, sold in the morning in Kano.",
+   "origin_claimed_by": [
+    "people:hausa"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hausa_cuisine",
+    "https://guardian.ng/?p=2922792"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kunu",
+   "name_english": "Kunu (grain drink)",
+   "name_local": "kunu",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "breakfast",
+   "story": "Millet or groundnut-and-rice gruel drink (kunun gyada).",
+   "origin_claimed_by": [
+    "people:hausa"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hausa_cuisine",
+    "https://artsandculture.google.com/story/three-delicious-delicacies-north-of-the-niger/NwXRvl_Nzd1jLw"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tuwo",
+   "people_id": "people:hausa",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:miyan-kuka",
+   "people_id": "people:hausa",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:suya",
+   "people_id": "people:hausa",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:masa",
+   "people_id": "people:hausa",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kunu",
+   "people_id": "people:hausa",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kilishi",
+   "people_id": "people:hausa",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dambun-nama",
+   "people_id": "people:hausa",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

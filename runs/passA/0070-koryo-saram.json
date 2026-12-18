@@ -1,0 +1,89 @@
+{
+ "peoples": [
+  {
+   "id": "people:koryo-saram",
+   "name_english": "Koryo-saram",
+   "name_own_language": "Koryo saram (고려 사람)",
+   "also_known_as": [
+    "Soviet Koreans"
+   ],
+   "language": "Koryo-mar (Korean dialect), Russian",
+   "religion_main": "Christianity, non-religious, Buddhism",
+   "history_short": "Koreans of the former USSR, descended from settlers in the Russian Far East who were deported by Stalin to Central Asia in 1937; now in Uzbekistan, Kazakhstan, Kyrgyzstan and Russia.",
+   "food_philosophy": "Hamgyong-rooted Korean cooking adapted to Soviet markets: carrots for cabbage, quick pickles, cold noodles.",
+   "meal_customs": "Korean side dishes (banchan) beside Russian and Central Asian food; salads sold in every bazaar.",
+   "festival_foods": [
+    "kuksi at celebrations and in summer"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Koryo-saram_cuisine",
+    "https://en.wikipedia.org/wiki/Morkovcha",
+    "https://www.atlasobscura.com/articles/korean-fusion-food-koryo-saram"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:koreans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:morkovcha",
+   "name_english": "Morkovcha (Korean carrot salad)",
+   "name_local": "markovcha",
+   "name_local_script": "морковча",
+   "category": "salad",
+   "occasion": "everyday",
+   "story": "Spicy carrot salad made when napa cabbage was unavailable; now sold across the former USSR.",
+   "origin_claimed_by": [
+    "people:koryo-saram"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Koryo-saram_cuisine",
+    "https://en.wikipedia.org/wiki/Morkovcha",
+    "https://www.atlasobscura.com/articles/korean-fusion-food-koryo-saram"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kuksi",
+   "name_english": "Kuksi (cold noodle soup)",
+   "name_local": "kuksu",
+   "name_local_script": "кукси",
+   "category": "noodles",
+   "occasion": "summer, celebrations",
+   "story": "Cold noodle soup descended from janchi-guksu, popular among Koreans of Uzbekistan.",
+   "origin_claimed_by": [
+    "people:koryo-saram"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Koryo-saram_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:morkovcha",
+   "people_id": "people:koryo-saram",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kuksi",
+   "people_id": "people:koryo-saram",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kimchi",
+   "people_id": "people:koryo-saram",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

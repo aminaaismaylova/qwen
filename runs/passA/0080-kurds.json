@@ -1,0 +1,80 @@
+{
+ "peoples": [
+  {
+   "id": "people:kurds",
+   "name_english": "Kurds",
+   "name_own_language": "Kurd",
+   "also_known_as": [],
+   "language": "Kurdish (Kurmanji, Sorani, Southern Kurdish), also Zaza-Gorani speakers in some definitions",
+   "religion_main": "Islam (Sunni majority; Shia, Alevi), Yazidism and others",
+   "history_short": "Iranian-speaking people of the mountains of south-east Turkey, northern Iraq, north-west Iran and northern Syria, with diasporas in Europe; parent entry covering regional groups (Kurmanji, Sorani, Feyli and others), each linked by self-identification.",
+   "food_philosophy": "Herding and grain farming: lamb, chicken, bulgur, rice, yogurt (mast), stuffed vegetables, sweet black tea.",
+   "meal_customs": "Food and fellowship: big shared trays for guests; Newroz picnics in the countryside.",
+   "festival_foods": [
+    "dolma, kofta and kebabs at Newroz (around 20–21 March)"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kurdish_cuisine",
+    "https://thekurdishproject.org/history-and-culture/kurdish-culture/kurdish-food",
+    "https://kurdishcentral.org/cuisine/",
+    "https://rudaw.net/english/culture/200320172"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kasa-brinj",
+   "name_english": "Kasa brinj (rice with chicken)",
+   "name_local": "kasa brinj",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "gatherings",
+   "story": "Steamed rice with finely shredded boiled chicken, a dish of Iraqi Kurdistan.",
+   "origin_claimed_by": [
+    "people:kurds"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kurdish_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dolma",
+   "people_id": "people:kurds",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kofte",
+   "people_id": "people:kurds",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kibbeh",
+   "people_id": "people:kurds",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kutle",
+   "people_id": "people:kurds",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kasa-brinj",
+   "people_id": "people:kurds",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

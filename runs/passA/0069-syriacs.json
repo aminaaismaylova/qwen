@@ -1,0 +1,84 @@
+{
+ "peoples": [
+  {
+   "id": "people:syriacs",
+   "name_english": "Syriacs",
+   "name_own_language": "Suryoye (ܣܘܪ̈ܝܝܐ)",
+   "also_known_as": [
+    "Syriac Christians",
+    "Arameans (self-name of some)"
+   ],
+   "language": "Turoyo (Surayt), Classical Syriac, Arabic, Turkish",
+   "religion_main": "Christianity (Syriac Orthodox, Syriac Catholic)",
+   "history_short": "Syriac Christians of Tur Abdin (Mardin, south-east Turkey), north-east Syria and Iraq, with a large diaspora in Sweden and Germany; they share heritage with Assyrians and Chaldeans and are linked here by self-identification.",
+   "food_philosophy": "Grain, lamb, yogurt, herbs and olive oil; long fasts with olive-oil dishes; bulgur kibbeh of Tur Abdin.",
+   "meal_customs": "Fasting meals without animal products; shared table traditions on feast days studied in Mardin.",
+   "festival_foods": [
+    "harissa and pacha at Christmas"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Assyrian_cuisine",
+    "https://gcris.artuklu.edu.tr/server/api/core/bitstreams/94946d97-f3e2-40ea-ae58-50b3d852b573/content",
+    "https://tasteofbeirut.com/kurdish-kibbeh-kuttelk"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kutle",
+   "name_english": "Kutle (bulgur kibbeh dumplings)",
+   "name_local": "kuttelk",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "everyday, feasts",
+   "story": "Bulgur or semolina shells filled with meat, linked to the Christian heritage of Tur Abdin; shared with Kurdish cooking.",
+   "origin_claimed_by": [
+    "people:syriacs",
+    "people:assyrians",
+    "people:kurds"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://tasteofbeirut.com/kurdish-kibbeh-kuttelk"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kutle",
+   "people_id": "people:syriacs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kibbeh",
+   "people_id": "people:syriacs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:harees",
+   "people_id": "people:syriacs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pacha",
+   "people_id": "people:syriacs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kofte",
+   "people_id": "people:syriacs",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,157 @@
+{
+ "peoples": [
+  {
+   "id": "people:tswana",
+   "name_english": "Tswana",
+   "name_own_language": "Batswana",
+   "also_known_as": [
+    "Setswana speakers"
+   ],
+   "language": "Setswana",
+   "religion_main": "Christianity, traditional beliefs (Badimo)",
+   "history_short": "Bantu people of Botswana and South Africa's North West province, with communities in Namibia; cattle-keeping chiefdoms (merafe).",
+   "food_philosophy": "Cattle, sorghum and wild foods (morogo, mopane worms); meat pounded for feasts.",
+   "meal_customs": "Seswaa cooked by men in three-legged pots at weddings and funerals.",
+   "festival_foods": [
+    "seswaa and bogobe at weddings, funerals and Independence Day"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Botswana_cuisine",
+    "https://en.wikipedia.org/wiki/Seswaa",
+    "https://www.discoverafrica.com/blog/local-cuisines-you-have-to-try-in-botswana/",
+    "https://www.ciee.org/index%2Ephp/go-abroad/college-study-abroad/blog/delicately-flavored-dijo-tsa-setswana-setswana-traditonal-food"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:seswaa",
+   "name_english": "Seswaa (pounded meat)",
+   "name_local": "seswaa / loswao",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "weddings, funerals, national days",
+   "story": "Beef or goat boiled with salt until tender and pounded; Botswana's national dish.",
+   "origin_claimed_by": [
+    "people:tswana",
+    "country:BW"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Botswana_cuisine",
+    "https://en.wikipedia.org/wiki/Seswaa",
+    "https://www.discoverafrica.com/blog/local-cuisines-you-have-to-try-in-botswana/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bogobe",
+   "name_english": "Bogobe (sorghum porridge)",
+   "name_local": "bogobe",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Thick sorghum or maize porridge; bogobe jwa lerotse is made with lerotse melon.",
+   "origin_claimed_by": [
+    "people:tswana"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Botswana_cuisine",
+    "https://www.discoverafrica.com/blog/local-cuisines-you-have-to-try-in-botswana/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:morogo",
+   "name_english": "Morogo (wild greens)",
+   "name_local": "morogo",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Wild spinach and leafy greens cooked with onion and tomato.",
+   "origin_claimed_by": [
+    "people:tswana"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Botswana_cuisine",
+    "https://www.ciee.org/index%2Ephp/go-abroad/college-study-abroad/blog/delicately-flavored-dijo-tsa-setswana-setswana-traditonal-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dikgobe",
+   "name_english": "Dikgobe (beans and samp)",
+   "name_local": "dikgobe",
+   "name_local_script": null,
+   "category": "side",
+   "occasion": "funerals, everyday",
+   "story": "Beans cooked with samp or sorghum.",
+   "origin_claimed_by": [
+    "people:tswana"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Botswana_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mopane-worms",
+   "name_english": "Mopane worms",
+   "name_local": "phane",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "seasonal",
+   "story": "Dried caterpillars of the mopane moth, fried or stewed.",
+   "origin_claimed_by": [
+    "country:BW",
+    "country:ZW",
+    "country:ZA"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Botswana_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:seswaa",
+   "people_id": "people:tswana",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bogobe",
+   "people_id": "people:tswana",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:morogo",
+   "people_id": "people:tswana",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dikgobe",
+   "people_id": "people:tswana",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mopane-worms",
+   "people_id": "people:tswana",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,113 @@
+{
+ "peoples": [
+  {
+   "id": "people:vietnamese",
+   "name_english": "Vietnamese (overseas)",
+   "name_own_language": "Người Việt hải ngoại",
+   "also_known_as": [
+    "Việt Kiều"
+   ],
+   "language": "Vietnamese",
+   "religion_main": "Buddhism, Catholicism, ancestor veneration",
+   "history_short": "Overseas Vietnamese communities, mostly formed after 1975 in the US (Little Saigons of Orange County, San Jose, Houston), France, Australia, Canada, and from Soviet-era study and work in Poland, Czechia and Germany. Merge candidate with people:kinh.",
+   "food_philosophy": "Vietnamese home cooking kept and reinvented abroad: pho, banh mi, rice-paper rolls, with hybrids such as the Cajun crawfish boil.",
+   "meal_customs": "Family meals with shared rice and dishes; Tết food traditions kept abroad.",
+   "festival_foods": [
+    "bánh chưng and bánh tét at Tết"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://pbssocal.org/shows/the-migrant-kitchen/vietnamese-immigration-and-its-culinary-influence-on-the-united-states",
+    "https://en.wikipedia.org/wiki/Little_Saigon,_Orange_County",
+    "https://www.scmp.com/lifestyle/food-drink/article/2150615/how-orange-countys-little-saigon-creative-chefs-revolutionised",
+    "https://tryperdiem.com/post/little-saigon-charting-the-rise-of-vietnamese-cuisine-in-orange-county-and-houston"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:kinh"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:banh-xeo",
+   "name_english": "Bánh xèo",
+   "name_local": "bánh xèo",
+   "name_local_script": null,
+   "category": "crepe",
+   "occasion": "street food",
+   "story": "Crisp turmeric rice crepe with pork, shrimp and bean sprouts, wrapped in greens.",
+   "origin_claimed_by": [
+    "people:kinh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://tryperdiem.com/post/little-saigon-charting-the-rise-of-vietnamese-cuisine-in-orange-county-and-houston",
+    "https://www.vice.com/en/article/saigons-food-scene-is-being-transformed-by-the-returning-vietnamese-diaspora"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:banh-cuon",
+   "name_english": "Bánh cuốn",
+   "name_local": "bánh cuốn",
+   "name_local_script": null,
+   "category": "rolls",
+   "occasion": "breakfast",
+   "story": "Thin steamed rice sheets rolled around seasoned pork and mushrooms.",
+   "origin_claimed_by": [
+    "people:kinh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://tryperdiem.com/post/little-saigon-charting-the-rise-of-vietnamese-cuisine-in-orange-county-and-houston"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pho",
+   "people_id": "people:vietnamese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:banh-mi",
+   "people_id": "people:vietnamese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:goi-cuon",
+   "people_id": "people:vietnamese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:com-tam",
+   "people_id": "people:vietnamese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:banh-chung",
+   "people_id": "people:vietnamese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:banh-xeo",
+   "people_id": "people:vietnamese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:banh-cuon",
+   "people_id": "people:vietnamese",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

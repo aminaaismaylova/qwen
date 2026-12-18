@@ -1,0 +1,132 @@
+{
+ "peoples": [
+  {
+   "id": "people:kanuri",
+   "name_english": "Kanuri",
+   "name_own_language": "Kanuri / Kanembu",
+   "also_known_as": [
+    "Beriberi"
+   ],
+   "language": "Kanuri",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Saharan-speaking people of the Lake Chad basin (Borno in Nigeria, Niger, Chad, Cameroon), heirs of the Kanem-Bornu Empire.",
+   "food_philosophy": "Millet, rice, maize and groundnuts with leaf soups and dried meat; royal dishes of the Shehu's court.",
+   "meal_customs": "Food culture tied to the court of the Shehu of Borno; efforts to revive dishes young people no longer know.",
+   "festival_foods": [
+    "ndalayi for royalty"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://dailytrust.com/ndalayi-a-royal-meal-going-extinct",
+    "https://von.gov.ng/borno-revives-indigenous-cuisine-through-youth-training/",
+    "https://en.wikipedia.org/wiki/Kanuri_people",
+    "https://en.wikipedia.org/wiki/Miyar_kuka"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ndalayi",
+   "name_english": "Ndalayi (royal dish)",
+   "name_local": "buri mairi",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "royal court",
+   "story": "Royal dish of the Kanem-Borno court, now rarely made.",
+   "origin_claimed_by": [
+    "people:kanuri"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://dailytrust.com/ndalayi-a-royal-meal-going-extinct"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:miyan-kuka",
+   "name_english": "Miyan kuka (baobab leaf soup)",
+   "name_local": "miyar kuka",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Soup of powdered baobab leaves eaten with tuwo.",
+   "origin_claimed_by": [
+    "people:hausa",
+    "people:kanuri"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://von.gov.ng/borno-revives-indigenous-cuisine-through-youth-training/",
+    "https://en.wikipedia.org/wiki/Miyar_kuka"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dambun-nama",
+   "name_english": "Dambun nama (shredded spiced meat)",
+   "name_local": "dambun nama",
+   "name_local_script": null,
+   "category": "meat",
+   "occasion": "festive, travel",
+   "story": "Pounded, shredded and fried spiced meat.",
+   "origin_claimed_by": [
+    "people:kanuri",
+    "people:hausa"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://von.gov.ng/borno-revives-indigenous-cuisine-through-youth-training/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kilishi",
+   "name_english": "Kilishi (dried spiced meat)",
+   "name_local": "kilishi",
+   "name_local_script": null,
+   "category": "meat",
+   "occasion": "snack",
+   "story": "Thin dried meat coated in groundnut and chilli paste; the dried, long-keeping counterpart of suya.",
+   "origin_claimed_by": [
+    "people:hausa",
+    "people:kanuri"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://von.gov.ng/borno-revives-indigenous-cuisine-through-youth-training/",
+    "https://en.wikipedia.org/wiki/Hausa_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ndalayi",
+   "people_id": "people:kanuri",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:miyan-kuka",
+   "people_id": "people:kanuri",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dambun-nama",
+   "people_id": "people:kanuri",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kilishi",
+   "people_id": "people:kanuri",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

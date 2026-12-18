@@ -1,0 +1,128 @@
+{
+ "peoples": [
+  {
+   "id": "people:tatars-crimean",
+   "name_english": "Crimean Tatars",
+   "name_own_language": "Qırımtatarlar",
+   "also_known_as": [
+    "Qırımlı"
+   ],
+   "language": "Crimean Tatar",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Indigenous Turkic people of Crimea; deported to Central Asia in 1944 and allowed back from 1989; communities in Uzbekistan, Romania, Bulgaria and Turkey. Crimea: annexed by Russia in 2014; internationally recognised as part of Ukraine.",
+   "food_philosophy": "Pastries and pies, lamb, dried fruit; exile brought Uzbek dishes into the cuisine and many dishes were nearly forgotten.",
+   "meal_customs": "Cooking as a way to keep and revive culture in exile.",
+   "festival_foods": [
+    "festive dishes at Qıdırlez and weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crimean_Tatar_cuisine",
+    "https://en.wikipedia.org/wiki/Cheburek",
+    "https://ppu.gov.ua/en/?p=58691",
+    "https://www.gw2ru.com/russian-kitchen/1155-yantyk-delectable-crimean-tatar-pie-cheburek-recipe-photos",
+    "https://globalvoices.org/2023/10/10/while-in-exile-in-lviv-ukraine-a-crimean-tatar-woman-promotes-her-community-through-cuisine/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:tatars"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cheburek",
+   "name_english": "Chiberek (cheburek)",
+   "name_local": "çiberek",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "everyday, street food",
+   "story": "Fried half-moon pastry with meat; national dish of the Crimean Tatars, popular across the former USSR and Turkey.",
+   "origin_claimed_by": [
+    "people:tatars-crimean"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crimean_Tatar_cuisine",
+    "https://en.wikipedia.org/wiki/Cheburek",
+    "https://ppu.gov.ua/en/?p=58691"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:yantyk",
+   "name_english": "Yantyk",
+   "name_local": "yantıq",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "everyday",
+   "story": "Like chiberek but dry-cooked on a griddle and brushed with butter; meat, cheese, potato or herb fillings.",
+   "origin_claimed_by": [
+    "people:tatars-crimean"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.gw2ru.com/russian-kitchen/1155-yantyk-delectable-crimean-tatar-pie-cheburek-recipe-photos",
+    "https://en.wikipedia.org/wiki/Crimean_Tatar_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:burma",
+   "name_english": "Burma (rolled pie)",
+   "name_local": "burma",
+   "name_local_script": null,
+   "category": "pie",
+   "occasion": "festive",
+   "story": "Coiled pie of thin dough with meat or other filling.",
+   "origin_claimed_by": [
+    "people:tatars-crimean"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crimean_Tatar_cuisine",
+    "https://ppu.gov.ua/en/?p=58691"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cheburek",
+   "people_id": "people:tatars-crimean",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:yantyk",
+   "people_id": "people:tatars-crimean",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:burma",
+   "people_id": "people:tatars-crimean",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sarma",
+   "people_id": "people:tatars-crimean",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:plov",
+   "people_id": "people:tatars-crimean",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lagman",
+   "people_id": "people:tatars-crimean",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

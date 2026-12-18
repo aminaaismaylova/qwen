@@ -1,0 +1,129 @@
+{
+ "peoples": [
+  {
+   "id": "people:dominicans-dr",
+   "name_english": "Dominicans",
+   "name_own_language": "Dominicanos",
+   "also_known_as": [],
+   "language": "Spanish",
+   "religion_main": "Christianity (Catholic, Evangelical)",
+   "history_short": "People of the Dominican Republic of Taíno, Spanish and African heritage, with a large diaspora in New York, Puerto Rico, Spain and the Caribbean.",
+   "food_philosophy": "Rice, beans and meat at midday; plantains, tubers and seafood; Taíno, Spanish and African roots.",
+   "meal_customs": "La bandera as the plato del día at lunch; long Sunday sancocho with family.",
+   "festival_foods": [
+    "habichuelas con dulce at Easter (Lent)",
+    "sancocho at celebrations"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+    "https://www.dominicancooking.com/dominican-republic-national-dish",
+    "https://www.barcelo.com/guia-turismo/en/dominican-republic/republica-dominicana/things-to-do/dominican-food/",
+    "https://www.diariolibre.com/gastroclub/la-gastronomia-dominicana-alquimia-de-tres-culturas-GX8257558"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:la-bandera",
+   "name_english": "La bandera dominicana",
+   "name_local": "la bandera",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "daily lunch",
+   "story": "Rice, red beans and stewed meat with salad, named for the flag.",
+   "origin_claimed_by": [
+    "people:dominicans-dr"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+    "https://www.dominicancooking.com/dominican-republic-national-dish"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mangu",
+   "name_english": "Mangú (mashed plantain)",
+   "name_local": "mangú",
+   "name_local_script": null,
+   "category": "breakfast",
+   "occasion": "breakfast",
+   "story": "Mashed green plantains, served as los tres golpes with fried cheese, salami and eggs; traced to African heritage.",
+   "origin_claimed_by": [
+    "people:dominicans-dr"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+    "https://www.dominicancooking.com/dominican-republic-national-dish",
+    "https://www.barcelo.com/guia-turismo/en/dominican-republic/republica-dominicana/things-to-do/dominican-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sancocho",
+   "name_english": "Sancocho",
+   "name_local": "sancocho",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "celebrations, Sunday",
+   "story": "Stew of tubers and meats, eaten in many Latin American countries; the Dominican sancocho de siete carnes uses seven meats.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+    "https://www.dominicancooking.com/dominican-republic-national-dish",
+    "https://www.barcelo.com/guia-turismo/en/dominican-republic/republica-dominicana/things-to-do/dominican-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:habichuelas-con-dulce",
+   "name_english": "Habichuelas con dulce",
+   "name_local": "habichuelas con dulce",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "Lent, Easter",
+   "story": "Sweet cream of red beans with coconut milk, sweet potato and spices.",
+   "origin_claimed_by": [
+    "people:dominicans-dr"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:la-bandera",
+   "people_id": "people:dominicans-dr",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mangu",
+   "people_id": "people:dominicans-dr",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sancocho",
+   "people_id": "people:dominicans-dr",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:habichuelas-con-dulce",
+   "people_id": "people:dominicans-dr",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

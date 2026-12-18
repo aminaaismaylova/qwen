@@ -1,0 +1,113 @@
+{
+ "peoples": [
+  {
+   "id": "people:han-hokkien",
+   "name_english": "Hokkien",
+   "name_own_language": "Hok-ló-lâng / Bân-lâm-lâng",
+   "also_known_as": [
+    "Minnan people",
+    "Hoklo"
+   ],
+   "language": "Hokkien (Southern Min)",
+   "religion_main": "Chinese folk religion, Buddhism, Taoism, Christianity",
+   "history_short": "Southern Min-speaking Han of Xiamen, Quanzhou and Zhangzhou in Fujian, the largest Chinese group in Singapore, Malaysia, the Philippines and Indonesia, and (as Hoklo) in Taiwan.",
+   "food_philosophy": "Seafood, soups and light broths, red rice wine, spring rolls; rich coastal street food carried abroad.",
+   "meal_customs": "Family festive meals; offerings to gods and ancestors.",
+   "festival_foods": [
+    "popiah at Qingming",
+    "bak kut teh in Nanyang communities"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fujian_cuisine",
+    "https://culturepaedia.singaporeccc.org.sg/popular-culture/hokkien-food-in-singapore/",
+    "https://fj.gov.cn/english/cultureandtravel/dining/202604/t20260427_7131884.htm",
+    "https://asianinspirations.com.au/food-knowledge/discover-the-incredible-flavours-of-hokkien-cuisine/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:han"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:oyster-omelette",
+   "name_english": "Oyster omelette",
+   "name_local": "ô-á-chian",
+   "name_local_script": "蚵仔煎",
+   "category": "street food",
+   "occasion": "everyday",
+   "story": "Oysters fried with egg and sweet-potato starch; from Quanzhou along the Fujian coast, now across Taiwan and Southeast Asia.",
+   "origin_claimed_by": [
+    "people:han-hokkien"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fujian_cuisine",
+    "https://culturepaedia.singaporeccc.org.sg/popular-culture/hokkien-food-in-singapore/",
+    "https://fj.gov.cn/english/cultureandtravel/dining/202604/t20260427_7131884.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:popiah",
+   "name_english": "Popiah (fresh spring roll)",
+   "name_local": "po̍h-piáⁿ",
+   "name_local_script": "薄饼",
+   "category": "rolls",
+   "occasion": "Qingming, everyday",
+   "story": "Thin wheat skin rolled around braised turnip, bean sprouts and carrot; lumpia in Indonesia and the Philippines.",
+   "origin_claimed_by": [
+    "people:han-hokkien"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://culturepaedia.singaporeccc.org.sg/popular-culture/hokkien-food-in-singapore/",
+    "https://asianinspirations.com.au/food-knowledge/discover-the-incredible-flavours-of-hokkien-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bak-kut-teh",
+   "name_english": "Bak kut teh",
+   "name_local": "bah-kut-tê",
+   "name_local_script": "肉骨茶",
+   "category": "soup",
+   "occasion": "breakfast",
+   "story": "Pork rib soup with herbs or pepper; Hokkien origin claimed in Port Klang (Malaysia) and Singapore, with no tea in it.",
+   "origin_claimed_by": [
+    "people:han-hokkien",
+    "country:MY",
+    "country:SG"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://culturepaedia.singaporeccc.org.sg/popular-culture/hokkien-food-in-singapore/",
+    "https://fj.gov.cn/english/cultureandtravel/dining/202604/t20260427_7131884.htm"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:oyster-omelette",
+   "people_id": "people:han-hokkien",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:popiah",
+   "people_id": "people:han-hokkien",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bak-kut-teh",
+   "people_id": "people:han-hokkien",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,48 @@
+{
+ "peoples": [
+  {
+   "id": "people:russians-old-believers",
+   "name_english": "Old Believers",
+   "name_own_language": "Staroobryadtsy (Старообрядцы)",
+   "also_known_as": [
+    "Lipovans (Romania)",
+    "Starovery"
+   ],
+   "language": "Russian",
+   "religion_main": "Christianity (Old Rite Orthodox)",
+   "history_short": "Russian Orthodox who rejected the 17th-century church reforms and fled persecution: Lipovans in Romania's Danube Delta, communities in Estonia, Latvia, Lithuania, Moldova, Siberia, the US and South America.",
+   "food_philosophy": "Strict fasting calendar (about 200 fast days a year): one meal on fast days, much fish and grain; avoidance of blood and strangled animals.",
+   "meal_customs": "Separate dishes and no sharing meals with outsiders in strict communities; prayers before and after meals.",
+   "festival_foods": [
+    "blessed coloured eggs and cozonac at Easter (Lipovans)"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://oldbeliever.substack.com/p/fasting-rules",
+    "https://en.wikipedia.org/wiki/Lipovans",
+    "https://www.rferl.org/a/romania-lipovan-russians-old-believers-ethnic-chapple-photos/32951395.html",
+    "https://cyberleninka.ru/article/n/traditional-cuisine-of-the-nekrasov-cossacks"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:russians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:cozonac",
+   "people_id": "people:russians-old-believers",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kulich",
+   "people_id": "people:russians-old-believers",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

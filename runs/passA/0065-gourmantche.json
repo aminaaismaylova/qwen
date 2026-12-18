@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:gourmantche",
+   "name_english": "Gourmantché",
+   "name_own_language": "Gulmanceba",
+   "also_known_as": [
+    "Gurma"
+   ],
+   "language": "Gourmanchéma",
+   "religion_main": "Traditional religion, Islam, Christianity",
+   "history_short": "Gur-speaking farmers of eastern Burkina Faso (Fada N'Gourma) and neighbouring Togo, Benin, Niger and Ghana.",
+   "food_philosophy": "Millet, sorghum and rice farming with cattle; stiff porridge with sauce is the core of the meal.",
+   "meal_customs": "Grain pounded by women in wooden mortars; tô shared from a common dish.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gurma_people",
+    "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+    "https://visiearth.pages.dev/bf/food-culture-and-calendar/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:to",
+   "name_english": "Tô (millet porridge)",
+   "name_local": "tô",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Stiff porridge of millet, sorghum or maize eaten by hand with leaf, okra or tomato sauce; staple of the Mossi, Gourmantché and Fulani.",
+   "origin_claimed_by": [
+    "country:BF"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+    "https://visiearth.pages.dev/bf/food-culture-and-calendar/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dolo",
+   "name_english": "Dolo (millet beer)",
+   "name_local": "dolo",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "markets, ceremonies",
+   "story": "Beer brewed from sorghum or millet.",
+   "origin_claimed_by": [
+    "country:BF"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burkinabe_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:to",
+   "people_id": "people:gourmantche",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dolo",
+   "people_id": "people:gourmantche",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

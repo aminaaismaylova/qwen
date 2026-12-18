@@ -1,0 +1,58 @@
+{
+ "peoples": [
+  {
+   "id": "people:twa",
+   "name_english": "Twa (Batwa)",
+   "name_own_language": "Batwa",
+   "also_known_as": [
+    "Great Lakes Twa"
+   ],
+   "language": "Kinyarwanda, Kirundi, Rukiga and other local languages",
+   "religion_main": "Traditional beliefs, Christianity",
+   "history_short": "Forest hunter-gatherers of the Great Lakes region (Rwanda, Burundi, Uganda, DR Congo), recognised internationally as a marginalised Indigenous people; many were evicted when forests became national parks.",
+   "food_philosophy": "Wild honey, fruits, roots, tubers and game from the forest; now mostly farm food after displacement.",
+   "meal_customs": "Honey gathering with knowledge of bee species; shared forest foods.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/batwa-honey/",
+    "https://en.wikipedia.org/wiki/Twa",
+    "https://gorillahighlands.com/batwa-pygmies-history-and-present/",
+    "https://eprints.whiterose.ac.uk/179191/1/nutrients-13-03503.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:batwa-honey",
+   "name_english": "Batwa wild honey",
+   "name_local": "ubuki",
+   "name_local_script": null,
+   "category": "honey",
+   "occasion": "everyday, medicine",
+   "story": "Wild forest honey gathered from trees and anthills; listed on Slow Food's Ark of Taste.",
+   "origin_claimed_by": [
+    "people:twa"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/batwa-honey/",
+    "https://en.wikipedia.org/wiki/Twa",
+    "https://gorillahighlands.com/batwa-pygmies-history-and-present/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:batwa-honey",
+   "people_id": "people:twa",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

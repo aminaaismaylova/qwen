@@ -1,0 +1,47 @@
+{
+ "peoples": [
+  {
+   "id": "people:amazigh-riffian",
+   "name_english": "Riffians",
+   "name_own_language": "Irifiyen",
+   "also_known_as": [
+    "Rifians",
+    "Rif Berbers"
+   ],
+   "language": "Tarifit (Riffian Berber)",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Amazigh people of the Rif mountains of northern Morocco, with a large diaspora in the Netherlands, Belgium, Spain and Germany since the 1960s.",
+   "food_philosophy": "Amazigh mountain and coastal cooking of grains, olive oil, legumes and fish; Rif-specific dishes are poorly documented in the sources found.",
+   "meal_customs": "Shared bowl meals; hospitality with dates and milk.",
+   "festival_foods": [
+    "harvest foods at Yennayer (Amazigh New Year)"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Berber_cuisine",
+    "https://en.wikipedia.org/wiki/Tarifit",
+    "https://en.wikipedia.org/wiki/Rif"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:amazigh"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:couscous",
+   "people_id": "people:amazigh-riffian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tagine",
+   "people_id": "people:amazigh-riffian",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

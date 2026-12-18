@@ -1,0 +1,132 @@
+{
+ "peoples": [
+  {
+   "id": "people:bakongo",
+   "name_english": "Bakongo",
+   "name_own_language": "Bakongo / Esikongo",
+   "also_known_as": [
+    "Kongo"
+   ],
+   "language": "Kikongo (Kituba)",
+   "religion_main": "Christianity (Catholic, Protestant, Kimbanguist), traditional beliefs",
+   "history_short": "Bantu people of the former Kingdom of Kongo along the Atlantic coast: Kongo Central (DR Congo), southern Republic of Congo and northern Angola.",
+   "food_philosophy": "Cassava in every form, palm oil and palm butter, river fish and leaves.",
+   "meal_customs": "Kwanga with almost every meal; shared pot of saka-saka.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Congolese_cuisine",
+    "https://en.wikipedia.org/wiki/Chikwangue",
+    "https://en.wikipedia.org/wiki/Moambe",
+    "https://en.wikipedia.org/wiki/Angolan_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:chikwangue",
+   "name_english": "Chikwangue (kwanga)",
+   "name_local": "kwanga",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Fermented cassava bread cooked in leaves.",
+   "origin_claimed_by": [
+    "country:CD",
+    "country:CG"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Congolese_cuisine",
+    "https://en.wikipedia.org/wiki/Chikwangue"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:saka-saka",
+   "name_english": "Saka-saka (pondu)",
+   "name_local": "saka-saka / pondu",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Pounded cassava leaves cooked in palm oil with dried fish or meat.",
+   "origin_claimed_by": [
+    "country:CD",
+    "country:CG"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Congolese_cuisine",
+    "https://unwto.org/africa/african-gastronomy/republic-of-congo"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:poulet-moambe",
+   "name_english": "Poulet moambe",
+   "name_local": "moambe",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Sunday, celebrations",
+   "story": "Chicken in palm-nut butter sauce; called the national dish of DR Congo and Angola.",
+   "origin_claimed_by": [
+    "country:CD",
+    "country:AO",
+    "country:CG"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moambe",
+    "https://en.wikipedia.org/wiki/Angolan_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:liboke",
+   "name_english": "Kongo nganda (fish in leaves)",
+   "name_local": "liboke",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Fish with vegetables cooked in leaves, from downriver of Kinshasa, eaten with kwanga.",
+   "origin_claimed_by": [
+    "people:bakongo"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Congolese_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:chikwangue",
+   "people_id": "people:bakongo",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:saka-saka",
+   "people_id": "people:bakongo",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:poulet-moambe",
+   "people_id": "people:bakongo",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:liboke",
+   "people_id": "people:bakongo",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

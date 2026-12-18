@@ -1,0 +1,109 @@
+{
+ "peoples": [
+  {
+   "id": "people:han-teochew",
+   "name_english": "Teochew",
+   "name_own_language": "Diê⁵ziu¹ nang⁵",
+   "also_known_as": [
+    "Chaozhou people",
+    "Chiuchow"
+   ],
+   "language": "Teochew (Southern Min)",
+   "religion_main": "Chinese folk religion, Buddhism",
+   "history_short": "Han people of the Chaoshan region of eastern Guangdong, with large communities in Thailand, Singapore, Cambodia, Malaysia and Vietnam.",
+   "food_philosophy": "Light, clean flavours; braising in master stock (lou); seafood; rice porridge with many small dishes.",
+   "meal_customs": "Gongfu tea after meals; family porridge suppers.",
+   "festival_foods": [
+    "braised goose at festivals ('no goose, no feast')"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Teochew_cuisine",
+    "https://en.wikipedia.org/wiki/Teochew_porridge",
+    "https://culturepaedia.singaporeccc.org.sg/popular-culture/teochew-food-in-singapore/",
+    "https://www.roots.gov.sg/en/ich-landing/ich/kway-chap"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:han"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:teochew-braised-goose",
+   "name_english": "Teochew braised goose",
+   "name_local": "lou ga",
+   "name_local_script": "卤鹅",
+   "category": "main",
+   "occasion": "festivals",
+   "story": "Goose braised in spiced master stock, served with tofu and goose vinegar.",
+   "origin_claimed_by": [
+    "people:han-teochew"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Teochew_cuisine",
+    "https://culturepaedia.singaporeccc.org.sg/popular-culture/teochew-food-in-singapore/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:teochew-porridge",
+   "name_english": "Teochew porridge (muay)",
+   "name_local": "mue",
+   "name_local_script": "潮州糜",
+   "category": "rice",
+   "occasion": "supper",
+   "story": "Watery rice porridge with whole grains, served with salted egg, braised pork, fish and pickles.",
+   "origin_claimed_by": [
+    "people:han-teochew"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Teochew_porridge",
+    "https://culturepaedia.singaporeccc.org.sg/popular-culture/teochew-food-in-singapore/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kway-chap",
+   "name_english": "Kway chap",
+   "name_local": "kuê chap",
+   "name_local_script": "粿汁",
+   "category": "noodles",
+   "occasion": "everyday",
+   "story": "Broad rice sheets in broth with braised pork, offal, tofu and eggs; listed as Teochew-origin heritage in Singapore.",
+   "origin_claimed_by": [
+    "people:han-teochew"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://culturepaedia.singaporeccc.org.sg/popular-culture/teochew-food-in-singapore/",
+    "https://www.roots.gov.sg/en/ich-landing/ich/kway-chap"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:teochew-braised-goose",
+   "people_id": "people:han-teochew",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:teochew-porridge",
+   "people_id": "people:han-teochew",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kway-chap",
+   "people_id": "people:han-teochew",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

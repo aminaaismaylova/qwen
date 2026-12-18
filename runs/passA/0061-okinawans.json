@@ -1,0 +1,112 @@
+{
+ "peoples": [
+  {
+   "id": "people:okinawans",
+   "name_english": "Okinawans (Ryukyuans)",
+   "name_own_language": "Uchinanchu",
+   "also_known_as": [
+    "Ryukyuans"
+   ],
+   "language": "Okinawan (Uchinaaguchi) and other Ryukyuan languages, Japanese",
+   "religion_main": "Ryukyuan indigenous religion, Buddhism",
+   "history_short": "Indigenous people of the Ryukyu Islands, once the Ryukyu Kingdom (annexed by Japan in 1879); large emigrant communities in Hawai'i, Brazil, Peru, Argentina and Bolivia. Indigenous status is not recognised by the Japanese state.",
+   "food_philosophy": "Pork 'from the squeal to the tail', bitter melon, tofu, seaweed and sweet potato; food as medicine (nuchi gusui).",
+   "meal_customs": "Shared mixed dishes (champuru); awamori with guests; family food offerings at the ancestral tomb.",
+   "festival_foods": [
+    "rafute and pork dishes at New Year and Obon",
+    "dishes for Shīmī (Qingming) tomb gatherings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Okinawan_cuisine",
+    "https://www.japan.travel/en/ca/cuisine/okinawa/",
+    "https://amp.cnn.com/cnn/travel/article/okinawa-restaurant-order/index.html",
+    "https://theculturetrip.com/asia/japan/articles/top-7-okinawa-s-dishes-that-are-beyond-japanese-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:goya-champuru",
+   "name_english": "Goya champuru",
+   "name_local": "gōyā chanpurū",
+   "name_local_script": "ゴーヤーチャンプルー",
+   "category": "stir-fry",
+   "occasion": "everyday",
+   "story": "Stir-fry of bitter melon with tofu, egg and pork; champuru means 'mixed'.",
+   "origin_claimed_by": [
+    "people:okinawans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Okinawan_cuisine",
+    "https://www.japan.travel/en/ca/cuisine/okinawa/",
+    "https://amp.cnn.com/cnn/travel/article/okinawa-restaurant-order/index.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rafute",
+   "name_english": "Rafute (braised pork belly)",
+   "name_local": "rafutē",
+   "name_local_script": "ラフテー",
+   "category": "main",
+   "occasion": "celebrations",
+   "story": "Pork belly braised in soy sauce, brown sugar and awamori.",
+   "origin_claimed_by": [
+    "people:okinawans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Okinawan_cuisine",
+    "https://www.japan.travel/en/ca/cuisine/okinawa/",
+    "https://amp.cnn.com/cnn/travel/article/okinawa-restaurant-order/index.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:okinawa-soba",
+   "name_english": "Okinawa soba",
+   "name_local": "Uchinaa suba",
+   "name_local_script": "沖縄そば",
+   "category": "noodles",
+   "occasion": "everyday",
+   "story": "Thick wheat noodles in pork and bonito broth, despite the name not of buckwheat; soki soba is topped with braised pork ribs.",
+   "origin_claimed_by": [
+    "people:okinawans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Okinawan_cuisine",
+    "https://www.japan.travel/en/ca/cuisine/okinawa/",
+    "https://amp.cnn.com/cnn/travel/article/okinawa-restaurant-order/index.html",
+    "https://theculturetrip.com/asia/japan/articles/top-7-okinawa-s-dishes-that-are-beyond-japanese-cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:goya-champuru",
+   "people_id": "people:okinawans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rafute",
+   "people_id": "people:okinawans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:okinawa-soba",
+   "people_id": "people:okinawans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

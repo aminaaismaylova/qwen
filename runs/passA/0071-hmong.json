@@ -1,0 +1,108 @@
+{
+ "peoples": [
+  {
+   "id": "people:hmong",
+   "name_english": "Hmong",
+   "name_own_language": "Hmoob",
+   "also_known_as": [],
+   "language": "Hmong (Hmoob Dawb, Moob Leeg)",
+   "religion_main": "Animism and ancestor worship (shamanism), Christianity",
+   "history_short": "Highland people of southern China, Laos, Vietnam and Thailand; after the war in Laos many resettled as refugees from 1975 in the US (Minnesota, California, Wisconsin), France and Australia.",
+   "food_philosophy": "Rice at every meal, boiled meats with fresh herbs, hot pepper dips; herbs also used as medicine.",
+   "meal_customs": "Food as offering to ancestors and in healing ceremonies; whole-chicken dishes for rituals.",
+   "festival_foods": [
+    "boiled chicken with herbs and roast pig at Hmong New Year",
+    "Hmong sausage at gatherings"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hmong_cuisine",
+    "https://seward.coop/hmong-new-year/",
+    "https://www.npr.org/sections/thesalt/2017/11/27/564106989/in-minnesota-an-ambassador-for-hmong-culture-and-culinary-traditions",
+    "https://statehornet.com/2023/11/food-dishes-hmong-community-2023"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:hmong-herbal-chicken",
+   "name_english": "Boiled chicken with herbs",
+   "name_local": "nqaij qaib hau",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "New Year, healing rituals, postpartum",
+   "story": "Whole chicken boiled with lemongrass and a bundle of herbs; the most important Hmong dish.",
+   "origin_claimed_by": [
+    "people:hmong"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hmong_cuisine",
+    "https://seward.coop/hmong-new-year/",
+    "https://www.npr.org/sections/thesalt/2017/11/27/564106989/in-minnesota-an-ambassador-for-hmong-culture-and-culinary-traditions"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:larb",
+   "name_english": "Larb (laab)",
+   "name_local": "laab",
+   "name_local_script": null,
+   "category": "salad",
+   "occasion": "everyday, New Year",
+   "story": "Minced meat with toasted ground rice, lime, chilli and herbs; national dish of Laos, also Isan Thai and Hmong.",
+   "origin_claimed_by": [
+    "country:LA",
+    "people:lao"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Larb",
+    "https://en.wikipedia.org/wiki/Hmong_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hmong-sausage",
+   "name_english": "Hmong sausage",
+   "name_local": "nqaij npuas hnyuv",
+   "name_local_script": null,
+   "category": "meat",
+   "occasion": "New Year, gatherings",
+   "story": "Pork sausage with lemongrass, ginger and chilli.",
+   "origin_claimed_by": [
+    "people:hmong"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hmong_cuisine",
+    "https://statehornet.com/2023/11/food-dishes-hmong-community-2023"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:hmong-herbal-chicken",
+   "people_id": "people:hmong",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:larb",
+   "people_id": "people:hmong",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hmong-sausage",
+   "people_id": "people:hmong",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
