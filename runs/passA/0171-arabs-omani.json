@@ -1,0 +1,137 @@
+{
+ "peoples": [
+  {
+   "id": "people:arabs-omani",
+   "name_english": "Omani Arabs",
+   "name_own_language": "Al-ʿUmāniyyūn (العمانيون)",
+   "also_known_as": [],
+   "language": "Arabic (Omani)",
+   "religion_main": "Islam (Ibadi, Sunni)",
+   "history_short": "Arabic-speaking people of Oman, a seafaring nation whose empire reached Zanzibar and the East African coast, where Omani-descended communities remain.",
+   "food_philosophy": "Rice, meat and fish with gentle spicing; dates, coffee and halwa at the heart of hospitality.",
+   "meal_customs": "Kahwa with dates and halwa offered to every guest.",
+   "festival_foods": [
+    "shuwa at Eid",
+    "harees at weddings and Ramadan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/middle-east/oman/articles/10-traditional-omani-dishes-you-need-to-try",
+    "https://en.wikipedia.org/wiki/Omani_cuisine",
+    "https://www.intrepidtravel.com/adventures/traditional-omani-food/",
+    "https://roughguides.com/oman/eating-drinking"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:arabs"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:shuwa",
+   "name_english": "Shuwa",
+   "name_local": "شواء",
+   "name_local_script": null,
+   "category": "meat",
+   "occasion": "Eid",
+   "story": "Lamb or goat marinated in spices, wrapped in leaves and cooked up to two days in an underground pit; national dish.",
+   "origin_claimed_by": [
+    "people:arabs-omani"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/middle-east/oman/articles/10-traditional-omani-dishes-you-need-to-try",
+    "https://en.wikipedia.org/wiki/Omani_cuisine",
+    "https://www.intrepidtravel.com/adventures/traditional-omani-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mashuai",
+   "name_english": "Mashuai",
+   "name_local": "مشوي",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Spit-roasted whole kingfish with lemon rice.",
+   "origin_claimed_by": [
+    "people:arabs-omani"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://theculturetrip.com/middle-east/oman/articles/10-traditional-omani-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:omani-kahwa",
+   "name_english": "Omani kahwa",
+   "name_local": "قهوة عمانية",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "hospitality",
+   "story": "Light coffee with cardamom served with dates and halwa.",
+   "origin_claimed_by": [
+    "people:arabs-omani"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/middle-east/oman/articles/10-traditional-omani-dishes-you-need-to-try",
+    "https://www.intrepidtravel.com/adventures/traditional-omani-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:omani-halwa",
+   "name_english": "Omani halwa",
+   "name_local": "حلوى عمانية",
+   "name_local_script": null,
+   "category": "sweet",
+   "occasion": "hospitality, Eid",
+   "story": "Wheat-starch, sugar and ghee sweet with rosewater and saffron, stirred for hours in copper pots.",
+   "origin_claimed_by": [
+    "people:arabs-omani"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.intrepidtravel.com/adventures/traditional-omani-food/",
+    "https://roughguides.com/oman/eating-drinking"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:shuwa",
+   "people_id": "people:arabs-omani",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:harees",
+   "people_id": "people:arabs-omani",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mashuai",
+   "people_id": "people:arabs-omani",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:omani-kahwa",
+   "people_id": "people:arabs-omani",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:omani-halwa",
+   "people_id": "people:arabs-omani",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -208,13 +208,13 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 207,PEOPLE,people:pamiris,Pamiri peoples of Badakhshan,pending,2026-12-18T09:07:26+00:00,1,
 208,PEOPLE,people:qizilbash,minority of Kabul and Herat,pending,2026-12-18T09:07:26+00:00,0,
 209,PEOPLE,people:arabs-afghan,Arab communities of northern Afghanistan,pending,2026-12-18T09:07:26+00:00,0,people:arabs
-210,PEOPLE,people:brahuis,Brahui minority in the south,pending,2026-12-18T09:07:26+00:00,0,
-211,PEOPLE,people:gujjars,pastoral Gujjar communities,pending,2026-12-18T09:07:26+00:00,0,
+210,PEOPLE,people:brahuis,Brahui minority in the south,done,2026-12-18T09:07:26+00:00,0,
+211,PEOPLE,people:gujjars,pastoral Gujjar communities,done,2026-12-18T09:07:26+00:00,0,
 212,PEOPLE,people:albanians,majority people of Albania,done,2026-12-18T09:07:52+00:00,0,
 213,PEOPLE,people:greeks,largest minority of Albania,done,2026-12-18T09:07:52+00:00,0,
 214,PEOPLE,people:aromanians,recognised minority of Albania,done,2026-12-18T09:07:52+00:00,0,
 215,PEOPLE,people:roma-balkan,recognised minority of Albania,done,2026-12-18T09:07:52+00:00,0,people:roma
-216,PEOPLE,people:balkan-egyptians,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00,0,
+216,PEOPLE,people:balkan-egyptians,recognised minority of Albania,done,2026-12-18T09:07:52+00:00,0,
 217,PEOPLE,people:macedonians,recognised minority of Albania,done,2026-12-18T09:07:52+00:00,0,
 218,PEOPLE,people:montenegrins,recognised minority of Albania,done,2026-12-18T09:07:52+00:00,0,
 219,PEOPLE,people:serbs,recognised minority of Albania,done,2026-12-18T09:07:52+00:00,0,
@@ -222,7 +222,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 221,PEOPLE,people:bulgarians,recognised minority of Albania,done,2026-12-18T09:07:52+00:00,0,
 222,PEOPLE,people:gorani,Gorani community of north-east Albania,done,2026-12-18T09:07:52+00:00,0,
 223,PEOPLE,people:arabs-algerian,majority people of Algeria,done,2026-12-18T09:08:15+00:00,0,people:arabs
-224,PEOPLE,people:amazigh-kabyle,largest Amazigh people of Algeria,pending,2026-12-18T09:08:15+00:00,0,people:amazigh
+224,PEOPLE,people:amazigh-kabyle,largest Amazigh people of Algeria,done,2026-12-18T09:08:15+00:00,0,people:amazigh
 225,PEOPLE,people:amazigh-chaoui,Amazigh people of the Aurès,pending,2026-12-18T09:08:15+00:00,0,people:amazigh
 226,PEOPLE,people:amazigh-mozabite,Amazigh people of the M'zab,pending,2026-12-18T09:08:15+00:00,0,people:amazigh
 227,PEOPLE,people:tuareg,Amazigh people of the Sahara,done,2026-12-18T09:08:15+00:00,0,people:amazigh
@@ -1024,7 +1024,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1965,PEOPLE,people:livonians,indigenous people in Latvia,pending,2026-12-18T10:28:02+00:00,0,
 1966,PEOPLE,people:alawites,minority people in Lebanon,pending,2026-12-18T10:28:02+00:00,0,
 1967,PEOPLE,people:basotho,majority people in Lesotho,done,2026-12-18T10:28:02+00:00,0,
-1968,PEOPLE,people:xhosa,minority people in Lesotho,pending,2026-12-18T10:28:02+00:00,0,
+1968,PEOPLE,people:xhosa,minority people in Lesotho,done,2026-12-18T10:28:02+00:00,0,
 1969,PEOPLE,people:baphuthi,minority people in Lesotho,pending,2026-12-18T10:28:02+00:00,0,
 1970,PEOPLE,people:grebo,indigenous people in Liberia,pending,2026-12-18T10:28:02+00:00,0,
 1971,PEOPLE,people:gio,indigenous people in Liberia,pending,2026-12-18T10:28:02+00:00,0,
@@ -1057,8 +1057,8 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2002,PEOPLE,people:antaisaka,indigenous people in Madagascar,pending,2026-12-18T10:30:43+00:00,0,
 2003,PEOPLE,people:karana,minority people in Madagascar,pending,2026-12-18T10:30:43+00:00,0,
 2004,PEOPLE,people:chinese-malagasy,minority people in Madagascar,pending,2026-12-18T10:30:43+00:00,0,people:han
-2006,PEOPLE,people:chewa,majority people in Malawi,pending,2026-12-18T10:30:43+00:00,0,
-2007,PEOPLE,people:lomwe,majority people in Malawi,pending,2026-12-18T10:30:43+00:00,0,
+2006,PEOPLE,people:chewa,majority people in Malawi,done,2026-12-18T10:30:43+00:00,0,
+2007,PEOPLE,people:lomwe,majority people in Malawi,done,2026-12-18T10:30:43+00:00,0,
 2008,PEOPLE,people:wayao,indigenous people in Malawi,pending,2026-12-18T10:30:43+00:00,0,
 2009,PEOPLE,people:ngoni,indigenous people in Malawi,pending,2026-12-18T10:30:43+00:00,0,
 2010,PEOPLE,people:tumbuka,indigenous people in Malawi,pending,2026-12-18T10:30:43+00:00,0,
@@ -1088,9 +1088,9 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2037,PEOPLE,people:bozo,indigenous people in Mali,pending,2026-12-18T10:30:43+00:00,0,
 2038,PEOPLE,people:gozitans,minority people in Malta,pending,2026-12-18T10:30:43+00:00,0,people:maltese
 2040,PEOPLE,people:marshallese,majority people in Marshall Islands,pending,2026-12-18T10:30:43+00:00,0,
-2041,PEOPLE,people:haratine,majority people in Mauritania,pending,2026-12-18T10:30:43+00:00,0,
+2041,PEOPLE,people:haratine,majority people in Mauritania,done,2026-12-18T10:30:43+00:00,0,
 2042,PEOPLE,people:beydane,majority people in Mauritania,pending,2026-12-18T10:30:43+00:00,0,
-2043,PEOPLE,people:halpulaar,indigenous people in Mauritania,pending,2026-12-18T10:30:43+00:00,0,
+2043,PEOPLE,people:halpulaar,indigenous people in Mauritania,done,2026-12-18T10:30:43+00:00,0,
 2044,PEOPLE,people:imraguen,indigenous people in Mauritania,pending,2026-12-18T10:30:43+00:00,0,
 2045,PEOPLE,people:indo-mauritians,majority people in Mauritius,pending,2026-12-18T10:30:43+00:00,1,
 2046,PEOPLE,people:creoles-mauritian,majority people in Mauritius,pending,2026-12-18T10:30:43+00:00,0,
@@ -1141,7 +1141,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2104,PEOPLE,people:cucapa,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
 2105,PEOPLE,people:afro-mexicans,minority people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
 2106,PEOPLE,people:chinese-mexicans,diaspora people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:han
-2108,PEOPLE,people:moldovans,majority people in Moldova,pending,2026-12-18T16:55:58+00:00,0,
+2108,PEOPLE,people:moldovans,majority people in Moldova,done,2026-12-18T16:55:58+00:00,0,
 2109,PEOPLE,people:gagauz,indigenous people in Moldova,pending,2026-12-18T16:55:58+00:00,0,
 2110,PEOPLE,people:monegasques,majority people in Monaco,pending,2026-12-18T16:55:58+00:00,0,
 2111,PEOPLE,people:khalkha,majority people in Mongolia,pending,2026-12-18T16:55:58+00:00,0,people:mongols
@@ -1160,7 +1160,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2133,PEOPLE,people:makhuwa,majority people in Mozambique,pending,2026-12-18T16:55:58+00:00,0,
 2134,PEOPLE,people:tsonga,majority people in Mozambique,pending,2026-12-18T16:55:58+00:00,1,
 2135,PEOPLE,people:ndau,indigenous people in Mozambique,pending,2026-12-18T16:55:58+00:00,0,people:shona
-2136,PEOPLE,people:shona,parent entry (shared culture of its children),pending,2026-12-18T16:55:58+00:00,0,
+2136,PEOPLE,people:shona,parent entry (shared culture of its children),done,2026-12-18T16:55:58+00:00,0,
 2138,PEOPLE,people:makonde,indigenous people in Mozambique,pending,2026-12-18T16:55:58+00:00,0,
 2139,PEOPLE,people:chuabo,indigenous people in Mozambique,pending,2026-12-18T16:55:58+00:00,0,
 2140,PEOPLE,people:mozambican-asians,minority people in Mozambique,pending,2026-12-18T16:55:58+00:00,1,
@@ -1229,8 +1229,8 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2208,PEOPLE,people:christians-punjabi,minority people in Pakistan,pending,2026-12-18T16:58:01+00:00,0,
 2209,PEOPLE,people:indo-dutch,diaspora people in Netherlands,pending,2026-12-18T17:01:29+00:00,0,
 2210,PEOPLE,people:moluccans,diaspora people in Netherlands,pending,2026-12-18T17:01:29+00:00,0,
-2211,PEOPLE,people:surinamese-creoles,diaspora people in Netherlands,pending,2026-12-18T17:01:29+00:00,0,
-2212,PEOPLE,people:indo-surinamese,diaspora people in Netherlands,pending,2026-12-18T17:01:29+00:00,0,
+2211,PEOPLE,people:surinamese-creoles,diaspora people in Netherlands,done,2026-12-18T17:01:29+00:00,0,
+2212,PEOPLE,people:indo-surinamese,diaspora people in Netherlands,done,2026-12-18T17:01:29+00:00,0,
 2213,PEOPLE,people:javanese-surinamese,diaspora people in Netherlands,pending,2026-12-18T17:01:29+00:00,0,
 2214,PEOPLE,people:dutch-caribbean-creoles,diaspora people in Netherlands,pending,2026-12-18T17:01:29+00:00,0,
 2215,PEOPLE,people:chinese-dutch,diaspora people in Netherlands,pending,2026-12-18T17:01:29+00:00,0,
@@ -1248,11 +1248,11 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2228,PEOPLE,people:arabs-diffa,minority people in Niger,pending,2026-12-18T17:01:29+00:00,0,
 2229,PEOPLE,people:chinese-north-korean,diaspora people in North Korea,pending,2026-12-18T17:01:29+00:00,0,
 2230,PEOPLE,people:torbesh,minority people in North Macedonia,pending,2026-12-18T17:01:29+00:00,0,
-2231,PEOPLE,people:norwegians,majority people in Norway,pending,2026-12-18T17:01:29+00:00,0,
+2231,PEOPLE,people:norwegians,majority people in Norway,done,2026-12-18T17:01:29+00:00,0,
 2232,PEOPLE,people:kvens,minority people in Norway,pending,2026-12-18T17:01:29+00:00,0,
 2233,PEOPLE,people:forest-finns,minority people in Norway,pending,2026-12-18T17:01:29+00:00,0,
 2234,PEOPLE,people:romani-tater,minority people in Norway,pending,2026-12-18T17:01:29+00:00,0,
-2235,PEOPLE,people:arabs-omani,majority people in Oman,pending,2026-12-18T17:01:29+00:00,0,
+2235,PEOPLE,people:arabs-omani,majority people in Oman,done,2026-12-18T17:01:29+00:00,0,
 2236,PEOPLE,people:lawatiya,minority people in Oman,pending,2026-12-18T17:01:29+00:00,0,
 2237,PEOPLE,people:jibbali,indigenous people in Oman,pending,2026-12-18T17:01:29+00:00,0,
 2238,PEOPLE,people:mehri,indigenous people in Oman,pending,2026-12-18T17:01:29+00:00,0,
@@ -1368,7 +1368,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2353,PEOPLE,people:tongas,minority people in Sao Tome and Principe,pending,2026-12-18T17:08:35+00:00,0,
 2354,PEOPLE,people:minue,minority people in Sao Tome and Principe,pending,2026-12-18T17:08:35+00:00,0,
 2355,PEOPLE,people:arabs-saudi,majority people in Saudi Arabia,pending,2026-12-18T17:08:35+00:00,1,
-2356,PEOPLE,people:hadramis,minority people in Saudi Arabia,pending,2026-12-18T17:08:35+00:00,0,
+2356,PEOPLE,people:hadramis,minority people in Saudi Arabia,done,2026-12-18T17:08:35+00:00,0,
 2357,PEOPLE,people:lebou,indigenous people in Senegal,pending,2026-12-18T17:08:35+00:00,0,
 2358,PEOPLE,people:bunjevci,minority people in Serbia,pending,2026-12-18T17:08:35+00:00,0,
 2359,PEOPLE,people:vlachs-timok,minority people in Serbia,pending,2026-12-18T17:08:35+00:00,0,
@@ -1406,7 +1406,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2393,PEOPLE,people:griqua,indigenous people in South Africa,pending,2026-12-18T17:27:12+00:00,0,
 2394,PEOPLE,people:jeju-islanders,minority people in South Korea,pending,2026-12-18T17:27:12+00:00,0,people:koreans
 2396,PEOPLE,people:chinese-south-korean,diaspora people in South Korea,pending,2026-12-18T17:27:12+00:00,0,
-2397,PEOPLE,people:dinka,majority people in South Sudan,pending,2026-12-18T17:27:12+00:00,0,
+2397,PEOPLE,people:dinka,majority people in South Sudan,done,2026-12-18T17:27:12+00:00,0,
 2398,PEOPLE,people:shilluk,indigenous people in South Sudan,pending,2026-12-18T17:27:12+00:00,0,
 2399,PEOPLE,people:azande,indigenous people in South Sudan,pending,2026-12-18T17:27:12+00:00,0,
 2400,PEOPLE,people:bari,indigenous people in South Sudan,pending,2026-12-18T17:27:12+00:00,0,
@@ -1439,7 +1439,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2428,PEOPLE,people:lokono,indigenous people in Suriname,pending,2026-12-18T18:57:24+00:00,0,
 2429,PEOPLE,people:wayana,indigenous people in Suriname,pending,2026-12-18T18:57:24+00:00,0,
 2430,PEOPLE,people:tiriyo,indigenous people in Suriname,pending,2026-12-18T18:57:24+00:00,0,
-2431,PEOPLE,people:swedes,majority people in Sweden,pending,2026-12-18T18:57:24+00:00,0,
+2431,PEOPLE,people:swedes,majority people in Sweden,done,2026-12-18T18:57:24+00:00,0,
 2432,PEOPLE,people:tornedalians,minority people in Sweden,pending,2026-12-18T18:57:24+00:00,0,
 2433,PEOPLE,people:sweden-finns,minority people in Sweden,pending,2026-12-18T18:57:24+00:00,0,people:finns
 2435,PEOPLE,people:swiss-german,majority people in Switzerland,pending,2026-12-18T18:57:24+00:00,0,people:swiss
@@ -1508,7 +1508,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2511,PEOPLE,people:krymchaks,indigenous people in Ukraine,pending,2026-12-18T19:06:06+00:00,0,
 2512,PEOPLE,people:greeks-azov,minority people in Ukraine,pending,2026-12-18T19:06:06+00:00,0,people:greeks
 2514,PEOPLE,people:arabs-emirati,majority people in United Arab Emirates,pending,2026-12-18T19:06:06+00:00,0,
-2515,PEOPLE,people:english,majority people in United Kingdom,pending,2026-12-18T19:06:06+00:00,0,
+2515,PEOPLE,people:english,majority people in United Kingdom,done,2026-12-18T19:06:06+00:00,0,
 2516,PEOPLE,people:scots,majority people in United Kingdom,pending,2026-12-18T19:06:06+00:00,0,
 2517,PEOPLE,people:cornish,indigenous people in United Kingdom,pending,2026-12-18T19:06:06+00:00,0,
 2518,PEOPLE,people:ulster-scots,minority people in United Kingdom,pending,2026-12-18T19:06:06+00:00,0,
@@ -1540,7 +1540,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2546,PEOPLE,people:soqotri,indigenous people in Yemen,pending,2026-12-18T19:52:42+00:00,0,
 2547,PEOPLE,people:muhamasheen,minority people in Yemen,pending,2026-12-18T19:52:42+00:00,0,
 2548,PEOPLE,people:bemba,majority people in Zambia,pending,2026-12-18T19:52:42+00:00,0,
-2549,PEOPLE,people:tonga-zambezi,majority people in Zambia,pending,2026-12-18T19:52:42+00:00,0,
+2549,PEOPLE,people:tonga-zambezi,majority people in Zambia,done,2026-12-18T19:52:42+00:00,0,
 2550,PEOPLE,people:nsenga,minority people in Zambia,pending,2026-12-18T19:52:42+00:00,0,
 2551,PEOPLE,people:lala,minority people in Zambia,pending,2026-12-18T19:52:42+00:00,0,
 2552,PEOPLE,people:kaonde,minority people in Zambia,pending,2026-12-18T19:52:42+00:00,0,

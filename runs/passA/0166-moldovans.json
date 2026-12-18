@@ -1,0 +1,95 @@
+{
+ "peoples": [
+  {
+   "id": "people:moldovans",
+   "name_english": "Moldovans",
+   "name_own_language": "Moldoveni",
+   "also_known_as": [],
+   "language": "Romanian (called Moldovan by some)",
+   "religion_main": "Christianity (Orthodox)",
+   "history_short": "Majority people of Moldova; identities overlap with Romanians, and both are linked as self-identified; communities in Ukraine (Odesa region).",
+   "food_philosophy": "Maize polenta, cheese and sour cream, pastries, soups soured with borș, wine.",
+   "meal_customs": "Hospitality with wine and many dishes; mămăligă with brânză.",
+   "festival_foods": [
+    "cozonac and pască at Easter",
+    "colaci at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moldovan_cuisine",
+    "https://www.peacecorps.gov/stories/4-foods-you-must-try-in-moldova/",
+    "https://moldova.travel/en/moldovas-gastronomic-delights-a-journey-through-local-cuisine/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:placinte",
+   "name_english": "Plăcinte",
+   "name_local": "plăcinte",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "everyday",
+   "story": "Flat pastries filled with cheese, potato, cabbage or pumpkin, savoury or sweet.",
+   "origin_claimed_by": [
+    "country:MD",
+    "country:RO"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moldovan_cuisine",
+    "https://www.peacecorps.gov/stories/4-foods-you-must-try-in-moldova/",
+    "https://moldova.travel/en/moldovas-gastronomic-delights-a-journey-through-local-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:zeama",
+   "name_english": "Zeamă",
+   "name_local": "zeamă",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Sour chicken noodle soup with lovage or dill, soured with borș or lemon.",
+   "origin_claimed_by": [
+    "people:moldovans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moldovan_cuisine",
+    "https://moldova.travel/en/moldovas-gastronomic-delights-a-journey-through-local-cuisine/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mamaliga",
+   "people_id": "people:moldovans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:placinte",
+   "people_id": "people:moldovans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zeama",
+   "people_id": "people:moldovans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sarma",
+   "people_id": "people:moldovans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

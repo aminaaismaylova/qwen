@@ -1,0 +1,85 @@
+{
+ "peoples": [
+  {
+   "id": "people:lomwe",
+   "name_english": "Lomwe",
+   "name_own_language": "aLomwe / Elomwe",
+   "also_known_as": [],
+   "language": "Lomwe (Elomwe)",
+   "religion_main": "Christianity, Islam, traditional religion",
+   "history_short": "Makhuwa-related Bantu people of Zambezia (Mozambique) and southern Malawi.",
+   "food_philosophy": "Cassava, maize and millet porridges with leafy greens and wild fruits, cooked over an open fire in clay pots (thin sources).",
+   "meal_customs": "Cooking outside the house.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lomwe_people",
+    "https://joshuaproject.net/people_groups/13101",
+    "https://en.wikipedia.org/wiki/Mozambican_cuisine",
+    "https://theculturetrip.com/africa/mozambique/articles/these-are-mozambiques-must-try-dishes"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mucapata",
+   "name_english": "Mucapata",
+   "name_local": "mucapata",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "Rice and beans cooked together (often with coconut), from Quelimane in Zambezia.",
+   "origin_claimed_by": [
+    "country:MZ"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mozambican_cuisine",
+    "https://theculturetrip.com/africa/mozambique/articles/these-are-mozambiques-must-try-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:matapa",
+   "name_english": "Matapa",
+   "name_local": "matapa",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Pounded cassava leaves cooked with coconut milk and sometimes peanuts, with xima or rice.",
+   "origin_claimed_by": [
+    "country:MZ"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mozambican_cuisine",
+    "https://theculturetrip.com/africa/mozambique/articles/these-are-mozambiques-must-try-dishes"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:nshima",
+   "people_id": "people:lomwe",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:mucapata",
+   "people_id": "people:lomwe",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:matapa",
+   "people_id": "people:lomwe",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

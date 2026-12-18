@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:hadramis",
+   "name_english": "Hadramis",
+   "name_own_language": "Al-Ḥaḍārim (الحضارم)",
+   "also_known_as": [
+    "Hadhrami"
+   ],
+   "language": "Hadhrami Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "People of Hadramawt in eastern Yemen, with old trading diasporas in Saudi Arabia, the Gulf, Indonesia, Malaysia, Singapore, Kerala and Hyderabad.",
+   "food_philosophy": "Rice and meat cooked in the tannour pit oven; dishes carried to the Indian Ocean diaspora.",
+   "meal_customs": "Shared platters of mandi at weddings and feasts.",
+   "festival_foods": [
+    "mandi or haneeth at weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mandi_(food)",
+    "https://gulfnews.com/amp/story/special-reports%2Ffrom-yemen-to-indias-hyderabad-how-the-barkas-community-kept-mandi-cooking-alive-1.83789491",
+    "https://www.kurdistan24.net/en/story/396445/Hadrami-Mandi%3A-A-Taste-of-Yemen%2527s-Culinary-Heritage"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mandi",
+   "name_english": "Mandi (haneeth, madfoon)",
+   "name_local": "مندي",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "weddings, feasts",
+   "story": "Rice and lamb, goat, camel or chicken with hawaij, cooked in a tannour pit oven so the meat stays moist; Hadhrami dish spread across Arabia and to Hyderabad and Malaysia.",
+   "origin_claimed_by": [
+    "people:hadramis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mandi_(food)",
+    "https://gulfnews.com/amp/story/special-reports%2Ffrom-yemen-to-indias-hyderabad-how-the-barkas-community-kept-mandi-cooking-alive-1.83789491",
+    "https://www.kurdistan24.net/en/story/396445/Hadrami-Mandi%3A-A-Taste-of-Yemen%2527s-Culinary-Heritage"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mandi",
+   "people_id": "people:hadramis",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

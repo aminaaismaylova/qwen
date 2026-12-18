@@ -1,0 +1,41 @@
+{
+ "peoples": [
+  {
+   "id": "people:brahuis",
+   "name_english": "Brahuis",
+   "name_own_language": "Brahui",
+   "also_known_as": [],
+   "language": "Brahui (Dravidian), Balochi",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Dravidian-speaking, mostly pastoral people of central Balochistan (Kalat) in Pakistan and southern Afghanistan, closely tied to the Baloch.",
+   "food_philosophy": "Pastoral food of meat, milk and wheat bread, shared with Baloch neighbours (thin sources).",
+   "meal_customs": "Hospitality to guests with meat.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brahui_people",
+    "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/brahui",
+    "https://factsanddetails.com/south-asia/Pakistan/Ethnic_Groups_and_Minorities/entry-8088.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:sajji",
+   "people_id": "people:brahuis",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:kaak",
+   "people_id": "people:brahuis",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,130 @@
+{
+ "peoples": [
+  {
+   "id": "people:english",
+   "name_english": "English",
+   "name_own_language": "English",
+   "also_known_as": [],
+   "language": "English",
+   "religion_main": "Christianity (Anglican); largely secular",
+   "history_short": "People of England; emigrants shaped cuisines in the US, Australia, Canada and New Zealand.",
+   "food_philosophy": "Roasts, pies, puddings and baking; pub food; tea; long incorporation of Indian and other diaspora dishes.",
+   "meal_customs": "Sunday roast with family; afternoon tea; the pub.",
+   "festival_foods": [
+    "roast turkey and Christmas pudding at Christmas",
+    "hot cross buns at Easter"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_English_dishes",
+    "https://en.wikipedia.org/wiki/Sunday_roast",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-england",
+    "https://roughguides.com/england/eating-drinking"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sunday-roast",
+   "name_english": "Sunday roast",
+   "name_local": "Sunday roast",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Sunday",
+   "story": "Roast meat with roast potatoes, vegetables, gravy and Yorkshire pudding or horseradish.",
+   "origin_claimed_by": [
+    "people:english"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sunday_roast",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-england"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:yorkshire-pudding",
+   "name_english": "Yorkshire pudding",
+   "name_local": "Yorkshire pudding",
+   "name_local_script": null,
+   "category": "side",
+   "occasion": "Sunday",
+   "story": "Baked batter puffed in hot fat, with gravy; recorded in 1747.",
+   "origin_claimed_by": [
+    "people:english"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_English_dishes",
+    "https://en.wikipedia.org/wiki/Sunday_roast"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fish-and-chips",
+   "name_english": "Fish and chips",
+   "name_local": "fish and chips",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Friday, takeaway",
+   "story": "Battered fried white fish with chips and malt vinegar, from about 1870; origins debated.",
+   "origin_claimed_by": [
+    "people:english"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_English_dishes",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-england"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:full-english",
+   "name_english": "Full English breakfast",
+   "name_local": "full English",
+   "name_local_script": null,
+   "category": "breakfast",
+   "occasion": "weekends",
+   "story": "Bacon, sausage, eggs, beans, tomatoes, mushrooms and toast.",
+   "origin_claimed_by": [
+    "people:english"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-england",
+    "https://roughguides.com/england/eating-drinking"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sunday-roast",
+   "people_id": "people:english",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:yorkshire-pudding",
+   "people_id": "people:english",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fish-and-chips",
+   "people_id": "people:english",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:full-english",
+   "people_id": "people:english",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

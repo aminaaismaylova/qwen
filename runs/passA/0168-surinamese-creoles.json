@@ -1,0 +1,131 @@
+{
+ "peoples": [
+  {
+   "id": "people:surinamese-creoles",
+   "name_english": "Surinamese Creoles",
+   "name_own_language": "Krioro",
+   "also_known_as": [
+    "Afro-Surinamese (urban)"
+   ],
+   "language": "Sranan Tongo, Dutch",
+   "religion_main": "Christianity (Moravian, Catholic), Winti",
+   "history_short": "Descendants of enslaved Africans in coastal Suriname (distinct from Maroons), with a large community in the Netherlands since the 1970s.",
+   "food_philosophy": "West African roots under plantation conditions, with Dutch and Jewish strands: root vegetables, salted meat and fish, peanuts.",
+   "meal_customs": "Festive pom at birthdays and holidays.",
+   "festival_foods": [
+    "pom at birthdays and Keti Koti"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pom_(dish)",
+    "https://www.iamexpat.nl/lifestyle/lifestyle-news/surinamese-food-dishes-try-netherlands",
+    "https://theculturetrip.com/articles/taste-of-suriname-a-feast-of-cultures",
+    "https://www.chefspencil.com/top-25-foods-in-suriname-most-popular-dishes-in-suriname/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pom",
+   "name_english": "Pom",
+   "name_local": "pom",
+   "name_local_script": null,
+   "category": "casserole",
+   "occasion": "birthdays, festivals",
+   "story": "Baked casserole of grated pomtajer root and citrus-marinated chicken; called of Creole or Jewish origin.",
+   "origin_claimed_by": [
+    "people:surinamese-creoles",
+    "people:jews"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pom_(dish)",
+    "https://www.iamexpat.nl/lifestyle/lifestyle-news/surinamese-food-dishes-try-netherlands"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:moksi-alesi",
+   "name_english": "Moksi alesi",
+   "name_local": "moksi alesi",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "'Mixed rice' with salted meat, shrimp or fish and vegetables.",
+   "origin_claimed_by": [
+    "people:surinamese-creoles"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/articles/taste-of-suriname-a-feast-of-cultures",
+    "https://www.chefspencil.com/top-25-foods-in-suriname-most-popular-dishes-in-suriname/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:heri-heri",
+   "name_english": "Heri heri",
+   "name_local": "heri heri",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Boiled root vegetables and plantain with salted fish and egg; from the food of the enslaved.",
+   "origin_claimed_by": [
+    "people:surinamese-creoles"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.chefspencil.com/top-25-foods-in-suriname-most-popular-dishes-in-suriname/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pindasoep",
+   "name_english": "Pindasoep (peanut soup)",
+   "name_local": "pindasoep / pinda brafu",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Peanut soup with chicken, eaten with tom-tom (pounded plantain).",
+   "origin_claimed_by": [
+    "people:surinamese-creoles"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://theculturetrip.com/articles/taste-of-suriname-a-feast-of-cultures",
+    "https://www.chefspencil.com/top-25-foods-in-suriname-most-popular-dishes-in-suriname/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pom",
+   "people_id": "people:surinamese-creoles",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:moksi-alesi",
+   "people_id": "people:surinamese-creoles",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:heri-heri",
+   "people_id": "people:surinamese-creoles",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pindasoep",
+   "people_id": "people:surinamese-creoles",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

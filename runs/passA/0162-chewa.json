@@ -1,0 +1,87 @@
+{
+ "peoples": [
+  {
+   "id": "people:chewa",
+   "name_english": "Chewa",
+   "name_own_language": "aChewa",
+   "also_known_as": [
+    "Nyanja (related)"
+   ],
+   "language": "Chichewa",
+   "religion_main": "Christianity, Nyau traditional religion",
+   "history_short": "Bantu people of central Malawi, eastern Zambia and Mozambique's Tete province, heirs of the Maravi kingdom; Gule Wamkulu masked dances are UNESCO-listed.",
+   "food_philosophy": "Nsima with ndiwo relishes of greens, beans, groundnuts or fish; lake fish prized.",
+   "meal_customs": "Nsima pinched off by hand and dipped in ndiwo.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malawian_cuisine",
+    "https://theculturetrip.com/africa/malawi/articles/a-brief-history-of-nsima-and-chambo-a-taste-of-malawi",
+    "https://www.untourism.int/africa/african-gastronomy/malawi"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ndiwo",
+   "name_english": "Ndiwo (relish)",
+   "name_local": "ndiwo",
+   "name_local_script": null,
+   "category": "relish",
+   "occasion": "every meal",
+   "story": "General word for the relish eaten with nsima: pumpkin leaves, beans, groundnuts, meat or fish.",
+   "origin_claimed_by": [
+    "country:MW"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malawian_cuisine",
+    "https://theculturetrip.com/africa/malawi/articles/a-brief-history-of-nsima-and-chambo-a-taste-of-malawi"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chambo",
+   "name_english": "Chambo",
+   "name_local": "chambo",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "special",
+   "story": "Tilapia from Lake Malawi, grilled, fried or curried with nsima.",
+   "origin_claimed_by": [
+    "country:MW"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malawian_cuisine",
+    "https://theculturetrip.com/africa/malawi/articles/a-brief-history-of-nsima-and-chambo-a-taste-of-malawi",
+    "https://www.untourism.int/africa/african-gastronomy/malawi"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:nshima",
+   "people_id": "people:chewa",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ndiwo",
+   "people_id": "people:chewa",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chambo",
+   "people_id": "people:chewa",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

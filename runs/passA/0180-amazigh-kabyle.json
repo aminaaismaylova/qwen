@@ -1,0 +1,89 @@
+{
+ "peoples": [
+  {
+   "id": "people:amazigh-kabyle",
+   "name_english": "Kabyles",
+   "name_own_language": "Iqbayliyen",
+   "also_known_as": [],
+   "language": "Kabyle (Taqbaylit)",
+   "religion_main": "Islam (Sunni), some Christians",
+   "history_short": "Amazigh people of Kabylie in the Djurdjura mountains of northern Algeria, with a large community in France.",
+   "food_philosophy": "Couscous of barley or semolina, olive oil from old groves, foraged herbs and figs.",
+   "meal_customs": "Couscous shared at village gatherings; dishes for births and the start of farm work.",
+   "festival_foods": [
+    "berkoukes after childbirth and at the start of ploughing",
+    "couscous at Yennayer"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Algerian_cuisine",
+    "https://en.wikipedia.org/wiki/Algerian_couscous",
+    "https://www.afrik.com/la-cuisine-kabyle",
+    "https://zoomalgerie.com/cuisine-algerienne-plats-algeriens-traditionnels/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:amazigh"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:berkoukes",
+   "name_english": "Berkoukes",
+   "name_local": "aberkukes / بركوكس",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "celebrations",
+   "story": "Large hand-rolled semolina pearls in vegetable and meat sauce; in Kabylie served after childbirth or at the start of farm work.",
+   "origin_claimed_by": [
+    "country:DZ"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.afrik.com/la-cuisine-kabyle",
+    "https://zoomalgerie.com/cuisine-algerienne-plats-algeriens-traditionnels/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:aghroum",
+   "name_english": "Aghroum (Kabyle flatbread)",
+   "name_local": "aghrum akuran",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Semolina galette cooked on a clay or iron plate, with olive oil or pepper salad.",
+   "origin_claimed_by": [
+    "people:amazigh-kabyle"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.afrik.com/la-cuisine-kabyle",
+    "https://zoomalgerie.com/cuisine-algerienne-plats-algeriens-traditionnels/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:couscous",
+   "people_id": "people:amazigh-kabyle",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:berkoukes",
+   "people_id": "people:amazigh-kabyle",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:aghroum",
+   "people_id": "people:amazigh-kabyle",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

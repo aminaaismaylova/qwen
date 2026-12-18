@@ -1,0 +1,69 @@
+{
+ "peoples": [
+  {
+   "id": "people:haratine",
+   "name_english": "Haratine",
+   "name_own_language": "Ḥarāṭīn",
+   "also_known_as": [
+    "Haratin"
+   ],
+   "language": "Hassaniya Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Hassaniya-speaking community of Mauritania, Western Sahara and southern Morocco with its own identity, linked separately from the Beydane; historically many were farmers in the oases and the Senegal valley.",
+   "food_philosophy": "Millet, sorghum and rice from farming, with couscous and milk; shares Mauritanian national dishes (thin sources).",
+   "meal_customs": "Shared bowl at meals.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mauritanian_cuisine",
+    "https://togetherwomenrise.org/?p=40645",
+    "https://www.opulentroutes.com/?p=10001"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:zrig",
+   "name_english": "Zrig",
+   "name_local": "zrig",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "everyday, Ramadan",
+   "story": "Diluted fermented camel, goat or cow milk with sugar.",
+   "origin_claimed_by": [
+    "country:MR",
+    "country:SN"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mauritanian_cuisine",
+    "https://en.wikipedia.org/wiki/Zrig"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:couscous",
+   "people_id": "people:haratine",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:mafe",
+   "people_id": "people:haratine",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:zrig",
+   "people_id": "people:haratine",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

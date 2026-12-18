@@ -1,0 +1,63 @@
+{
+ "peoples": [
+  {
+   "id": "people:dinka",
+   "name_english": "Dinka",
+   "name_own_language": "Jieng",
+   "also_known_as": [
+    "Muonyjang"
+   ],
+   "language": "Thuɔŋjäŋ (Dinka)",
+   "religion_main": "Christianity, Dinka religion",
+   "history_short": "Nilotic cattle-keeping people of South Sudan (the largest group) and Abyei.",
+   "food_philosophy": "Sorghum and millet with milk and butter; meat and milk in cattle camps; grains with milk served to honoured guests.",
+   "meal_customs": "Children in cattle camps live on milk; porridge with okra, fish or groundnuts at home.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/South_Sudanese_cuisine",
+    "https://capacity4dev.europa.eu/library/nutrition-and-dinka-2010_en",
+    "https://riftvalley.net/?p=3403",
+    "https://en.wikipedia.org/wiki/Dinka_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kisra",
+   "name_english": "Kisra",
+   "name_local": "كسرة",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "every meal",
+   "story": "Thin fermented sorghum pancake; national dish of South Sudan and staple in Sudan.",
+   "origin_claimed_by": [
+    "country:SD",
+    "country:SS"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/South_Sudanese_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:millet-porridge-milk",
+   "people_id": "people:dinka",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kisra",
+   "people_id": "people:dinka",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

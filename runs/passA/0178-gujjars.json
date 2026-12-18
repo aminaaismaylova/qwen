@@ -1,0 +1,93 @@
+{
+ "peoples": [
+  {
+   "id": "people:gujjars",
+   "name_english": "Gujjars",
+   "name_own_language": "Gujjar / Gurjar",
+   "also_known_as": [
+    "Gujjar-Bakarwal (goat herders)"
+   ],
+   "language": "Gojri",
+   "religion_main": "Islam (in Kashmir and Pakistan), Hinduism (in India's plains)",
+   "history_short": "Pastoral and farming people of northern India, Pakistan and Afghanistan; in Jammu and Kashmir, Gujjars (buffalo herders) and Bakarwals (goat herders) migrate seasonally.",
+   "food_philosophy": "Milk products first: ghee, butter, curd, lassi, kalari; maize bread with greens; salted tea.",
+   "meal_customs": "Salted noon chai drunk through the day.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://ras.org.in/articles/369/text/article.html",
+    "https://www.aljazeera.com/features/2022/6/28/in-search-of-kashmirs-nomadic-delicacies",
+    "https://101reporters.com/article/society/In_Kashmir_traditional_kaladi_cheese_is_melting_into_the_hearts_of_locals_and_tourists"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kalari",
+   "name_english": "Kalari",
+   "name_local": "kalari / kaladi",
+   "name_local_script": null,
+   "category": "cheese",
+   "occasion": "everyday",
+   "story": "Dried stretched milk cheese fried and eaten with bread; made by Gujjars of Jammu and Kashmir.",
+   "origin_claimed_by": [
+    "people:gujjars"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://ras.org.in/articles/369/text/article.html",
+    "https://www.aljazeera.com/features/2022/6/28/in-search-of-kashmirs-nomadic-delicacies",
+    "https://101reporters.com/article/society/In_Kashmir_traditional_kaladi_cheese_is_melting_into_the_hearts_of_locals_and_tourists"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:noon-chai",
+   "name_english": "Noon chai (salt tea)",
+   "name_local": "noon chai",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "every day",
+   "story": "Pink salted tea with milk; preferred by almost all Gujjars.",
+   "origin_claimed_by": [
+    "people:gujjars"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://ras.org.in/articles/369/text/article.html",
+    "https://www.aljazeera.com/features/2022/6/28/in-search-of-kashmirs-nomadic-delicacies"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kalari",
+   "people_id": "people:gujjars",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:noon-chai",
+   "people_id": "people:gujjars",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:makki-di-roti",
+   "people_id": "people:gujjars",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sarson-da-saag",
+   "people_id": "people:gujjars",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

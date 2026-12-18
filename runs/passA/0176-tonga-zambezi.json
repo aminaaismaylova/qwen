@@ -1,0 +1,61 @@
+{
+ "peoples": [
+  {
+   "id": "people:tonga-zambezi",
+   "name_english": "Tonga (Zambia and Zimbabwe)",
+   "name_own_language": "BaTonga",
+   "also_known_as": [
+    "Batonga"
+   ],
+   "language": "ciTonga",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Bantu people of Zambia's Southern Province and the Gwembe (Middle Zambezi) Valley in Zambia and Zimbabwe, many moved when Lake Kariba flooded the valley in 1958.",
+   "food_philosophy": "Nshima of maize with relishes and sour milk; famine foods such as tamarind seed in hard times.",
+   "meal_customs": "Nshima mixed with sour milk and sugar as a meal.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://ehrafworldcultures.yale.edu/cultures/fq12/summary",
+    "https://theculturetrip.com/africa/zambia/articles/an-introduction-to-zambias-tonga-people",
+    "https://en.wikipedia.org/wiki/Tonga_people_(Zambia_and_Zimbabwe)"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mabisi",
+   "name_english": "Mabisi",
+   "name_local": "mabisi",
+   "name_local_script": null,
+   "category": "dairy",
+   "occasion": "everyday",
+   "story": "Sour milk, mixed by the Tonga with nshima and sugar.",
+   "origin_claimed_by": [
+    "people:tonga-zambezi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://theculturetrip.com/africa/zambia/articles/an-introduction-to-zambias-tonga-people"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:nshima",
+   "people_id": "people:tonga-zambezi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mabisi",
+   "people_id": "people:tonga-zambezi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

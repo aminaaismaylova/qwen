@@ -1,0 +1,154 @@
+{
+ "peoples": [
+  {
+   "id": "people:norwegians",
+   "name_english": "Norwegians",
+   "name_own_language": "Nordmenn",
+   "also_known_as": [],
+   "language": "Norwegian",
+   "religion_main": "Christianity (Lutheran)",
+   "history_short": "Nordic people of Norway; descendants in the US Midwest from 19th-century emigration.",
+   "food_philosophy": "Fish, mutton and dairy preserved by drying, salting, fermenting; open sandwiches and waffles.",
+   "meal_customs": "Packed lunch (matpakke); Christmas foods differ by region.",
+   "festival_foods": [
+    "pinnekjøtt, ribbe or lutefisk at Christmas",
+    "fårikål day in September"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.fjordtours.com/en/norway/food-and-wine/traditional-norwegian-food/national-dishes",
+    "https://www.visitnorway.com/things-to-do/food-and-drink/weird-and-wonderful",
+    "https://www.hurtigruten.com/en/explore-norway/history-culture/traditional-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:farikal",
+   "name_english": "Fårikål",
+   "name_local": "fårikål",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "autumn",
+   "story": "Mutton and cabbage stewed with black pepper; voted national dish.",
+   "origin_claimed_by": [
+    "people:norwegians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.fjordtours.com/en/norway/food-and-wine/traditional-norwegian-food/national-dishes",
+    "https://www.visitnorway.com/things-to-do/food-and-drink/weird-and-wonderful",
+    "https://www.hurtigruten.com/en/explore-norway/history-culture/traditional-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pinnekjott",
+   "name_english": "Pinnekjøtt",
+   "name_local": "pinnekjøtt",
+   "name_local_script": null,
+   "category": "meat",
+   "occasion": "Christmas",
+   "story": "Salted, dried mutton ribs steamed over birch sticks; western Norway.",
+   "origin_claimed_by": [
+    "people:norwegians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.fjordtours.com/en/norway/food-and-wine/traditional-norwegian-food/national-dishes",
+    "https://www.hurtigruten.com/en/explore-norway/history-culture/traditional-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lutefisk",
+   "name_english": "Lutefisk",
+   "name_local": "lutefisk",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "Christmas",
+   "story": "Dried cod soaked in lye, then rinsed and cooked.",
+   "origin_claimed_by": [
+    "country:NO",
+    "country:SE"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visitnorway.com/things-to-do/food-and-drink/weird-and-wonderful",
+    "https://www.hurtigruten.com/en/explore-norway/history-culture/traditional-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rakfisk",
+   "name_english": "Rakfisk",
+   "name_local": "rakfisk",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "autumn",
+   "story": "Salted trout fermented for months; festival in Valdres.",
+   "origin_claimed_by": [
+    "people:norwegians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visitnorway.com/things-to-do/food-and-drink/weird-and-wonderful"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:brunost",
+   "name_english": "Brunost",
+   "name_local": "brunost",
+   "name_local_script": null,
+   "category": "cheese",
+   "occasion": "everyday",
+   "story": "Caramelised brown whey cheese, sliced on bread or waffles.",
+   "origin_claimed_by": [
+    "people:norwegians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visitnorway.com/things-to-do/food-and-drink/weird-and-wonderful",
+    "https://www.hurtigruten.com/en/explore-norway/history-culture/traditional-cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:farikal",
+   "people_id": "people:norwegians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pinnekjott",
+   "people_id": "people:norwegians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lutefisk",
+   "people_id": "people:norwegians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rakfisk",
+   "people_id": "people:norwegians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:brunost",
+   "people_id": "people:norwegians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

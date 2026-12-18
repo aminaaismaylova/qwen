@@ -1,0 +1,154 @@
+{
+ "peoples": [
+  {
+   "id": "people:swedes",
+   "name_english": "Swedes",
+   "name_own_language": "Svenskar",
+   "also_known_as": [],
+   "language": "Swedish",
+   "religion_main": "Christianity (Lutheran); largely secular",
+   "history_short": "Nordic people of Sweden, with Swedish-speaking Finns as a related community and descendants in the US Midwest.",
+   "food_philosophy": "Herring, potatoes, rye, dairy and berries; fika coffee breaks.",
+   "meal_customs": "Daily fika; smörgåsbord at Christmas and Midsummer.",
+   "festival_foods": [
+    "herring, new potatoes and strawberries at Midsummer",
+    "julbord at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://visitsweden.com/what-to-do/food-drink/swedish-kitchen/local-legends/",
+    "https://visitsweden.com/what-to-do/food-drink/foodie-bucket-list",
+    "https://scandinaviastandard.com/what-is-swedish-food-your-ultimate-guide-to-eating-in-sweden",
+    "https://www.familysearch.org/en/blog/traditional-swedish-foods"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kottbullar",
+   "name_english": "Köttbullar",
+   "name_local": "köttbullar",
+   "name_local_script": null,
+   "category": "meatballs",
+   "occasion": "everyday",
+   "story": "Meatballs with cream gravy, lingonberries and potatoes; origins debated (Ottoman story vs. 1755 Cajsa Warg recipe).",
+   "origin_claimed_by": [
+    "people:swedes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://visitsweden.com/what-to-do/food-drink/swedish-kitchen/local-legends/",
+    "https://scandinaviastandard.com/what-is-swedish-food-your-ultimate-guide-to-eating-in-sweden"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:smorgasbord",
+   "name_english": "Smörgåsbord",
+   "name_local": "smörgåsbord",
+   "name_local_script": null,
+   "category": "meal format",
+   "occasion": "Christmas, Midsummer, Easter",
+   "story": "Buffet of herring, cold and warm dishes.",
+   "origin_claimed_by": [
+    "people:swedes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://scandinaviastandard.com/what-is-swedish-food-your-ultimate-guide-to-eating-in-sweden",
+    "https://www.familysearch.org/en/blog/traditional-swedish-foods"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:inlagd-sill",
+   "name_english": "Pickled herring (inlagd sill)",
+   "name_local": "inlagd sill",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "Midsummer, Christmas",
+   "story": "Herring pickled in sweet vinegar with onion, mustard or dill.",
+   "origin_claimed_by": [
+    "people:swedes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://scandinaviastandard.com/what-is-swedish-food-your-ultimate-guide-to-eating-in-sweden",
+    "https://www.familysearch.org/en/blog/traditional-swedish-foods"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:surstromming",
+   "name_english": "Surströmming",
+   "name_local": "surströmming",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "late summer",
+   "story": "Fermented Baltic herring of northern Sweden, eaten on flatbread with potatoes.",
+   "origin_claimed_by": [
+    "people:swedes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://visitsweden.com/what-to-do/food-drink/foodie-bucket-list",
+    "https://scandinaviastandard.com/what-is-swedish-food-your-ultimate-guide-to-eating-in-sweden"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kanelbulle",
+   "name_english": "Kanelbulle",
+   "name_local": "kanelbulle",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "fika",
+   "story": "Cardamom-scented cinnamon bun.",
+   "origin_claimed_by": [
+    "people:swedes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://visitsweden.com/what-to-do/food-drink/foodie-bucket-list",
+    "https://scandinaviastandard.com/what-is-swedish-food-your-ultimate-guide-to-eating-in-sweden"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kottbullar",
+   "people_id": "people:swedes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:smorgasbord",
+   "people_id": "people:swedes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:inlagd-sill",
+   "people_id": "people:swedes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:surstromming",
+   "people_id": "people:swedes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kanelbulle",
+   "people_id": "people:swedes",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

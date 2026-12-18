@@ -1,0 +1,81 @@
+{
+ "peoples": [
+  {
+   "id": "people:shona",
+   "name_english": "Shona",
+   "name_own_language": "vaShona",
+   "also_known_as": [],
+   "language": "chiShona",
+   "religion_main": "Christianity, ancestor veneration",
+   "history_short": "Bantu majority of Zimbabwe (Zezuru, Karanga, Manyika, Korekore, Ndau...) and Manica in Mozambique, heirs of Great Zimbabwe.",
+   "food_philosophy": "Sadza of maize or small grains with relish (usavi) of greens, peanut sauce or meat; renewed use of sorghum and millet.",
+   "meal_customs": "Sadza eaten by hand; hand-washing before meals.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-sadza-fascinating-facts",
+    "https://en.wikipedia.org/wiki/Culture_of_Zimbabwe",
+    "https://www.remitly.com/blog/food/zimbabwean-cuisine",
+    "https://togetherwomenrise.org/?p=43915"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sadza",
+   "name_english": "Sadza",
+   "name_local": "sadza",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Stiff porridge of maize meal (or sorghum, millet) eaten with relish.",
+   "origin_claimed_by": [
+    "people:shona",
+    "country:ZW"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-sadza-fascinating-facts",
+    "https://en.wikipedia.org/wiki/Culture_of_Zimbabwe",
+    "https://www.remitly.com/blog/food/zimbabwean-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:muriwo-une-dovi",
+   "name_english": "Muriwo une dovi",
+   "name_local": "muriwo une dovi",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Leafy greens such as pumpkin leaves cooked in peanut butter sauce.",
+   "origin_claimed_by": [
+    "people:shona"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.remitly.com/blog/food/zimbabwean-cuisine",
+    "https://togetherwomenrise.org/?p=43915"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sadza",
+   "people_id": "people:shona",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:muriwo-une-dovi",
+   "people_id": "people:shona",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

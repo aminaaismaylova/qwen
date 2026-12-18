@@ -1,0 +1,89 @@
+{
+ "peoples": [
+  {
+   "id": "people:xhosa",
+   "name_english": "Xhosa",
+   "name_own_language": "amaXhosa",
+   "also_known_as": [],
+   "language": "isiXhosa",
+   "religion_main": "Christianity, ancestor veneration",
+   "history_short": "Nguni people of South Africa's Eastern and Western Cape, with a community in Lesotho.",
+   "food_philosophy": "Maize, samp, beans and sour milk; meat at ceremonies; umleqwa (free-range chicken).",
+   "meal_customs": "Shared pots of samp and beans; amasi poured over crumbly pap.",
+   "festival_foods": [
+    "umngqusho at Heritage Day and gatherings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Umngqusho",
+    "https://www.sbs.com.au/food/recipe/samp-and-borlotti-bean-stew-umngqusho/cbmbvmyec",
+    "https://www.dailymaverick.co.za/article/2024-09-06-lets-plan-to-make-nomalizos-umngqusho-for-heritage-day",
+    "https://taste.co.za/recipes/umngqusho/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:umngqusho",
+   "name_english": "Umngqusho (samp and beans)",
+   "name_local": "umngqusho",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Cracked maize (samp) and sugar beans cooked slowly with butter or fat; said to be Nelson Mandela's favourite.",
+   "origin_claimed_by": [
+    "people:xhosa"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Umngqusho",
+    "https://www.sbs.com.au/food/recipe/samp-and-borlotti-bean-stew-umngqusho/cbmbvmyec",
+    "https://www.dailymaverick.co.za/article/2024-09-06-lets-plan-to-make-nomalizos-umngqusho-for-heritage-day",
+    "https://taste.co.za/recipes/umngqusho/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:umphokoqo",
+   "name_english": "Umphokoqo",
+   "name_local": "umphokoqo / umvubo",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Crumbly maize-meal pap eaten with amasi poured over it.",
+   "origin_claimed_by": [
+    "people:xhosa"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.dailymaverick.co.za/article/2024-09-06-lets-plan-to-make-nomalizos-umngqusho-for-heritage-day",
+    "https://taste.co.za/recipes/umngqusho/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:umngqusho",
+   "people_id": "people:xhosa",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:umphokoqo",
+   "people_id": "people:xhosa",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:emasi",
+   "people_id": "people:xhosa",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

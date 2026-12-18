@@ -1,0 +1,66 @@
+{
+ "peoples": [
+  {
+   "id": "people:halpulaar",
+   "name_english": "Haalpulaar'en (Toucouleur)",
+   "name_own_language": "Haalpulaar'en",
+   "also_known_as": [
+    "Toucouleur",
+    "Tukulor",
+    "Futanke"
+   ],
+   "language": "Pulaar",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Pulaar-speaking people of the Futa Tooro along the Senegal River (Senegal and Mauritania), farmers, fishers and herders; Umar Tall's 19th-century state arose among them.",
+   "food_philosophy": "Millet couscous with milk, river fish, cattle products.",
+   "meal_customs": "Couscous eaten with fresh milk.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://halshs.archives-ouvertes.fr/halshs-00601393v2/file/Chastanet_art_couscous.pdf",
+    "https://en.wikipedia.org/wiki/Futa_Tooro",
+    "https://www.saveur.com/article/Travels/Senegal-Regional-Cuisine",
+    "https://en.wikipedia.org/wiki/Senegalese_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:lacciri-kosam",
+   "name_english": "Lacciri e kosam (couscous with milk)",
+   "name_local": "lacciri e kosam",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Millet couscous eaten with fresh or soured milk; the Fula name of couscous is lacciri.",
+   "origin_claimed_by": [
+    "people:fulani",
+    "people:halpulaar"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://halshs.archives-ouvertes.fr/halshs-00601393v2/file/Chastanet_art_couscous.pdf",
+    "https://www.saveur.com/article/Travels/Senegal-Regional-Cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:lacciri-kosam",
+   "people_id": "people:halpulaar",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:thieboudienne",
+   "people_id": "people:halpulaar",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

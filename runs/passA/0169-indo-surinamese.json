@@ -1,0 +1,115 @@
+{
+ "peoples": [
+  {
+   "id": "people:indo-surinamese",
+   "name_english": "Indo-Surinamese (Hindustanis)",
+   "name_own_language": "Hindoestanen",
+   "also_known_as": [
+    "Sarnami"
+   ],
+   "language": "Sarnami Hindustani, Dutch",
+   "religion_main": "Hinduism, Islam",
+   "history_short": "Descendants of indentured labourers from North India brought from 1873, the largest group in Suriname; large community in the Netherlands.",
+   "food_philosophy": "North Indian cooking adapted in the Caribbean: roti, curries, fried pea snacks, chutneys.",
+   "meal_customs": "Roti with curry as a family meal.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/south-america/suriname/articles/taste-of-suriname-a-feast-of-cultures",
+    "https://www.chefspencil.com/top-25-foods-in-suriname-most-popular-dishes-in-suriname/",
+    "https://tablejourney.com/cuisine/surinamese/",
+    "https://en.wikipedia.org/wiki/Pholourie"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:roti-wrap",
+   "name_english": "Roti (Caribbean curry roti)",
+   "name_local": "roti",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Flatbread (often dhalpuri) served with curried chicken, potato and long beans; a national dish in Suriname.",
+   "origin_claimed_by": [
+    "people:indo-surinamese",
+    "people:indo-trinidadians",
+    "people:indo-guyanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/south-america/suriname/articles/taste-of-suriname-a-feast-of-cultures",
+    "https://www.chefspencil.com/top-25-foods-in-suriname-most-popular-dishes-in-suriname/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bara",
+   "name_english": "Bara",
+   "name_local": "bara",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "street food",
+   "story": "Fried split-pea and lentil fritter eaten with chutney.",
+   "origin_claimed_by": [
+    "people:indo-surinamese",
+    "people:indo-trinidadians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://tablejourney.com/cuisine/surinamese/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:phulauri",
+   "name_english": "Phulauri",
+   "name_local": "phulauri",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "street food",
+   "story": "Fried balls of yellow split-pea batter with chutney.",
+   "origin_claimed_by": [
+    "country:TT",
+    "country:GY",
+    "country:SR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.chefspencil.com/top-25-foods-in-suriname-most-popular-dishes-in-suriname/",
+    "https://en.wikipedia.org/wiki/Pholourie"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:roti-wrap",
+   "people_id": "people:indo-surinamese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bara",
+   "people_id": "people:indo-surinamese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:phulauri",
+   "people_id": "people:indo-surinamese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dhal-puri",
+   "people_id": "people:indo-surinamese",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
