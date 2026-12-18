@@ -75,7 +75,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 74,COUNTRY,Honduras,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 75,COUNTRY,Hungary,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 76,COUNTRY,Iceland,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
-77,COUNTRY,India,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
+77,COUNTRY,India,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 78,COUNTRY,Indonesia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
 79,COUNTRY,Iran,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
 80,COUNTRY,Iraq,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
@@ -862,3 +862,51 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1751,PEOPLE,people:mandaeans,minority people in Iraq,pending,2026-12-18T10:16:47+00:00,0,
 1752,PEOPLE,people:marsh-arabs,indigenous people in Iraq,pending,2026-12-18T10:16:47+00:00,0,people:arabs
 1754,PEOPLE,people:afro-iraqis,minority people in Iraq,pending,2026-12-18T10:16:47+00:00,0,
+1755,PEOPLE,people:north-indians-hindi,majority people in India,pending,2026-12-18T10:19:51+00:00,1,
+1756,PEOPLE,people:rajasthanis,majority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1757,PEOPLE,people:marwaris,minority people in India,pending,2026-12-18T10:19:51+00:00,0,people:rajasthanis
+1759,PEOPLE,people:maithils,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1760,PEOPLE,people:awadhis,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1761,PEOPLE,people:deccanis,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1763,PEOPLE,people:assamese,majority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1764,PEOPLE,people:odias,majority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1765,PEOPLE,people:telugus,majority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1766,PEOPLE,people:kannadigas,majority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1767,PEOPLE,people:marathis,majority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1768,PEOPLE,people:malvanis,minority people in India,pending,2026-12-18T10:19:51+00:00,0,people:marathis
+1770,PEOPLE,people:konkanis,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1771,PEOPLE,people:goan-catholics,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1772,PEOPLE,people:mangalorean-catholics,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1773,PEOPLE,people:tuluvas,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1774,PEOPLE,people:kodavas,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1775,PEOPLE,people:bohras,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1776,PEOPLE,people:memons,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1777,PEOPLE,people:parsis,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1778,PEOPLE,people:sindhis,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1779,PEOPLE,people:chettiars,minority people in India,pending,2026-12-18T10:19:51+00:00,0,people:tamils
+1781,PEOPLE,people:saint-thomas-christians,minority people in India,pending,2026-12-18T10:19:51+00:00,0,people:malayalis
+1783,PEOPLE,people:mappilas,minority people in India,pending,2026-12-18T10:19:51+00:00,0,people:malayalis
+1785,PEOPLE,people:anglo-indians,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1786,PEOPLE,people:jews-baghdadi,minority people in India,pending,2026-12-18T10:19:51+00:00,0,people:jews
+1788,PEOPLE,people:jews-bene-israel,minority people in India,pending,2026-12-18T10:19:51+00:00,0,people:jews
+1790,PEOPLE,people:jews-cochin,minority people in India,pending,2026-12-18T10:19:51+00:00,0,people:jews
+1792,PEOPLE,people:siddi,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1793,PEOPLE,people:kashmiri-muslims,minority people in India,pending,2026-12-18T10:19:51+00:00,0,people:kashmiris
+1794,PEOPLE,people:kashmiris,parent entry (shared culture of its children),pending,2026-12-18T10:19:51+00:00,0,
+1795,PEOPLE,people:kashmiri-pandits,minority people in India,pending,2026-12-18T10:19:51+00:00,0,people:kashmiris
+1797,PEOPLE,people:dogras,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1798,PEOPLE,people:ladakhis,indigenous people in India,pending,2026-12-18T10:19:51+00:00,0,
+1799,PEOPLE,people:balti,indigenous people in India,pending,2026-12-18T10:19:51+00:00,0,
+1800,PEOPLE,people:gorkhas,minority people in India,pending,2026-12-18T10:19:51+00:00,0,
+1801,PEOPLE,people:bhutia,indigenous people in India,pending,2026-12-18T10:19:51+00:00,0,
+1802,PEOPLE,people:nagas,indigenous people in India,pending,2026-12-18T10:19:51+00:00,1,
+1803,PEOPLE,people:mizo,indigenous people in India,pending,2026-12-18T10:19:51+00:00,0,
+1804,PEOPLE,people:kuki,indigenous people in India,pending,2026-12-18T10:19:51+00:00,0,
+1805,PEOPLE,people:bodo,indigenous people in India,pending,2026-12-18T10:19:51+00:00,0,
+1806,PEOPLE,people:dimasa,indigenous people in India,pending,2026-12-18T10:19:51+00:00,0,
+1807,PEOPLE,people:karbi,indigenous people in India,pending,2026-12-18T10:19:51+00:00,0,
+1808,PEOPLE,people:adi,indigenous people in India,pending,2026-12-18T10:19:51+00:00,0,
+1809,PEOPLE,people:bhil,indigenous people in India,pending,2026-12-18T10:19:51+00:00,0,
+1810,PEOPLE,people:gond,indigenous people in India,pending,2026-12-18T10:19:51+00:00,0,
+1811,PEOPLE,people:warli,indigenous people in India,pending,2026-12-18T10:19:51+00:00,0,
+1812,PEOPLE,people:toda,indigenous people in India,pending,2026-12-18T10:19:51+00:00,0,

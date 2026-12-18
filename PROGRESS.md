@@ -20,6 +20,7 @@ One row per batch. Links = people_country rows for those countries (current valu
 - Georgia: Abkhaz and Ossetians linked to country:GE as indigenous, region marked "disputed status"; no separate country rows.
 - Greece: self-identification. Turks, Pomaks, Roma linked separately (region notes "officially recognised Muslim minority"); ethnic Macedonians linked as self-identified, not officially recognised.
 - Iraq: self-identification. Assyrians, Chaldeans, Syriacs separate (no shared parent); Yazidis, Shabak, Kaka'i separate from Kurds; Kirkuk, Sinjar, Nineveh Plains marked "(disputed territory)".
+- India: regions in disputed areas name the administering country plus a note, e.g. "Kashmir Valley (Indian-administered Jammu and Kashmir; disputed)", "Ladakh (Indian-administered; disputed)", "Arunachal Pradesh (administered by India; claimed by China)". Pakistan-administered areas are handled at Pakistan.
 
 ## Batch log (continued)
 
@@ -28,3 +29,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 8 | Eswatini, Fiji, Finland, France, Gabon, Gambia, Georgia, Germany, Ghana, Greece | 121 | 17 | 14% |  |
 | 9 | Ethiopia | 29 | 3 | 10% |  |
 | 10 | Grenada, Guatemala, Guinea, Guinea-Bissau, Guyana, Haiti, Honduras, Hungary, Iceland, Iraq | 78 | 6 | 8% |  |
+| 11 | India | 66 | 11 | 17% | 26% at save; 6 links confirmed by follow-up searches (fix-06) |

@@ -919,3 +919,69 @@ people:armenians,country:IQ,"Baghdad, Duhok, Zakho",minority,source
 people:marsh-arabs,country:IQ,"southern marshes (Maysan, Dhi Qar, Basra)",indigenous,source
 people:afro-iraqis,country:IQ,Basra,minority,source
 people:roma,country:IQ,scattered,minority,source
+people:north-indians-hindi,country:IN,"Hindi belt: Uttar Pradesh, Madhya Pradesh, Haryana, Delhi, Uttarakhand, Himachal",majority,source
+people:rajasthanis,country:IN,Rajasthan,majority,source
+people:marwaris,country:IN,"Marwar (Rajasthan); trading community across India, notably Kolkata and Mumbai",minority,source
+people:biharis,country:IN,"Bihar, Jharkhand",majority,source
+people:maithils,country:IN,Mithila (north Bihar),minority,source
+people:awadhis,country:IN,"Awadh (Lucknow, central Uttar Pradesh)",minority,source
+people:deccanis,country:IN,"Hyderabad and the Deccan (Telangana, Karnataka, Maharashtra)",minority,source
+people:punjabis,country:IN,"Punjab, Delhi, Haryana",majority,source
+people:bengalis,country:IN,"West Bengal, Tripura, Barak Valley (Assam)",majority,source
+people:assamese,country:IN,Assam (Brahmaputra Valley),majority,source
+people:odias,country:IN,Odisha,majority,source
+people:telugus,country:IN,"Andhra Pradesh, Telangana",majority,source
+people:kannadigas,country:IN,Karnataka,majority,source
+people:marathis,country:IN,Maharashtra,majority,source
+people:malvanis,country:IN,"Konkan coast (Sindhudurg, Maharashtra)",minority,source
+people:konkanis,country:IN,"Goa, coastal Karnataka and Kerala (Konkani speakers incl. Saraswats)",minority,source
+people:goan-catholics,country:IN,Goa,minority,source
+people:mangalorean-catholics,country:IN,Mangaluru and coastal Karnataka,minority,source
+people:tuluvas,country:IN,Tulu Nadu (coastal Karnataka),minority,general_knowledge
+people:kodavas,country:IN,"Kodagu (Coorg), Karnataka",minority,source
+people:gujaratis,country:IN,"Gujarat, Mumbai",majority,source
+people:bohras,country:IN,"Gujarat, Mumbai and Madhya Pradesh (Dawoodi Bohra community)",minority,source
+people:memons,country:IN,"Gujarat (Kutch, Kathiawar), Mumbai",minority,source
+people:parsis,country:IN,"Mumbai, Gujarat",minority,source
+people:sindhis,country:IN,"Mumbai, Ulhasnagar, Gujarat, Rajasthan, Delhi (displaced from Sindh 1947)",minority,source
+people:tamils,country:IN,"Tamil Nadu, Puducherry",majority,source
+people:chettiars,country:IN,"Chettinad (Sivaganga and Pudukkottai, Tamil Nadu)",minority,source
+people:malayalis,country:IN,Kerala,majority,source
+people:saint-thomas-christians,country:IN,"Central Kerala (Kottayam, Ernakulam, Thrissur)",minority,source
+people:mappilas,country:IN,Malabar (north Kerala),minority,source
+people:anglo-indians,country:IN,"Kolkata, Chennai, Bengaluru, railway towns",minority,source
+people:han-hakka,country:IN,"Kolkata (Tangra, Tiretta Bazaar)",diaspora,source
+people:tibetans,country:IN,"Dharamshala (Himachal Pradesh), Bylakuppe and Mundgod (Karnataka), Kolkata, Darjeeling",diaspora,source
+people:jews-baghdadi,country:IN,"Kolkata, Mumbai",minority,source
+people:jews-bene-israel,country:IN,Mumbai and Konkan coast,minority,source
+people:jews-cochin,country:IN,Kochi (Kerala),minority,source
+people:siddi,country:IN,"Uttara Kannada (Karnataka), Gujarat (Gir), Hyderabad",minority,source
+people:kashmiri-muslims,country:IN,Kashmir Valley (Indian-administered Jammu and Kashmir; disputed),minority,source
+people:kashmiri-pandits,country:IN,Kashmir Valley (Indian-administered Jammu and Kashmir; disputed); many displaced to Jammu and Delhi since 1990,minority,source
+people:dogras,country:IN,Jammu region (Indian-administered Jammu and Kashmir; disputed),minority,source
+people:ladakhis,country:IN,Ladakh (Indian-administered; disputed),indigenous,source
+people:balti,country:IN,"Kargil, Ladakh (Indian-administered; disputed)",indigenous,general_knowledge
+people:gujjars,country:IN,"Jammu and Kashmir, Himachal Pradesh, Uttarakhand (pastoral Gujjar-Bakarwal)",indigenous,general_knowledge
+people:gorkhas,country:IN,"Darjeeling, Sikkim, Assam, Uttarakhand (Nepali-speaking Indians)",minority,source
+people:lepcha,country:IN,"Sikkim, Darjeeling (Dzongu)",indigenous,general_knowledge
+people:bhutia,country:IN,Sikkim,indigenous,general_knowledge
+people:meitei,country:IN,Manipur (Imphal Valley),indigenous,source
+people:nagas,country:IN,"Nagaland, hills of Manipur, Assam and Arunachal",indigenous,source
+people:mizo,country:IN,Mizoram,indigenous,source
+people:kuki,country:IN,"Hills of Manipur, Mizoram, Assam",indigenous,source
+people:khasi,country:IN,Meghalaya (Khasi and Jaintia Hills),indigenous,source
+people:garo,country:IN,Meghalaya (Garo Hills),indigenous,source
+people:tripuri,country:IN,Tripura,indigenous,general_knowledge
+people:bodo,country:IN,Bodoland (western Assam),indigenous,general_knowledge
+people:dimasa,country:IN,Dima Hasao (Assam),indigenous,source
+people:karbi,country:IN,Karbi Anglong (Assam),indigenous,source
+people:chakma,country:IN,"Mizoram, Tripura, Arunachal Pradesh (administered by India; claimed by China)",indigenous,general_knowledge
+people:monpa,country:IN,"Tawang and West Kameng, Arunachal Pradesh (administered by India; claimed by China)",indigenous,general_knowledge
+people:adi,country:IN,"Siang valleys, Arunachal Pradesh (administered by India; claimed by China)",indigenous,general_knowledge
+people:santal,country:IN,"Jharkhand, West Bengal, Odisha",indigenous,source
+people:munda,country:IN,Jharkhand (Chota Nagpur),indigenous,source
+people:oraon,country:IN,"Jharkhand, Chhattisgarh, Odisha",indigenous,source
+people:bhil,country:IN,"Madhya Pradesh, Rajasthan, Gujarat, Maharashtra",indigenous,source
+people:gond,country:IN,"Madhya Pradesh, Chhattisgarh, Maharashtra, Telangana",indigenous,source
+people:warli,country:IN,"Palghar (Maharashtra), Gujarat border",indigenous,source
+people:toda,country:IN,Nilgiri Hills (Tamil Nadu),indigenous,general_knowledge

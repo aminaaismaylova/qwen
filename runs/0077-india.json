@@ -1,0 +1,772 @@
+{
+ "countries": [
+  {
+   "id": "country:IN",
+   "name": "India",
+   "region": "South Asia",
+   "staples": [
+    "rice (south, east, northeast)",
+    "wheat (roti, paratha; north and west)",
+    "pulses (dal)",
+    "millets (jowar, bajra, ragi)",
+    "ghee and dairy",
+    "coconut (coast)",
+    "mustard oil (east)",
+    "vegetables and greens"
+   ],
+   "key_flavours": [
+    "layered whole and ground spices (masala)",
+    "tempering in hot fat (tadka)",
+    "chilli",
+    "tamarind and kokum sourness",
+    "mustard seed",
+    "curry leaf",
+    "fermentation (idli, axone, pakhala)",
+    "jaggery sweetness"
+   ],
+   "food_customs": "Food rules vary by religion, caste and region; vegetarianism is widespread (Jain, many Hindu communities), while coastal, northeastern, Muslim, Christian and tribal communities have rich meat and fish traditions. Meals are often eaten with the right hand, on banana leaves in the south, as thalis in the west and north. Feasts include Bengali bhoj, Kashmiri wazwan, Kerala sadya and Parsi lagan nu bhonu; festival sweets (Diwali mithai, Eid sheer khurma, Christmas plum cake) are exchanged between neighbours.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers_in_India",
+    "https://www.worldatlas.com/articles/the-most-widely-spoken-languages-in-india.html",
+    "https://en.wikipedia.org/wiki/List_of_Scheduled_Tribes_in_India",
+    "https://www.fao.org/docrep/pdf/012/i0370e/i0370e11.pdf",
+    "https://en.wikipedia.org/wiki/Indian_cuisine",
+    "https://en.wikipedia.org/wiki/Naga_cuisine",
+    "https://en.wikipedia.org/wiki/Kashmiri_cuisine",
+    "https://www.indianculture.gov.in/food-and-culture/south/kerala-cuisine-melting-pot",
+    "https://www.sahapedia.org/malabar-cuisine-history-culture-and-the-present",
+    "https://www.thenewsminute.com/features/duck-mappas-prawn-kizhi-pazham-nanachathu-syrian-christian-fare-must-try-178661",
+    "https://homegrown.co.in/amp/story/homegrown-explore/12-unique-indian-cuisines-you-need-to-shovel-into-your-mouth-immediately",
+    "https://www.vice.com/en/article/inside-the-birthplace-of-indian-chinese-cuisine",
+    "https://www.wikiwand.com/en/articles/Ethnic_communities_in_Kolkata",
+    "https://en.wikipedia.org/wiki/Parsi",
+    "https://en.wikipedia.org/wiki/Anglo-Indian_people",
+    "https://en.wikipedia.org/wiki/Sindhi_cuisine",
+    "https://indianculture.gov.in/food-and-culture/east/land-bihar-and-its-wholesome-food",
+    "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1410098/full"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:north-indians-hindi",
+   "country_id": "country:IN",
+   "region_in_country": "Hindi belt: Uttar Pradesh, Madhya Pradesh, Haryana, Delhi, Uttarakhand, Himachal",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rajasthanis",
+   "country_id": "country:IN",
+   "region_in_country": "Rajasthan",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:marwaris",
+   "country_id": "country:IN",
+   "region_in_country": "Marwar (Rajasthan); trading community across India, notably Kolkata and Mumbai",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:biharis",
+   "country_id": "country:IN",
+   "region_in_country": "Bihar, Jharkhand",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maithils",
+   "country_id": "country:IN",
+   "region_in_country": "Mithila (north Bihar)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:awadhis",
+   "country_id": "country:IN",
+   "region_in_country": "Awadh (Lucknow, central Uttar Pradesh)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:deccanis",
+   "country_id": "country:IN",
+   "region_in_country": "Hyderabad and the Deccan (Telangana, Karnataka, Maharashtra)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:punjabis",
+   "country_id": "country:IN",
+   "region_in_country": "Punjab, Delhi, Haryana",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bengalis",
+   "country_id": "country:IN",
+   "region_in_country": "West Bengal, Tripura, Barak Valley (Assam)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:assamese",
+   "country_id": "country:IN",
+   "region_in_country": "Assam (Brahmaputra Valley)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:odias",
+   "country_id": "country:IN",
+   "region_in_country": "Odisha",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:telugus",
+   "country_id": "country:IN",
+   "region_in_country": "Andhra Pradesh, Telangana",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kannadigas",
+   "country_id": "country:IN",
+   "region_in_country": "Karnataka",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:marathis",
+   "country_id": "country:IN",
+   "region_in_country": "Maharashtra",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:malvanis",
+   "country_id": "country:IN",
+   "region_in_country": "Konkan coast (Sindhudurg, Maharashtra)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:konkanis",
+   "country_id": "country:IN",
+   "region_in_country": "Goa, coastal Karnataka and Kerala (Konkani speakers incl. Saraswats)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:goan-catholics",
+   "country_id": "country:IN",
+   "region_in_country": "Goa",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mangalorean-catholics",
+   "country_id": "country:IN",
+   "region_in_country": "Mangaluru and coastal Karnataka",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tuluvas",
+   "country_id": "country:IN",
+   "region_in_country": "Tulu Nadu (coastal Karnataka)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kodavas",
+   "country_id": "country:IN",
+   "region_in_country": "Kodagu (Coorg), Karnataka",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:gujaratis",
+   "country_id": "country:IN",
+   "region_in_country": "Gujarat, Mumbai",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bohras",
+   "country_id": "country:IN",
+   "region_in_country": "Gujarat, Mumbai and Madhya Pradesh (Dawoodi Bohra community)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:memons",
+   "country_id": "country:IN",
+   "region_in_country": "Gujarat (Kutch, Kathiawar), Mumbai",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:parsis",
+   "country_id": "country:IN",
+   "region_in_country": "Mumbai, Gujarat",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sindhis",
+   "country_id": "country:IN",
+   "region_in_country": "Mumbai, Ulhasnagar, Gujarat, Rajasthan, Delhi (displaced from Sindh 1947)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tamils",
+   "country_id": "country:IN",
+   "region_in_country": "Tamil Nadu, Puducherry",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chettiars",
+   "country_id": "country:IN",
+   "region_in_country": "Chettinad (Sivaganga and Pudukkottai, Tamil Nadu)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:malayalis",
+   "country_id": "country:IN",
+   "region_in_country": "Kerala",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:saint-thomas-christians",
+   "country_id": "country:IN",
+   "region_in_country": "Central Kerala (Kottayam, Ernakulam, Thrissur)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mappilas",
+   "country_id": "country:IN",
+   "region_in_country": "Malabar (north Kerala)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:anglo-indians",
+   "country_id": "country:IN",
+   "region_in_country": "Kolkata, Chennai, Bengaluru, railway towns",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-hakka",
+   "country_id": "country:IN",
+   "region_in_country": "Kolkata (Tangra, Tiretta Bazaar)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tibetans",
+   "country_id": "country:IN",
+   "region_in_country": "Dharamshala (Himachal Pradesh), Bylakuppe and Mundgod (Karnataka), Kolkata, Darjeeling",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-baghdadi",
+   "country_id": "country:IN",
+   "region_in_country": "Kolkata, Mumbai",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-bene-israel",
+   "country_id": "country:IN",
+   "region_in_country": "Mumbai and Konkan coast",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-cochin",
+   "country_id": "country:IN",
+   "region_in_country": "Kochi (Kerala)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:siddi",
+   "country_id": "country:IN",
+   "region_in_country": "Uttara Kannada (Karnataka), Gujarat (Gir), Hyderabad",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kashmiri-muslims",
+   "country_id": "country:IN",
+   "region_in_country": "Kashmir Valley (Indian-administered Jammu and Kashmir; disputed)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kashmiri-pandits",
+   "country_id": "country:IN",
+   "region_in_country": "Kashmir Valley (Indian-administered Jammu and Kashmir; disputed); many displaced to Jammu and Delhi since 1990",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dogras",
+   "country_id": "country:IN",
+   "region_in_country": "Jammu region (Indian-administered Jammu and Kashmir; disputed)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ladakhis",
+   "country_id": "country:IN",
+   "region_in_country": "Ladakh (Indian-administered; disputed)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:balti",
+   "country_id": "country:IN",
+   "region_in_country": "Kargil, Ladakh (Indian-administered; disputed)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:gujjars",
+   "country_id": "country:IN",
+   "region_in_country": "Jammu and Kashmir, Himachal Pradesh, Uttarakhand (pastoral Gujjar-Bakarwal)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:gorkhas",
+   "country_id": "country:IN",
+   "region_in_country": "Darjeeling, Sikkim, Assam, Uttarakhand (Nepali-speaking Indians)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lepcha",
+   "country_id": "country:IN",
+   "region_in_country": "Sikkim, Darjeeling (Dzongu)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:bhutia",
+   "country_id": "country:IN",
+   "region_in_country": "Sikkim",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:meitei",
+   "country_id": "country:IN",
+   "region_in_country": "Manipur (Imphal Valley)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nagas",
+   "country_id": "country:IN",
+   "region_in_country": "Nagaland, hills of Manipur, Assam and Arunachal",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mizo",
+   "country_id": "country:IN",
+   "region_in_country": "Mizoram",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kuki",
+   "country_id": "country:IN",
+   "region_in_country": "Hills of Manipur, Mizoram, Assam",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:khasi",
+   "country_id": "country:IN",
+   "region_in_country": "Meghalaya (Khasi and Jaintia Hills)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:garo",
+   "country_id": "country:IN",
+   "region_in_country": "Meghalaya (Garo Hills)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tripuri",
+   "country_id": "country:IN",
+   "region_in_country": "Tripura",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:bodo",
+   "country_id": "country:IN",
+   "region_in_country": "Bodoland (western Assam)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:dimasa",
+   "country_id": "country:IN",
+   "region_in_country": "Dima Hasao (Assam)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:karbi",
+   "country_id": "country:IN",
+   "region_in_country": "Karbi Anglong (Assam)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chakma",
+   "country_id": "country:IN",
+   "region_in_country": "Mizoram, Tripura, Arunachal Pradesh (administered by India; claimed by China)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:monpa",
+   "country_id": "country:IN",
+   "region_in_country": "Tawang and West Kameng, Arunachal Pradesh (administered by India; claimed by China)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:adi",
+   "country_id": "country:IN",
+   "region_in_country": "Siang valleys, Arunachal Pradesh (administered by India; claimed by China)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:santal",
+   "country_id": "country:IN",
+   "region_in_country": "Jharkhand, West Bengal, Odisha",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:munda",
+   "country_id": "country:IN",
+   "region_in_country": "Jharkhand (Chota Nagpur)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:oraon",
+   "country_id": "country:IN",
+   "region_in_country": "Jharkhand, Chhattisgarh, Odisha",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bhil",
+   "country_id": "country:IN",
+   "region_in_country": "Madhya Pradesh, Rajasthan, Gujarat, Maharashtra",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gond",
+   "country_id": "country:IN",
+   "region_in_country": "Madhya Pradesh, Chhattisgarh, Maharashtra, Telangana",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:warli",
+   "country_id": "country:IN",
+   "region_in_country": "Palghar (Maharashtra), Gujarat border",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:toda",
+   "country_id": "country:IN",
+   "region_in_country": "Nilgiri Hills (Tamil Nadu)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:north-indians-hindi",
+   "reason": "majority people in India",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rajasthanis",
+   "reason": "majority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:marwaris",
+   "reason": "minority people in India",
+   "parent_id": "people:rajasthanis"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maithils",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:awadhis",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:deccanis",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bengalis",
+   "reason": "majority people in India",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:assamese",
+   "reason": "majority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:odias",
+   "reason": "majority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:telugus",
+   "reason": "majority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kannadigas",
+   "reason": "majority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:marathis",
+   "reason": "majority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:malvanis",
+   "reason": "minority people in India",
+   "parent_id": "people:marathis"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:konkanis",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:goan-catholics",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mangalorean-catholics",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tuluvas",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kodavas",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bohras",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:memons",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:parsis",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sindhis",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chettiars",
+   "reason": "minority people in India",
+   "parent_id": "people:tamils"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:saint-thomas-christians",
+   "reason": "minority people in India",
+   "parent_id": "people:malayalis"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mappilas",
+   "reason": "minority people in India",
+   "parent_id": "people:malayalis"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:anglo-indians",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-baghdadi",
+   "reason": "minority people in India",
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-bene-israel",
+   "reason": "minority people in India",
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-cochin",
+   "reason": "minority people in India",
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:siddi",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kashmiri-muslims",
+   "reason": "minority people in India",
+   "parent_id": "people:kashmiris"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kashmiri-pandits",
+   "reason": "minority people in India",
+   "parent_id": "people:kashmiris"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dogras",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ladakhis",
+   "reason": "indigenous people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:balti",
+   "reason": "indigenous people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gorkhas",
+   "reason": "minority people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bhutia",
+   "reason": "indigenous people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nagas",
+   "reason": "indigenous people in India",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mizo",
+   "reason": "indigenous people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kuki",
+   "reason": "indigenous people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bodo",
+   "reason": "indigenous people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dimasa",
+   "reason": "indigenous people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:karbi",
+   "reason": "indigenous people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:adi",
+   "reason": "indigenous people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bhil",
+   "reason": "indigenous people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gond",
+   "reason": "indigenous people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:warli",
+   "reason": "indigenous people in India"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:toda",
+   "reason": "indigenous people in India"
+  }
+ ]
+}

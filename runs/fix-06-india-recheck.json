@@ -1,0 +1,47 @@
+{
+ "set_basis": [
+  {
+   "people_id": "people:kodavas",
+   "country_id": "country:IN",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-bene-israel",
+   "country_id": "country:IN",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-cochin",
+   "country_id": "country:IN",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:khasi",
+   "country_id": "country:IN",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:garo",
+   "country_id": "country:IN",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:siddi",
+   "country_id": "country:IN",
+   "basis": "source"
+  }
+ ],
+ "add_country_sources": [
+  {
+   "country_id": "country:IN",
+   "sources": [
+    "https://karnatakatourism.org/experiences/pandi-curry-kodava-pork-curry",
+    "https://en.wikipedia.org/wiki/Siddi",
+    "https://www.myjewishlearning.com/article/jewish-indian-cuisine/",
+    "https://tabletmag.com/sections/food/articles/cochin-indian-cuisine",
+    "https://indianculture.gov.in/food-and-culture/north-east/meghalaya-cuisine",
+    "https://en.wikipedia.org/wiki/Meghalayan_cuisine"
+   ]
+  }
+ ]
+}
