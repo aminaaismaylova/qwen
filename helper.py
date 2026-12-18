@@ -1,0 +1,318 @@
+#!/usr/bin/env python3
+"""Helper for the world cuisine database (cuisine.db).
+
+Commands:
+  init               create tables and seed the queue (safe to re-run)
+  next               show the next pending queue item + known IDs
+  save <file.json>   validate and save a run's JSON, mark item done
+  export             export every table to CSV in ./export
+  status             show done / pending counts
+"""
+import csv
+import json
+import os
+import re
+import sqlite3
+import sys
+from datetime import datetime, timezone
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+DB = os.path.join(ROOT, "cuisine.db")
+EXPORT_DIR = os.path.join(ROOT, "export")
+SEED = os.path.join(ROOT, "countries_seed.txt")
+
+MOVES = {"chop", "boil", "stir", "fry", "pour", "crack", "season", "serve",
+         "knead", "bake", "grill", "steam", "mix", "wrap", "rest", "roll",
+         "stuff", "fold", "pound", "ferment"}
+PC_TYPES = {"majority", "minority", "indigenous", "diaspora"}
+CONFIDENCE = {"high", "medium", "low"}
+
+# table -> (columns, primary key columns). List/object fields are stored as JSON text.
+TABLES = {
+    "countries": (["id", "name", "region", "staples", "key_flavours",
+                   "food_customs"], ["id"]),
+    "peoples": (["id", "name_english", "name_own_language", "also_known_as",
+                 "language", "religion_main", "history_short",
+                 "food_philosophy", "meal_customs", "festival_foods",
+                 "confidence", "sources"], ["id"]),
+    "people_country": (["people_id", "country_id", "region_in_country",
+                        "type"], ["people_id", "country_id"]),
+    "dishes": (["id", "name_english", "name_local", "name_local_script",
+                "category", "occasion", "story", "origin_claimed_by",
+                "confidence", "sources"], ["id"]),
+    "variants": (["id", "dish_id", "people_id", "what_is_different",
+                  "ingredients", "steps", "time_min", "difficulty_1to3",
+                  "diet_tags"], ["id"]),
+}
+
+ID_PATTERNS = {
+    "people": re.compile(r"^people:[a-z0-9]+(-[a-z0-9]+)*$"),
+    "dish": re.compile(r"^dish:[a-z0-9]+(-[a-z0-9]+)*$"),
+    "variant": re.compile(r"^variant:[a-z0-9]+(-[a-z0-9]+)*@[a-z0-9]+(-[a-z0-9]+)*$"),
+    # ISO codes are conventionally upper case (country:RU); a few
+    # non-ISO entities (Kosovo = XK) still fit this pattern.
+    "country": re.compile(r"^country:[A-Z]{2}$"),
+}
+
+
+def connect():
+    con = sqlite3.connect(DB)
+    con.execute("PRAGMA foreign_keys = OFF")
+    return con
+
+
+def init():
+    con = connect()
+    for table, (cols, pk) in TABLES.items():
+        coldefs = ", ".join(f"{c} TEXT" for c in cols)
+        con.execute(f"CREATE TABLE IF NOT EXISTS {table} ({coldefs}, "
+                    f"PRIMARY KEY ({', '.join(pk)}))")
+    con.execute("""CREATE TABLE IF NOT EXISTS queue (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        mode TEXT NOT NULL,
+        item TEXT NOT NULL,
+        reason TEXT,
+        status TEXT NOT NULL DEFAULT 'pending',
+        added_at TEXT NOT NULL,
+        UNIQUE (mode, item))""")
+    added = 0
+    with open(SEED, encoding="utf-8") as f:
+        for line in f:
+            name = line.strip()
+            if not name:
+                continue
+            cur = con.execute(
+                "INSERT OR IGNORE INTO queue (mode, item, reason, status, added_at) "
+                "VALUES ('COUNTRY', ?, 'seed: UN member / observer / partially recognised', "
+                "'pending', ?)", (name, now()))
+            added += cur.rowcount
+    con.commit()
+    total = con.execute("SELECT COUNT(*) FROM queue").fetchone()[0]
+    print(f"Database ready: {DB}\nSeeded {added} new queue items ({total} total).")
+
+
+def now():
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def known(con, table):
+    return [r[0] for r in con.execute(f"SELECT id FROM {table} ORDER BY id")]
+
+
+def cmd_next():
+    con = connect()
+    row = con.execute("SELECT id, mode, item, reason FROM queue "
+                      "WHERE status='pending' ORDER BY id LIMIT 1").fetchone()
+    if not row:
+        print("Queue empty: nothing pending.")
+        return
+    qid, mode, item, reason = row
+    print(f"QUEUE_ID: {qid}")
+    print(f"MODE: {mode}")
+    print(f"ITEM: {item}")
+    if reason:
+        print(f"REASON: {reason}")
+    print("KNOWN_PEOPLES: " + json.dumps(known(con, "peoples")))
+    print("KNOWN_DISHES: " + json.dumps(known(con, "dishes")))
+
+
+def validate(data, known_dishes):
+    errors, warnings = [], []
+    if not isinstance(data, dict):
+        return ["top level must be a JSON object"], warnings
+    allowed = set(TABLES) | {"new_queue"}
+    for k in data:
+        if k not in allowed:
+            errors.append(f"unknown top-level key: {k}")
+    for k in allowed:
+        if k in data and not isinstance(data[k], list):
+            errors.append(f"{k} must be a list")
+    if errors:
+        return errors, warnings
+
+    def check_id(kind, value, where):
+        if not isinstance(value, str) or not ID_PATTERNS[kind].match(value):
+            errors.append(f"{where}: bad {kind} id {value!r}")
+
+    for table, (cols, pk) in TABLES.items():
+        for i, row in enumerate(data.get(table, [])):
+            where = f"{table}[{i}]"
+            if not isinstance(row, dict):
+                errors.append(f"{where}: must be an object")
+                continue
+            for c in pk:
+                if not row.get(c):
+                    errors.append(f"{where}: missing {c}")
+            extra = set(row) - set(cols)
+            if extra:
+                warnings.append(f"{where}: ignoring unknown fields {sorted(extra)}")
+            if "confidence" in cols and row.get("confidence") not in CONFIDENCE:
+                errors.append(f"{where}: confidence must be high|medium|low")
+            if "sources" in cols:
+                src = row.get("sources")
+                if not isinstance(src, list) or not src:
+                    errors.append(f"{where}: sources must be a non-empty list")
+    for i, r in enumerate(data.get("countries", [])):
+        check_id("country", r.get("id"), f"countries[{i}]")
+    for i, r in enumerate(data.get("peoples", [])):
+        check_id("people", r.get("id"), f"peoples[{i}]")
+    for i, r in enumerate(data.get("people_country", [])):
+        check_id("people", r.get("people_id"), f"people_country[{i}]")
+        check_id("country", r.get("country_id"), f"people_country[{i}]")
+        if r.get("type") not in PC_TYPES:
+            errors.append(f"people_country[{i}]: type must be one of {sorted(PC_TYPES)}")
+    new_dish_ids = set()
+    for i, r in enumerate(data.get("dishes", [])):
+        check_id("dish", r.get("id"), f"dishes[{i}]")
+        if r.get("id") in known_dishes:
+            warnings.append(f"dishes[{i}]: {r.get('id')} already known, will be skipped")
+        new_dish_ids.add(r.get("id"))
+    for i, r in enumerate(data.get("variants", [])):
+        where = f"variants[{i}]"
+        check_id("variant", r.get("id"), where)
+        check_id("dish", r.get("dish_id"), where)
+        check_id("people", r.get("people_id"), where)
+        vid, did, pid = r.get("id", ""), r.get("dish_id", ""), r.get("people_id", "")
+        if isinstance(vid, str) and isinstance(did, str) and isinstance(pid, str):
+            expected = f"variant:{did.removeprefix('dish:')}@{pid.removeprefix('people:')}"
+            if vid != expected:
+                errors.append(f"{where}: id should be {expected}")
+        if did not in known_dishes and did not in new_dish_ids:
+            errors.append(f"{where}: dish {did} is neither known nor in this file")
+        d = r.get("difficulty_1to3")
+        if d is not None and d not in (1, 2, 3):
+            errors.append(f"{where}: difficulty_1to3 must be 1, 2 or 3")
+        for j, ing in enumerate(r.get("ingredients") or []):
+            if not isinstance(ing, dict) or "item" not in ing:
+                errors.append(f"{where}.ingredients[{j}]: needs item/qty/unit")
+        for j, st in enumerate(r.get("steps") or []):
+            if not isinstance(st, dict):
+                errors.append(f"{where}.steps[{j}]: must be an object")
+                continue
+            mv = st.get("move", "")
+            if mv not in MOVES and not (isinstance(mv, str) and mv.startswith("NEW_MOVE:")):
+                errors.append(f"{where}.steps[{j}]: invalid move {mv!r}")
+    for i, q in enumerate(data.get("new_queue", [])):
+        if not isinstance(q, dict) or q.get("mode") not in ("COUNTRY", "PEOPLE") \
+                or not q.get("item"):
+            errors.append(f"new_queue[{i}]: needs mode COUNTRY|PEOPLE and item")
+        elif q["mode"] == "PEOPLE":
+            check_id("people", q["item"], f"new_queue[{i}]")
+    return errors, warnings
+
+
+def to_cell(v):
+    if v is None:
+        return None
+    if isinstance(v, (list, dict)):
+        return json.dumps(v, ensure_ascii=False)
+    return str(v)
+
+
+def cmd_save(path):
+    with open(path, encoding="utf-8") as f:
+        try:
+            data = json.load(f)
+        except json.JSONDecodeError as e:
+            sys.exit(f"INVALID JSON: {e}")
+    con = connect()
+    current = con.execute("SELECT id, mode, item FROM queue WHERE status='pending' "
+                          "ORDER BY id LIMIT 1").fetchone()
+    if not current:
+        sys.exit("No pending queue item to mark done.")
+    errors, warnings = validate(data, set(known(con, "dishes")))
+    for w in warnings:
+        print("WARN:", w)
+    if errors:
+        print("VALIDATION FAILED, nothing saved:")
+        for e in errors:
+            print("  -", e)
+        sys.exit(1)
+
+    report = {}
+    with con:
+        for table, (cols, _pk) in TABLES.items():
+            ins = skip = 0
+            for row in data.get(table, []):
+                vals = [to_cell(row.get(c)) for c in cols]
+                cur = con.execute(
+                    f"INSERT OR IGNORE INTO {table} ({', '.join(cols)}) "
+                    f"VALUES ({', '.join('?' * len(cols))})", vals)
+                if cur.rowcount:
+                    ins += 1
+                else:
+                    skip += 1
+            report[table] = (ins, skip)
+        qi = qs = 0
+        for q in data.get("new_queue", []):
+            cur = con.execute(
+                "INSERT OR IGNORE INTO queue (mode, item, reason, status, added_at) "
+                "VALUES (?, ?, ?, 'pending', ?)",
+                (q["mode"], q["item"], q.get("reason"), now()))
+            if cur.rowcount:
+                qi += 1
+            else:
+                qs += 1
+        report["new_queue"] = (qi, qs)
+        con.execute("UPDATE queue SET status='done' WHERE id=?", (current[0],))
+
+    print(f"Saved for queue #{current[0]} {current[1]} {current[2]}:")
+    for k, (i, s) in report.items():
+        print(f"  {k:15s} added {i:3d}  skipped (duplicate) {s:3d}")
+    print("Item marked done.")
+
+
+def cmd_export():
+    os.makedirs(EXPORT_DIR, exist_ok=True)
+    con = connect()
+    for table in list(TABLES) + ["queue"]:
+        cur = con.execute(f"SELECT * FROM {table}")
+        cols = [d[0] for d in cur.description]
+        out = os.path.join(EXPORT_DIR, f"{table}.csv")
+        with open(out, "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(cols)
+            n = 0
+            for r in cur:
+                w.writerow(r)
+                n += 1
+        print(f"  export/{table}.csv  ({n} rows)")
+
+
+def cmd_status():
+    con = connect()
+    print("Queue:")
+    for mode, status, n in con.execute(
+            "SELECT mode, status, COUNT(*) FROM queue GROUP BY mode, status "
+            "ORDER BY mode, status"):
+        print(f"  {mode:8s} {status:8s} {n}")
+    done = con.execute("SELECT COUNT(*) FROM queue WHERE status='done'").fetchone()[0]
+    pend = con.execute("SELECT COUNT(*) FROM queue WHERE status='pending'").fetchone()[0]
+    print(f"  TOTAL    done {done} / pending {pend}")
+    print("Tables:")
+    for table in TABLES:
+        n = con.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
+        print(f"  {table:15s} {n}")
+
+
+def main():
+    args = sys.argv[1:]
+    if not args:
+        sys.exit(__doc__)
+    cmd = args[0]
+    if cmd == "init":
+        init()
+    elif cmd == "next":
+        cmd_next()
+    elif cmd == "save" and len(args) == 2:
+        cmd_save(args[1])
+    elif cmd == "export":
+        cmd_export()
+    elif cmd == "status":
+        cmd_status()
+    else:
+        sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    main()
