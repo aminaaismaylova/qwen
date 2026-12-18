@@ -1,0 +1,115 @@
+{
+ "countries": [
+  {
+   "id": "country:MU",
+   "name": "Mauritius",
+   "region": "East Africa (Indian Ocean)",
+   "staples": [
+    "rice",
+    "flatbreads (farata, dholl puri)",
+    "lentils (dholl)",
+    "seafood",
+    "vegetables and chayote",
+    "noodles (mine)",
+    "tropical fruit"
+   ],
+   "key_flavours": [
+    "curry (massala)",
+    "chilli (piment)",
+    "tomato (rougaille)",
+    "achard pickles",
+    "thyme, ginger, garlic"
+   ],
+   "food_customs": "Mauritian food mixes Indian, Creole, Chinese and French cooking that each community has adapted from the others; dholl puri, rougaille, mine frit and briani are shared island-wide. Festivals bring community foods: Thaipusam and Diwali sweets, Eid briani, Chinese New Year wax cakes (gato la cire), Christmas among Creoles and Franco-Mauritians.",
+   "sources": [
+    "https://culturalatlas.sbs.com.au/mauritian-culture/mauritian-culture-core-concepts",
+    "https://www.worldatlas.com/articles/indo-mauritians-is-the-largest-ethnic-group-of-mauritius.html",
+    "https://en.wikipedia.org/wiki/Mauritians_of_Chinese_origin",
+    "https://en.wikipedia.org/wiki/Mauritian_cuisine",
+    "https://webarchive.archive.unhcr.org/20230521081726oe_/https://www.refworld.org/docid/4954ce6ab.html"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:indo-mauritians",
+   "country_id": "country:MU",
+   "region_in_country": "Whole country (Hindu and Muslim; Bhojpuri, Tamil, Telugu, Marathi heritage)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:creoles-mauritian",
+   "country_id": "country:MU",
+   "region_in_country": "Port Louis, Plaines Wilhems, coast; Rodrigues",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sino-mauritians",
+   "country_id": "country:MU",
+   "region_in_country": "Port Louis (Chinatown) and towns (mostly Hakka)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:franco-mauritians",
+   "country_id": "country:MU",
+   "region_in_country": "Plaines Wilhems and estates",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rodriguans",
+   "country_id": "country:MU",
+   "region_in_country": "Rodrigues island",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:chagossians",
+   "country_id": "country:MU",
+   "region_in_country": "Port Louis and Pointe aux Sables (displaced from Chagos 1967-73)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:indo-mauritians",
+   "reason": "majority people in Mauritius",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:creoles-mauritian",
+   "reason": "majority people in Mauritius"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sino-mauritians",
+   "reason": "minority people in Mauritius",
+   "parent_id": "people:han-hakka"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:franco-mauritians",
+   "reason": "minority people in Mauritius"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rodriguans",
+   "reason": "indigenous people in Mauritius",
+   "parent_id": "people:creoles-mauritian"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chagossians",
+   "reason": "minority people in Mauritius"
+  }
+ ]
+}

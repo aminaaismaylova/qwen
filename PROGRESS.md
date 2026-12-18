@@ -24,6 +24,10 @@ One row per batch. Links = people_country rows for those countries (current valu
 - Israel: country:IL covers only Israel within internationally recognised borders. Arab citizens are linked as people:palestinians (Galilee, Triangle, Negev, mixed cities). Druze, Bedouin and Circassians are separate peoples. East Jerusalem and the Golan get the note "annexed by Israel; not internationally recognised". The West Bank and Gaza are handled only at Palestine.
 - Israeli Jews: each heritage community is linked separately as a child of people:jews, plus an umbrella people:israelis-jewish (needs_split) for modern Israeli food.
 - Japan: Ainu linked as indigenous. Ryukyuans linked as indigenous with the note "indigenous status not recognised by the Japanese state". Zainichi Koreans linked as diaspora.
+- Mauritania: Beydane and Haratine are linked as separate peoples with no shared parent. Region notes say both speak Hassaniya, with no ranking implied.
+- Mali: northern regions use the official names (Kidal, Timbuktu, Gao, Ménaka), with no "Azawad" label.
+- Lebanon: one "lebanese" entry covers all religious communities (food is shared across them). Druze, Alawites, Armenians, Assyrians, Kurds and Palestinians are linked separately.
+- Kuwait: Bidoon are linked as a minority with the note "stateless residents; citizenship claims unresolved".
 
 ## Batch log (continued)
 
@@ -37,3 +41,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 13 | Iran | 19 | 3 | 16% |  |
 | 14 | Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kazakhstan, Kenya, Kiribati, Kuwait | 107 | 17 | 16% |  |
 | 15 | Kyrgyzstan, Laos, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg | 76 | 16 | 21% | 36% before save; 11 links confirmed by follow-up searches |
+| 16 | Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Mauritania, Mauritius, Micronesia | 76 | 16 | 21% |  |

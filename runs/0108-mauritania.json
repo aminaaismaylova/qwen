@@ -1,0 +1,107 @@
+{
+ "countries": [
+  {
+   "id": "country:MR",
+   "name": "Mauritania",
+   "region": "North-West Africa (Sahel/Sahara)",
+   "staples": [
+    "millet and sorghum",
+    "rice",
+    "wheat (couscous)",
+    "camel and goat meat and milk",
+    "dates",
+    "fish (Atlantic coast)"
+   ],
+   "key_flavours": [
+    "dried meat (tichtar)",
+    "mint tea",
+    "chilli",
+    "fish sauces (Senegal river)"
+   ],
+   "food_customs": "Hospitality centres on three rounds of mint tea; méchoui of lamb and camel milk mark celebrations. Thieboudienne (rice with fish) is common in the south and on the coast. Beydane and Haratine share Hassaniya-speaking pastoral and oasis traditions; Halpulaar, Soninke and Wolof communities along the Senegal River grow millet and rice. Eid and Ramadan are the main food occasions.",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/about/archives/2022/countries/mauritania/summaries",
+    "https://minorityrights.org/communities/haratin/",
+    "https://minorityrights.org/communities/black-africans/",
+    "https://webarchive.archive.unhcr.org/20211107191908mp_/https://www.refworld.org/country,,,,MRT,,4954ce5623,0.html",
+    "https://www.worldatlas.com/articles/what-is-the-ethnic-composition-of-mauritania.html"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:haratine",
+   "country_id": "country:MR",
+   "region_in_country": "Whole country (Hassaniya-speaking; no ranking implied)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:beydane",
+   "country_id": "country:MR",
+   "region_in_country": "Whole country (Hassaniya-speaking; no ranking implied)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:halpulaar",
+   "country_id": "country:MR",
+   "region_in_country": "Senegal River valley (Gorgol, Brakna, Trarza)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:soninke",
+   "country_id": "country:MR",
+   "region_in_country": "Guidimaka",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wolof",
+   "country_id": "country:MR",
+   "region_in_country": "Lower Senegal River (Rosso)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bambara",
+   "country_id": "country:MR",
+   "region_in_country": "Southeast border areas",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:imraguen",
+   "country_id": "country:MR",
+   "region_in_country": "Banc d'Arguin coast (fishing community)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:haratine",
+   "reason": "majority people in Mauritania"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:beydane",
+   "reason": "majority people in Mauritania"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:halpulaar",
+   "reason": "indigenous people in Mauritania"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:imraguen",
+   "reason": "indigenous people in Mauritania"
+  }
+ ]
+}

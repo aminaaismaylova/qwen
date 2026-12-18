@@ -1,0 +1,121 @@
+{
+ "countries": [
+  {
+   "id": "country:FM",
+   "name": "Micronesia",
+   "region": "Oceania (Micronesia)",
+   "staples": [
+    "breadfruit",
+    "taro (giant swamp taro)",
+    "banana",
+    "yam",
+    "coconut",
+    "fish and reef foods",
+    "rice and imported foods"
+   ],
+   "key_flavours": [
+    "coconut cream",
+    "sakau (kava, Pohnpei)",
+    "fermented breadfruit"
+   ],
+   "food_customs": "Feasts with pounded taro and breadfruit, yams and pigs mark funerals, weddings and titles; prize yams carry status in Pohnpei, and sakau is drunk at ceremonies. Each state (Chuuk, Pohnpei, Yap, Kosrae) has its own language and food customs. Imported rice and canned foods have largely replaced local staples in towns.",
+   "sources": [
+    "https://manoa.hawaii.edu/ctahr/pacificfoodguide/index.php/about-the-guide/federated-states-of-micronesia/",
+    "https://ebsco.com/research-starters/social-sciences-and-humanities/federated-states-micronesia",
+    "https://webarchive.archive.unhcr.org/20230518180150oe_/https://www.refworld.org/docid/4954ce39c.html",
+    "https://cove.army.gov.au/article/kyr-federated-states-micronesia-information"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:chuukese",
+   "country_id": "country:FM",
+   "region_in_country": "Chuuk state (incl. Mortlocks)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pohnpeians",
+   "country_id": "country:FM",
+   "region_in_country": "Pohnpei state",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kosraeans",
+   "country_id": "country:FM",
+   "region_in_country": "Kosrae state",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yapese",
+   "country_id": "country:FM",
+   "region_in_country": "Yap main islands",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yap-outer-islanders",
+   "country_id": "country:FM",
+   "region_in_country": "Yap outer islands (Ulithi, Woleai and others)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kapingamarangi",
+   "country_id": "country:FM",
+   "region_in_country": "Kapingamarangi atoll and Porakied (Pohnpei); Polynesian outlier",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:nukuoro",
+   "country_id": "country:FM",
+   "region_in_country": "Nukuoro atoll (Pohnpei); Polynesian outlier",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:chuukese",
+   "reason": "majority people in Micronesia (Federated States)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pohnpeians",
+   "reason": "majority people in Micronesia (Federated States)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kosraeans",
+   "reason": "majority people in Micronesia (Federated States)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yapese",
+   "reason": "majority people in Micronesia (Federated States)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yap-outer-islanders",
+   "reason": "indigenous people in Micronesia (Federated States)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kapingamarangi",
+   "reason": "indigenous people in Micronesia (Federated States)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nukuoro",
+   "reason": "indigenous people in Micronesia (Federated States)"
+  }
+ ]
+}

@@ -1216,3 +1216,79 @@ people:luxembourgers,country:LU,Whole country,majority,source
 people:portuguese,country:LU,Whole country (since 1960s-70s; largest foreign community),diaspora,source
 people:italians,country:LU,"Minett (south), Luxembourg City (since early 20th c.)",diaspora,general_knowledge
 people:cape-verdeans,country:LU,Luxembourg City and south,diaspora,general_knowledge
+people:merina,country:MG,"Central highlands (Analamanga, Antananarivo)",majority,source
+people:betsimisaraka,country:MG,East coast (Toamasina),indigenous,source
+people:betsileo,country:MG,Southern highlands (Fianarantsoa),indigenous,source
+people:sakalava,country:MG,"West coast (Mahajanga, Menabe)",indigenous,source
+people:antandroy,country:MG,Far south (Androy),indigenous,source
+people:mahafaly,country:MG,Southwest,indigenous,source
+people:bara,country:MG,South-central plains,indigenous,source
+people:tsimihety,country:MG,North-central,indigenous,general_knowledge
+people:antaisaka,country:MG,Southeast coast,indigenous,general_knowledge
+people:karana,country:MG,"Mahajanga, Antananarivo, Toliara (South Asian origin, since 19th c.)",minority,source
+people:chinese-malagasy,country:MG,"Toamasina, Antananarivo (since late 19th c.)",minority,source
+people:comorians,country:MG,Mahajanga and northwest,diaspora,source
+people:chewa,country:MW,Central Region,majority,source
+people:lomwe,country:MW,"Southern Region (Mulanje, Thyolo, Phalombe)",majority,source
+people:wayao,country:MW,"Southern lakeshore (Mangochi, Machinga, Zomba)",indigenous,source
+people:ngoni,country:MW,"Mzimba (north) and Ntcheu, Dedza (centre)",indigenous,source
+people:tumbuka,country:MW,Northern Region,indigenous,source
+people:nyanja,country:MW,Lakeshore and south,indigenous,source
+people:sena,country:MW,"Lower Shire (Nsanje, Chikwawa)",indigenous,source
+people:tonga-malawi,country:MW,Nkhata Bay,indigenous,source
+people:ngonde,country:MW,Karonga,indigenous,source
+people:lambya,country:MW,Chitipa,indigenous,source
+people:indo-malawians,country:MW,"Blantyre, Lilongwe (Gujarati-heritage traders)",minority,general_knowledge
+people:malays,country:MY,"Peninsular Malaysia, coastal Sabah and Sarawak",majority,source
+people:chinese-malaysians,country:MY,"Penang, Kuala Lumpur, Ipoh, Johor, Kuching, Kota Kinabalu (Hokkien, Hakka, Cantonese, Teochew, Hainanese, Foochow)",minority,source
+people:peranakan-chinese,country:MY,Malacca and Penang (Baba-Nyonya),minority,source
+people:tamils,country:MY,"Peninsular Malaysia (Selangor, Perak, Penang)",minority,source
+people:chitty,country:MY,Malacca (Kampung Chitty),minority,source
+people:kristang,country:MY,Malacca (Portuguese Settlement),minority,source
+people:orang-asli,country:MY,"Peninsular Malaysia interior (Semai, Temuan, Jakun, Batek and others)",indigenous,source
+people:iban,country:MY,Sarawak,indigenous,source
+people:kadazan-dusun,country:MY,Sabah (west coast and interior),indigenous,source
+people:bajau,country:MY,"Sabah (coast, Semporna, Kota Belud)",indigenous,source
+people:bidayuh,country:MY,Sarawak (Kuching hinterland),indigenous,general_knowledge
+people:melanau,country:MY,Sarawak (Mukah),indigenous,general_knowledge
+people:orang-ulu,country:MY,"Sarawak interior (Kayan, Kenyah and others)",indigenous,general_knowledge
+people:murut,country:MY,Sabah interior,indigenous,general_knowledge
+people:punjabis,country:MY,"Kuala Lumpur, Ipoh (Sikh community since 19th c.)",minority,general_knowledge
+people:malayalis,country:MY,Peninsular Malaysia (since colonial period),minority,general_knowledge
+people:dhivehi,country:MV,Whole country,majority,source
+people:bambara,country:ML,"Centre and south (Ségou, Koulikoro, Bamako)",majority,source
+people:fulani,country:ML,"Inner Niger Delta (Mopti), Sahel and across Mali",indigenous,source
+people:soninke,country:ML,"West (Kayes, Nioro)",indigenous,source
+people:senufo,country:ML,Sikasso (south),indigenous,source
+people:minianka,country:ML,Koutiala and San,indigenous,source
+people:malinke,country:ML,"Southwest (Kita, Kangaba, Kayes)",indigenous,source
+people:dogon,country:ML,Bandiagara escarpment (Mopti region),indigenous,source
+people:songhai,country:ML,Gao and Timbuktu regions along the Niger,indigenous,source
+people:bobo,country:ML,San and Tominian (southeast),indigenous,source
+people:tuareg,country:ML,"Kidal, Timbuktu, Gao and Ménaka regions",indigenous,source
+people:bella,country:ML,Timbuktu and Gao regions,indigenous,source
+people:moors-malian,country:ML,Timbuktu region (Arabic-speaking Maures),indigenous,source
+people:bozo,country:ML,"Niger River and Inner Delta (Mopti, Djenné)",indigenous,general_knowledge
+people:maltese,country:MT,Malta and Gozo,majority,source
+people:gozitans,country:MT,Gozo,minority,general_knowledge
+people:marshallese,country:MH,"Whole country (Majuro, Ebeye, outer atolls)",majority,source
+people:haratine,country:MR,Whole country (Hassaniya-speaking; no ranking implied),majority,source
+people:beydane,country:MR,Whole country (Hassaniya-speaking; no ranking implied),majority,source
+people:halpulaar,country:MR,"Senegal River valley (Gorgol, Brakna, Trarza)",indigenous,source
+people:soninke,country:MR,Guidimaka,indigenous,source
+people:wolof,country:MR,Lower Senegal River (Rosso),indigenous,source
+people:bambara,country:MR,Southeast border areas,indigenous,source
+people:imraguen,country:MR,Banc d'Arguin coast (fishing community),indigenous,general_knowledge
+people:indo-mauritians,country:MU,"Whole country (Hindu and Muslim; Bhojpuri, Tamil, Telugu, Marathi heritage)",majority,source
+people:creoles-mauritian,country:MU,"Port Louis, Plaines Wilhems, coast; Rodrigues",majority,source
+people:sino-mauritians,country:MU,Port Louis (Chinatown) and towns (mostly Hakka),minority,source
+people:franco-mauritians,country:MU,Plaines Wilhems and estates,minority,source
+people:rodriguans,country:MU,Rodrigues island,indigenous,general_knowledge
+people:chagossians,country:MU,Port Louis and Pointe aux Sables (displaced from Chagos 1967-73),minority,general_knowledge
+people:chuukese,country:FM,Chuuk state (incl. Mortlocks),majority,source
+people:pohnpeians,country:FM,Pohnpei state,majority,source
+people:kosraeans,country:FM,Kosrae state,majority,source
+people:yapese,country:FM,Yap main islands,majority,source
+people:yap-outer-islanders,country:FM,"Yap outer islands (Ulithi, Woleai and others)",indigenous,source
+people:kapingamarangi,country:FM,Kapingamarangi atoll and Porakied (Pohnpei); Polynesian outlier,indigenous,general_knowledge
+people:nukuoro,country:FM,Nukuoro atoll (Pohnpei); Polynesian outlier,indigenous,general_knowledge

@@ -1,0 +1,214 @@
+{
+ "countries": [
+  {
+   "id": "country:MY",
+   "name": "Malaysia",
+   "region": "Southeast Asia",
+   "staples": [
+    "rice",
+    "noodles",
+    "coconut",
+    "fish and seafood",
+    "chicken",
+    "vegetables (kangkung)",
+    "sago (Sarawak)",
+    "tropical fruit"
+   ],
+   "key_flavours": [
+    "sambal",
+    "belacan (shrimp paste)",
+    "lemongrass, galangal, turmeric",
+    "pandan",
+    "tamarind",
+    "curry spices",
+    "soy (Chinese)",
+    "fermented foods (tempoyak, budu)"
+   ],
+   "food_customs": "Food is eaten across communities at mamak stalls and hawker centres; nasi lemak is the shared national breakfast. Halal rules shape Malay and Muslim food; open houses at Hari Raya, Chinese New Year, Deepavali and Christmas invite neighbours of all backgrounds. Peranakan (Baba-Nyonya), Chitty and Kristang communities of Malacca created creole cuisines. Sabah and Sarawak peoples keep fermentation, bamboo cooking and rice-wine (tuak, lihing) traditions; Gawai and Kaamatan are harvest festivals.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Demographics_of_Malaysia",
+    "https://www.ohio.edu/orgs/masa/Malaysia-people.htm",
+    "https://culturalatlas.sbs.com.au/malaysian-culture/malaysian-culture-core-concepts",
+    "https://www.worldatlas.com/articles/ethnic-groups-of-malaysia.html",
+    "https://en.wikipedia.org/wiki/Hinava",
+    "https://en.wikipedia.org/wiki/Sabahan_cuisine",
+    "https://www.thevibes.com/articles/lifestyles/17940/underexplored-cuisine-of-the-indigenous-communities",
+    "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:malays",
+   "country_id": "country:MY",
+   "region_in_country": "Peninsular Malaysia, coastal Sabah and Sarawak",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-malaysians",
+   "country_id": "country:MY",
+   "region_in_country": "Penang, Kuala Lumpur, Ipoh, Johor, Kuching, Kota Kinabalu (Hokkien, Hakka, Cantonese, Teochew, Hainanese, Foochow)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:peranakan-chinese",
+   "country_id": "country:MY",
+   "region_in_country": "Malacca and Penang (Baba-Nyonya)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tamils",
+   "country_id": "country:MY",
+   "region_in_country": "Peninsular Malaysia (Selangor, Perak, Penang)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chitty",
+   "country_id": "country:MY",
+   "region_in_country": "Malacca (Kampung Chitty)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kristang",
+   "country_id": "country:MY",
+   "region_in_country": "Malacca (Portuguese Settlement)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:orang-asli",
+   "country_id": "country:MY",
+   "region_in_country": "Peninsular Malaysia interior (Semai, Temuan, Jakun, Batek and others)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:iban",
+   "country_id": "country:MY",
+   "region_in_country": "Sarawak",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kadazan-dusun",
+   "country_id": "country:MY",
+   "region_in_country": "Sabah (west coast and interior)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bajau",
+   "country_id": "country:MY",
+   "region_in_country": "Sabah (coast, Semporna, Kota Belud)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bidayuh",
+   "country_id": "country:MY",
+   "region_in_country": "Sarawak (Kuching hinterland)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:melanau",
+   "country_id": "country:MY",
+   "region_in_country": "Sarawak (Mukah)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:orang-ulu",
+   "country_id": "country:MY",
+   "region_in_country": "Sarawak interior (Kayan, Kenyah and others)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:murut",
+   "country_id": "country:MY",
+   "region_in_country": "Sabah interior",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:punjabis",
+   "country_id": "country:MY",
+   "region_in_country": "Kuala Lumpur, Ipoh (Sikh community since 19th c.)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:malayalis",
+   "country_id": "country:MY",
+   "region_in_country": "Peninsular Malaysia (since colonial period)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-malaysians",
+   "reason": "minority people in Malaysia",
+   "needs_split": true,
+   "parent_id": "people:han"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:peranakan-chinese",
+   "reason": "minority people in Malaysia",
+   "parent_id": "people:chinese-malaysians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chitty",
+   "reason": "minority people in Malaysia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kristang",
+   "reason": "minority people in Malaysia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:orang-asli",
+   "reason": "indigenous people in Malaysia",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kadazan-dusun",
+   "reason": "indigenous people in Malaysia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bajau",
+   "reason": "indigenous people in Malaysia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bidayuh",
+   "reason": "indigenous people in Malaysia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:melanau",
+   "reason": "indigenous people in Malaysia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:orang-ulu",
+   "reason": "indigenous people in Malaysia",
+   "needs_split": true
+  }
+ ]
+}

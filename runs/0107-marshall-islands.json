@@ -1,0 +1,47 @@
+{
+ "countries": [
+  {
+   "id": "country:MH",
+   "name": "Marshall Islands",
+   "region": "Oceania (Micronesia)",
+   "staples": [
+    "breadfruit",
+    "pandanus",
+    "coconut",
+    "taro",
+    "fish and seafood",
+    "rice and imported foods"
+   ],
+   "key_flavours": [
+    "coconut cream",
+    "jekaro (coconut sap) sweetness",
+    "preserved breadfruit (bwiro)"
+   ],
+   "food_customs": "Atoll life depends on breadfruit, pandanus and coconut, preserved for lean seasons, and on fishing. Kemem, the first-birthday feast, is a major family celebration. Imported rice and canned foods now dominate, a legacy that worries health workers.",
+   "sources": [
+    "https://ebsco.com/research-starters/social-sciences-and-humanities/federated-states-micronesia",
+    "https://www.cia.gov/the-world-factbook/countries/marshall-islands/",
+    "https://manoa.hawaii.edu/ctahr/pacificfoodguide/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:marshallese",
+   "country_id": "country:MH",
+   "region_in_country": "Whole country (Majuro, Ebeye, outer atolls)",
+   "type": "majority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:marshallese",
+   "reason": "majority people in Marshall Islands"
+  }
+ ]
+}

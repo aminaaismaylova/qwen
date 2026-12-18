@@ -1,0 +1,172 @@
+{
+ "countries": [
+  {
+   "id": "country:MW",
+   "name": "Malawi",
+   "region": "Southern Africa",
+   "staples": [
+    "maize (nsima)",
+    "cassava",
+    "sweet potato",
+    "beans and groundnuts",
+    "leafy greens (relish, ndiwo)",
+    "lake fish (chambo, usipa, kampango)",
+    "rice (lakeshore)"
+   ],
+   "key_flavours": [
+    "groundnut flour",
+    "tomato and onion",
+    "dried fish",
+    "bitter greens"
+   ],
+   "food_customs": "Nsima (stiff maize porridge) with a relish (ndiwo) of vegetables, beans, fish or meat is the everyday meal; without nsima many say they have not eaten. Lake Malawi fish feed the lakeshore. Food is eaten by hand from shared plates. Chewa ceremonies (Gule Wamkulu) and Ngoni Umthetho festival feature communal feasts and beer.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malawian_cuisine",
+    "https://togetherwomenrise.org/customsandcuisine/customs-cuisine-of-malawi-shared-interest/",
+    "https://ghi.llu.edu/sites/ghi.llu.edu/files/docs/CultureGram%20-%20Malawi.pdf",
+    "https://embassymalawi.be/2022/03/24/culture/",
+    "https://www.cmi.no/publications/4517-the-ways-of-maize-food-poverty",
+    "https://worldatlas.com/articles/the-culture-of-malawi.html"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:chewa",
+   "country_id": "country:MW",
+   "region_in_country": "Central Region",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lomwe",
+   "country_id": "country:MW",
+   "region_in_country": "Southern Region (Mulanje, Thyolo, Phalombe)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wayao",
+   "country_id": "country:MW",
+   "region_in_country": "Southern lakeshore (Mangochi, Machinga, Zomba)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ngoni",
+   "country_id": "country:MW",
+   "region_in_country": "Mzimba (north) and Ntcheu, Dedza (centre)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tumbuka",
+   "country_id": "country:MW",
+   "region_in_country": "Northern Region",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nyanja",
+   "country_id": "country:MW",
+   "region_in_country": "Lakeshore and south",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sena",
+   "country_id": "country:MW",
+   "region_in_country": "Lower Shire (Nsanje, Chikwawa)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tonga-malawi",
+   "country_id": "country:MW",
+   "region_in_country": "Nkhata Bay",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ngonde",
+   "country_id": "country:MW",
+   "region_in_country": "Karonga",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lambya",
+   "country_id": "country:MW",
+   "region_in_country": "Chitipa",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indo-malawians",
+   "country_id": "country:MW",
+   "region_in_country": "Blantyre, Lilongwe (Gujarati-heritage traders)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:chewa",
+   "reason": "majority people in Malawi"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lomwe",
+   "reason": "majority people in Malawi"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:wayao",
+   "reason": "indigenous people in Malawi"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ngoni",
+   "reason": "indigenous people in Malawi"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tumbuka",
+   "reason": "indigenous people in Malawi"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nyanja",
+   "reason": "indigenous people in Malawi"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sena",
+   "reason": "indigenous people in Malawi"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tonga-malawi",
+   "reason": "indigenous people in Malawi"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ngonde",
+   "reason": "indigenous people in Malawi"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lambya",
+   "reason": "indigenous people in Malawi"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indo-malawians",
+   "reason": "minority people in Malawi"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "countries": [
+  {
+   "id": "country:MG",
+   "name": "Madagascar",
+   "region": "East Africa (Indian Ocean)",
+   "staples": [
+    "rice (vary)",
+    "cassava",
+    "zebu beef",
+    "leafy greens (romazava, ravitoto)",
+    "maize and sweet potato (south)",
+    "prickly pear (far south, Antandroy/Mahafaly)",
+    "fish and seafood (coast)",
+    "vanilla and fruit"
+   ],
+   "key_flavours": [
+    "ginger, garlic, tomato",
+    "greens broth (romazava)",
+    "sakay chilli",
+    "coconut (east coast)",
+    "burnt-rice water (ranovola)"
+   ],
+   "food_customs": "Rice is eaten at nearly every meal (vary) with a laoka side dish; ranovola, the water boiled in the rice pot, is the everyday drink. Ancestral taboos (fady) differ by family and region, e.g. many Sakalava avoid pork, Antandroy avoid sea turtle. Zebu are slaughtered for famadihana (reburial), circumcision and other ceremonies. Karana (South Asian), Chinese and Comorian communities have added samosas (sambos), soupe chinoise and mine-sao.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malagasy_peoples",
+    "https://www.worldatlas.com/articles/ethnic-groups-of-madagascar.html",
+    "https://en.wikipedia.org/wiki/Malagasy_cuisine",
+    "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/madagascar",
+    "https://en.wikipedia.org/wiki/Indians_in_Madagascar",
+    "https://en.wikipedia.org/wiki/Chinese_people_in_Madagascar",
+    "https://countrystudies.us/madagascar/15.htm",
+    "https://wildmadagascar.org/overview/loc/26-minorities.html"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:merina",
+   "country_id": "country:MG",
+   "region_in_country": "Central highlands (Analamanga, Antananarivo)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:betsimisaraka",
+   "country_id": "country:MG",
+   "region_in_country": "East coast (Toamasina)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:betsileo",
+   "country_id": "country:MG",
+   "region_in_country": "Southern highlands (Fianarantsoa)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sakalava",
+   "country_id": "country:MG",
+   "region_in_country": "West coast (Mahajanga, Menabe)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:antandroy",
+   "country_id": "country:MG",
+   "region_in_country": "Far south (Androy)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mahafaly",
+   "country_id": "country:MG",
+   "region_in_country": "Southwest",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bara",
+   "country_id": "country:MG",
+   "region_in_country": "South-central plains",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tsimihety",
+   "country_id": "country:MG",
+   "region_in_country": "North-central",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:antaisaka",
+   "country_id": "country:MG",
+   "region_in_country": "Southeast coast",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:karana",
+   "country_id": "country:MG",
+   "region_in_country": "Mahajanga, Antananarivo, Toliara (South Asian origin, since 19th c.)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-malagasy",
+   "country_id": "country:MG",
+   "region_in_country": "Toamasina, Antananarivo (since late 19th c.)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:comorians",
+   "country_id": "country:MG",
+   "region_in_country": "Mahajanga and northwest",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:merina",
+   "reason": "majority people in Madagascar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:betsimisaraka",
+   "reason": "indigenous people in Madagascar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:betsileo",
+   "reason": "indigenous people in Madagascar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sakalava",
+   "reason": "indigenous people in Madagascar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:antandroy",
+   "reason": "indigenous people in Madagascar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mahafaly",
+   "reason": "indigenous people in Madagascar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bara",
+   "reason": "indigenous people in Madagascar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tsimihety",
+   "reason": "indigenous people in Madagascar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:antaisaka",
+   "reason": "indigenous people in Madagascar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:karana",
+   "reason": "minority people in Madagascar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-malagasy",
+   "reason": "minority people in Madagascar",
+   "parent_id": "people:han"
+  }
+ ]
+}

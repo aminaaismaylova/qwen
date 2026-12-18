@@ -1,0 +1,169 @@
+{
+ "countries": [
+  {
+   "id": "country:ML",
+   "name": "Mali",
+   "region": "West Africa (Sahel)",
+   "staples": [
+    "millet and sorghum (tô)",
+    "rice (Niger delta)",
+    "fonio",
+    "maize",
+    "groundnuts",
+    "baobab leaf and okra",
+    "river fish (Niger)",
+    "milk and meat (pastoral north)"
+   ],
+   "key_flavours": [
+    "soumbala (fermented néré)",
+    "baobab leaf",
+    "groundnut",
+    "dried fish",
+    "chilli",
+    "tamarind"
+   ],
+   "food_customs": "Meals are eaten by hand from a shared bowl, with elders served first; tô (millet paste) with sauce and rice dishes like riz au gras and tiguadégué na (groundnut stew) are everyday foods. Tea (ataya) is brewed in three rounds. Each group's foods follow its livelihood: Bozo fishing, Fulani dairy, Dogon millet and onions, Tuareg milk and dates. Tabaski (Eid al-Adha) is the major feast.",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/about/archives/2024/static/cced73edc07683a510a4db8dcc4dacb4/ML_Mali_atlas.pdf",
+    "https://en.wikipedia.org/wiki/Demographics_of_Mali",
+    "https://www.worldatlas.com/articles/largest-ethnic-groups-in-mali.html",
+    "https://webarchive.archive.unhcr.org/20240329113909mp_/https://www.refworld.org/docid/4954ce5bc.html",
+    "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK2003_29.pdf"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:bambara",
+   "country_id": "country:ML",
+   "region_in_country": "Centre and south (Ségou, Koulikoro, Bamako)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:ML",
+   "region_in_country": "Inner Niger Delta (Mopti), Sahel and across Mali",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:soninke",
+   "country_id": "country:ML",
+   "region_in_country": "West (Kayes, Nioro)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:senufo",
+   "country_id": "country:ML",
+   "region_in_country": "Sikasso (south)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:minianka",
+   "country_id": "country:ML",
+   "region_in_country": "Koutiala and San",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:malinke",
+   "country_id": "country:ML",
+   "region_in_country": "Southwest (Kita, Kangaba, Kayes)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dogon",
+   "country_id": "country:ML",
+   "region_in_country": "Bandiagara escarpment (Mopti region)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:songhai",
+   "country_id": "country:ML",
+   "region_in_country": "Gao and Timbuktu regions along the Niger",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bobo",
+   "country_id": "country:ML",
+   "region_in_country": "San and Tominian (southeast)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tuareg",
+   "country_id": "country:ML",
+   "region_in_country": "Kidal, Timbuktu, Gao and Ménaka regions",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bella",
+   "country_id": "country:ML",
+   "region_in_country": "Timbuktu and Gao regions",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:moors-malian",
+   "country_id": "country:ML",
+   "region_in_country": "Timbuktu region (Arabic-speaking Maures)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bozo",
+   "country_id": "country:ML",
+   "region_in_country": "Niger River and Inner Delta (Mopti, Djenné)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:soninke",
+   "reason": "indigenous people in Mali"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:minianka",
+   "reason": "indigenous people in Mali",
+   "parent_id": "people:senufo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dogon",
+   "reason": "indigenous people in Mali"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:songhai",
+   "reason": "indigenous people in Mali"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bella",
+   "reason": "indigenous people in Mali"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:moors-malian",
+   "reason": "indigenous people in Mali"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bozo",
+   "reason": "indigenous people in Mali"
+  }
+ ]
+}

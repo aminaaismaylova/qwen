@@ -1,0 +1,59 @@
+{
+ "countries": [
+  {
+   "id": "country:MT",
+   "name": "Malta",
+   "region": "Southern Europe (Mediterranean)",
+   "staples": [
+    "wheat (ħobż, ftira, pastry)",
+    "rabbit",
+    "fish (lampuki)",
+    "tomatoes and capers",
+    "ġbejna (sheep cheese)",
+    "broad beans",
+    "olive oil"
+   ],
+   "key_flavours": [
+    "capers and olives",
+    "garlic",
+    "mint and fennel",
+    "kunserva (tomato paste)",
+    "anise"
+   ],
+   "food_customs": "Ftira and Maltese bread (ħobż biż-żejt) are daily foods; pastizzi are the national snack. Stuffat tal-fenek (rabbit stew) is the festive dish of village festa and family gatherings. Lent and Easter bring kwareżimal and figolli; Christmas brings qagħaq tal-għasel.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pastizz",
+    "https://www.sbs.com.au/food/article/why-pastizzi-has-become-maltas-greatest-culinary-export/t0q9at9jt",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-malta",
+    "https://en.wikipedia.org/wiki/Maltese_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:maltese",
+   "country_id": "country:MT",
+   "region_in_country": "Malta and Gozo",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gozitans",
+   "country_id": "country:MT",
+   "region_in_country": "Gozo",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:gozitans",
+   "reason": "minority people in Malta",
+   "parent_id": "people:maltese"
+  }
+ ]
+}

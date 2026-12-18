@@ -1,0 +1,49 @@
+{
+ "countries": [
+  {
+   "id": "country:MV",
+   "name": "Maldives",
+   "region": "South Asia (Indian Ocean)",
+   "staples": [
+    "tuna (fresh, smoked, dried)",
+    "coconut",
+    "rice",
+    "roshi flatbread",
+    "taro, breadfruit, cassava"
+   ],
+   "key_flavours": [
+    "smoked tuna",
+    "chilli",
+    "lime",
+    "coconut",
+    "curry leaf",
+    "rihaakuru (tuna paste)"
+   ],
+   "food_customs": "Fish (mas), coconut and starch are the base of every meal; mas huni with roshi and sweet black tea is the national breakfast and garudhiya fish broth with rice is comfort food. Short eats (hedhikaa) are served to guests in the afternoon. Ramadan and Eid are the main food festivals in this Sunni Muslim country.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maldivian_cuisine",
+    "https://visitmaldives.com/en/experience/maldivian-cuisine-a-myriad-of-rich-tastes-and-flavors",
+    "https://www.nationalgeographic.com/travel/article/paid-content-maldives-best-food-dishes"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:dhivehi",
+   "country_id": "country:MV",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:dhivehi",
+   "reason": "majority people in Maldives"
+  }
+ ]
+}
