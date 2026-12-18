@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:afar",
+   "name_english": "Afar",
+   "name_own_language": "Qafár",
+   "also_known_as": [
+    "Danakil",
+    "Adal"
+   ],
+   "language": "Afar",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Cushitic pastoral people of the Afar Triangle in Ethiopia, Djibouti and Eritrea; coastal Afar fish the Red Sea.",
+   "food_philosophy": "Milk (camel, goat) and meat, sour milk, wild plants in hard times; the diet is shifting to wheat bread after droughts.",
+   "meal_customs": "Milk given as a social gift; hospitality to travellers in the desert.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Afar_people",
+    "https://www.everyculture.com/Africa-Middle-East/Afar.html",
+    "https://link.springer.com/10.1186/s13570-019-0147-7"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:camel-milk",
+   "name_english": "Camel milk and sour milk",
+   "name_local": "ḥan",
+   "name_local_script": null,
+   "category": "dairy",
+   "occasion": "everyday",
+   "story": "Fresh and soured camel and goat milk, the base of the pastoral diet.",
+   "origin_claimed_by": [
+    "people:afar",
+    "people:somalis"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Afar_people",
+    "https://www.everyculture.com/Africa-Middle-East/Afar.html",
+    "https://link.springer.com/10.1186/s13570-019-0147-7"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:camel-milk",
+   "people_id": "people:afar",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

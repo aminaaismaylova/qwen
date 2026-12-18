@@ -1,0 +1,155 @@
+{
+ "peoples": [
+  {
+   "id": "people:malays",
+   "name_english": "Malays",
+   "name_own_language": "Orang Melayu",
+   "also_known_as": [],
+   "language": "Malay",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Austronesian people of the Malay Peninsula, Sumatra coasts, Borneo coasts, southern Thailand and Singapore; majority in Malaysia and Brunei.",
+   "food_philosophy": "Rice, coconut milk, chilli sambal, spice pastes (rempah); halal; dishes shared with Minangkabau, Javanese and others.",
+   "meal_customs": "Eating with the right hand; open house (rumah terbuka) at Hari Raya.",
+   "festival_foods": [
+    "rendang, ketupat and lemang at Hari Raya Aidilfitri",
+    "bubur lambuk in Ramadan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malay_cuisine",
+    "https://www.tatlerasia.com/dining/food/iconic-hari-raya-foods",
+    "https://www.thestar.com.my/lifestyle/living/2026/03/20/why-rice-and-rice-based-dishes-are-indispensable-in-malay-cuisine",
+    "https://maggi.my/en/sdp/same-same-different-ketupat-lemang-nasi-impit"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:nasi-lemak",
+   "name_english": "Nasi lemak",
+   "name_local": "nasi lemak",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "breakfast",
+   "story": "Rice cooked in coconut milk with sambal, anchovies, peanuts, egg and cucumber; Malaysia's unofficial national dish.",
+   "origin_claimed_by": [
+    "people:malays"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malay_cuisine",
+    "https://www.thestar.com.my/lifestyle/living/2026/03/20/why-rice-and-rice-based-dishes-are-indispensable-in-malay-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rendang",
+   "name_english": "Rendang",
+   "name_local": "rendang",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Hari Raya",
+   "story": "Meat slow-cooked in coconut milk and spices until dry; Minangkabau origin, a Malay Raya staple.",
+   "origin_claimed_by": [
+    "people:minangkabau"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malay_cuisine",
+    "https://www.tatlerasia.com/dining/food/iconic-hari-raya-foods"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ketupat",
+   "name_english": "Ketupat",
+   "name_local": "ketupat",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "Hari Raya",
+   "story": "Rice cooked in a woven palm-leaf pouch, eaten with rendang or peanut sauce.",
+   "origin_claimed_by": [
+    "people:malays",
+    "people:javanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tatlerasia.com/dining/food/iconic-hari-raya-foods",
+    "https://maggi.my/en/sdp/same-same-different-ketupat-lemang-nasi-impit"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lemang",
+   "name_english": "Lemang",
+   "name_local": "lemang",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "Hari Raya",
+   "story": "Glutinous rice with coconut milk cooked in bamboo tubes over fire; shared with Minangkabau and others.",
+   "origin_claimed_by": [
+    "people:malays",
+    "people:minangkabau"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tatlerasia.com/dining/food/iconic-hari-raya-foods",
+    "https://maggi.my/en/sdp/same-same-different-ketupat-lemang-nasi-impit"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:serunding",
+   "name_english": "Serunding (meat floss)",
+   "name_local": "serunding",
+   "name_local_script": null,
+   "category": "side",
+   "occasion": "Hari Raya",
+   "story": "Spiced shredded meat or coconut floss that keeps for long.",
+   "origin_claimed_by": [
+    "people:malays"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.tatlerasia.com/dining/food/iconic-hari-raya-foods"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:nasi-lemak",
+   "people_id": "people:malays",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rendang",
+   "people_id": "people:malays",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ketupat",
+   "people_id": "people:malays",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lemang",
+   "people_id": "people:malays",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:serunding",
+   "people_id": "people:malays",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

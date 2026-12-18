@@ -1,0 +1,137 @@
+{
+ "peoples": [
+  {
+   "id": "people:wolof",
+   "name_english": "Wolof",
+   "name_own_language": "Wolof",
+   "also_known_as": [],
+   "language": "Wolof",
+   "religion_main": "Islam (Sunni, Sufi brotherhoods)",
+   "history_short": "Largest people of Senegal, heirs of the Jolof Empire and kingdoms of Kajoor and Bawol; also in the Gambia and Mauritania; diaspora in France, Italy and New York.",
+   "food_philosophy": "Rice and fish with tomato, vegetables and broken rice; teranga (hospitality) as a core value.",
+   "meal_customs": "Shared bowl on the floor; guests always fed (teranga); ataya tea in three rounds.",
+   "festival_foods": [
+    "thiakry and lamb at Tabaski (Eid al-Adha)"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Senegalese_cuisine",
+    "https://theculturetrip.com/africa/senegal/articles/7-dishes-you-cant-leave-senegal-without-trying",
+    "https://www.saveur.com/article/Travels/Senegal-Regional-Cuisine",
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-thieboudienne-fascinating-facts-senegal/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:thieboudienne",
+   "name_english": "Thieboudienne (fish and rice)",
+   "name_local": "ceebu jën",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "everyday, celebrations",
+   "story": "Broken rice cooked in tomato fish broth with stuffed fish and vegetables; national dish of Senegal, linked to Saint-Louis; UNESCO-listed 2021.",
+   "origin_claimed_by": [
+    "people:wolof",
+    "country:SN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Senegalese_cuisine",
+    "https://theculturetrip.com/africa/senegal/articles/7-dishes-you-cant-leave-senegal-without-trying",
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-thieboudienne-fascinating-facts-senegal/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:yassa",
+   "name_english": "Yassa",
+   "name_local": "yassa",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Chicken or fish marinated in lemon and onions; often said to come from Casamance.",
+   "origin_claimed_by": [
+    "people:jola",
+    "country:SN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Senegalese_cuisine",
+    "https://theculturetrip.com/africa/senegal/articles/7-dishes-you-cant-leave-senegal-without-trying",
+    "https://www.saveur.com/article/Travels/Senegal-Regional-Cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mafe",
+   "name_english": "Mafé (peanut stew)",
+   "name_local": "maafe",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Thick groundnut stew with meat; origin claimed by Senegal and Mali.",
+   "origin_claimed_by": [
+    "country:SN",
+    "country:ML",
+    "people:bambara",
+    "people:mandinka"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.saveur.com/article/Travels/Senegal-Regional-Cuisine",
+    "https://en.wikipedia.org/wiki/Malian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:thiakry",
+   "name_english": "Thiakry (millet with sweet milk)",
+   "name_local": "caakri / dèguè",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "Tabaski, everyday",
+   "story": "Steamed millet granules in sweetened soured milk.",
+   "origin_claimed_by": [
+    "people:wolof",
+    "people:bambara"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.saveur.com/article/Travels/Senegal-Regional-Cuisine",
+    "https://festival.si.edu/articles/2003/malian-cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:thieboudienne",
+   "people_id": "people:wolof",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:yassa",
+   "people_id": "people:wolof",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mafe",
+   "people_id": "people:wolof",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:thiakry",
+   "people_id": "people:wolof",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

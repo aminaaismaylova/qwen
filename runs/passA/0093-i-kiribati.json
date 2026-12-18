@@ -1,0 +1,87 @@
+{
+ "peoples": [
+  {
+   "id": "people:i-kiribati",
+   "name_english": "I-Kiribati",
+   "name_own_language": "I-Kiribati",
+   "also_known_as": [
+    "Gilbertese"
+   ],
+   "language": "Gilbertese (te taetae ni Kiribati)",
+   "religion_main": "Christianity (Catholic, Kiribati Uniting Church)",
+   "history_short": "Micronesian people of Kiribati, with communities in Fiji, Nauru and the Solomon Islands.",
+   "food_philosophy": "Babai (swamp taro), coconut, breadfruit, pandanus and reef fish; earth ovens for gatherings.",
+   "meal_customs": "Feasts in the maneaba (meeting house).",
+   "festival_foods": [
+    "babai dishes at feasts"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://foreignfork.com/buatoro/",
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-palusami-fascinating-facts-kiribati/",
+    "https://www.ifad.org/en/w/recipes-for-change/recipes-for-change-te-mai-ae-tanna-kiribati",
+    "https://www.worldtravelguide.net/guides/oceania/kiribati/food-and-drink"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:buatoro",
+   "name_english": "Buatoro (babai dessert)",
+   "name_local": "bua toro",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "feasts",
+   "story": "Grated babai (swamp taro) with kamaimai coconut syrup.",
+   "origin_claimed_by": [
+    "people:i-kiribati"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://foreignfork.com/buatoro/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:te-inai",
+   "name_english": "Te inai (fried parrotfish)",
+   "name_local": "te inai",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Reef parrotfish fried whole.",
+   "origin_claimed_by": [
+    "people:i-kiribati"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-palusami-fascinating-facts-kiribati/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:buatoro",
+   "people_id": "people:i-kiribati",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:palusami",
+   "people_id": "people:i-kiribati",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:te-inai",
+   "people_id": "people:i-kiribati",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

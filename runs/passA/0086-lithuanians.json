@@ -1,0 +1,133 @@
+{
+ "peoples": [
+  {
+   "id": "people:lithuanians",
+   "name_english": "Lithuanians",
+   "name_own_language": "Lietuviai",
+   "also_known_as": [],
+   "language": "Lithuanian",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Baltic people of Lithuania, with communities in Poland (Sejny) and Belarus, and a large emigrant population in the US (Chicago), UK and Ireland.",
+   "food_philosophy": "Potatoes, rye, beets, dairy, mushrooms and pork; Karaim, Jewish and Polish influences.",
+   "meal_customs": "Twelve meatless dishes on Christmas Eve (Kūčios).",
+   "festival_foods": [
+    "12 meatless dishes at Kūčios (Christmas Eve)",
+    "šakotis at weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lithuanian_cuisine",
+    "https://theculturetrip.com/europe/lithuania/articles/10-traditional-lithuanian-dishes-you-need-to-try",
+    "https://www.truelithuania.com/topics/lifestyle-in-lithuania/cuisine",
+    "https://govilnius.lt/10-foods-that-represent-vilnius"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cepelinai",
+   "name_english": "Cepelinai",
+   "name_local": "cepelinai",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "Sunday, celebrations",
+   "story": "Large grated-potato dumplings shaped like zeppelins, filled with meat or curd, with sour cream and bacon.",
+   "origin_claimed_by": [
+    "people:lithuanians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lithuanian_cuisine",
+    "https://theculturetrip.com/europe/lithuania/articles/10-traditional-lithuanian-dishes-you-need-to-try",
+    "https://www.truelithuania.com/topics/lifestyle-in-lithuania/cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:saltibarsciai",
+   "name_english": "Šaltibarščiai (cold beet soup)",
+   "name_local": "šaltibarščiai",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "summer",
+   "story": "Pink cold soup of beets and kefir with dill, served with hot potatoes.",
+   "origin_claimed_by": [
+    "people:lithuanians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lithuanian_cuisine",
+    "https://theculturetrip.com/europe/lithuania/articles/10-traditional-lithuanian-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kugelis",
+   "name_english": "Kugelis (potato pudding)",
+   "name_local": "kugelis",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Baked grated potatoes with eggs, bacon and onion; the name comes from German kugel.",
+   "origin_claimed_by": [
+    "people:lithuanians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lithuanian_cuisine",
+    "https://theculturetrip.com/europe/lithuania/articles/10-traditional-lithuanian-dishes-you-need-to-try",
+    "https://www.truelithuania.com/topics/lifestyle-in-lithuania/cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kibinai",
+   "name_english": "Kibinai",
+   "name_local": "kybyn",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "everyday",
+   "story": "Crescent pastries with mutton and onion, from the Karaim of Trakai.",
+   "origin_claimed_by": [
+    "people:karaims"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lithuanian_cuisine",
+    "https://theculturetrip.com/europe/lithuania/articles/10-traditional-lithuanian-dishes-you-need-to-try",
+    "https://govilnius.lt/10-foods-that-represent-vilnius"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cepelinai",
+   "people_id": "people:lithuanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:saltibarsciai",
+   "people_id": "people:lithuanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kugelis",
+   "people_id": "people:lithuanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kibinai",
+   "people_id": "people:lithuanians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,62 @@
+{
+ "peoples": [
+  {
+   "id": "people:malinke",
+   "name_english": "Malinke",
+   "name_own_language": "Maninkalu",
+   "also_known_as": [
+    "Maninka",
+    "Mandinka (related)"
+   ],
+   "language": "Maninka",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Mande people of Upper Guinea, south-western Mali and northern Côte d'Ivoire, at the heart of the old Mali Empire (Niani, Kankan).",
+   "food_philosophy": "Rice with leaf, okra and peanut sauces; millet and cassava porridges in the savanna; Malinke-specific dishes are poorly documented in the sources found.",
+   "meal_customs": "Shared bowl with the right hand.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Guinea",
+    "https://www.inkl.com/news/sauce-feuille-recipe-from-guinea"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sauce-feuille",
+   "name_english": "Sauce feuille (leaf sauce)",
+   "name_local": "sauce feuille",
+   "name_local_script": null,
+   "category": "sauce",
+   "occasion": "everyday",
+   "story": "Cassava or sweet-potato leaves pounded and cooked with palm oil and meat or fish, eaten with rice.",
+   "origin_claimed_by": [
+    "country:GN"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Guinea",
+    "https://www.inkl.com/news/sauce-feuille-recipe-from-guinea"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sauce-feuille",
+   "people_id": "people:malinke",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:to",
+   "people_id": "people:malinke",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

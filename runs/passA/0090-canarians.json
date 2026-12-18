@@ -1,0 +1,132 @@
+{
+ "peoples": [
+  {
+   "id": "people:canarians",
+   "name_english": "Canarians",
+   "name_own_language": "Canarios",
+   "also_known_as": [
+    "Isleños (in the Americas)"
+   ],
+   "language": "Spanish (Canarian dialect)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the Canary Islands with Guanche, Castilian and Portuguese roots; emigrants shaped Cuba, Venezuela, Puerto Rico, Uruguay and Louisiana (Isleños).",
+   "food_philosophy": "Potatoes, gofio, salted fish, mojo sauces, goat cheese; Guanche roots and American crops.",
+   "meal_customs": "Gofio with every meal in the old days; fiestas with sancocho.",
+   "festival_foods": [
+    "sancocho canario on Good Friday and at fiestas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Canarian_cuisine",
+    "https://www.spain.info/en/gastronomy/canary-islands-cuisine/",
+    "https://www.smithsonianmag.com/arts-culture/the-best-and-worst-of-canarian-food-97297130/",
+    "https://www.barcelo.com/pinandtravel/en/the-top-10-traditional-foods-of-the-canary-islands/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:papas-arrugadas",
+   "name_english": "Papas arrugadas (wrinkled potatoes)",
+   "name_local": "papas arrugadas",
+   "name_local_script": null,
+   "category": "side",
+   "occasion": "every day",
+   "story": "Small potatoes boiled in their skins in very salty water, with red or green mojo.",
+   "origin_claimed_by": [
+    "people:canarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Canarian_cuisine",
+    "https://www.spain.info/en/gastronomy/canary-islands-cuisine/",
+    "https://www.smithsonianmag.com/arts-culture/the-best-and-worst-of-canarian-food-97297130/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mojo",
+   "name_english": "Mojo (sauces)",
+   "name_local": "mojo picón / mojo verde",
+   "name_local_script": null,
+   "category": "sauce",
+   "occasion": "every meal",
+   "story": "Red mojo of chillies and garlic, green mojo of coriander; served with potatoes, fish and meat.",
+   "origin_claimed_by": [
+    "people:canarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Canarian_cuisine",
+    "https://www.spain.info/en/gastronomy/canary-islands-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gofio",
+   "name_english": "Gofio",
+   "name_local": "gofio",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Flour of roasted wheat or maize, Guanche in origin, with a PGI; eaten in broth, milk or kneaded.",
+   "origin_claimed_by": [
+    "people:canarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Canarian_cuisine",
+    "https://www.barcelo.com/pinandtravel/en/the-top-10-traditional-foods-of-the-canary-islands/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sancocho-canario",
+   "name_english": "Sancocho canario",
+   "name_local": "sancocho canario",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "Good Friday, fiestas",
+   "story": "Salted fish boiled with potatoes and sweet potatoes, with mojo and gofio.",
+   "origin_claimed_by": [
+    "people:canarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.spain.info/en/gastronomy/canary-islands-cuisine/",
+    "https://www.barcelo.com/pinandtravel/en/the-top-10-traditional-foods-of-the-canary-islands/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:papas-arrugadas",
+   "people_id": "people:canarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mojo",
+   "people_id": "people:canarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gofio",
+   "people_id": "people:canarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sancocho-canario",
+   "people_id": "people:canarians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

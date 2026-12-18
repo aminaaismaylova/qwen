@@ -1,0 +1,111 @@
+{
+ "peoples": [
+  {
+   "id": "people:tongans",
+   "name_english": "Tongans",
+   "name_own_language": "Kakai Tonga",
+   "also_known_as": [],
+   "language": "Tongan",
+   "religion_main": "Christianity (Methodist, LDS, Catholic)",
+   "history_short": "Polynesian people of the Kingdom of Tonga, with large communities in New Zealand, Australia and the US.",
+   "food_philosophy": "Feasts (kai pola) from the earth oven of root crops, pork and taro-leaf parcels; coconut cream in everything; food as gift and status.",
+   "meal_customs": "Sunday umu after church; up to 30 dishes on a woven coconut-leaf tray at feasts.",
+   "festival_foods": [
+    "roast suckling pig at feasts",
+    "lu at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://tongapocketguide.com/5-unique-foods-in-tonga-you-have-to-try/",
+    "https://www.rnz.co.nz/international/pacific-news/433342/rnz-pacific-xmas-lu-are-parcels-of-goodness",
+    "https://metrosouth.health.qld.gov.au/__data/assets/pdf_file/0016/242251/cultural-profile-tongan.pdf",
+    "https://worldtravelguide.net/guides/oceania/tonga/food-and-drink"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:lu-pulu",
+   "name_english": "Lu pulu",
+   "name_local": "lu pulu",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Sunday, feasts",
+   "story": "Taro leaves wrapped around corned beef, onion and coconut cream, baked in the umu; called the national dish.",
+   "origin_claimed_by": [
+    "people:tongans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://tongapocketguide.com/5-unique-foods-in-tonga-you-have-to-try/",
+    "https://www.rnz.co.nz/international/pacific-news/433342/rnz-pacific-xmas-lu-are-parcels-of-goodness"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ota-ika",
+   "name_english": "'Ota 'ika (raw fish salad)",
+   "name_local": "'ota 'ika",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Raw fish in lime juice with coconut milk and chopped vegetables.",
+   "origin_claimed_by": [
+    "people:tongans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://tongapocketguide.com/5-unique-foods-in-tonga-you-have-to-try/",
+    "https://worldtravelguide.net/guides/oceania/tonga/food-and-drink"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:puaka-tunu",
+   "name_english": "Roast suckling pig",
+   "name_local": "puaka tunu",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "feasts",
+   "story": "Whole pig roasted for feasts, sign of hospitality and status.",
+   "origin_claimed_by": [
+    "people:tongans"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://tongapocketguide.com/5-unique-foods-in-tonga-you-have-to-try/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:umu",
+   "people_id": "people:tongans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lu-pulu",
+   "people_id": "people:tongans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ota-ika",
+   "people_id": "people:tongans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:puaka-tunu",
+   "people_id": "people:tongans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

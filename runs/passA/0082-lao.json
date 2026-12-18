@@ -1,0 +1,114 @@
+{
+ "peoples": [
+  {
+   "id": "people:lao",
+   "name_english": "Lao",
+   "name_own_language": "Khon Lao (ຄົນລາວ)",
+   "also_known_as": [
+    "Laotians"
+   ],
+   "language": "Lao",
+   "religion_main": "Buddhism (Theravada), spirit beliefs",
+   "history_short": "Tai people of the Mekong valley, majority of Laos and also the Lao-speaking people of Isan in north-east Thailand; refugee communities in the US, France and Australia since 1975.",
+   "food_philosophy": "Sticky rice with every meal, eaten by hand; herbs, fermented fish (padaek), chilli dips; many dishes adapted in Thailand.",
+   "meal_customs": "Sticky rice from a shared basket (tip khao) rolled into balls to scoop food.",
+   "festival_foods": [
+    "larb on the first day of Lao New Year (Pi Mai) for luck"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/article/about-lao-food/tew8owdqu",
+    "https://www.worldtravelguide.net/guides/asia/laos/food-and-drink",
+    "https://amp.scmp.com/magazines/style/leisure/article/3046167/thai-food-or-lao-5-typical-dishes-laos-will-help-you-see",
+    "https://en.wikipedia.org/wiki/Lao_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:khao-niao",
+   "name_english": "Sticky rice",
+   "name_local": "khao niao",
+   "name_local_script": "ເຂົ້າໜຽວ",
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Steamed glutinous rice; Laos has the highest consumption per person in the world.",
+   "origin_claimed_by": [
+    "people:lao"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/article/about-lao-food/tew8owdqu",
+    "https://www.worldtravelguide.net/guides/asia/laos/food-and-drink",
+    "https://amp.scmp.com/magazines/style/leisure/article/3046167/thai-food-or-lao-5-typical-dishes-laos-will-help-you-see"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tam-mak-hoong",
+   "name_english": "Tam mak hoong (papaya salad)",
+   "name_local": "tam mak hoong",
+   "name_local_script": "ຕຳໝາກຫຸ່ງ",
+   "category": "salad",
+   "occasion": "everyday",
+   "story": "Pounded green papaya with chilli, lime and fermented fish sauce; the Lao counterpart of Thai som tam.",
+   "origin_claimed_by": [
+    "people:lao"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/article/about-lao-food/tew8owdqu",
+    "https://www.worldtravelguide.net/guides/asia/laos/food-and-drink",
+    "https://amp.scmp.com/magazines/style/leisure/article/3046167/thai-food-or-lao-5-typical-dishes-laos-will-help-you-see"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:jeow-bong",
+   "name_english": "Jeow bong (chilli paste)",
+   "name_local": "jaew bong",
+   "name_local_script": "ແຈ່ວບອງ",
+   "category": "condiment",
+   "occasion": "every meal",
+   "story": "Sweet-hot paste of roasted chillies, garlic, buffalo skin and tamarind, from Luang Prabang.",
+   "origin_claimed_by": [
+    "people:lao"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/article/about-lao-food/tew8owdqu"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:khao-niao",
+   "people_id": "people:lao",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:larb",
+   "people_id": "people:lao",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tam-mak-hoong",
+   "people_id": "people:lao",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:jeow-bong",
+   "people_id": "people:lao",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

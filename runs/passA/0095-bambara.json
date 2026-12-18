@@ -1,0 +1,100 @@
+{
+ "peoples": [
+  {
+   "id": "people:bambara",
+   "name_english": "Bambara",
+   "name_own_language": "Bamanankaw",
+   "also_known_as": [
+    "Bamana"
+   ],
+   "language": "Bambara (Bamanankan)",
+   "religion_main": "Islam (Sunni), traditional beliefs",
+   "history_short": "Largest people of Mali, Mande farmers of the Niger valley around Ségou and Bamako, heirs of the Bambara Empire of Ségou.",
+   "food_philosophy": "Millet tô with sauces, rice along the Niger, groundnut sauces; hibiscus and baobab drinks.",
+   "meal_customs": "Shared bowl; tô eaten daily with leaf or okra sauce.",
+   "festival_foods": [
+    "rice and meat at Tabaski"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malian_cuisine",
+    "https://festival.si.edu/articles/2003/malian-cuisine",
+    "https://www.lemagvoyage.fr/mali/que-manger-au-mali-10-specialites-gouter-tigadeguna-to-brochettes/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tigadegena",
+   "name_english": "Tigadèguèna (peanut sauce)",
+   "name_local": "tigadèguèna",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "'Meat in peanut sauce' in Bambara: groundnut paste cooked with tomato, onion and meat or fish, over rice.",
+   "origin_claimed_by": [
+    "people:bambara"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malian_cuisine",
+    "https://festival.si.edu/articles/2003/malian-cuisine",
+    "https://www.lemagvoyage.fr/mali/que-manger-au-mali-10-specialites-gouter-tigadeguna-to-brochettes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:djablani",
+   "name_english": "Djablani (hibiscus or baobab juice)",
+   "name_local": "dabileni",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "everyday",
+   "story": "Juice of hibiscus, ginger or baobab fruit.",
+   "origin_claimed_by": [
+    "country:ML"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://festival.si.edu/articles/2003/malian-cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:to",
+   "people_id": "people:bambara",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tigadegena",
+   "people_id": "people:bambara",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mafe",
+   "people_id": "people:bambara",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:thiakry",
+   "people_id": "people:bambara",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:djablani",
+   "people_id": "people:bambara",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

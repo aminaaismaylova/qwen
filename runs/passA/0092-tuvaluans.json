@@ -1,0 +1,110 @@
+{
+ "peoples": [
+  {
+   "id": "people:tuvaluans",
+   "name_english": "Tuvaluans",
+   "name_own_language": "Tino Tuvalu",
+   "also_known_as": [],
+   "language": "Tuvaluan",
+   "religion_main": "Christianity (Church of Tuvalu, Congregational)",
+   "history_short": "Polynesian people of the nine atolls of Tuvalu, with communities in Fiji (Kioa), Kiribati, New Zealand and Australia; threatened by sea-level rise.",
+   "food_philosophy": "Pulaka swamp taro, coconut, toddy, fish and breadfruit; earth-oven cooking.",
+   "meal_customs": "Community feasts in the maneapa (meeting house); food shared by family groups.",
+   "festival_foods": [
+    "fekei and pulaka at feasts"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tuvaluan_cuisine",
+    "https://en.wikipedia.org/wiki/Pulaka",
+    "https://www.undp.org/pacific/news/keeping-tradition-alive"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pulaka",
+   "name_english": "Pulaka (swamp taro)",
+   "name_local": "pulaka",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Giant swamp taro grown in pits below the freshwater lens; must be cooked; endangered by rising salt water.",
+   "origin_claimed_by": [
+    "people:tuvaluans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tuvaluan_cuisine",
+    "https://en.wikipedia.org/wiki/Pulaka",
+    "https://www.undp.org/pacific/news/keeping-tradition-alive"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fekei",
+   "name_english": "Fekei",
+   "name_local": "fekei",
+   "name_local_script": null,
+   "category": "pudding",
+   "occasion": "feasts, voyages",
+   "story": "Grated pulaka with coconut cream and toddy, wrapped in leaves and steamed; once canoe and famine food.",
+   "origin_claimed_by": [
+    "people:tuvaluans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tuvaluan_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kaleve",
+   "name_english": "Toddy (coconut sap)",
+   "name_local": "kaleve",
+   "name_local_script": null,
+   "category": "drink/sweetener",
+   "occasion": "everyday",
+   "story": "Sweet sap of the coconut flower spathe, drunk or used to sweeten pulaka and bread.",
+   "origin_claimed_by": [
+    "people:tuvaluans",
+    "people:i-kiribati"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tuvaluan_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pulaka",
+   "people_id": "people:tuvaluans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fekei",
+   "people_id": "people:tuvaluans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kaleve",
+   "people_id": "people:tuvaluans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:palusami",
+   "people_id": "people:tuvaluans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

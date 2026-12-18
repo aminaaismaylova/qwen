@@ -1,0 +1,74 @@
+{
+ "peoples": [
+  {
+   "id": "people:roma-balkan",
+   "name_english": "Balkan Roma",
+   "name_own_language": "Roma",
+   "also_known_as": [
+    "Romanlar",
+    "Gurbeti",
+    "Arli",
+    "Muslim Roma"
+   ],
+   "language": "Romani (Balkan dialects), Albanian, Serbian, Macedonian, Bulgarian, Turkish",
+   "religion_main": "Islam, Orthodox Christianity",
+   "history_short": "Roma of the Balkans (Albania, Bosnia, Bulgaria, North Macedonia, Serbia, Kosovo, Romania), present since medieval times, many of them Muslim.",
+   "food_philosophy": "Balkan and Turkish dishes with Romani identity: stews with paprika, garlic and peppers; stuffed cabbage and peppers.",
+   "meal_customs": "Purity rules about food and dishes in some groups; large shared meals at Herdeljezi (St George's Day).",
+   "festival_foods": [
+    "lamb at Herdeljezi / Ederlezi (6 May)",
+    "sarma at weddings"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romani_cuisine",
+    "https://www.mprnews.org/story/2014/05/17/roma-cuisine-europes-soul-food",
+    "https://www.finedininglovers.com/index%2ephp/explore/articles/inside-culinary-traditions-roma-people"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:roma"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:janija",
+   "name_english": "Janija (meat stew)",
+   "name_local": "janija",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Tomato stew of beef and vegetables eaten with bread, served at a Roma restaurant in Maribor.",
+   "origin_claimed_by": [
+    "people:roma"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.mprnews.org/story/2014/05/17/roma-cuisine-europes-soul-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sarma",
+   "people_id": "people:roma-balkan",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:stuffed-peppers",
+   "people_id": "people:roma-balkan",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:janija",
+   "people_id": "people:roma-balkan",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

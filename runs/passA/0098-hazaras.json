@@ -1,0 +1,127 @@
+{
+ "peoples": [
+  {
+   "id": "people:hazaras",
+   "name_english": "Hazaras",
+   "name_own_language": "Hazāra (آزره)",
+   "also_known_as": [],
+   "language": "Hazaragi (Persian)",
+   "religion_main": "Islam (Shia, Twelver and Ismaili)",
+   "history_short": "People of the central Afghan highlands (Hazarajat), with large communities in Quetta (Pakistan), Iran and Australia after persecution and displacement.",
+   "food_philosophy": "Hearty highland dishes for cold winters: bread, dumplings, noodles, dairy (qurut) and wheat.",
+   "meal_customs": "Bread at the centre of every meal; rice was costly in rural areas.",
+   "festival_foods": [
+    "aush in winter",
+    "malida with tea"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hazara_cuisine",
+    "https://artsandculture.google.com/story/xgUR7CLuynA9mA",
+    "https://dawn.com/news/1427585"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ashak",
+   "name_english": "Ashak (chive dumplings)",
+   "name_local": "āshak",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "celebrations",
+   "story": "Dumplings filled with garlic chives, with yogurt and meat sauce; shared across Afghanistan.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hazara_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:aush",
+   "name_english": "Aush (noodle soup)",
+   "name_local": "āsh",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "winter",
+   "story": "Thick noodle soup with beans, yogurt and herbs.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://artsandculture.google.com/story/xgUR7CLuynA9mA"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dalda",
+   "name_english": "Dalda (cracked wheat)",
+   "name_local": "dalda",
+   "name_local_script": null,
+   "category": "porridge",
+   "occasion": "everyday",
+   "story": "Boiled crushed wheat with ghee or butter and fried onions.",
+   "origin_claimed_by": [
+    "people:hazaras"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hazara_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:malida",
+   "name_english": "Malida (changali)",
+   "name_local": "malida",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "breakfast with tea",
+   "story": "Crumbled bread with butter and sugar.",
+   "origin_claimed_by": [
+    "people:hazaras"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hazara_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ashak",
+   "people_id": "people:hazaras",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:manti",
+   "people_id": "people:hazaras",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:aush",
+   "people_id": "people:hazaras",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dalda",
+   "people_id": "people:hazaras",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:malida",
+   "people_id": "people:hazaras",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

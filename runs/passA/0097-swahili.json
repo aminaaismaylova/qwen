@@ -1,0 +1,153 @@
+{
+ "peoples": [
+  {
+   "id": "people:swahili",
+   "name_english": "Swahili",
+   "name_own_language": "Waswahili",
+   "also_known_as": [],
+   "language": "Swahili (Kiswahili)",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Bantu-speaking coastal people of the East African coast and islands (Lamu, Mombasa, Zanzibar, Kilwa), shaped by centuries of Indian Ocean trade; also in Oman.",
+   "food_philosophy": "Coconut, spices (clove, cardamom, cinnamon), rice and seafood; Arab, Persian and Indian influences.",
+   "meal_customs": "Large shared trays; evening street food in Forodhani; long Ramadan meals.",
+   "festival_foods": [
+    "pilau and biryani at weddings and Eid",
+    "mahamri and tea at Ramadan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.theelephant.info/analysis/2022/09/20/food-culture-at-the-kenyan-coast/",
+    "https://en.wikipedia.org/wiki/Zanzibari_cuisine",
+    "https://festival.si.edu/2014/kenya/foodways-swahili-coastal-cuisine/smithsonian",
+    "https://matadornetwork.com/read/essential-kenya-dishes-swahili-coast"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pilau",
+   "name_english": "Pilau (spiced rice)",
+   "name_local": "pilau",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "weddings, everyday",
+   "story": "Rice cooked in meat broth with cumin, cardamom, cinnamon and cloves.",
+   "origin_claimed_by": [
+    "people:swahili"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.theelephant.info/analysis/2022/09/20/food-culture-at-the-kenyan-coast/",
+    "https://en.wikipedia.org/wiki/Zanzibari_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:biryani",
+   "name_english": "Biryani",
+   "name_local": "biriani",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "weddings, Eid",
+   "story": "Layered spiced rice and meat, from South Asian trade links; coastal biryani has the sauce served separately.",
+   "origin_claimed_by": [
+    "country:IN",
+    "country:PK"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.theelephant.info/analysis/2022/09/20/food-culture-at-the-kenyan-coast/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:urojo",
+   "name_english": "Urojo (Zanzibar mix)",
+   "name_local": "urojo",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "street food",
+   "story": "Tangy mango-turmeric soup with bhajias, potatoes and meat skewers, sold in Zanzibar.",
+   "origin_claimed_by": [
+    "people:swahili"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.theelephant.info/analysis/2022/09/20/food-culture-at-the-kenyan-coast/",
+    "https://en.wikipedia.org/wiki/Zanzibari_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mahamri",
+   "name_english": "Mahamri / mandazi",
+   "name_local": "mahamri",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "breakfast, Ramadan",
+   "story": "Fried dough with coconut milk and cardamom (mahamri) or plain (mandazi), eaten with tea.",
+   "origin_claimed_by": [
+    "people:swahili"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.theelephant.info/analysis/2022/09/20/food-culture-at-the-kenyan-coast/",
+    "https://matadornetwork.com/read/essential-kenya-dishes-swahili-coast"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:samaki-wa-kupaka",
+   "name_english": "Samaki wa kupaka",
+   "name_local": "samaki wa kupaka",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Grilled fish coated in a spiced coconut sauce.",
+   "origin_claimed_by": [
+    "people:swahili"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://matadornetwork.com/read/essential-kenya-dishes-swahili-coast"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pilau",
+   "people_id": "people:swahili",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:biryani",
+   "people_id": "people:swahili",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:urojo",
+   "people_id": "people:swahili",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mahamri",
+   "people_id": "people:swahili",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:samaki-wa-kupaka",
+   "people_id": "people:swahili",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

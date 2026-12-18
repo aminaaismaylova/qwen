@@ -1,0 +1,159 @@
+{
+ "peoples": [
+  {
+   "id": "people:irish",
+   "name_english": "Irish",
+   "name_own_language": "Na hÉireannaigh / Muintir na hÉireann",
+   "also_known_as": [],
+   "language": "English, Irish (Gaeilge)",
+   "religion_main": "Christianity (Catholic, Protestant)",
+   "history_short": "People of Ireland, with huge descendant communities in the US, UK, Canada, Australia and Argentina after the Great Famine and later emigration.",
+   "food_philosophy": "Potatoes, dairy (butter, buttermilk), lamb, pork and bacon, oats and soda bread; modern revival of farm and sea produce.",
+   "meal_customs": "Tea at all hours; Sunday roast or stew; the full Irish breakfast.",
+   "festival_foods": [
+    "colcannon at Halloween (Samhain)",
+    "barmbrack at Halloween",
+    "corned beef in the US on St Patrick's Day"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Irish_dishes",
+    "https://en.wikipedia.org/wiki/Irish_cuisine",
+    "https://theculturetrip.com/europe/ireland/articles/10-traditional-irish-foods-you-need-to-try",
+    "https://amp.cnn.com/cnn/travel/article/best-irish-food-and-drink"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:irish-stew",
+   "name_english": "Irish stew",
+   "name_local": "stobhach Gaelach",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Lamb or mutton slow-cooked with potatoes, onions and carrots.",
+   "origin_claimed_by": [
+    "people:irish"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Irish_dishes",
+    "https://en.wikipedia.org/wiki/Irish_cuisine",
+    "https://theculturetrip.com/europe/ireland/articles/10-traditional-irish-foods-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:colcannon",
+   "name_english": "Colcannon",
+   "name_local": "cál ceannann",
+   "name_local_script": null,
+   "category": "side",
+   "occasion": "Halloween, everyday",
+   "story": "Mashed potatoes with cabbage or kale and butter.",
+   "origin_claimed_by": [
+    "people:irish"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Irish_dishes",
+    "https://en.wikipedia.org/wiki/Irish_cuisine",
+    "https://theculturetrip.com/europe/ireland/articles/10-traditional-irish-foods-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:soda-bread",
+   "name_english": "Soda bread",
+   "name_local": "arán sóide",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "every day",
+   "story": "Quick bread of flour, bread soda, salt and buttermilk; white farls in the north, brown wheaten in the south.",
+   "origin_claimed_by": [
+    "people:irish"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Irish_dishes",
+    "https://en.wikipedia.org/wiki/Irish_cuisine",
+    "https://theculturetrip.com/europe/ireland/articles/10-traditional-irish-foods-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:boxty",
+   "name_english": "Boxty",
+   "name_local": "bacstaí",
+   "name_local_script": null,
+   "category": "pancake",
+   "occasion": "breakfast",
+   "story": "Potato pancake of grated raw and mashed potato, from the north midlands.",
+   "origin_claimed_by": [
+    "people:irish"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Irish_dishes",
+    "https://en.wikipedia.org/wiki/Irish_cuisine",
+    "https://theculturetrip.com/europe/ireland/articles/10-traditional-irish-foods-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:coddle",
+   "name_english": "Dublin coddle",
+   "name_local": "coddle",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Sausages, bacon, potatoes and onions simmered slowly; a Dublin working-class dish.",
+   "origin_claimed_by": [
+    "people:irish"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Irish_dishes",
+    "https://amp.cnn.com/cnn/travel/article/best-irish-food-and-drink"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:irish-stew",
+   "people_id": "people:irish",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:colcannon",
+   "people_id": "people:irish",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:soda-bread",
+   "people_id": "people:irish",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:boxty",
+   "people_id": "people:irish",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:coddle",
+   "people_id": "people:irish",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

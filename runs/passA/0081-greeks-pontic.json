@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:greeks-pontic",
+   "name_english": "Pontic Greeks",
+   "name_own_language": "Pontioi (Πόντιοι)",
+   "also_known_as": [
+    "Romaioi of Pontus"
+   ],
+   "language": "Pontic Greek (Romeyka), Greek, Russian",
+   "religion_main": "Christianity (Greek Orthodox)",
+   "history_short": "Greeks of the Black Sea coast of Anatolia (Pontus), expelled in the population exchange of 1923 and from the Soviet Union later; now in northern Greece, Georgia, Armenia, Russia and Cyprus.",
+   "food_philosophy": "Grains and fermented dairy at the base; many grilled and baked dough dishes; Black Sea fish.",
+   "meal_customs": "Soups, savoury pies and pilaf at lunch and dinner; food tied to memory of the lost homeland.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pontic_Greek_cuisine",
+    "https://journalofethnicfoods.biomedcentral.com/articles/10.1186/s42779-022-00117-8"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:greeks"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tanomenos-sorvas",
+   "name_english": "Tanomenos sorvas (yogurt grain soup)",
+   "name_local": "tanomenon sorvan",
+   "name_local_script": "τανωμένος σορβάς",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Soup of coarse grains, salty strained yogurt and mint; one of the most common Pontic dishes.",
+   "origin_claimed_by": [
+    "people:greeks-pontic"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pontic_Greek_cuisine",
+    "https://journalofethnicfoods.biomedcentral.com/articles/10.1186/s42779-022-00117-8"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:perek",
+   "name_english": "Perek (cheese pie)",
+   "name_local": "perek",
+   "name_local_script": null,
+   "category": "pie",
+   "occasion": "everyday",
+   "story": "Fresh phyllo dipped in egg, milk and oil, layered with cheese; related to börek and tiropita.",
+   "origin_claimed_by": [
+    "people:greeks-pontic"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pontic_Greek_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tanomenos-sorvas",
+   "people_id": "people:greeks-pontic",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:perek",
+   "people_id": "people:greeks-pontic",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,56 @@
+{
+ "peoples": [
+  {
+   "id": "people:gorani",
+   "name_english": "Gorani",
+   "name_own_language": "Goranci / Našinci",
+   "also_known_as": [
+    "Gora people"
+   ],
+   "language": "Gorani (South Slavic dialect, 'naš'), Albanian, Serbian",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Slavic-speaking Muslims of the Gora highlands where Kosovo, Albania and North Macedonia meet, many now in Serbia and Western Europe; self-identification varies (Gorani, Bosniak, Macedonian, Bulgarian).",
+   "food_philosophy": "Mountain pastoral cooking; sweets such as halva of Ottoman origin.",
+   "meal_customs": "Halva and sweets prepared for religious holidays.",
+   "festival_foods": [
+    "halva at religious holidays"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/gorini-halva/",
+    "https://en.wikipedia.org/wiki/Gorani_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:gorani-halva",
+   "name_english": "Gorani halva",
+   "name_local": "alva",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "holidays",
+   "story": "Flour halva enriched with butter, eggs and sugar, of Ottoman origin; on Slow Food's Ark of Taste.",
+   "origin_claimed_by": [
+    "people:gorani"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/gorini-halva/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:gorani-halva",
+   "people_id": "people:gorani",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

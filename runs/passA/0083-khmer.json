@@ -1,0 +1,130 @@
+{
+ "peoples": [
+  {
+   "id": "people:khmer",
+   "name_english": "Khmer",
+   "name_own_language": "Khmae (ខ្មែរ)",
+   "also_known_as": [
+    "Cambodians"
+   ],
+   "language": "Khmer",
+   "religion_main": "Buddhism (Theravada)",
+   "history_short": "Majority people of Cambodia, heirs of the Angkorian Khmer Empire, with Khmer Krom in southern Vietnam, Khmer of north-east Thailand and refugee communities in the US, France and Australia.",
+   "food_philosophy": "Balance of sour, salty, sweet and bitter; fermented fish (prahok), kroeung herb pastes, rice and freshwater fish of the Tonlé Sap; rural, elite and royal traditions.",
+   "meal_customs": "Rice with shared soups and dishes; offerings to monks.",
+   "festival_foods": [
+    "dishes prepared for Pchum Ben and Khmer New Year"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cambodian_cuisine",
+    "https://en.wikipedia.org/wiki/Cambodian_royal_cuisine",
+    "https://www.hotels.com/go/cambodia/cambodia-cuisine-culture",
+    "https://www.chefspencil.com/most-popular-cambodian-foods/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:fish-amok",
+   "name_english": "Fish amok",
+   "name_local": "amok trei",
+   "name_local_script": "អាម៉ុកត្រី",
+   "category": "main",
+   "occasion": "celebrations",
+   "story": "Fish curry with kroeung and coconut steamed in banana leaves to a custard; royal origin, called the national dish.",
+   "origin_claimed_by": [
+    "people:khmer"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cambodian_cuisine",
+    "https://en.wikipedia.org/wiki/Cambodian_royal_cuisine",
+    "https://www.hotels.com/go/cambodia/cambodia-cuisine-culture"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:prahok",
+   "name_english": "Prahok (fermented fish paste)",
+   "name_local": "prahok",
+   "name_local_script": "ប្រហុក",
+   "category": "condiment",
+   "occasion": "everyday",
+   "story": "Salted fermented fish paste, base of many dishes such as prahok ktis.",
+   "origin_claimed_by": [
+    "people:khmer"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cambodian_cuisine",
+    "https://www.chefspencil.com/most-popular-cambodian-foods/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:samlor-korko",
+   "name_english": "Samlor korko (stirring soup)",
+   "name_local": "samlor korko",
+   "name_local_script": "សម្លកកូរ",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Soup of vegetables, fish or pork, toasted rice and kroeung; originally royal.",
+   "origin_claimed_by": [
+    "people:khmer"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cambodian_cuisine",
+    "https://en.wikipedia.org/wiki/Cambodian_royal_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kuy-teav",
+   "name_english": "Kuy teav (noodle soup)",
+   "name_local": "kuy teav",
+   "name_local_script": "គុយទាវ",
+   "category": "noodles",
+   "occasion": "breakfast",
+   "story": "Rice noodle soup in pork or beef broth; Chinese roots, Khmer flavours.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cambodian_cuisine",
+    "https://www.chefspencil.com/most-popular-cambodian-foods/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:fish-amok",
+   "people_id": "people:khmer",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:prahok",
+   "people_id": "people:khmer",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:samlor-korko",
+   "people_id": "people:khmer",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kuy-teav",
+   "people_id": "people:khmer",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,98 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-mountain",
+   "name_english": "Mountain Jews",
+   "name_own_language": "Juhuro (Жугьуро)",
+   "also_known_as": [
+    "Kavkazi Jews",
+    "Gorsky Jews"
+   ],
+   "language": "Judeo-Tat (Juhuri), Russian, Hebrew, Azerbaijani",
+   "religion_main": "Judaism",
+   "history_short": "Persian-speaking Jews of the eastern Caucasus (Quba's Red Village in Azerbaijan, Dagestan), most now in Israel, with communities in Russia, the US and Azerbaijan.",
+   "food_philosophy": "Caucasian and Azerbaijani dishes adapted to kashrut: rice (osh), dumplings, stuffed leaves and yogurt soups.",
+   "meal_customs": "Women's kitchen as ritual space; Shabbat dishes prepared ahead.",
+   "festival_foods": [
+    "yepereghi on Shabbat",
+    "tara soup at Passover",
+    "hasido at celebrations"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://aish.com/what-the-mountain-jews-of-azerbaijan-cook-and-eat/",
+    "https://en.wikipedia.org/wiki/Mountain_Jews",
+    "https://www.timesofisrael.com/central-asian-mountain-jews-try-to-preserve-centuries-old-passover-traditions/",
+    "https://archive.jpr.org.uk/object-5470"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:yepereghi",
+   "name_english": "Yepereghi (stuffed cabbage)",
+   "name_local": "yarpagi",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Shabbat",
+   "story": "Stuffed cabbage leaves in a sauce of sour cornelian cherry (elu).",
+   "origin_claimed_by": [
+    "people:jews-mountain"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://aish.com/what-the-mountain-jews-of-azerbaijan-cook-and-eat/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tara",
+   "name_english": "Tara (Passover green soup)",
+   "name_local": "tara",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "Passover",
+   "story": "Soup of mallow or chard with meat, topped with matzo; unique to Mountain Jews.",
+   "origin_claimed_by": [
+    "people:jews-mountain"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.timesofisrael.com/central-asian-mountain-jews-try-to-preserve-centuries-old-passover-traditions/",
+    "https://aish.com/what-the-mountain-jews-of-azerbaijan-cook-and-eat/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dushbara",
+   "people_id": "people:jews-mountain",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:plov",
+   "people_id": "people:jews-mountain",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:yepereghi",
+   "people_id": "people:jews-mountain",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tara",
+   "people_id": "people:jews-mountain",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,77 @@
+{
+ "peoples": [
+  {
+   "id": "people:arabs-shuwa",
+   "name_english": "Shuwa Arabs",
+   "name_own_language": "Baggara / Shuwa",
+   "also_known_as": [
+    "Chadian Arabs"
+   ],
+   "language": "Chadian Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Arabic-speaking cattle herders of the Lake Chad basin (Chad, Borno in Nigeria, northern Cameroon), present since around the 14th century.",
+   "food_philosophy": "Milk, butter and meat from cattle; millet porridge with sauce; food culture shared with Kanuri neighbours.",
+   "meal_customs": "Women milk the cows and sell milk; transhumance shapes the seasons of food.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chadian_cuisine",
+    "https://dailytrust.com/the-shuwa-arabs-in-borno",
+    "https://www.101lasttribes.com/tribes/shuwa.html"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:arabs"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:esh",
+   "name_english": "Esh (millet porridge)",
+   "name_local": "ʿaysh",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Boiled millet flour served with a mulah sauce; common among Arabs of Chad.",
+   "origin_claimed_by": [
+    "country:TD"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chadian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:asida",
+   "name_english": "Asida (porridge)",
+   "name_local": "ʿaṣīda",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Thick wheat or grain porridge eaten with stews, shared across the Arab world.",
+   "origin_claimed_by": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.101lasttribes.com/tribes/shuwa.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:esh",
+   "people_id": "people:arabs-shuwa",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:asida",
+   "people_id": "people:arabs-shuwa",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
