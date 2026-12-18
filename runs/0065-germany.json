@@ -1,0 +1,181 @@
+{
+ "countries": [
+  {
+   "id": "country:DE",
+   "name": "Germany",
+   "region": "Central Europe",
+   "staples": [
+    "bread (rye and mixed)",
+    "potatoes",
+    "pork and sausages",
+    "cabbage",
+    "wheat (Spaetzle, dumplings)",
+    "beer and wine"
+   ],
+   "key_flavours": [
+    "mustard",
+    "caraway",
+    "sour (sauerkraut, vinegar)",
+    "smoked"
+   ],
+   "food_customs": "German cooking is regional. Bavarian cuisine is meat and Knodel (dumplings), with Brotzeit snacks. Swabian cuisine has egg pasta (Spaetzle, Maultaschen, an EU-protected speciality). The north cooks more fish, and bread culture is strong nationwide. Dishes from post-war guest-worker communities, especially Turkish, Italian and Greek, are now part of everyday eating.",
+   "sources": [
+    "https://www.bmi.bund.de/EN/topics/community-and-integration/national-minorities/national_minorities.html",
+    "https://www.bundesregierung.de/breg-en/service/information-material-issued-by-the-federal-government/national-minorities-minority-and-regional-languages-in-germany-735972",
+    "https://en.wikipedia.org/wiki/Immigration_to_Germany",
+    "https://zensus2022.de/EN/News/2022_census_19_percent_of_population_immigrated_to_germany.html",
+    "https://www.iamexpat.de/expat-info/germany-news/more-quarter-germanys-population-has-migration-background",
+    "https://en.wikipedia.org/wiki/Swabian_cuisine",
+    "https://en.wikipedia.org/wiki/Bavarian_cuisine",
+    "https://deutschland.de/en/topic/life/german-cuisine-a-culinary-tour-of-germany"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:germans",
+   "country_id": "country:DE",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans-bavarian",
+   "country_id": "country:DE",
+   "region_in_country": "Bavaria",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans-swabian",
+   "country_id": "country:DE",
+   "region_in_country": "Wurttemberg, Bavarian Swabia",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:danes",
+   "country_id": "country:DE",
+   "region_in_country": "South Schleswig (Schleswig-Holstein)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:frisians",
+   "country_id": "country:DE",
+   "region_in_country": "North and East Frisia",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sorbs",
+   "country_id": "country:DE",
+   "region_in_country": "Lusatia (Saxony, Brandenburg)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sinti",
+   "country_id": "country:DE",
+   "region_in_country": "nationwide",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:DE",
+   "region_in_country": "nationwide",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turks",
+   "country_id": "country:DE",
+   "region_in_country": "nationwide, esp. Berlin, Ruhr, Rhine-Main",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:DE",
+   "region_in_country": "nationwide",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans-volga",
+   "country_id": "country:DE",
+   "region_in_country": "nationwide (Russia-German returnees)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:DE",
+   "region_in_country": "south and west",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks",
+   "country_id": "country:DE",
+   "region_in_country": "Munich, Stuttgart, Ruhr",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:DE",
+   "region_in_country": "Hamburg, Rhine-Main",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:croats",
+   "country_id": "country:DE",
+   "region_in_country": "south (Munich, Stuttgart)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kinh",
+   "country_id": "country:DE",
+   "region_in_country": "Berlin, eastern Germany",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:germans-bavarian",
+   "reason": "majority people in Germany",
+   "parent_id": "people:germans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:germans-swabian",
+   "reason": "majority people in Germany",
+   "parent_id": "people:germans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:frisians",
+   "reason": "minority people in Germany"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sorbs",
+   "reason": "minority people in Germany"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sinti",
+   "reason": "minority people in Germany",
+   "parent_id": "people:roma"
+  }
+ ]
+}

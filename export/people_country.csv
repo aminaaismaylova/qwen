@@ -691,3 +691,124 @@ people:banyamulenge,country:CD,South Kivu highlands (Mulenge); status contested,
 people:banyarwanda,country:CD,"North Kivu (Masisi, Rutshuru); status contested",minority,source
 people:hema,country:CD,Ituri; status contested,minority,source
 people:lendu,country:CD,Ituri,minority,source
+people:swazi,country:SZ,nationwide,majority,source
+people:portuguese,country:SZ,"Mbabane, Manzini (via Mozambique)",diaspora,general_knowledge
+people:itaukei,country:FJ,nationwide,majority,source
+people:indo-fijians,country:FJ,"Viti Levu west, Vanua Levu, towns",minority,source
+people:rotumans,country:FJ,"Rotuma, Suva",indigenous,source
+people:banabans,country:FJ,Rabi Island,minority,source
+people:tuvaluans,country:FJ,Kioa Island,minority,source
+people:i-kiribati,country:FJ,Suva,minority,source
+people:solomon-islanders-fiji,country:FJ,Suva area (descendants of indentured labourers),minority,source
+people:part-europeans-fiji,country:FJ,"Suva, Levuka",minority,source
+people:han-cantonese,country:FJ,Suva,diaspora,general_knowledge
+people:finns,country:FI,nationwide,majority,source
+people:finland-swedes,country:FI,"coast (Ostrobothnia, Uusimaa, Turku), Aland",minority,source
+people:sami,country:FI,Lapland (Sapmi),indigenous,source
+people:karelians,country:FI,North Karelia and dispersed,minority,source
+people:roma-kale,country:FI,nationwide,minority,source
+people:tatars-finnish,country:FI,Helsinki,minority,source
+people:russians-old-finnish,country:FI,Helsinki,minority,source
+people:jews-ashkenazi,country:FI,"Helsinki, Turku",minority,source
+people:french,country:FR,nationwide,majority,source
+people:french-norman,country:FR,Normandy,majority,source
+people:french-burgundian,country:FR,Burgundy,majority,source
+people:french-lyonnais,country:FR,Lyon and Rhone,majority,source
+people:bretons,country:FR,Brittany,minority,source
+people:alsatians,country:FR,Alsace,minority,source
+people:occitans,country:FR,"southern France (Provence, Languedoc, Gascony...)",minority,source
+people:basques,country:FR,Pays Basque (Pyrenees-Atlantiques),minority,source
+people:catalans,country:FR,Roussillon,minority,source
+people:corsicans,country:FR,Corsica,minority,source
+people:flemings,country:FR,French Flanders,minority,source
+people:creoles-antillean,country:FR,"Guadeloupe, Martinique",majority,source
+people:reunionese,country:FR,Reunion,majority,source
+people:mahorais,country:FR,Mayotte,majority,source
+people:kanak,country:FR,New Caledonia,indigenous,general_knowledge
+people:maohi,country:FR,French Polynesia,indigenous,general_knowledge
+people:arabs-algerian,country:FR,"nationwide, esp. Paris, Marseille, Lyon",diaspora,source
+people:arabs-moroccan,country:FR,nationwide,diaspora,source
+people:amazigh-kabyle,country:FR,Paris region,diaspora,general_knowledge
+people:portuguese,country:FR,Paris region,diaspora,source
+people:italians,country:FR,"south-east, Paris, Lorraine",diaspora,source
+people:kinh,country:FR,Paris (13th arr.),diaspora,source
+people:armenians,country:FR,"Marseille, Paris, Lyon",diaspora,source
+people:jews-sephardic,country:FR,"Paris, Marseille",diaspora,general_knowledge
+people:fang,country:GA,"north (Woleu-Ntem), Libreville",majority,source
+people:myene,country:GA,"coast (Port-Gentil, Lambarene)",minority,source
+people:punu,country:GA,"south (Ngounie, Nyanga)",minority,general_knowledge
+people:nzebi,country:GA,centre-south,minority,general_knowledge
+people:kota,country:GA,north-east (Ogooue-Ivindo),minority,general_knowledge
+people:teke,country:GA,Haut-Ogooue,minority,general_knowledge
+people:baka,country:GA,north-east forest,indigenous,general_knowledge
+people:mandinka,country:GM,nationwide,majority,source
+people:fulani,country:GM,"nationwide, esp. upriver",minority,source
+people:wolof,country:GM,"Banjul, Kombo, north bank",minority,source
+people:jola,country:GM,"Foni, West Coast",minority,source
+people:serahule,country:GM,Upper River,minority,source
+people:serer,country:GM,coast and Niumi,minority,source
+people:manjago,country:GM,West Coast,minority,source
+people:bambara,country:GM,towns,minority,source
+people:aku,country:GM,Banjul,minority,source
+people:georgians,country:GE,nationwide,majority,source
+people:georgians-kakhetian,country:GE,Kakheti,majority,source
+people:georgians-imeretian,country:GE,Imereti,majority,source
+people:georgians-megrelian,country:GE,Samegrelo,majority,source
+people:georgians-svan,country:GE,Svaneti,majority,source
+people:georgians-gurian,country:GE,Guria,majority,source
+people:georgians-adjarian,country:GE,Adjara,majority,source
+people:azerbaijanis,country:GE,"Kvemo Kartli, Kakheti",minority,source
+people:armenians,country:GE,"Samtskhe-Javakheti, Tbilisi, Tsalka",minority,source
+people:abkhaz,country:GE,Abkhazia (disputed status),indigenous,source
+people:ossetians,country:GE,South Ossetia / Tskhinvali region (disputed status); Shida Kartli,indigenous,source
+people:kists,country:GE,Pankisi gorge (Kakheti),minority,source
+people:russians,country:GE,Tbilisi,minority,source
+people:yazidis,country:GE,Tbilisi,minority,source
+people:ukrainians,country:GE,Tbilisi,minority,source
+people:greeks-pontic,country:GE,"Tsalka, Tbilisi",minority,general_knowledge
+people:assyrians,country:GE,Tbilisi,minority,source
+people:germans,country:DE,nationwide,majority,source
+people:germans-bavarian,country:DE,Bavaria,majority,source
+people:germans-swabian,country:DE,"Wurttemberg, Bavarian Swabia",majority,source
+people:danes,country:DE,South Schleswig (Schleswig-Holstein),minority,source
+people:frisians,country:DE,North and East Frisia,minority,source
+people:sorbs,country:DE,"Lusatia (Saxony, Brandenburg)",minority,source
+people:sinti,country:DE,nationwide,minority,source
+people:roma,country:DE,nationwide,minority,source
+people:turks,country:DE,"nationwide, esp. Berlin, Ruhr, Rhine-Main",diaspora,source
+people:poles,country:DE,nationwide,diaspora,source
+people:germans-volga,country:DE,nationwide (Russia-German returnees),minority,source
+people:italians,country:DE,south and west,diaspora,source
+people:greeks,country:DE,"Munich, Stuttgart, Ruhr",diaspora,source
+people:portuguese,country:DE,"Hamburg, Rhine-Main",diaspora,source
+people:croats,country:DE,"south (Munich, Stuttgart)",diaspora,general_knowledge
+people:kinh,country:DE,"Berlin, eastern Germany",diaspora,general_knowledge
+people:akan-asante,country:GH,Ashanti,majority,source
+people:akan-fante,country:GH,Central coast,majority,source
+people:akan-akyem,country:GH,Eastern Region,majority,source
+people:akan-akuapem,country:GH,Akuapem ridge,majority,source
+people:akan-bono,country:GH,Bono,majority,source
+people:akan-nzema,country:GH,Western coast,majority,source
+people:ewe,country:GH,Volta,minority,source
+people:ga,country:GH,Accra,minority,source
+people:adangbe,country:GH,"Greater Accra east, Krobo",minority,source
+people:dagomba,country:GH,Northern Region,minority,source
+people:gonja,country:GH,Savannah Region,minority,general_knowledge
+people:guan,country:GH,Volta and scattered,minority,source
+people:gurunsi,country:GH,Upper East,minority,source
+people:gourmantche,country:GH,north-east,minority,source
+people:lebanese,country:GH,"Accra, Kumasi",diaspora,general_knowledge
+people:greeks,country:GR,nationwide,majority,source
+people:greeks-cretan,country:GR,Crete,majority,source
+people:greeks-epirote,country:GR,Epirus,majority,source
+people:greeks-pontic,country:GR,"Macedonia, Attica (Black Sea origin)",majority,source
+people:turks-western-thrace,country:GR,"Western Thrace (Komotini, Xanthi); part of the officially recognised Muslim minority",minority,source
+people:pomaks,country:GR,Rhodope villages (Thrace); part of the officially recognised Muslim minority,minority,source
+people:roma,country:GR,Thrace (part of the Muslim minority) and nationwide,minority,source
+people:macedonians,country:GR,"Greek Macedonia (Florina); self-identified, not officially recognised",minority,source
+people:aromanians,country:GR,"Epirus, Thessaly (Pindus)",minority,source
+people:arvanites,country:GR,"Attica, Boeotia, Peloponnese",minority,source
+people:armenians,country:GR,"Athens, Thessaloniki",minority,source
+people:jews-sephardic,country:GR,"Thessaloniki, Athens",minority,source
+people:jews-romaniote,country:GR,"Ioannina, Athens",minority,source
+people:sarakatsani,country:GR,"Epirus, Macedonia, Thrace",minority,general_knowledge

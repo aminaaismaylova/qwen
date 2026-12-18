@@ -1,0 +1,279 @@
+{
+ "countries": [
+  {
+   "id": "country:FR",
+   "name": "France",
+   "region": "Western Europe",
+   "staples": [
+    "wheat bread",
+    "dairy and cheese",
+    "wine",
+    "pork, beef, poultry",
+    "vegetables",
+    "seafood (coasts)"
+   ],
+   "key_flavours": [
+    "butter and cream (north)",
+    "olive oil, garlic, herbs (south)",
+    "duck fat (south-west)",
+    "wine-braising"
+   ],
+   "food_customs": "French cooking is a patchwork of regional cuisines tied to terroir and protected products. Normandy and Brittany cook with butter, cream, apples and cider (Breton buckwheat galettes). Alsace has German-influenced choucroute. Lyon is known for Bresse poultry and quenelles, Burgundy for wine-braised dishes, the south-west for duck, confit and cassoulet, and Provence and Corsica for olive oil, herbs and fish. Overseas departments have Creole cuisines.",
+   "sources": [
+    "https://www.culture.gouv.fr/en/Thematic/Langue-francaise-et-langues-de-France/Our-missions/Promoting-the-languages-of-France/Regional-languages",
+    "https://en.wikipedia.org/wiki/Languages_of_France",
+    "https://minorityrights.org/country/france/",
+    "https://migaku.com/blog/language-fun/french-regional-cuisine-explained-a-region-by-region-eating-guide",
+    "https://www.harvardmagazine.com/node/39828",
+    "https://www.french-property.com/reference/regional-food-france-glossary/",
+    "https://books.openedition.org/irdeditions/37237",
+    "https://www.france.fr/fr/article/glossaire-culinaire-outre-mer/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:french",
+   "country_id": "country:FR",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:french-norman",
+   "country_id": "country:FR",
+   "region_in_country": "Normandy",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:french-burgundian",
+   "country_id": "country:FR",
+   "region_in_country": "Burgundy",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:french-lyonnais",
+   "country_id": "country:FR",
+   "region_in_country": "Lyon and Rhone",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bretons",
+   "country_id": "country:FR",
+   "region_in_country": "Brittany",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:alsatians",
+   "country_id": "country:FR",
+   "region_in_country": "Alsace",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:occitans",
+   "country_id": "country:FR",
+   "region_in_country": "southern France (Provence, Languedoc, Gascony...)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:basques",
+   "country_id": "country:FR",
+   "region_in_country": "Pays Basque (Pyrenees-Atlantiques)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:catalans",
+   "country_id": "country:FR",
+   "region_in_country": "Roussillon",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:corsicans",
+   "country_id": "country:FR",
+   "region_in_country": "Corsica",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:flemings",
+   "country_id": "country:FR",
+   "region_in_country": "French Flanders",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:creoles-antillean",
+   "country_id": "country:FR",
+   "region_in_country": "Guadeloupe, Martinique",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:reunionese",
+   "country_id": "country:FR",
+   "region_in_country": "Reunion",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mahorais",
+   "country_id": "country:FR",
+   "region_in_country": "Mayotte",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kanak",
+   "country_id": "country:FR",
+   "region_in_country": "New Caledonia",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:maohi",
+   "country_id": "country:FR",
+   "region_in_country": "French Polynesia",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:arabs-algerian",
+   "country_id": "country:FR",
+   "region_in_country": "nationwide, esp. Paris, Marseille, Lyon",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arabs-moroccan",
+   "country_id": "country:FR",
+   "region_in_country": "nationwide",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:amazigh-kabyle",
+   "country_id": "country:FR",
+   "region_in_country": "Paris region",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:FR",
+   "region_in_country": "Paris region",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:FR",
+   "region_in_country": "south-east, Paris, Lorraine",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kinh",
+   "country_id": "country:FR",
+   "region_in_country": "Paris (13th arr.)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:FR",
+   "region_in_country": "Marseille, Paris, Lyon",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-sephardic",
+   "country_id": "country:FR",
+   "region_in_country": "Paris, Marseille",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:french",
+   "reason": "majority people in France",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:french-norman",
+   "reason": "majority people in France",
+   "parent_id": "people:french"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:french-burgundian",
+   "reason": "majority people in France",
+   "parent_id": "people:french"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:french-lyonnais",
+   "reason": "majority people in France",
+   "parent_id": "people:french"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bretons",
+   "reason": "minority people in France"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:alsatians",
+   "reason": "minority people in France"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:occitans",
+   "reason": "minority people in France",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:corsicans",
+   "reason": "minority people in France"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:creoles-antillean",
+   "reason": "majority people in France"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:reunionese",
+   "reason": "majority people in France"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mahorais",
+   "reason": "majority people in France"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kanak",
+   "reason": "indigenous people in France"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maohi",
+   "reason": "indigenous people in France"
+  }
+ ]
+}

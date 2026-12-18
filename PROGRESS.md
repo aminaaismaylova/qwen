@@ -11,3 +11,17 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 5 | Cote d'Ivoire, Croatia, Cuba, Cyprus, Czechia | 51 | 4 | 8% | short batch: stopped before DR Congo |
 | 6 | Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia | 71 | 6 | 8% |  |
 | 7 | Democratic Republic of the Congo | 21 | 1 | 5% | Banyamulenge, Banyarwanda, Hema, Lendu added as minority by user decision (fix-05) |
+
+## Decisions on sensitive questions (asked and approved)
+
+- Cyprus: no shared "Cypriots" parent; shared food = one dish, one variant per community.
+- Moravians: own people, no parent. Czech Ukrainians: recognised minority only.
+- DR Congo: Banyamulenge, Banyarwanda, Hema, Lendu linked as minority; region notes contested status.
+- Georgia: Abkhaz and Ossetians linked to country:GE as indigenous, region marked "disputed status"; no separate country rows.
+- Greece: self-identification. Turks, Pomaks, Roma linked separately (region notes "officially recognised Muslim minority"); ethnic Macedonians linked as self-identified, not officially recognised.
+
+## Batch log (continued)
+
+| Batch | Countries | Links | Unconfirmed | Unconfirmed % | Notes |
+|---|---|---|---|---|---|
+| 8 | Eswatini, Fiji, Finland, France, Gabon, Gambia, Georgia, Germany, Ghana, Greece | 121 | 17 | 14% |  |

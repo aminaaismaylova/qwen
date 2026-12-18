@@ -1,0 +1,53 @@
+{
+ "countries": [
+  {
+   "id": "country:SZ",
+   "name": "Eswatini",
+   "region": "Southern Africa",
+   "staples": [
+    "maize meal (pap)",
+    "sorghum",
+    "goat and beef",
+    "emasi (soured milk)",
+    "pumpkin and beans"
+   ],
+   "key_flavours": [
+    "mild, maize-centred",
+    "soured milk",
+    "peanut"
+   ],
+   "food_customs": "Swazi food is milder than the neighbouring cuisines and centres on maize meal, often with goat. Emasi (soured milk) is a delicacy, and sishwala is a thick sorghum dish (tjwala means beer). Portuguese-Mozambican dishes are also eaten.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Eswatini",
+    "https://en.wikipedia.org/wiki/Swazis",
+    "https://en.wikipedia.org/wiki/Culture_of_Eswatini"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:swazi",
+   "country_id": "country:SZ",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:SZ",
+   "region_in_country": "Mbabane, Manzini (via Mozambique)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:swazi",
+   "reason": "majority people in Eswatini"
+  }
+ ]
+}

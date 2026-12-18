@@ -1,0 +1,175 @@
+{
+ "countries": [
+  {
+   "id": "country:GR",
+   "name": "Greece",
+   "region": "Southern Europe (Balkans / Mediterranean)",
+   "staples": [
+    "olive oil",
+    "wheat bread and rusks",
+    "pulses",
+    "vegetables and wild greens",
+    "lamb and goat",
+    "fish",
+    "cheese (feta)"
+   ],
+   "key_flavours": [
+    "oregano",
+    "lemon",
+    "olive oil",
+    "dill and mint",
+    "cinnamon in savoury dishes"
+   ],
+   "food_customs": "Greek food is olive-oil based and seasonal, with large Lenten and Easter food traditions. Crete is known for a mostly plant-based diet built on wild herbs and pulses, and for dakos. Epirus is dairy-rich, with many kinds of pites (pies). Pontic Greeks keep their own Black Sea cuisine. Thrace's Muslim minority (Turks, Pomaks, Roma) and Thessaloniki's Jewish community have their own traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Minorities_in_Greece",
+    "https://minorityrights.org/country/greece",
+    "https://www.refworld.org/node/64896",
+    "https://axl.cefan.ulaval.ca/europe/grece-4Pol_minorites.htm",
+    "https://en.wikipedia.org/wiki/Epirotic_cuisine",
+    "https://en.wikipedia.org/wiki/Cretan_diet",
+    "https://theculturetrip.com/europe/greece/articles/10-local-food-specialties-to-try-in-crete",
+    "https://www.easyjet.com/en/traveller/greece/a-guide-to-greeces-best-regional-dishes-and-where-to-eat-them"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:greeks",
+   "country_id": "country:GR",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks-cretan",
+   "country_id": "country:GR",
+   "region_in_country": "Crete",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks-epirote",
+   "country_id": "country:GR",
+   "region_in_country": "Epirus",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks-pontic",
+   "country_id": "country:GR",
+   "region_in_country": "Macedonia, Attica (Black Sea origin)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turks-western-thrace",
+   "country_id": "country:GR",
+   "region_in_country": "Western Thrace (Komotini, Xanthi); part of the officially recognised Muslim minority",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pomaks",
+   "country_id": "country:GR",
+   "region_in_country": "Rhodope villages (Thrace); part of the officially recognised Muslim minority",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:GR",
+   "region_in_country": "Thrace (part of the Muslim minority) and nationwide",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:macedonians",
+   "country_id": "country:GR",
+   "region_in_country": "Greek Macedonia (Florina); self-identified, not officially recognised",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:aromanians",
+   "country_id": "country:GR",
+   "region_in_country": "Epirus, Thessaly (Pindus)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arvanites",
+   "country_id": "country:GR",
+   "region_in_country": "Attica, Boeotia, Peloponnese",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:GR",
+   "region_in_country": "Athens, Thessaloniki",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-sephardic",
+   "country_id": "country:GR",
+   "region_in_country": "Thessaloniki, Athens",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-romaniote",
+   "country_id": "country:GR",
+   "region_in_country": "Ioannina, Athens",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sarakatsani",
+   "country_id": "country:GR",
+   "region_in_country": "Epirus, Macedonia, Thrace",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:greeks-cretan",
+   "reason": "majority people in Greece",
+   "parent_id": "people:greeks"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:greeks-epirote",
+   "reason": "majority people in Greece",
+   "parent_id": "people:greeks"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:turks-western-thrace",
+   "reason": "minority people in Greece",
+   "parent_id": "people:turks"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:arvanites",
+   "reason": "minority people in Greece"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-romaniote",
+   "reason": "minority people in Greece",
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sarakatsani",
+   "reason": "minority people in Greece"
+  }
+ ]
+}

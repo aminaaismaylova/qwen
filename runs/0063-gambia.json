@@ -1,0 +1,142 @@
+{
+ "countries": [
+  {
+   "id": "country:GM",
+   "name": "Gambia",
+   "region": "West Africa",
+   "staples": [
+    "rice",
+    "millet",
+    "groundnuts",
+    "fish",
+    "okra",
+    "cassava"
+   ],
+   "key_flavours": [
+    "groundnut paste",
+    "palm oil",
+    "chili",
+    "bitter tomato",
+    "lime"
+   ],
+   "food_customs": "Domoda (groundnut stew with rice) is the national dish. Benachin is a one-pot rice dish cooked with fish or meat, and superkanja is an okra and palm-oil stew. Gambian food is mainly Mandinka, Wolof, Serer and Jola, close to the cooking of neighbouring Senegal.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Demographics_of_the_Gambia",
+    "https://austria-forum.org/af/Geography/Africa/Gambia%2C_The/People_Society?skin=raw",
+    "https://www.cia.gov/the-world-factbook/static/6e489e941f3935f37ce72c3632a36c11/GA_Gambia_atlas.pdf",
+    "https://en.wikipedia.org/wiki/Gambian_cuisine",
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-domoda-fascinating-facts-gambia/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:mandinka",
+   "country_id": "country:GM",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:GM",
+   "region_in_country": "nationwide, esp. upriver",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wolof",
+   "country_id": "country:GM",
+   "region_in_country": "Banjul, Kombo, north bank",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jola",
+   "country_id": "country:GM",
+   "region_in_country": "Foni, West Coast",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:serahule",
+   "country_id": "country:GM",
+   "region_in_country": "Upper River",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:serer",
+   "country_id": "country:GM",
+   "region_in_country": "coast and Niumi",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:manjago",
+   "country_id": "country:GM",
+   "region_in_country": "West Coast",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bambara",
+   "country_id": "country:GM",
+   "region_in_country": "towns",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:aku",
+   "country_id": "country:GM",
+   "region_in_country": "Banjul",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:mandinka",
+   "reason": "majority people in Gambia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:wolof",
+   "reason": "minority people in Gambia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jola",
+   "reason": "minority people in Gambia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:serahule",
+   "reason": "minority people in Gambia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:serer",
+   "reason": "minority people in Gambia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:manjago",
+   "reason": "minority people in Gambia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bambara",
+   "reason": "minority people in Gambia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:aku",
+   "reason": "minority people in Gambia"
+  }
+ ]
+}

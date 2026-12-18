@@ -1,0 +1,128 @@
+{
+ "countries": [
+  {
+   "id": "country:FI",
+   "name": "Finland",
+   "region": "Northern Europe (Nordic)",
+   "staples": [
+    "rye bread (ruisleipa)",
+    "potatoes",
+    "fish (salmon, vendace, herring)",
+    "dairy",
+    "berries",
+    "reindeer (north)"
+   ],
+   "key_flavours": [
+    "sour rye",
+    "dill",
+    "smoked",
+    "berry-tart"
+   ],
+   "food_customs": "Sour rye bread is the daily staple. Karjalanpiirakka (Karelian rye pastries with rice or potato) has EU traditional-speciality status. In Lapland, poronkaristys (sauteed reindeer) comes from the reindeer herding of the Sami. Leipajuusto (squeaky cheese) is eaten with cloudberries.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Finland",
+    "https://webarchive.archive.unhcr.org/20240419231349mp_/https://www.refworld.org/docid/4954cdffc.html",
+    "https://www.culturalpolicies.net/country_profile/finland-2-6/",
+    "https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/",
+    "https://en.wikipedia.org/wiki/Finnish_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:finns",
+   "country_id": "country:FI",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:finland-swedes",
+   "country_id": "country:FI",
+   "region_in_country": "coast (Ostrobothnia, Uusimaa, Turku), Aland",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sami",
+   "country_id": "country:FI",
+   "region_in_country": "Lapland (Sapmi)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:karelians",
+   "country_id": "country:FI",
+   "region_in_country": "North Karelia and dispersed",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma-kale",
+   "country_id": "country:FI",
+   "region_in_country": "nationwide",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tatars-finnish",
+   "country_id": "country:FI",
+   "region_in_country": "Helsinki",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians-old-finnish",
+   "country_id": "country:FI",
+   "region_in_country": "Helsinki",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:FI",
+   "region_in_country": "Helsinki, Turku",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:finland-swedes",
+   "reason": "minority people in Finland"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sami",
+   "reason": "indigenous people in Finland",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:karelians",
+   "reason": "minority people in Finland"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:roma-kale",
+   "reason": "minority people in Finland",
+   "parent_id": "people:roma"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tatars-finnish",
+   "reason": "minority people in Finland",
+   "parent_id": "people:tatars"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:russians-old-finnish",
+   "reason": "minority people in Finland",
+   "parent_id": "people:russians"
+  }
+ ]
+}

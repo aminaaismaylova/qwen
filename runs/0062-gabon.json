@@ -1,0 +1,106 @@
+{
+ "countries": [
+  {
+   "id": "country:GA",
+   "name": "Gabon",
+   "region": "Central Africa",
+   "staples": [
+    "cassava",
+    "plantain",
+    "fish",
+    "bushmeat",
+    "palm nut",
+    "rice"
+   ],
+   "key_flavours": [
+    "palm nut (nyembwe)",
+    "chili",
+    "smoked fish and meat",
+    "peanut"
+   ],
+   "food_customs": "Poulet nyembwe (chicken in palm-nut sauce) is the national dish; nyembwe is the Myene word for palm oil. It is served with cassava (manioc sticks) or plantain. Each of Gabon's roughly 40-50 peoples has its own variants; the Fang have a distinct way of making the nyembwe sauce.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Gabon",
+    "https://en.wikipedia.org/wiki/Gabonese_cuisine",
+    "https://www.routard.com/guide/gabon/3880/cuisine_et_boissons.htm",
+    "https://www.remitly.com/blog/en-au/food/national-dish-of-gabon"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:fang",
+   "country_id": "country:GA",
+   "region_in_country": "north (Woleu-Ntem), Libreville",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:myene",
+   "country_id": "country:GA",
+   "region_in_country": "coast (Port-Gentil, Lambarene)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:punu",
+   "country_id": "country:GA",
+   "region_in_country": "south (Ngounie, Nyanga)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:nzebi",
+   "country_id": "country:GA",
+   "region_in_country": "centre-south",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kota",
+   "country_id": "country:GA",
+   "region_in_country": "north-east (Ogooue-Ivindo)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:teke",
+   "country_id": "country:GA",
+   "region_in_country": "Haut-Ogooue",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:baka",
+   "country_id": "country:GA",
+   "region_in_country": "north-east forest",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:myene",
+   "reason": "minority people in Gabon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:punu",
+   "reason": "minority people in Gabon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nzebi",
+   "reason": "minority people in Gabon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kota",
+   "reason": "minority people in Gabon"
+  }
+ ]
+}

@@ -55,17 +55,17 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 54,COUNTRY,Equatorial Guinea,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 55,COUNTRY,Eritrea,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 56,COUNTRY,Estonia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
-57,COUNTRY,Eswatini,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
+57,COUNTRY,Eswatini,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 58,COUNTRY,Ethiopia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-59,COUNTRY,Fiji,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-60,COUNTRY,Finland,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-61,COUNTRY,France,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-62,COUNTRY,Gabon,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-63,COUNTRY,Gambia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-64,COUNTRY,Georgia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-65,COUNTRY,Germany,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-66,COUNTRY,Ghana,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-67,COUNTRY,Greece,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
+59,COUNTRY,Fiji,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+60,COUNTRY,Finland,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+61,COUNTRY,France,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+62,COUNTRY,Gabon,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+63,COUNTRY,Gambia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+64,COUNTRY,Georgia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+65,COUNTRY,Germany,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+66,COUNTRY,Ghana,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+67,COUNTRY,Greece,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 68,COUNTRY,Grenada,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
 69,COUNTRY,Guatemala,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
 70,COUNTRY,Guinea,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
@@ -232,7 +232,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 231,PEOPLE,people:andorrans,"citizens of Andorra, Catalan-speaking mountain culture",pending,2026-12-18T09:09:01+00:00,0,
 232,PEOPLE,people:catalans,large resident community in Andorra,pending,2026-12-18T09:09:01+00:00,0,
 233,PEOPLE,people:portuguese,long-standing community in Andorra,pending,2026-12-18T09:09:01+00:00,0,
-234,PEOPLE,people:french,resident community in Andorra,pending,2026-12-18T09:09:01+00:00,0,
+234,PEOPLE,people:french,resident community in Andorra,pending,2026-12-18T09:09:01+00:00,1,
 235,PEOPLE,people:ovimbundu,largest people of Angola,pending,2026-12-18T09:09:01+00:00,0,
 236,PEOPLE,people:ambundu,major people of Angola,pending,2026-12-18T09:09:01+00:00,0,
 237,PEOPLE,people:bakongo,major people of Angola,pending,2026-12-18T09:09:01+00:00,0,
@@ -719,3 +719,73 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1572,PEOPLE,people:banyarwanda,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),pending,2026-12-18T10:09:39+00:00,0,
 1573,PEOPLE,people:hema,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),pending,2026-12-18T10:09:39+00:00,0,
 1574,PEOPLE,people:lendu,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),pending,2026-12-18T10:09:39+00:00,0,
+1575,PEOPLE,people:swazi,majority people in Eswatini,pending,2026-12-18T10:13:31+00:00,0,
+1576,PEOPLE,people:itaukei,majority people in Fiji,pending,2026-12-18T10:13:31+00:00,0,
+1577,PEOPLE,people:rotumans,indigenous people in Fiji,pending,2026-12-18T10:13:31+00:00,0,
+1578,PEOPLE,people:banabans,minority people in Fiji,pending,2026-12-18T10:13:31+00:00,0,
+1579,PEOPLE,people:tuvaluans,minority people in Fiji,pending,2026-12-18T10:13:31+00:00,0,
+1580,PEOPLE,people:i-kiribati,minority people in Fiji,pending,2026-12-18T10:13:31+00:00,0,
+1581,PEOPLE,people:solomon-islanders-fiji,minority people in Fiji,pending,2026-12-18T10:13:31+00:00,0,
+1582,PEOPLE,people:part-europeans-fiji,minority people in Fiji,pending,2026-12-18T10:13:31+00:00,0,
+1583,PEOPLE,people:finland-swedes,minority people in Finland,pending,2026-12-18T10:13:31+00:00,0,
+1584,PEOPLE,people:sami,indigenous people in Finland,pending,2026-12-18T10:13:31+00:00,1,
+1585,PEOPLE,people:karelians,minority people in Finland,pending,2026-12-18T10:13:31+00:00,0,
+1586,PEOPLE,people:roma-kale,minority people in Finland,pending,2026-12-18T10:13:31+00:00,0,people:roma
+1588,PEOPLE,people:tatars-finnish,minority people in Finland,pending,2026-12-18T10:13:31+00:00,0,people:tatars
+1590,PEOPLE,people:russians-old-finnish,minority people in Finland,pending,2026-12-18T10:13:31+00:00,0,people:russians
+1593,PEOPLE,people:french-norman,majority people in France,pending,2026-12-18T10:13:31+00:00,0,people:french
+1595,PEOPLE,people:french-burgundian,majority people in France,pending,2026-12-18T10:13:31+00:00,0,people:french
+1597,PEOPLE,people:french-lyonnais,majority people in France,pending,2026-12-18T10:13:31+00:00,0,people:french
+1599,PEOPLE,people:bretons,minority people in France,pending,2026-12-18T10:13:31+00:00,0,
+1600,PEOPLE,people:alsatians,minority people in France,pending,2026-12-18T10:13:31+00:00,0,
+1601,PEOPLE,people:occitans,minority people in France,pending,2026-12-18T10:13:31+00:00,1,
+1602,PEOPLE,people:corsicans,minority people in France,pending,2026-12-18T10:13:31+00:00,0,
+1603,PEOPLE,people:creoles-antillean,majority people in France,pending,2026-12-18T10:13:31+00:00,0,
+1604,PEOPLE,people:reunionese,majority people in France,pending,2026-12-18T10:13:31+00:00,0,
+1605,PEOPLE,people:mahorais,majority people in France,pending,2026-12-18T10:13:31+00:00,0,
+1606,PEOPLE,people:kanak,indigenous people in France,pending,2026-12-18T10:13:31+00:00,0,
+1607,PEOPLE,people:maohi,indigenous people in France,pending,2026-12-18T10:13:31+00:00,0,
+1608,PEOPLE,people:myene,minority people in Gabon,pending,2026-12-18T10:13:31+00:00,0,
+1609,PEOPLE,people:punu,minority people in Gabon,pending,2026-12-18T10:13:31+00:00,0,
+1610,PEOPLE,people:nzebi,minority people in Gabon,pending,2026-12-18T10:13:31+00:00,0,
+1611,PEOPLE,people:kota,minority people in Gabon,pending,2026-12-18T10:13:31+00:00,0,
+1612,PEOPLE,people:mandinka,majority people in Gambia,pending,2026-12-18T10:13:31+00:00,0,
+1613,PEOPLE,people:wolof,minority people in Gambia,pending,2026-12-18T10:13:31+00:00,0,
+1614,PEOPLE,people:jola,minority people in Gambia,pending,2026-12-18T10:13:31+00:00,0,
+1615,PEOPLE,people:serahule,minority people in Gambia,pending,2026-12-18T10:13:31+00:00,0,
+1616,PEOPLE,people:serer,minority people in Gambia,pending,2026-12-18T10:13:31+00:00,0,
+1617,PEOPLE,people:manjago,minority people in Gambia,pending,2026-12-18T10:13:31+00:00,0,
+1618,PEOPLE,people:bambara,minority people in Gambia,pending,2026-12-18T10:13:31+00:00,0,
+1619,PEOPLE,people:aku,minority people in Gambia,pending,2026-12-18T10:13:31+00:00,0,
+1620,PEOPLE,people:georgians-kakhetian,majority people in Georgia,pending,2026-12-18T10:13:31+00:00,0,people:georgians
+1622,PEOPLE,people:georgians-imeretian,majority people in Georgia,pending,2026-12-18T10:13:31+00:00,0,people:georgians
+1624,PEOPLE,people:georgians-megrelian,majority people in Georgia,pending,2026-12-18T10:13:31+00:00,0,people:georgians
+1626,PEOPLE,people:georgians-svan,majority people in Georgia,pending,2026-12-18T10:13:31+00:00,0,people:georgians
+1628,PEOPLE,people:georgians-gurian,majority people in Georgia,pending,2026-12-18T10:13:31+00:00,0,people:georgians
+1630,PEOPLE,people:georgians-adjarian,majority people in Georgia,pending,2026-12-18T10:13:31+00:00,0,people:georgians
+1632,PEOPLE,people:abkhaz,indigenous people in Georgia,pending,2026-12-18T10:13:31+00:00,0,
+1633,PEOPLE,people:ossetians,indigenous people in Georgia,pending,2026-12-18T10:13:31+00:00,0,
+1634,PEOPLE,people:kists,minority people in Georgia,pending,2026-12-18T10:13:31+00:00,0,
+1635,PEOPLE,people:germans-bavarian,majority people in Germany,pending,2026-12-18T10:13:31+00:00,0,people:germans
+1637,PEOPLE,people:germans-swabian,majority people in Germany,pending,2026-12-18T10:13:31+00:00,0,people:germans
+1639,PEOPLE,people:frisians,minority people in Germany,pending,2026-12-18T10:13:31+00:00,0,
+1640,PEOPLE,people:sorbs,minority people in Germany,pending,2026-12-18T10:13:31+00:00,0,
+1641,PEOPLE,people:sinti,minority people in Germany,pending,2026-12-18T10:13:31+00:00,0,people:roma
+1643,PEOPLE,people:akan-asante,majority people in Ghana,pending,2026-12-18T10:13:31+00:00,0,people:akan
+1645,PEOPLE,people:akan-fante,majority people in Ghana,pending,2026-12-18T10:13:31+00:00,0,people:akan
+1647,PEOPLE,people:akan-akyem,majority people in Ghana,pending,2026-12-18T10:13:31+00:00,0,people:akan
+1649,PEOPLE,people:akan-akuapem,majority people in Ghana,pending,2026-12-18T10:13:31+00:00,0,people:akan
+1651,PEOPLE,people:akan-bono,majority people in Ghana,pending,2026-12-18T10:13:31+00:00,0,people:akan
+1653,PEOPLE,people:akan-nzema,majority people in Ghana,pending,2026-12-18T10:13:31+00:00,0,people:akan
+1655,PEOPLE,people:ewe,minority people in Ghana,pending,2026-12-18T10:13:31+00:00,0,
+1656,PEOPLE,people:ga,minority people in Ghana,pending,2026-12-18T10:13:31+00:00,0,
+1657,PEOPLE,people:adangbe,minority people in Ghana,pending,2026-12-18T10:13:31+00:00,0,
+1658,PEOPLE,people:dagomba,minority people in Ghana,pending,2026-12-18T10:13:31+00:00,0,
+1659,PEOPLE,people:gonja,minority people in Ghana,pending,2026-12-18T10:13:31+00:00,0,
+1660,PEOPLE,people:guan,minority people in Ghana,pending,2026-12-18T10:13:31+00:00,0,
+1661,PEOPLE,people:greeks-cretan,majority people in Greece,pending,2026-12-18T10:13:31+00:00,0,people:greeks
+1663,PEOPLE,people:greeks-epirote,majority people in Greece,pending,2026-12-18T10:13:31+00:00,0,people:greeks
+1665,PEOPLE,people:turks-western-thrace,minority people in Greece,pending,2026-12-18T10:13:31+00:00,0,people:turks
+1667,PEOPLE,people:arvanites,minority people in Greece,pending,2026-12-18T10:13:31+00:00,0,
+1668,PEOPLE,people:jews-romaniote,minority people in Greece,pending,2026-12-18T10:13:31+00:00,0,people:jews
+1670,PEOPLE,people:sarakatsani,minority people in Greece,pending,2026-12-18T10:13:31+00:00,0,

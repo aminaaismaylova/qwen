@@ -1,0 +1,212 @@
+{
+ "countries": [
+  {
+   "id": "country:GH",
+   "name": "Ghana",
+   "region": "West Africa",
+   "staples": [
+    "cassava",
+    "plantain",
+    "yam",
+    "maize (banku, kenkey)",
+    "millet and sorghum (north)",
+    "rice",
+    "fish"
+   ],
+   "key_flavours": [
+    "fermented corn sourness",
+    "pepper (shito)",
+    "palm nut",
+    "groundnut",
+    "dawadawa (north)"
+   ],
+   "food_customs": "Fufu with light soup or palm-nut soup is the Akan standard. The Ga have kenkey and banku (fermented corn and cassava dough). Waakye (rice and beans with sorghum leaves) is the national breakfast. In the north, tuo zaafi (millet-corn dough) is eaten with ayoyo leaf soup.",
+   "sources": [
+    "https://minorityrights.org/country/ghana/",
+    "https://www.modernghana.com/news/1530553/many-peoples-one-nation-ghanas-rich-ethnic.html",
+    "https://countrystudies.us/ghana/37.htm",
+    "https://worldatlas.com/articles/ethnic-groups-and-tribes-in-ghana.html",
+    "https://en.wikipedia.org/wiki/Ghanaian_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-ghana"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:akan-asante",
+   "country_id": "country:GH",
+   "region_in_country": "Ashanti",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:akan-fante",
+   "country_id": "country:GH",
+   "region_in_country": "Central coast",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:akan-akyem",
+   "country_id": "country:GH",
+   "region_in_country": "Eastern Region",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:akan-akuapem",
+   "country_id": "country:GH",
+   "region_in_country": "Akuapem ridge",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:akan-bono",
+   "country_id": "country:GH",
+   "region_in_country": "Bono",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:akan-nzema",
+   "country_id": "country:GH",
+   "region_in_country": "Western coast",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ewe",
+   "country_id": "country:GH",
+   "region_in_country": "Volta",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ga",
+   "country_id": "country:GH",
+   "region_in_country": "Accra",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:adangbe",
+   "country_id": "country:GH",
+   "region_in_country": "Greater Accra east, Krobo",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dagomba",
+   "country_id": "country:GH",
+   "region_in_country": "Northern Region",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gonja",
+   "country_id": "country:GH",
+   "region_in_country": "Savannah Region",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:guan",
+   "country_id": "country:GH",
+   "region_in_country": "Volta and scattered",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gurunsi",
+   "country_id": "country:GH",
+   "region_in_country": "Upper East",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gourmantche",
+   "country_id": "country:GH",
+   "region_in_country": "north-east",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:GH",
+   "region_in_country": "Accra, Kumasi",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:akan-asante",
+   "reason": "majority people in Ghana",
+   "parent_id": "people:akan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:akan-fante",
+   "reason": "majority people in Ghana",
+   "parent_id": "people:akan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:akan-akyem",
+   "reason": "majority people in Ghana",
+   "parent_id": "people:akan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:akan-akuapem",
+   "reason": "majority people in Ghana",
+   "parent_id": "people:akan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:akan-bono",
+   "reason": "majority people in Ghana",
+   "parent_id": "people:akan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:akan-nzema",
+   "reason": "majority people in Ghana",
+   "parent_id": "people:akan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ewe",
+   "reason": "minority people in Ghana"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ga",
+   "reason": "minority people in Ghana"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:adangbe",
+   "reason": "minority people in Ghana"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dagomba",
+   "reason": "minority people in Ghana"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gonja",
+   "reason": "minority people in Ghana"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:guan",
+   "reason": "minority people in Ghana"
+  }
+ ]
+}

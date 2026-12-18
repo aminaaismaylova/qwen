@@ -1,0 +1,211 @@
+{
+ "countries": [
+  {
+   "id": "country:GE",
+   "name": "Georgia",
+   "region": "South Caucasus",
+   "staples": [
+    "wheat bread (shoti, khachapuri)",
+    "maize (mchadi, west)",
+    "walnuts",
+    "cheese (sulguni, imeruli)",
+    "beans",
+    "meat (east)",
+    "wine"
+   ],
+   "key_flavours": [
+    "walnut-garlic",
+    "blue fenugreek and coriander (khmeli suneli)",
+    "adjika chili paste (Samegrelo)",
+    "pomegranate",
+    "tkemali plum"
+   ],
+   "food_customs": "The supra feast, led by a tamada (toastmaster), is the heart of Georgian food culture. The Likhi range splits the country: the east (Kakheti) cooks with meat, bread and wine, the west with walnuts, peppers, dairy and maize. Samegrelo has adjika and elarji; Imereti, its own khachapuri; Adjara, the boat-shaped khachapuri; Svaneti, mountain dishes; Guria, poultry and mchadi.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_minorities_in_Georgia_(country)",
+    "https://minorityrights.org/country/georgia/",
+    "https://www.refworld.org/node/64817",
+    "https://jam-news.net/georgias-minorities-breaking-down-barriers-to-integration/",
+    "https://en.wikipedia.org/wiki/Georgian_cuisine",
+    "https://georgianeats.pages.dev/food-culture/regional-cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:georgians",
+   "country_id": "country:GE",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:georgians-kakhetian",
+   "country_id": "country:GE",
+   "region_in_country": "Kakheti",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:georgians-imeretian",
+   "country_id": "country:GE",
+   "region_in_country": "Imereti",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:georgians-megrelian",
+   "country_id": "country:GE",
+   "region_in_country": "Samegrelo",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:georgians-svan",
+   "country_id": "country:GE",
+   "region_in_country": "Svaneti",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:georgians-gurian",
+   "country_id": "country:GE",
+   "region_in_country": "Guria",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:georgians-adjarian",
+   "country_id": "country:GE",
+   "region_in_country": "Adjara",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:azerbaijanis",
+   "country_id": "country:GE",
+   "region_in_country": "Kvemo Kartli, Kakheti",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:GE",
+   "region_in_country": "Samtskhe-Javakheti, Tbilisi, Tsalka",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:abkhaz",
+   "country_id": "country:GE",
+   "region_in_country": "Abkhazia (disputed status)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ossetians",
+   "country_id": "country:GE",
+   "region_in_country": "South Ossetia / Tskhinvali region (disputed status); Shida Kartli",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kists",
+   "country_id": "country:GE",
+   "region_in_country": "Pankisi gorge (Kakheti)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:GE",
+   "region_in_country": "Tbilisi",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yazidis",
+   "country_id": "country:GE",
+   "region_in_country": "Tbilisi",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:GE",
+   "region_in_country": "Tbilisi",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks-pontic",
+   "country_id": "country:GE",
+   "region_in_country": "Tsalka, Tbilisi",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:assyrians",
+   "country_id": "country:GE",
+   "region_in_country": "Tbilisi",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:georgians-kakhetian",
+   "reason": "majority people in Georgia",
+   "parent_id": "people:georgians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:georgians-imeretian",
+   "reason": "majority people in Georgia",
+   "parent_id": "people:georgians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:georgians-megrelian",
+   "reason": "majority people in Georgia",
+   "parent_id": "people:georgians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:georgians-svan",
+   "reason": "majority people in Georgia",
+   "parent_id": "people:georgians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:georgians-gurian",
+   "reason": "majority people in Georgia",
+   "parent_id": "people:georgians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:georgians-adjarian",
+   "reason": "majority people in Georgia",
+   "parent_id": "people:georgians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:abkhaz",
+   "reason": "indigenous people in Georgia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ossetians",
+   "reason": "indigenous people in Georgia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kists",
+   "reason": "minority people in Georgia"
+  }
+ ]
+}

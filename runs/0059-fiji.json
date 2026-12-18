@@ -1,0 +1,136 @@
+{
+ "countries": [
+  {
+   "id": "country:FJ",
+   "name": "Fiji",
+   "region": "Oceania (Melanesia)",
+   "staples": [
+    "taro (dalo)",
+    "cassava",
+    "breadfruit",
+    "coconut",
+    "fish and seafood",
+    "rice and roti (Indo-Fijian)"
+   ],
+   "key_flavours": [
+    "coconut cream (lolo)",
+    "lime",
+    "curry spices",
+    "smoke (lovo earth oven)"
+   ],
+   "food_customs": "iTaukei feasts are cooked in the lovo earth oven, and kokoda (raw fish in lime and coconut cream) is the signature dish. Yaqona (kava) ceremonies mark every gathering. Indo-Fijian curries, roti and festival sweets are everyday food nationwide, and Rotumans keep their own island cuisine.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Demographics_of_Fiji",
+    "https://minorityrights.org/country/fiji-islands/",
+    "https://minorityrights.org/communities/indo-fijians/",
+    "https://microdata.worldbank.org/catalog/6911/variable/FJ2014A_ETHNIC",
+    "https://teara.govt.nz/en/fijians/print"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:itaukei",
+   "country_id": "country:FJ",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indo-fijians",
+   "country_id": "country:FJ",
+   "region_in_country": "Viti Levu west, Vanua Levu, towns",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rotumans",
+   "country_id": "country:FJ",
+   "region_in_country": "Rotuma, Suva",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:banabans",
+   "country_id": "country:FJ",
+   "region_in_country": "Rabi Island",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tuvaluans",
+   "country_id": "country:FJ",
+   "region_in_country": "Kioa Island",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:i-kiribati",
+   "country_id": "country:FJ",
+   "region_in_country": "Suva",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:solomon-islanders-fiji",
+   "country_id": "country:FJ",
+   "region_in_country": "Suva area (descendants of indentured labourers)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:part-europeans-fiji",
+   "country_id": "country:FJ",
+   "region_in_country": "Suva, Levuka",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-cantonese",
+   "country_id": "country:FJ",
+   "region_in_country": "Suva",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:itaukei",
+   "reason": "majority people in Fiji"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rotumans",
+   "reason": "indigenous people in Fiji"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:banabans",
+   "reason": "minority people in Fiji"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tuvaluans",
+   "reason": "minority people in Fiji"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:i-kiribati",
+   "reason": "minority people in Fiji"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:solomon-islanders-fiji",
+   "reason": "minority people in Fiji"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:part-europeans-fiji",
+   "reason": "minority people in Fiji"
+  }
+ ]
+}
