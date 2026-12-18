@@ -1,0 +1,251 @@
+{
+ "countries": [
+  {
+   "id": "country:PK",
+   "name": "Pakistan",
+   "region": "South Asia",
+   "staples": [
+    "wheat (roti, naan, paratha)",
+    "rice (biryani, pulao)",
+    "lentils (daal)",
+    "meat (mutton, beef, chicken)",
+    "dairy (lassi, yogurt, ghee)",
+    "vegetables",
+    "dates (Sindh, Balochistan)",
+    "apricots and dried fruit (north)"
+   ],
+   "key_flavours": [
+    "garam masala",
+    "chilli",
+    "cumin and coriander",
+    "ghee",
+    "dried fruit and nuts (north-west)",
+    "yogurt",
+    "smoke (tandoor, sajji)"
+   ],
+   "food_customs": "Halal meat dishes are central: karahi, nihari, biryani and kebabs. Regions differ: Pashtun and Baloch cooking is meat-forward and lightly spiced (chapli kebab, sajji, dampukht); Punjabi food centres on wheat, dairy and tandoor; Sindhi cooking on rice, fish and Sindhi biryani; Karachi's Muhajir families brought Mughlai-Lucknowi dishes; Gilgit-Baltistan peoples eat apricots, buckwheat and chapshuro. Ramadan iftars (pakoras, dahi baray, Rooh Afza), Eid sheer khurma and Eid al-Adha sacrifice meat are the great food occasions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Pakistan",
+    "https://www.euaa.europa.eu/pakistan-country-focus/12-demographics",
+    "https://www.globalsecurity.org/military/world/pakistan/groups.htm",
+    "https://minorityrights.org/country/pakistan/",
+    "https://www.refworld.org/reference/countryrep/mrgi/2018/en/121755",
+    "https://www.bpb.de/themen/migration-integration/regionalprofile/292246/afghanische-fluechtlinge-in-pakistan",
+    "https://en.wikipedia.org/wiki/Pakistani_cuisine",
+    "https://artsandculture.google.com/story/cwVhu8_x8R9KKw",
+    "https://www.sbs.com.au/food/article/pakistani-cuisine/zcnitfp3l",
+    "https://www.desiblitz.com/content/12-best-regional-foods-from-pakistan"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:punjabis",
+   "country_id": "country:PK",
+   "region_in_country": "Punjab (Lahore, Faisalabad, Rawalpindi), Islamabad",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pashtuns",
+   "country_id": "country:PK",
+   "region_in_country": "Khyber Pakhtunkhwa, northern Balochistan, Karachi",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sindhis",
+   "country_id": "country:PK",
+   "region_in_country": "Sindh",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:saraikis",
+   "country_id": "country:PK",
+   "region_in_country": "South Punjab (Multan, Bahawalpur, Dera Ghazi Khan)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:muhajirs",
+   "country_id": "country:PK",
+   "region_in_country": "Karachi, Hyderabad (Urdu-speaking families who migrated from India in 1947)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:baloch",
+   "country_id": "country:PK",
+   "region_in_country": "Balochistan, southern Punjab and Sindh, Karachi (Lyari)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:brahuis",
+   "country_id": "country:PK",
+   "region_in_country": "Central Balochistan (Kalat, Mastung)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hindkowans",
+   "country_id": "country:PK",
+   "region_in_country": "Hazara division and Peshawar (Hindko speakers)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kashmiris",
+   "country_id": "country:PK",
+   "region_in_country": "Azad Jammu and Kashmir (Pakistan-administered; disputed)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:balti",
+   "country_id": "country:PK",
+   "region_in_country": "Baltistan, Gilgit-Baltistan (Pakistan-administered; disputed)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:shina",
+   "country_id": "country:PK",
+   "region_in_country": "Gilgit, Diamer, Astore, Gilgit-Baltistan (Pakistan-administered; disputed)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:burusho",
+   "country_id": "country:PK",
+   "region_in_country": "Hunza and Yasin valleys, Gilgit-Baltistan (Pakistan-administered; disputed)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wakhi",
+   "country_id": "country:PK",
+   "region_in_country": "Upper Hunza (Gojal), Gilgit-Baltistan (Pakistan-administered; disputed); Chitral",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kho",
+   "country_id": "country:PK",
+   "region_in_country": "Chitral (Khowar speakers)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kalash",
+   "country_id": "country:PK",
+   "region_in_country": "Three valleys of Chitral (Bumburet, Rumbur, Birir)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hazaras",
+   "country_id": "country:PK",
+   "region_in_country": "Quetta (Hazara Town, Marriabad)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:siddi",
+   "country_id": "country:PK",
+   "region_in_country": "Karachi (Lyari), Makran coast (Sheedi community)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kohistanis",
+   "country_id": "country:PK",
+   "region_in_country": "Kohistan (upper Indus)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hindus-sindhi",
+   "country_id": "country:PK",
+   "region_in_country": "Tharparkar, Umerkot and lower Sindh (Hindu communities incl. Meghwar, Kolhi, Bheel)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:christians-punjabi",
+   "country_id": "country:PK",
+   "region_in_country": "Punjab towns and Karachi",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:parsis",
+   "country_id": "country:PK",
+   "region_in_country": "Karachi",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:saraikis",
+   "reason": "majority people in Pakistan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:muhajirs",
+   "reason": "majority people in Pakistan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hindkowans",
+   "reason": "indigenous people in Pakistan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:shina",
+   "reason": "indigenous people in Pakistan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:burusho",
+   "reason": "indigenous people in Pakistan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:wakhi",
+   "reason": "indigenous people in Pakistan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kho",
+   "reason": "indigenous people in Pakistan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kalash",
+   "reason": "indigenous people in Pakistan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kohistanis",
+   "reason": "indigenous people in Pakistan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hindus-sindhi",
+   "reason": "minority people in Pakistan",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:christians-punjabi",
+   "reason": "minority people in Pakistan"
+  }
+ ]
+}

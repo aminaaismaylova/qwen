@@ -49,3 +49,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 17 | Mexico | 41 | 9 | 22% |  |
 | 18 | Moldova, Monaco, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal | 90 | 9 | 10% |  |
 | 19 | Nigeria | 23 | 0 | 0% | 26% at save; 6 links confirmed by follow-up search (fix-07) |
+| 20 | Pakistan | 21 | 2 | 10% |  |

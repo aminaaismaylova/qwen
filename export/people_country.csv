@@ -1435,14 +1435,35 @@ people:annang,country:NG,Akwa Ibom (northwest),indigenous,source
 people:tiv,country:NG,Benue,indigenous,source
 people:edo,country:NG,Edo State (Benin City),indigenous,source
 people:urhobo,country:NG,Delta State,indigenous,source
-people:itsekiri,country:NG,Delta State (Warri),indigenous,general_knowledge
-people:isoko,country:NG,Delta State,indigenous,general_knowledge
+people:itsekiri,country:NG,Delta State (Warri),indigenous,source
+people:isoko,country:NG,Delta State,indigenous,source
 people:nupe,country:NG,Niger State (Bida),indigenous,source
 people:berom,country:NG,Plateau (Jos),indigenous,source
 people:ogoni,country:NG,"Rivers State (Tai, Eleme, Khana, Gokana)",indigenous,source
-people:idoma,country:NG,Benue (south),indigenous,general_knowledge
-people:igala,country:NG,Kogi (east),indigenous,general_knowledge
-people:gbagyi,country:NG,"FCT, Niger, Kaduna",indigenous,general_knowledge
-people:jukun,country:NG,Taraba,indigenous,general_knowledge
+people:idoma,country:NG,Benue (south),indigenous,source
+people:igala,country:NG,Kogi (east),indigenous,source
+people:gbagyi,country:NG,"FCT, Niger, Kaduna",indigenous,source
+people:jukun,country:NG,Taraba,indigenous,source
 people:arabs-shuwa,country:NG,Borno,indigenous,source
 people:lebanese,country:NG,"Lagos, Kano, Abuja",diaspora,source
+people:punjabis,country:PK,"Punjab (Lahore, Faisalabad, Rawalpindi), Islamabad",majority,source
+people:pashtuns,country:PK,"Khyber Pakhtunkhwa, northern Balochistan, Karachi",majority,source
+people:sindhis,country:PK,Sindh,majority,source
+people:saraikis,country:PK,"South Punjab (Multan, Bahawalpur, Dera Ghazi Khan)",majority,source
+people:muhajirs,country:PK,"Karachi, Hyderabad (Urdu-speaking families who migrated from India in 1947)",majority,source
+people:baloch,country:PK,"Balochistan, southern Punjab and Sindh, Karachi (Lyari)",indigenous,source
+people:brahuis,country:PK,"Central Balochistan (Kalat, Mastung)",indigenous,source
+people:hindkowans,country:PK,Hazara division and Peshawar (Hindko speakers),indigenous,source
+people:kashmiris,country:PK,Azad Jammu and Kashmir (Pakistan-administered; disputed),indigenous,source
+people:balti,country:PK,"Baltistan, Gilgit-Baltistan (Pakistan-administered; disputed)",indigenous,source
+people:shina,country:PK,"Gilgit, Diamer, Astore, Gilgit-Baltistan (Pakistan-administered; disputed)",indigenous,source
+people:burusho,country:PK,"Hunza and Yasin valleys, Gilgit-Baltistan (Pakistan-administered; disputed)",indigenous,source
+people:wakhi,country:PK,"Upper Hunza (Gojal), Gilgit-Baltistan (Pakistan-administered; disputed); Chitral",indigenous,source
+people:kho,country:PK,Chitral (Khowar speakers),indigenous,source
+people:kalash,country:PK,"Three valleys of Chitral (Bumburet, Rumbur, Birir)",indigenous,source
+people:hazaras,country:PK,"Quetta (Hazara Town, Marriabad)",minority,source
+people:siddi,country:PK,"Karachi (Lyari), Makran coast (Sheedi community)",minority,source
+people:kohistanis,country:PK,Kohistan (upper Indus),indigenous,source
+people:hindus-sindhi,country:PK,"Tharparkar, Umerkot and lower Sindh (Hindu communities incl. Meghwar, Kolhi, Bheel)",minority,source
+people:christians-punjabi,country:PK,Punjab towns and Karachi,minority,general_knowledge
+people:parsis,country:PK,Karachi,minority,general_knowledge
