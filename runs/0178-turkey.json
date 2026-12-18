@@ -1,0 +1,183 @@
+{
+ "countries": [
+  {
+   "id": "country:TR",
+   "name": "Turkey",
+   "region": "Western Asia / South-Eastern Europe (Anatolia, Thrace)",
+   "staples": [
+    "wheat (bread, bulgur, pide, börek)",
+    "lamb and beef",
+    "yogurt",
+    "olive oil vegetables (Aegean)",
+    "legumes",
+    "fish (Black Sea anchovy)"
+   ],
+   "key_flavours": [
+    "Urfa and Maraş pepper",
+    "mint and thyme",
+    "sumac",
+    "cumin",
+    "pomegranate molasses"
+   ],
+   "food_customs": "Ottoman palace cuisine, regional cooking (Gaziantep kebabs and baklava, Black Sea anchovy and corn bread, Aegean olive-oil dishes, central Anatolian mantı) and shared breakfast culture shape daily eating. Ramadan iftar with pide, Kurban Bayramı and Şeker Bayramı sweets, and keşkek at weddings (UNESCO-listed) are central. Kurdish, Zaza, Laz, Circassian, Armenian, Rum and Alevi communities keep their own food traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Minorities_in_Turkey",
+    "https://webarchive.archive.unhcr.org/20240419080311mp_/https://www.refworld.org/docid/4954ce3fc.html",
+    "https://www.refworld.org/node/80154",
+    "https://en.wikipedia.org/wiki/Languages_of_Turkey",
+    "https://en.wikipedia.org/wiki/Turkish_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:turks",
+   "country_id": "country:TR",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kurds-kurmanji",
+   "country_id": "country:TR",
+   "region_in_country": "South-east and east (Diyarbakır, Van, Şanlıurfa) and Istanbul, İzmir",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:zazas",
+   "country_id": "country:TR",
+   "region_in_country": "Tunceli, Bingöl, Elazığ, Diyarbakır (incl. many Alevi Zazas)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:laz",
+   "country_id": "country:TR",
+   "region_in_country": "Rize and Artvin (Black Sea coast)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hemshin",
+   "country_id": "country:TR",
+   "region_in_country": "Rize and Artvin highlands",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arabs-hatay",
+   "country_id": "country:TR",
+   "region_in_country": "Hatay, Mardin, Şanlıurfa, Siirt",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:circassians",
+   "country_id": "country:TR",
+   "region_in_country": "Kayseri, Samsun, Düzce, Sakarya and across Anatolia",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:georgians-turkish",
+   "country_id": "country:TR",
+   "region_in_country": "Artvin, Ordu, Bursa",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bosniaks",
+   "country_id": "country:TR",
+   "region_in_country": "Istanbul, Bursa, Sakarya",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pomaks",
+   "country_id": "country:TR",
+   "region_in_country": "Eastern Thrace (Edirne, Kırklareli)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:TR",
+   "region_in_country": "Istanbul",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:assyrians",
+   "country_id": "country:TR",
+   "region_in_country": "Tur Abdin (Mardin) and Istanbul",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks-rum",
+   "country_id": "country:TR",
+   "region_in_country": "Istanbul, Imbros (Gökçeada)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:TR",
+   "region_in_country": "Across the country, esp. Thrace and İzmir",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-sephardic",
+   "country_id": "country:TR",
+   "region_in_country": "Istanbul and İzmir",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:syriacs",
+   "country_id": "country:TR",
+   "region_in_country": "Mardin and Istanbul",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:zazas",
+   "reason": "minority people in Turkey"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:laz",
+   "reason": "indigenous people in Turkey"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hemshin",
+   "reason": "indigenous people in Turkey"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-hatay",
+   "reason": "minority people in Turkey"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:georgians-turkish",
+   "reason": "minority people in Turkey",
+   "parent_id": "people:georgians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:greeks-rum",
+   "reason": "minority people in Turkey",
+   "parent_id": "people:greeks"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "countries": [
+  {
+   "id": "country:UA",
+   "name": "Ukraine",
+   "region": "Eastern Europe",
+   "staples": [
+    "wheat and rye bread",
+    "potatoes",
+    "beets and cabbage",
+    "pork and salo",
+    "buckwheat",
+    "dairy (smetana, syr)"
+   ],
+   "key_flavours": [
+    "dill",
+    "garlic",
+    "sour (fermented cabbage, kvass)",
+    "smetana",
+    "honey and poppy seed"
+   ],
+   "food_customs": "Borscht (on UNESCO's urgent-safeguarding list since 2022), varenyky, holubtsi and salo are central; Sviat Vechir (Christmas Eve) has 12 meatless dishes with kutia, and Easter baskets with paska are blessed in church. Regional traditions include Hutsul banosh in the Carpathians and Crimean Tatar çiberek and yantıq. Crimea's peoples are linked here per international recognition.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Minorities_in_Ukraine",
+    "https://en.wikipedia.org/wiki/2001_Ukrainian_census",
+    "https://minorityrights.org/communities/crimean-tatars/",
+    "https://ppu.gov.ua/en/press-center/nayposhyrenishi-zapytannia-shchodo-korinnykh-narodiv-ukrainy/",
+    "https://www.minorityrights.org/5053/ukraine/ukraine-overview.html",
+    "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:UA",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hutsuls",
+   "country_id": "country:UA",
+   "region_in_country": "Carpathians (Ivano-Frankivsk, Chernivtsi, Zakarpattia)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:rusyns",
+   "country_id": "country:UA",
+   "region_in_country": "Zakarpattia (self-identified)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:UA",
+   "region_in_country": "East and south, incl. Crimea (annexed by Russia in 2014; internationally recognised as part of Ukraine)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tatars-crimean",
+   "country_id": "country:UA",
+   "region_in_country": "Crimea (annexed by Russia in 2014; internationally recognised as part of Ukraine); also Kherson and Kyiv",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:karaites-crimean",
+   "country_id": "country:UA",
+   "region_in_country": "Crimea (annexed by Russia in 2014; internationally recognised as part of Ukraine)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:krymchaks",
+   "country_id": "country:UA",
+   "region_in_country": "Crimea (annexed by Russia in 2014; internationally recognised as part of Ukraine)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hungarians",
+   "country_id": "country:UA",
+   "region_in_country": "Zakarpattia (Berehove)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:romanians",
+   "country_id": "country:UA",
+   "region_in_country": "Chernivtsi and Odesa regions",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:moldovans",
+   "country_id": "country:UA",
+   "region_in_country": "Odesa region (Budjak)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:bulgarians",
+   "country_id": "country:UA",
+   "region_in_country": "Odesa region (Budjak) and Zaporizhzhia",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:gagauz",
+   "country_id": "country:UA",
+   "region_in_country": "Odesa region (Budjak)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks-azov",
+   "country_id": "country:UA",
+   "region_in_country": "Donetsk region around Mariupol (partly under Russian occupation)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:UA",
+   "region_in_country": "Zhytomyr, Lviv, Khmelnytskyi",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:UA",
+   "region_in_country": "Kyiv, Odesa, Dnipro, Kharkiv",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:UA",
+   "region_in_country": "Zakarpattia and across the country",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:UA",
+   "region_in_country": "Kyiv, Kharkiv, Odesa",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:belarusians",
+   "country_id": "country:UA",
+   "region_in_country": "North and cities",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:hutsuls",
+   "reason": "minority people in Ukraine",
+   "parent_id": "people:ukrainians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:karaites-crimean",
+   "reason": "indigenous people in Ukraine"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:krymchaks",
+   "reason": "indigenous people in Ukraine"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:greeks-azov",
+   "reason": "minority people in Ukraine",
+   "parent_id": "people:greeks"
+  }
+ ]
+}

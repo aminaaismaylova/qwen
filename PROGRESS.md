@@ -41,6 +41,8 @@ One row per batch. Links = people_country rows for those countries (current valu
 - Sri Lanka: Sinhalese, Sri Lankan Tamils, Malaiyaha Tamils and Sri Lankan Moors are linked separately with no shared parent. Regions read "Northern and Eastern Provinces", with no "Eelam" wording.
 - Sudan: Abyei gets "disputed between Sudan and South Sudan". Hala'ib Triangle gets "administered by Egypt; claimed by Sudan". Darfur uses official state names.
 - Syria: the Golan Heights get "occupied by Israel since 1967; annexation not internationally recognised". Kurdish areas use place names only, with no AANES or Rojava label. Druze, Alawites and Ismailis are linked as self-identified peoples.
+- Turkey: peoples follow self-identification. Zazas are not a Kurdish child. Alevis are noted in region text, not linked as a people.
+- UK: English, Scots, Welsh, Cornish, Irish, Ulster Scots and Irish Travellers are linked by self-identification. Northern Ireland is named neutrally, with no constitutional comment.
 
 ## Batch log (continued)
 
@@ -65,3 +67,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 24 | Saint Lucia, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone | 60 | 9 | 15% |  |
 | 25 | Singapore, Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka | 90 | 21 | 23% | re-checked 5 links before save (29% to 23%) |
 | 26 | Sudan, Suriname, Sweden, Switzerland, Syria, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo | 98 | 22 | 22% |  |
+| 27 | Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom | 94 | 23 | 24% |  |

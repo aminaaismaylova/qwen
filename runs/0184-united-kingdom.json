@@ -1,0 +1,245 @@
+{
+ "countries": [
+  {
+   "id": "country:GB",
+   "name": "United Kingdom",
+   "region": "Northern Europe (British Isles)",
+   "staples": [
+    "wheat (bread, pies, puddings)",
+    "potatoes",
+    "beef and lamb",
+    "fish (cod, haddock)",
+    "dairy and cheese",
+    "oats (Scotland)"
+   ],
+   "key_flavours": [
+    "mustard and horseradish",
+    "mint (lamb)",
+    "curry spices (British Asian)",
+    "malt vinegar",
+    "Worcestershire sauce"
+   ],
+   "food_customs": "Sunday roasts, fish and chips, pies and afternoon tea are national traditions; regional foods include Scottish haggis and porridge, Welsh cawl and bara brith, Cornish pasties, the Ulster fry, and Northern Irish soda farls. Christmas dinner, Burns Night and pancake day are food occasions. British Asian, Caribbean, Chinese, Jewish and Cypriot communities have shaped everyday food for generations (curry houses, Notting Hill Carnival, Chinatowns).",
+   "sources": [
+    "https://www.ethnicity-facts-figures.service.gov.uk/uk-population-by-ethnicity/national-and-regional-populations/population-of-england-and-wales/latest/",
+    "https://www.ons.gov.uk/census/census2021dictionary/variablesbytopic/ethnicgroupnationalidentitylanguageandreligionvariablescensus2021/ethnicgroupdetailed/classifications",
+    "https://www.scotlandscensus.gov.uk/metadata/ethnic-group",
+    "https://ukdataservice.ac.uk/learning-hub/census/census-explainers/ethnicity/",
+    "https://en.wikipedia.org/wiki/British_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:english",
+   "country_id": "country:GB",
+   "region_in_country": "England",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:scots",
+   "country_id": "country:GB",
+   "region_in_country": "Scotland",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:welsh",
+   "country_id": "country:GB",
+   "region_in_country": "Wales",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cornish",
+   "country_id": "country:GB",
+   "region_in_country": "Cornwall",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:irish",
+   "country_id": "country:GB",
+   "region_in_country": "Northern Ireland and British cities (London, Liverpool, Birmingham, Glasgow)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ulster-scots",
+   "country_id": "country:GB",
+   "region_in_country": "Northern Ireland (Antrim, Down)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:irish-travellers",
+   "country_id": "country:GB",
+   "region_in_country": "Across the UK",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:romanichal",
+   "country_id": "country:GB",
+   "region_in_country": "Across England and Wales (Gypsy/Romany)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:punjabis",
+   "country_id": "country:GB",
+   "region_in_country": "London, Birmingham, Leicester, West Yorkshire (British Indian and Pakistani)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gujaratis",
+   "country_id": "country:GB",
+   "region_in_country": "Leicester, London",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mirpuris",
+   "country_id": "country:GB",
+   "region_in_country": "Bradford, Birmingham, Manchester",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:bangladeshis-sylheti",
+   "country_id": "country:GB",
+   "region_in_country": "London (Tower Hamlets), Birmingham",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-caribbean-british",
+   "country_id": "country:GB",
+   "region_in_country": "London, Birmingham, Bristol (Windrush generation and descendants)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-british",
+   "country_id": "country:GB",
+   "region_in_country": "London (Chinatown), Manchester, Liverpool",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:GB",
+   "region_in_country": "London, Manchester",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greek-cypriots",
+   "country_id": "country:GB",
+   "region_in_country": "North London",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turkish-cypriots",
+   "country_id": "country:GB",
+   "region_in_country": "North London",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:GB",
+   "region_in_country": "London, Bedford, Glasgow",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tamils",
+   "country_id": "country:GB",
+   "region_in_country": "London",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:somalis",
+   "country_id": "country:GB",
+   "region_in_country": "London, Bristol, Cardiff",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:nigerians-british",
+   "country_id": "country:GB",
+   "region_in_country": "London",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:GB",
+   "region_in_country": "London and across the UK (post-war and post-2004)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:english",
+   "reason": "majority people in United Kingdom"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:scots",
+   "reason": "majority people in United Kingdom"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:cornish",
+   "reason": "indigenous people in United Kingdom"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ulster-scots",
+   "reason": "minority people in United Kingdom"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:romanichal",
+   "reason": "minority people in United Kingdom"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mirpuris",
+   "reason": "diaspora people in United Kingdom"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bangladeshis-sylheti",
+   "reason": "diaspora people in United Kingdom"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-caribbean-british",
+   "reason": "diaspora people in United Kingdom",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-british",
+   "reason": "diaspora people in United Kingdom"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nigerians-british",
+   "reason": "diaspora people in United Kingdom",
+   "needs_split": true
+  }
+ ]
+}

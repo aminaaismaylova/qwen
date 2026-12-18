@@ -1,0 +1,72 @@
+{
+ "countries": [
+  {
+   "id": "country:TM",
+   "name": "Turkmenistan",
+   "region": "Central Asia",
+   "staples": [
+    "wheat bread (çörek)",
+    "rice (palow)",
+    "mutton and camel",
+    "dairy (çal camel milk, gatyk)",
+    "melons",
+    "pumpkins"
+   ],
+   "key_flavours": [
+    "cumin",
+    "black pepper",
+    "onion",
+    "dill"
+   ],
+   "food_customs": "Palow (plov) is cooked for weddings and holidays; dograma (bread, meat and broth), ishlekli (meat pie baked in sand) and manty are national dishes. Bread is sacred and baked in a tamdyr. Green tea and çal (fermented camel milk) are offered to guests; Melon Day and Nowruz are food festivals.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Demographics_of_Turkmenistan",
+    "https://minorityrights.org/country/Turkmenistan",
+    "https://www.cia.gov/the-world-factbook/countries/turkmenistan/summaries",
+    "https://en.wikipedia.org/wiki/Baloch_of_Turkmenistan",
+    "https://en.wikipedia.org/wiki/Turkmen_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:turkmens",
+   "country_id": "country:TM",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:uzbeks",
+   "country_id": "country:TM",
+   "region_in_country": "Dashoguz and Lebap (Amu Darya)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:TM",
+   "region_in_country": "Ashgabat and Türkmenbaşy",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:baloch",
+   "country_id": "country:TM",
+   "region_in_country": "Mary region (Murghab valley)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kazakhs",
+   "country_id": "country:TM",
+   "region_in_country": "Balkan region",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": []
+}

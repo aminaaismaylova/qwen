@@ -1954,3 +1954,97 @@ people:moba,country:TG,Savanes region (Dapaong),minority,source
 people:gourmantche,country:TG,Savanes region,minority,general_knowledge
 people:bassar,country:TG,Bassar (Kara region),minority,source
 people:fulani,country:TG,Across the north,minority,general_knowledge
+people:tongans,country:TO,Whole kingdom,majority,source
+people:indo-trinidadians,country:TT,"Trinidad (central and south: Chaguanas, Couva, San Fernando)",majority,source
+people:afro-trinidadians,country:TT,"Port of Spain, east Trinidad and Tobago",majority,source
+people:dougla-mixed,country:TT,Whole country,minority,source
+people:chinese-trinidadians,country:TT,Port of Spain and San Fernando,minority,general_knowledge
+people:lebanese,country:TT,Port of Spain (Syrian-Lebanese),minority,general_knowledge
+people:portuguese-caribbean,country:TT,Port of Spain (Madeiran-origin),minority,source
+people:arabs-tunisian,country:TN,Whole country,majority,source
+people:amazigh-tunisian,country:TN,"Djerba, Matmata, Tataouine (Chenini, Douiret), Tamezret",indigenous,general_knowledge
+people:jews-tunisian,country:TN,Djerba (Hara Kebira) and Tunis,minority,source
+people:black-tunisians,country:TN,"South (Gabès, Medenine, Djerba)",minority,general_knowledge
+people:turks,country:TR,Whole country,majority,source
+people:kurds-kurmanji,country:TR,"South-east and east (Diyarbakır, Van, Şanlıurfa) and Istanbul, İzmir",minority,source
+people:zazas,country:TR,"Tunceli, Bingöl, Elazığ, Diyarbakır (incl. many Alevi Zazas)",minority,source
+people:laz,country:TR,Rize and Artvin (Black Sea coast),indigenous,source
+people:hemshin,country:TR,Rize and Artvin highlands,indigenous,source
+people:arabs-hatay,country:TR,"Hatay, Mardin, Şanlıurfa, Siirt",minority,source
+people:circassians,country:TR,"Kayseri, Samsun, Düzce, Sakarya and across Anatolia",diaspora,source
+people:georgians-turkish,country:TR,"Artvin, Ordu, Bursa",minority,source
+people:bosniaks,country:TR,"Istanbul, Bursa, Sakarya",diaspora,source
+people:pomaks,country:TR,"Eastern Thrace (Edirne, Kırklareli)",minority,source
+people:armenians,country:TR,Istanbul,minority,source
+people:assyrians,country:TR,Tur Abdin (Mardin) and Istanbul,indigenous,source
+people:greeks-rum,country:TR,"Istanbul, Imbros (Gökçeada)",minority,source
+people:roma,country:TR,"Across the country, esp. Thrace and İzmir",minority,source
+people:jews-sephardic,country:TR,Istanbul and İzmir,minority,source
+people:syriacs,country:TR,Mardin and Istanbul,minority,general_knowledge
+people:turkmens,country:TM,Whole country,majority,source
+people:uzbeks,country:TM,Dashoguz and Lebap (Amu Darya),minority,source
+people:russians,country:TM,Ashgabat and Türkmenbaşy,minority,source
+people:baloch,country:TM,Mary region (Murghab valley),minority,source
+people:kazakhs,country:TM,Balkan region,minority,general_knowledge
+people:tuvaluans,country:TV,Whole country (Funafuti and outer islands),majority,source
+people:gilbertese,country:TV,Nui island,minority,general_knowledge
+people:baganda,country:UG,Central region (Buganda),majority,source
+people:banyankole,country:UG,Western region (Ankole),majority,source
+people:basoga,country:UG,Busoga (east),majority,source
+people:bakiga,country:UG,Kigezi (south-west),majority,source
+people:iteso,country:UG,Teso (east),majority,source
+people:langi,country:UG,Lango (north),majority,source
+people:bagisu,country:UG,Mount Elgon (Mbale),minority,source
+people:acholi,country:UG,"Acholi sub-region (Gulu, Kitgum)",minority,source
+people:lugbara,country:UG,West Nile (Arua),minority,source
+people:banyoro,country:UG,Bunyoro (west),minority,general_knowledge
+people:karamojong,country:UG,Karamoja (north-east),indigenous,source
+people:twa,country:UG,Kisoro and Bundibugyo (south-west forests),indigenous,source
+people:nubians-ugandan,country:UG,"Bombo, Arua and towns",minority,source
+people:indian-ugandans,country:UG,Kampala and Jinja,minority,source
+people:ukrainians,country:UA,Whole country,majority,source
+people:hutsuls,country:UA,"Carpathians (Ivano-Frankivsk, Chernivtsi, Zakarpattia)",minority,general_knowledge
+people:rusyns,country:UA,Zakarpattia (self-identified),minority,general_knowledge
+people:russians,country:UA,"East and south, incl. Crimea (annexed by Russia in 2014; internationally recognised as part of Ukraine)",minority,source
+people:tatars-crimean,country:UA,Crimea (annexed by Russia in 2014; internationally recognised as part of Ukraine); also Kherson and Kyiv,indigenous,source
+people:karaites-crimean,country:UA,Crimea (annexed by Russia in 2014; internationally recognised as part of Ukraine),indigenous,source
+people:krymchaks,country:UA,Crimea (annexed by Russia in 2014; internationally recognised as part of Ukraine),indigenous,source
+people:hungarians,country:UA,Zakarpattia (Berehove),minority,source
+people:romanians,country:UA,Chernivtsi and Odesa regions,minority,source
+people:moldovans,country:UA,Odesa region (Budjak),minority,general_knowledge
+people:bulgarians,country:UA,Odesa region (Budjak) and Zaporizhzhia,minority,general_knowledge
+people:gagauz,country:UA,Odesa region (Budjak),minority,source
+people:greeks-azov,country:UA,Donetsk region around Mariupol (partly under Russian occupation),minority,source
+people:poles,country:UA,"Zhytomyr, Lviv, Khmelnytskyi",minority,source
+people:jews-ashkenazi,country:UA,"Kyiv, Odesa, Dnipro, Kharkiv",minority,source
+people:roma,country:UA,Zakarpattia and across the country,minority,source
+people:armenians,country:UA,"Kyiv, Kharkiv, Odesa",minority,source
+people:belarusians,country:UA,North and cities,minority,general_knowledge
+people:arabs-emirati,country:AE,Whole country,majority,source
+people:baloch,country:AE,"Dubai, Sharjah, Al Ain",minority,general_knowledge
+people:ajam-gulf,country:AE,Dubai (Bastakiya) and Sharjah,minority,general_knowledge
+people:huwala,country:AE,"Dubai, Sharjah and coastal towns",minority,general_knowledge
+people:malayalis,country:AE,"Dubai, Sharjah, Abu Dhabi (since the 1970s)",diaspora,source
+people:punjabis,country:AE,Dubai and Abu Dhabi,diaspora,general_knowledge
+people:english,country:GB,England,majority,source
+people:scots,country:GB,Scotland,majority,source
+people:welsh,country:GB,Wales,majority,source
+people:cornish,country:GB,Cornwall,indigenous,source
+people:irish,country:GB,"Northern Ireland and British cities (London, Liverpool, Birmingham, Glasgow)",minority,source
+people:ulster-scots,country:GB,"Northern Ireland (Antrim, Down)",minority,source
+people:irish-travellers,country:GB,Across the UK,minority,source
+people:romanichal,country:GB,Across England and Wales (Gypsy/Romany),minority,source
+people:punjabis,country:GB,"London, Birmingham, Leicester, West Yorkshire (British Indian and Pakistani)",diaspora,source
+people:gujaratis,country:GB,"Leicester, London",diaspora,source
+people:mirpuris,country:GB,"Bradford, Birmingham, Manchester",diaspora,general_knowledge
+people:bangladeshis-sylheti,country:GB,"London (Tower Hamlets), Birmingham",diaspora,source
+people:afro-caribbean-british,country:GB,"London, Birmingham, Bristol (Windrush generation and descendants)",diaspora,source
+people:chinese-british,country:GB,"London (Chinatown), Manchester, Liverpool",diaspora,source
+people:jews-ashkenazi,country:GB,"London, Manchester",diaspora,source
+people:greek-cypriots,country:GB,North London,diaspora,source
+people:turkish-cypriots,country:GB,North London,diaspora,source
+people:italians,country:GB,"London, Bedford, Glasgow",diaspora,general_knowledge
+people:tamils,country:GB,London,diaspora,general_knowledge
+people:somalis,country:GB,"London, Bristol, Cardiff",diaspora,general_knowledge
+people:nigerians-british,country:GB,London,diaspora,general_knowledge
+people:poles,country:GB,London and across the UK (post-war and post-2004),diaspora,general_knowledge

@@ -1,0 +1,197 @@
+{
+ "countries": [
+  {
+   "id": "country:UG",
+   "name": "Uganda",
+   "region": "East Africa (Great Lakes)",
+   "staples": [
+    "matoke (cooking banana)",
+    "maize (posho)",
+    "millet and sorghum (north and east)",
+    "cassava and sweet potato",
+    "beans and groundnuts",
+    "fish (Lake Victoria)"
+   ],
+   "key_flavours": [
+    "groundnut sauce (binyebwa)",
+    "smoked fish",
+    "sesame (simsim, north)",
+    "onion and tomato"
+   ],
+   "food_customs": "Matoke steamed in banana leaves with groundnut sauce is central in Buganda and the south; millet bread (kalo) and simsim paste in the north; malewa (smoked bamboo shoots) among the Bagisu. Rolex (chapati and egg) is a national street food. Weddings (kwanjula introductions) and harvest feasts are major food occasions.",
+   "sources": [
+    "https://uganda.unfpa.org/sites/default/files/pub-pdf/CENSUS%202014%20Final%20Results_0.pdf",
+    "https://www.cia.gov/the-world-factbook/countries/uganda/summaries",
+    "https://minorityrights.org/communities/karamojong-and-related-groups/",
+    "https://minorityrights.org/app/uploads/2023/12/download-143-uganda-the-marginalization-of-minorities.pdf",
+    "https://en.wikipedia.org/wiki/Ugandan_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:baganda",
+   "country_id": "country:UG",
+   "region_in_country": "Central region (Buganda)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:banyankole",
+   "country_id": "country:UG",
+   "region_in_country": "Western region (Ankole)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:basoga",
+   "country_id": "country:UG",
+   "region_in_country": "Busoga (east)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bakiga",
+   "country_id": "country:UG",
+   "region_in_country": "Kigezi (south-west)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:iteso",
+   "country_id": "country:UG",
+   "region_in_country": "Teso (east)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:langi",
+   "country_id": "country:UG",
+   "region_in_country": "Lango (north)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bagisu",
+   "country_id": "country:UG",
+   "region_in_country": "Mount Elgon (Mbale)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:acholi",
+   "country_id": "country:UG",
+   "region_in_country": "Acholi sub-region (Gulu, Kitgum)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lugbara",
+   "country_id": "country:UG",
+   "region_in_country": "West Nile (Arua)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:banyoro",
+   "country_id": "country:UG",
+   "region_in_country": "Bunyoro (west)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:karamojong",
+   "country_id": "country:UG",
+   "region_in_country": "Karamoja (north-east)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:twa",
+   "country_id": "country:UG",
+   "region_in_country": "Kisoro and Bundibugyo (south-west forests)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nubians-ugandan",
+   "country_id": "country:UG",
+   "region_in_country": "Bombo, Arua and towns",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indian-ugandans",
+   "country_id": "country:UG",
+   "region_in_country": "Kampala and Jinja",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:baganda",
+   "reason": "majority people in Uganda"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:banyankole",
+   "reason": "majority people in Uganda"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:basoga",
+   "reason": "majority people in Uganda"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bakiga",
+   "reason": "majority people in Uganda"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:iteso",
+   "reason": "majority people in Uganda"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:langi",
+   "reason": "majority people in Uganda"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bagisu",
+   "reason": "minority people in Uganda"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lugbara",
+   "reason": "minority people in Uganda"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:banyoro",
+   "reason": "minority people in Uganda"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:karamojong",
+   "reason": "indigenous people in Uganda"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nubians-ugandan",
+   "reason": "minority people in Uganda"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indian-ugandans",
+   "reason": "minority people in Uganda",
+   "needs_split": true
+  }
+ ]
+}

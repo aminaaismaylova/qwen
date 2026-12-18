@@ -1,0 +1,87 @@
+{
+ "countries": [
+  {
+   "id": "country:TN",
+   "name": "Tunisia",
+   "region": "North Africa (Maghreb)",
+   "staples": [
+    "durum wheat (couscous, bread, pasta)",
+    "olive oil",
+    "fish (coast)",
+    "lamb and chicken",
+    "chickpeas",
+    "dates"
+   ],
+   "key_flavours": [
+    "harissa",
+    "caraway and coriander",
+    "tabil spice mix",
+    "preserved lemon",
+    "dried mint"
+   ],
+   "food_customs": "Couscous (UNESCO-listed shared Maghreb heritage), brik, lablabi, ojja and mloukhia are everyday and festive foods; harissa is on almost every table. Ramadan, Eid and Mouled bring special sweets (makroudh, assidat zgougou). Djerba has its own Amazigh and Jewish cooking, and the Ghriba pilgrimage keeps Jewish food traditions alive.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunisian_cuisine",
+    "https://aish.com/uncover-the-hidden-secrets-of-tunisian-jewish-cuisine/",
+    "https://www.daftar.afikra.com/articles/rafram-chaddad",
+    "https://minorityrights.org/country/tunisia/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:arabs-tunisian",
+   "country_id": "country:TN",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:amazigh-tunisian",
+   "country_id": "country:TN",
+   "region_in_country": "Djerba, Matmata, Tataouine (Chenini, Douiret), Tamezret",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-tunisian",
+   "country_id": "country:TN",
+   "region_in_country": "Djerba (Hara Kebira) and Tunis",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:black-tunisians",
+   "country_id": "country:TN",
+   "region_in_country": "South (Gabès, Medenine, Djerba)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-tunisian",
+   "reason": "majority people in Tunisia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:amazigh-tunisian",
+   "reason": "indigenous people in Tunisia",
+   "parent_id": "people:amazigh"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-tunisian",
+   "reason": "minority people in Tunisia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:black-tunisians",
+   "reason": "minority people in Tunisia"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "countries": [
+  {
+   "id": "country:TO",
+   "name": "Tonga",
+   "region": "Oceania (Polynesia)",
+   "staples": [
+    "root crops (yam, taro, cassava, sweet potato)",
+    "coconut",
+    "pork",
+    "fish and seafood",
+    "corned beef and mutton flaps (imported)"
+   ],
+   "key_flavours": [
+    "coconut cream",
+    "smoke ('umu)",
+    "lime"
+   ],
+   "food_customs": "The 'umu (earth oven) is used for Sunday family meals after church and for feasts (kātoanga): lu pulu (taro leaves with coconut cream and corned beef), roast suckling pig and ota 'ika (raw fish in coconut). Feasts for royal occasions, weddings and funerals are organised by rank and shared widely; giving food is central to fatongia (obligation).",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/countries/tonga/summaries",
+    "https://en.wikipedia.org/wiki/Tongan_cuisine",
+    "https://en.wikipedia.org/wiki/Culture_of_Tonga"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:tongans",
+   "country_id": "country:TO",
+   "region_in_country": "Whole kingdom",
+   "type": "majority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": []
+}

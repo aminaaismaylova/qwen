@@ -1,0 +1,48 @@
+{
+ "countries": [
+  {
+   "id": "country:TV",
+   "name": "Tuvalu",
+   "region": "Oceania (Polynesia)",
+   "staples": [
+    "pulaka (swamp taro)",
+    "coconut",
+    "breadfruit",
+    "fish and seafood",
+    "pandanus",
+    "pork and chicken (feasts)"
+   ],
+   "key_flavours": [
+    "coconut cream",
+    "coconut sap (kaleve)",
+    "lime"
+   ],
+   "food_customs": "Pulaka grown in pits and fish are the traditional staples; feasts (fatele) in the community hall (maneapa) mark church holidays, weddings and national days, with food shared among families. Rising seas are threatening pulaka pits, and imported rice and tinned food are now common.",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/countries/tuvalu/summaries",
+    "https://en.wikipedia.org/wiki/Tuvaluan_cuisine",
+    "https://en.wikipedia.org/wiki/Culture_of_Tuvalu"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:tuvaluans",
+   "country_id": "country:TV",
+   "region_in_country": "Whole country (Funafuti and outer islands)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gilbertese",
+   "country_id": "country:TV",
+   "region_in_country": "Nui island",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": []
+}

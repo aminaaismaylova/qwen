@@ -1,0 +1,84 @@
+{
+ "countries": [
+  {
+   "id": "country:AE",
+   "name": "United Arab Emirates",
+   "region": "Western Asia (Arabian Peninsula)",
+   "staples": [
+    "rice",
+    "fish (hammour, kingfish)",
+    "lamb, goat and camel",
+    "dates",
+    "wheat (harees, khameer, chebab)",
+    "dairy"
+   ],
+   "key_flavours": [
+    "bzar spice mix",
+    "dried lime (loomi)",
+    "saffron and cardamom",
+    "rosewater"
+   ],
+   "food_customs": "Emirati cuisine grew from Bedouin, pearling and coastal life and Indian Ocean trade (rice and spices). Machboos eaten by hand from a shared tray, harees and thareed are central at Ramadan, Eid and weddings; gahwa with dates opens every visit. Most residents are foreign nationals, many recent; long-settled South Asian communities have shaped daily food since the 1970s.",
+   "sources": [
+    "https://www.visitdubai.com/en/things-to-do/eat-and-drink/-/media/files/det/guidebooks/salt-sand-emirati-cuisine-guidebook.pdf",
+    "https://mdcmediahub.aus.edu/index.php/2025/05/07/the-grains-of-culture-exploring-uae-cultural-diversity-through-food/",
+    "https://www.timeshighereducation.com/hub/p/search-emirati-national-dish",
+    "https://www.cia.gov/the-world-factbook/countries/united-arab-emirates/summaries"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:arabs-emirati",
+   "country_id": "country:AE",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:baloch",
+   "country_id": "country:AE",
+   "region_in_country": "Dubai, Sharjah, Al Ain",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:ajam-gulf",
+   "country_id": "country:AE",
+   "region_in_country": "Dubai (Bastakiya) and Sharjah",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:huwala",
+   "country_id": "country:AE",
+   "region_in_country": "Dubai, Sharjah and coastal towns",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:malayalis",
+   "country_id": "country:AE",
+   "region_in_country": "Dubai, Sharjah, Abu Dhabi (since the 1970s)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:punjabis",
+   "country_id": "country:AE",
+   "region_in_country": "Dubai and Abu Dhabi",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-emirati",
+   "reason": "majority people in United Arab Emirates"
+  }
+ ]
+}

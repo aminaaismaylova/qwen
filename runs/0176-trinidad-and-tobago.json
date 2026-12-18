@@ -1,0 +1,101 @@
+{
+ "countries": [
+  {
+   "id": "country:TT",
+   "name": "Trinidad and Tobago",
+   "region": "Caribbean",
+   "staples": [
+    "rice",
+    "roti and dal (Indo-Trinidadian)",
+    "flour (bake, doubles)",
+    "provisions (dasheen, cassava)",
+    "chicken and goat",
+    "seafood (shark, crab)"
+   ],
+   "key_flavours": [
+    "green seasoning (culantro, thyme, chives)",
+    "curry and geera (cumin)",
+    "Scotch bonnet",
+    "pepper sauce",
+    "coconut"
+   ],
+   "food_customs": "Doubles, roti, pelau, callaloo, curry crab and dumpling (Tobago) and bake and shark are shared across all communities. Carnival, Diwali, Eid, Phagwa, Christmas (pastelles, black cake, sorrel) and Emancipation Day are major food occasions. Chinese, Syrian-Lebanese and Portuguese heritage are part of the food mix.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Demographics_of_Trinidad_and_Tobago",
+    "https://en.wikipedia.org/wiki/Indo-Trinidadian_and_Tobagonian",
+    "https://en.wikipedia.org/wiki/Afro-Trinidadians_and_Tobagonians",
+    "https://unstats.un.org/unsd/Demographic/sources/census/quest/TTO2011en.pdf",
+    "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:indo-trinidadians",
+   "country_id": "country:TT",
+   "region_in_country": "Trinidad (central and south: Chaguanas, Couva, San Fernando)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-trinidadians",
+   "country_id": "country:TT",
+   "region_in_country": "Port of Spain, east Trinidad and Tobago",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dougla-mixed",
+   "country_id": "country:TT",
+   "region_in_country": "Whole country",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-trinidadians",
+   "country_id": "country:TT",
+   "region_in_country": "Port of Spain and San Fernando",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:TT",
+   "region_in_country": "Port of Spain (Syrian-Lebanese)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:portuguese-caribbean",
+   "country_id": "country:TT",
+   "region_in_country": "Port of Spain (Madeiran-origin)",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:indo-trinidadians",
+   "reason": "majority people in Trinidad and Tobago"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-trinidadians",
+   "reason": "majority people in Trinidad and Tobago"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dougla-mixed",
+   "reason": "minority people in Trinidad and Tobago"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-trinidadians",
+   "reason": "minority people in Trinidad and Tobago"
+  }
+ ]
+}
