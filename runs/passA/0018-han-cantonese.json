@@ -1,0 +1,202 @@
+{
+ "peoples": [
+  {
+   "id": "people:han-cantonese",
+   "name_english": "Cantonese",
+   "name_own_language": "Gwongdung-yan (廣東人)",
+   "also_known_as": [
+    "Yue"
+   ],
+   "language": "Cantonese (Yue Chinese)",
+   "religion_main": "Chinese folk religion, Buddhism, Taoism; many non-religious",
+   "history_short": "Han Chinese of Guangdong, Hong Kong and Macau; the oldest overseas Chinese communities (Southeast Asia, the Americas, Australia) are largely Cantonese.",
+   "food_philosophy": "Freshness and the natural taste of ingredients; steaming, quick stir-frying and roasting; light seasoning.",
+   "meal_customs": "Yum cha with tea and dim sum; family banquets; soups simmered for hours.",
+   "festival_foods": [
+    "turnip cake and nian gao at Lunar New Year",
+    "mooncakes at Mid-Autumn"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cantonese_cuisine",
+    "https://en.wikipedia.org/wiki/Dim_sum",
+    "https://www.discoverhongkong.com/in/explore/dining/dim-sum-culture.html",
+    "https://theculturetrip.com/articles/10-traditional-cantonese-dishes-you-need-to-try",
+    "https://www.hotels.com/go/hong-kong/great-hong-kong-dishes"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:han"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dim-sum",
+   "name_english": "Dim sum",
+   "name_local": "dim sum",
+   "name_local_script": "點心",
+   "category": "meal format",
+   "occasion": "yum cha brunch",
+   "story": "Many small dishes eaten with tea at brunch; most modern dim sum is Cantonese.",
+   "origin_claimed_by": [
+    "people:han-cantonese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cantonese_cuisine",
+    "https://en.wikipedia.org/wiki/Dim_sum",
+    "https://www.discoverhongkong.com/in/explore/dining/dim-sum-culture.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:har-gow",
+   "name_english": "Har gow (shrimp dumplings)",
+   "name_local": "haa gaau",
+   "name_local_script": "蝦餃",
+   "category": "dumplings",
+   "occasion": "yum cha",
+   "story": "Shrimp in thin translucent wheat-starch wrapper; a chef's skill is judged by it.",
+   "origin_claimed_by": [
+    "people:han-cantonese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dim_sum",
+    "https://www.discoverhongkong.com/in/explore/dining/dim-sum-culture.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:siu-mai",
+   "name_english": "Siu mai",
+   "name_local": "siu maai",
+   "name_local_script": "燒賣",
+   "category": "dumplings",
+   "occasion": "yum cha",
+   "story": "Open-topped pork and shrimp dumplings.",
+   "origin_claimed_by": [
+    "people:han-cantonese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dim_sum",
+    "https://www.discoverhongkong.com/in/explore/dining/dim-sum-culture.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:char-siu",
+   "name_english": "Char siu (barbecued pork)",
+   "name_local": "caa siu",
+   "name_local_script": "叉燒",
+   "category": "roast",
+   "occasion": "everyday",
+   "story": "Pork shoulder or belly roasted with a sweet glaze.",
+   "origin_claimed_by": [
+    "people:han-cantonese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cantonese_cuisine",
+    "https://theculturetrip.com/articles/10-traditional-cantonese-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:char-siu-bao",
+   "name_english": "Char siu bao",
+   "name_local": "caa siu baau",
+   "name_local_script": "叉燒包",
+   "category": "bun",
+   "occasion": "yum cha",
+   "story": "Steamed or baked bun filled with char siu.",
+   "origin_claimed_by": [
+    "people:han-cantonese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dim_sum"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:congee",
+   "name_english": "Congee (rice porridge)",
+   "name_local": "zuk",
+   "name_local_script": "粥",
+   "category": "porridge",
+   "occasion": "breakfast, illness",
+   "story": "Rice simmered into porridge; eaten across East and Southeast Asia.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.hotels.com/go/hong-kong/great-hong-kong-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:roast-goose",
+   "name_english": "Roast goose",
+   "name_local": "siu ngo",
+   "name_local_script": "燒鵝",
+   "category": "roast",
+   "occasion": "everyday, banquets",
+   "story": "Goose roasted to crisp skin, a Hong Kong and Guangdong speciality.",
+   "origin_claimed_by": [
+    "people:han-cantonese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.hotels.com/go/hong-kong/great-hong-kong-dishes"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dim-sum",
+   "people_id": "people:han-cantonese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:har-gow",
+   "people_id": "people:han-cantonese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:siu-mai",
+   "people_id": "people:han-cantonese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:char-siu",
+   "people_id": "people:han-cantonese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:char-siu-bao",
+   "people_id": "people:han-cantonese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:congee",
+   "people_id": "people:han-cantonese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:roast-goose",
+   "people_id": "people:han-cantonese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

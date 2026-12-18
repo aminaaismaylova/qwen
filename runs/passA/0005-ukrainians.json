@@ -1,0 +1,265 @@
+{
+ "peoples": [
+  {
+   "id": "people:ukrainians",
+   "name_english": "Ukrainians",
+   "name_own_language": "Ukraintsi (Українці)",
+   "also_known_as": [],
+   "language": "Ukrainian",
+   "religion_main": "Christianity (Orthodox, Greek Catholic)",
+   "history_short": "East Slavic people of Ukraine, with old diasporas in Canada, the US, Brazil, Argentina and across Eastern Europe.",
+   "food_philosophy": "A grain-and-garden cuisine of beets, cabbage, potatoes, buckwheat, pork fat and sour cream; many dishes have Lenten meatless versions.",
+   "meal_customs": "Bread and salt to welcome guests; twelve meatless dishes on Christmas Eve (Sviat Vechir).",
+   "festival_foods": [
+    "kutia and twelve dishes on Christmas Eve",
+    "paska at Easter"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+    "https://guide.michelin.com/us/en/article/features/ukrainian-cuisine-ingredients-salo-brynza-uzvar",
+    "https://www.encyclopediaofukraine.com/pages/t/r/traditionalfoods.htm",
+    "https://theculturetrip.com/europe/ukraine/articles/12-traditional-ukrainian-dishes-you-must-try"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:borscht",
+   "name_english": "Borscht",
+   "name_local": "borshch",
+   "name_local_script": "борщ",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Beet soup with many regional variants; 'the culture of Ukrainian borscht cooking' was inscribed by UNESCO in 2022. It is also eaten and claimed by Russians, Poles and others.",
+   "origin_claimed_by": [
+    "people:ukrainians",
+    "people:russians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+    "https://www.wikiwand.com/en/articles/Cuisine_of_Ukraine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:varenyky",
+   "name_english": "Varenyky (filled dumplings)",
+   "name_local": "varenyky",
+   "name_local_script": "вареники",
+   "category": "dumplings",
+   "occasion": "everyday, Christmas Eve",
+   "story": "Boiled dumplings filled with potato, cheese, cabbage or cherries; Lenten fillings are plant-based.",
+   "origin_claimed_by": [
+    "people:ukrainians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+    "https://theculturetrip.com/europe/ukraine/articles/12-traditional-ukrainian-dishes-you-must-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:golabki",
+   "name_english": "Cabbage rolls (holubtsi / gołąbki)",
+   "name_local": "holubtsi, gołąbki",
+   "name_local_script": "голубці",
+   "category": "main",
+   "occasion": "holidays, everyday",
+   "story": "Cabbage leaves rolled around meat and rice and baked in tomato or sour cream sauce; the name means 'little doves'.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/us/en/article/features/ukrainian-cuisine-ingredients-salo-brynza-uzvar",
+    "https://www.inyourpocket.com/krakow/polish-food-11-essential-dishes_71224f"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:salo",
+   "name_english": "Salo (cured pork fat)",
+   "name_local": "salo",
+   "name_local_script": "сало",
+   "category": "preserve",
+   "occasion": "everyday, with bread and garlic",
+   "story": "Salted or smoked pork back fat, seen as a national symbol.",
+   "origin_claimed_by": [
+    "people:ukrainians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+    "https://guide.michelin.com/us/en/article/features/ukrainian-cuisine-ingredients-salo-brynza-uzvar"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kutia",
+   "name_english": "Kutia",
+   "name_local": "kutia",
+   "name_local_script": "кутя",
+   "category": "porridge",
+   "occasion": "Christmas Eve",
+   "story": "Wheat berries with poppy seed, nuts and honey; the first of the twelve Christmas Eve dishes.",
+   "origin_claimed_by": [
+    "people:ukrainians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.encyclopediaofukraine.com/pages/t/r/traditionalfoods.htm",
+    "https://theculturetrip.com/europe/ukraine/articles/12-traditional-ukrainian-dishes-you-must-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:paska",
+   "name_english": "Paska (Easter bread)",
+   "name_local": "paska",
+   "name_local_script": "паска",
+   "category": "bread",
+   "occasion": "Easter",
+   "story": "Rich decorated Easter bread blessed in church.",
+   "origin_claimed_by": [
+    "people:ukrainians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.encyclopediaofukraine.com/pages/t/r/traditionalfoods.htm",
+    "https://theculturetrip.com/europe/ukraine/articles/12-traditional-ukrainian-dishes-you-must-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hrechanyky",
+   "name_english": "Hrechanyky (buckwheat cutlets)",
+   "name_local": "hrechanyky",
+   "name_local_script": "гречаники",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Patties of buckwheat and minced meat.",
+   "origin_claimed_by": [
+    "people:ukrainians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kapusniak",
+   "name_english": "Kapusniak (sauerkraut soup)",
+   "name_local": "kapusniak",
+   "name_local_script": "капусняк",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Soup of sauerkraut or cabbage with pork and millet.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:banosh",
+   "name_english": "Banosh (Hutsul cornmeal)",
+   "name_local": "banosh",
+   "name_local_script": "банош",
+   "category": "porridge",
+   "occasion": "Carpathian everyday",
+   "story": "Cornmeal cooked in sour cream, topped with brynza and cracklings; from the Hutsul Carpathians.",
+   "origin_claimed_by": [
+    "people:ukrainians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:deruny",
+   "name_english": "Deruny (potato pancakes)",
+   "name_local": "deruny",
+   "name_local_script": "деруни",
+   "category": "fried",
+   "occasion": "everyday",
+   "story": "Grated potato pancakes fried and served with sour cream.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:borscht",
+   "people_id": "people:ukrainians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:varenyky",
+   "people_id": "people:ukrainians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:golabki",
+   "people_id": "people:ukrainians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:salo",
+   "people_id": "people:ukrainians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kutia",
+   "people_id": "people:ukrainians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:paska",
+   "people_id": "people:ukrainians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hrechanyky",
+   "people_id": "people:ukrainians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kapusniak",
+   "people_id": "people:ukrainians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:banosh",
+   "people_id": "people:ukrainians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:deruny",
+   "people_id": "people:ukrainians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

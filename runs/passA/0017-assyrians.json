@@ -1,0 +1,138 @@
+{
+ "peoples": [
+  {
+   "id": "people:assyrians",
+   "name_english": "Assyrians",
+   "name_own_language": "Sūrāyē / Āṯūrāyē (ܣܘܪܝܐ / ܐܬܘܪܝܐ)",
+   "also_known_as": [
+    "Syriac Christians (self-identified Assyrians)"
+   ],
+   "language": "Neo-Aramaic (Sureth); Arabic, Persian, Turkish",
+   "religion_main": "Christianity (Assyrian Church of the East, Chaldean Catholic, Syriac Orthodox and others)",
+   "history_short": "Indigenous people of upper Mesopotamia (northern Iraq, south-east Turkey, north-east Syria, north-west Iran), with a large diaspora in the US, Sweden, Australia and Germany after 20th-century persecution.",
+   "food_philosophy": "Mesopotamian, Levantine and Caucasian influences: bulgur, rice, lamb, yoghurt, stuffed vegetables; much is shared with neighbours.",
+   "meal_customs": "Large family gatherings; fasting before Christmas and Easter; kileche and other sweets made for feast days.",
+   "festival_foods": [
+    "pacha at Christmas",
+    "kileche at Easter"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Assyrian_cuisine",
+    "https://hildaskitchenblog.com/recipe/category/assyrian"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pacha",
+   "name_english": "Pacha (stuffed tripe stew)",
+   "name_local": "pacha",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "Christmas",
+   "story": "Lamb stomach stuffed with rice and offal, slow-cooked; related dishes exist in Iraq, Armenia and Turkey.",
+   "origin_claimed_by": [
+    "people:assyrians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Assyrian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tashrib",
+   "name_english": "Tashrib (chickpea and meat soup on bread)",
+   "name_local": "tashrib",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "breakfast",
+   "story": "Chickpeas, onion and chicken or lamb soup poured over bread; related to Syrian fatta and Iraqi tashghib.",
+   "origin_claimed_by": [
+    "people:assyrians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Assyrian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kileche",
+   "name_english": "Kileche (date-filled pastry)",
+   "name_local": "kileche / kulecha",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "Easter, Christmas",
+   "story": "Pastry filled with dates or nuts, one of the most popular Assyrian recipes.",
+   "origin_claimed_by": [
+    "people:assyrians"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://hildaskitchenblog.com/recipe/category/assyrian"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chipteh",
+   "name_english": "Chipteh (meatball soup)",
+   "name_local": "chipteh",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Meatball soup, listed among popular Assyrian home recipes.",
+   "origin_claimed_by": [
+    "people:assyrians"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://hildaskitchenblog.com/recipe/category/assyrian"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pacha",
+   "people_id": "people:assyrians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tashrib",
+   "people_id": "people:assyrians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kibbeh",
+   "people_id": "people:assyrians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dolma",
+   "people_id": "people:assyrians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kileche",
+   "people_id": "people:assyrians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chipteh",
+   "people_id": "people:assyrians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

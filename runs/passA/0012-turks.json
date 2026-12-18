@@ -1,0 +1,220 @@
+{
+ "peoples": [
+  {
+   "id": "people:turks",
+   "name_english": "Turks",
+   "name_own_language": "Türkler",
+   "also_known_as": [],
+   "language": "Turkish",
+   "religion_main": "Islam (mainly Sunni; also Alevi)",
+   "history_short": "Turkic-speaking people of Anatolia and Thrace, heirs of the Ottoman Empire, with old communities in the Balkans and Cyprus and a large diaspora in Germany and Western Europe.",
+   "food_philosophy": "Heir to Ottoman palace cooking with Central Asian, Balkan and Middle Eastern roots; bread, yoghurt, grilled meat, stuffed vegetables and pastries of thin yufka.",
+   "meal_customs": "Large breakfasts (kahvaltı); meze with rakı; tea all day; guests are honoured.",
+   "festival_foods": [
+    "aşure in Muharram",
+    "baklava and sweets at Ramazan Bayramı",
+    "meat dishes at Kurban Bayramı"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turkish_cuisine",
+    "https://amp.cnn.com/cnn/travel/article/best-turkish-foods",
+    "https://www.barcelo.com/guia-turismo/en/turkey/istanbul/things-to-do/typical-turkish-food/",
+    "https://theculturetrip.com/europe/turkey/articles/10-mouthwatering-turkish-dishes-to-try"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:doner-kebab",
+   "name_english": "Döner kebab",
+   "name_local": "döner kebap",
+   "name_local_script": null,
+   "category": "grill",
+   "occasion": "street food",
+   "story": "Meat roasted on a vertical spit and sliced; the best-known Turkish dish abroad.",
+   "origin_claimed_by": [
+    "people:turks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turkish_cuisine",
+    "https://amp.cnn.com/cnn/travel/article/best-turkish-foods"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:adana-kebab",
+   "name_english": "Adana kebab",
+   "name_local": "Adana kebabı",
+   "name_local_script": null,
+   "category": "grill",
+   "occasion": "everyday",
+   "story": "Spicy hand-minced lamb on a wide skewer, from Adana.",
+   "origin_claimed_by": [
+    "people:turks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/article/best-turkish-foods",
+    "https://www.barcelo.com/guia-turismo/en/turkey/istanbul/things-to-do/typical-turkish-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:iskender-kebab",
+   "name_english": "İskender kebab",
+   "name_local": "İskender kebap",
+   "name_local_script": null,
+   "category": "grill",
+   "occasion": "everyday",
+   "story": "Sliced döner over pide with hot tomato sauce, butter and yoghurt, from Bursa.",
+   "origin_claimed_by": [
+    "people:turks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/article/best-turkish-foods",
+    "https://www.barcelo.com/guia-turismo/en/turkey/istanbul/things-to-do/typical-turkish-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:manti",
+   "name_english": "Manti (meat dumplings)",
+   "name_local": "mantı",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "everyday, guests",
+   "story": "Small meat dumplings with Central Asian roots, served in Turkey with yoghurt; shared with Central Asia, the Caucasus and the Balkans.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.barcelo.com/guia-turismo/en/turkey/istanbul/things-to-do/typical-turkish-food/",
+    "https://www.advantour.com/uzbekistan/dishes.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lahmacun",
+   "name_english": "Lahmacun",
+   "name_local": "lahmacun",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Thin flatbread topped with minced meat, herbs and spices; Turks and Armenians (lahmajoun) both claim it.",
+   "origin_claimed_by": [
+    "people:turks",
+    "people:armenians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/article/best-turkish-foods",
+    "https://www.barcelo.com/guia-turismo/en/turkey/istanbul/things-to-do/typical-turkish-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:borek",
+   "name_english": "Börek / burek",
+   "name_local": "börek",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "breakfast, everyday",
+   "story": "Pastry of thin yufka layers filled with cheese, meat or greens; spread with the Ottomans to the Balkans.",
+   "origin_claimed_by": [
+    "people:turks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.barcelo.com/guia-turismo/en/turkey/istanbul/things-to-do/typical-turkish-food/",
+    "https://theculturetrip.com/europe/turkey/articles/10-mouthwatering-turkish-dishes-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:menemen",
+   "name_english": "Menemen",
+   "name_local": "menemen",
+   "name_local_script": null,
+   "category": "eggs",
+   "occasion": "breakfast",
+   "story": "Eggs cooked with tomato and peppers, served in the pan.",
+   "origin_claimed_by": [
+    "people:turks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/article/best-turkish-foods",
+    "https://www.barcelo.com/guia-turismo/en/turkey/istanbul/things-to-do/typical-turkish-food/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:doner-kebab",
+   "people_id": "people:turks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:adana-kebab",
+   "people_id": "people:turks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:iskender-kebab",
+   "people_id": "people:turks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dolma",
+   "people_id": "people:turks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:meze",
+   "people_id": "people:turks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:baklava",
+   "people_id": "people:turks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:manti",
+   "people_id": "people:turks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lahmacun",
+   "people_id": "people:turks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:borek",
+   "people_id": "people:turks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:menemen",
+   "people_id": "people:turks",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

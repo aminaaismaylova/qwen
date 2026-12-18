@@ -1,0 +1,160 @@
+{
+ "peoples": [
+  {
+   "id": "people:poles",
+   "name_english": "Poles",
+   "name_own_language": "Polacy",
+   "also_known_as": [],
+   "language": "Polish",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "West Slavic people of Poland, with old communities in Lithuania, Belarus and Ukraine and a large diaspora in the US, Germany, the UK and Brazil.",
+   "food_philosophy": "Hearty dishes with butter, cream, eggs, rye, cabbage, mushrooms and pork; many dishes take long preparation.",
+   "meal_customs": "Soup before the main course at the midday dinner; Sunday family dinners.",
+   "festival_foods": [
+    "12 meatless dishes at Wigilia (Christmas Eve)",
+    "żurek and blessed eggs at Easter"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Polish_cuisine",
+    "https://amp.cnn.com/cnn/travel/article/best-polish-foods",
+    "https://www.inyourpocket.com/krakow/polish-food-11-essential-dishes_71224f",
+    "https://www.frommers.com/destinations/poland/in-depth/food--drink"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pierogi",
+   "name_english": "Pierogi",
+   "name_local": "pierogi",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "everyday, Wigilia",
+   "story": "Filled dumplings; pierogi ruskie (potato and cheese) is seen by many as the original.",
+   "origin_claimed_by": [
+    "people:poles"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Polish_cuisine",
+    "https://amp.cnn.com/cnn/travel/article/best-polish-foods",
+    "https://www.inyourpocket.com/krakow/polish-food-11-essential-dishes_71224f"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bigos",
+   "name_english": "Bigos (hunter's stew)",
+   "name_local": "bigos",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "winter, holidays",
+   "story": "Sauerkraut and cabbage stewed with meats and sausage, once with game.",
+   "origin_claimed_by": [
+    "people:poles"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/article/best-polish-foods",
+    "https://www.inyourpocket.com/krakow/polish-food-11-essential-dishes_71224f"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:zurek",
+   "name_english": "Żurek (sour rye soup)",
+   "name_local": "żurek",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "Easter",
+   "story": "Soup soured with fermented rye, served with sausage and egg.",
+   "origin_claimed_by": [
+    "people:poles"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/article/best-polish-foods",
+    "https://www.inyourpocket.com/krakow/polish-food-11-essential-dishes_71224f"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kotlet-schabowy",
+   "name_english": "Kotlet schabowy (pork cutlet)",
+   "name_local": "kotlet schabowy",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Sunday dinner",
+   "story": "Breaded fried pork loin cutlet.",
+   "origin_claimed_by": [
+    "people:poles"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/article/best-polish-foods",
+    "https://www.inyourpocket.com/krakow/polish-food-11-essential-dishes_71224f"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rosol",
+   "name_english": "Rosół (chicken broth)",
+   "name_local": "rosół",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "Sunday dinner",
+   "story": "Clear chicken broth with noodles.",
+   "origin_claimed_by": [
+    "people:poles"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.frommers.com/destinations/poland/in-depth/food--drink"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pierogi",
+   "people_id": "people:poles",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bigos",
+   "people_id": "people:poles",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zurek",
+   "people_id": "people:poles",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:golabki",
+   "people_id": "people:poles",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kotlet-schabowy",
+   "people_id": "people:poles",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rosol",
+   "people_id": "people:poles",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

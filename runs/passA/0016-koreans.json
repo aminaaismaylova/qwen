@@ -1,0 +1,180 @@
+{
+ "peoples": [
+  {
+   "id": "people:koreans",
+   "name_english": "Koreans",
+   "name_own_language": "Hanguk-saram (한국 사람) / Joseon-saram (조선 사람)",
+   "also_known_as": [
+    "Hanminjok"
+   ],
+   "language": "Korean",
+   "religion_main": "Mixed: no religion, Buddhism, Christianity; Confucian customs",
+   "history_short": "People of the Korean Peninsula (North and South Korea), with old communities in China, Central Asia (Koryo-saram), Japan (Zainichi) and a diaspora in the Americas.",
+   "food_philosophy": "Rice, soups and many shared side dishes (banchan); fermentation (kimchi, jang pastes) is central.",
+   "meal_customs": "Rice, soup and banchan served together; elders eat first; ancestral rites with food at Seollal and Chuseok.",
+   "festival_foods": [
+    "tteokguk at Seollal (New Year)",
+    "songpyeon at Chuseok"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Korean_dishes",
+    "https://www.cathaypacific.com/cx/en_HK/inspiration/dining/11-must-try-korean-dishes.html",
+    "https://www.masterclass.com/articles/korean-dishes",
+    "https://www.hotels.com/go/south-korea/great-korean-dishes"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kimchi",
+   "name_english": "Kimchi",
+   "name_local": "gimchi",
+   "name_local_script": "김치",
+   "category": "fermented",
+   "occasion": "every meal",
+   "story": "Vegetables, usually napa cabbage or radish, fermented with chilli, garlic, ginger and salted seafood; kimjang (communal making) is UNESCO-listed.",
+   "origin_claimed_by": [
+    "people:koreans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Korean_dishes",
+    "https://www.cathaypacific.com/cx/en_HK/inspiration/dining/11-must-try-korean-dishes.html",
+    "https://www.masterclass.com/articles/korean-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bibimbap",
+   "name_english": "Bibimbap",
+   "name_local": "bibimbap",
+   "name_local_script": "비빔밥",
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "Rice topped with vegetables, meat, egg and gochujang, mixed before eating; the name means 'mixed rice'.",
+   "origin_claimed_by": [
+    "people:koreans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.cathaypacific.com/cx/en_HK/inspiration/dining/11-must-try-korean-dishes.html",
+    "https://www.masterclass.com/articles/korean-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bulgogi",
+   "name_english": "Bulgogi",
+   "name_local": "bulgogi",
+   "name_local_script": "불고기",
+   "category": "grill",
+   "occasion": "family meals",
+   "story": "Thin beef marinated in soy, sesame, garlic and sugar and grilled; the name means 'fire meat'.",
+   "origin_claimed_by": [
+    "people:koreans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.cathaypacific.com/cx/en_HK/inspiration/dining/11-must-try-korean-dishes.html",
+    "https://www.masterclass.com/articles/korean-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:japchae",
+   "name_english": "Japchae",
+   "name_local": "japchae",
+   "name_local_script": "잡채",
+   "category": "noodles",
+   "occasion": "feasts, holidays",
+   "story": "Sweet-potato glass noodles stir-fried with vegetables, served at celebrations.",
+   "origin_claimed_by": [
+    "people:koreans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.cathaypacific.com/cx/en_HK/inspiration/dining/11-must-try-korean-dishes.html",
+    "https://www.masterclass.com/articles/korean-dishes",
+    "https://www.hotels.com/go/south-korea/great-korean-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kimchi-jjigae",
+   "name_english": "Kimchi jjigae (kimchi stew)",
+   "name_local": "kimchi-jjigae",
+   "name_local_script": "김치찌개",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Stew of aged kimchi with pork or tofu.",
+   "origin_claimed_by": [
+    "people:koreans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Korean_dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kimchijeon",
+   "name_english": "Kimchijeon (kimchi pancake)",
+   "name_local": "kimchijeon",
+   "name_local_script": "김치전",
+   "category": "pancake",
+   "occasion": "rainy days, snacks",
+   "story": "Savoury pancake of kimchi and batter.",
+   "origin_claimed_by": [
+    "people:koreans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Korean_dishes"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kimchi",
+   "people_id": "people:koreans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bibimbap",
+   "people_id": "people:koreans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bulgogi",
+   "people_id": "people:koreans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:japchae",
+   "people_id": "people:koreans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kimchi-jjigae",
+   "people_id": "people:koreans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kimchijeon",
+   "people_id": "people:koreans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,204 @@
+{
+ "peoples": [
+  {
+   "id": "people:punjabis",
+   "name_english": "Punjabis",
+   "name_own_language": "Panjābī (ਪੰਜਾਬੀ / پنجابی)",
+   "also_known_as": [],
+   "language": "Punjabi (Gurmukhi and Shahmukhi scripts)",
+   "religion_main": "Islam, Sikhism and Hinduism",
+   "history_short": "People of the Punjab region, divided between Pakistan and India in 1947, with large diasporas in the UK, Canada, the Gulf and Southeast Asia.",
+   "food_philosophy": "A farming cuisine of wheat, maize, pulses, greens, dairy, ghee and butter; the tandoor oven is central. Village diets were largely plant-based.",
+   "meal_customs": "Shared meals with lassi; Sikh gurdwaras serve free community meals (langar) to everyone.",
+   "festival_foods": [
+    "sarson da saag and makki di roti in winter",
+    "sweets at Vaisakhi, Eid and Diwali"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Punjabi_cuisine",
+    "https://www.outlookindia.com/traveller/cuisine/explore-indias-culinary-heritage-the-foods-of-punjab/",
+    "https://www.sbs.com.au/food/article/2021/11/17/punjabi-cuisine-symbol-its-people-bold-rich-and-bursting-life",
+    "https://theculturetrip.com/asia/india/articles/a-foodies-guide-to-punjabi-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sarson-da-saag",
+   "name_english": "Sarson da saag (mustard greens)",
+   "name_local": "sarson da saag",
+   "name_local_script": "ਸਰ੍ਹੋਂ ਦਾ ਸਾਗ",
+   "category": "main",
+   "occasion": "winter",
+   "story": "Mustard greens cooked slowly, often with spinach and bathua, topped with white butter.",
+   "origin_claimed_by": [
+    "people:punjabis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Punjabi_cuisine",
+    "https://www.outlookindia.com/traveller/cuisine/explore-indias-culinary-heritage-the-foods-of-punjab/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:makki-di-roti",
+   "name_english": "Makki di roti (maize flatbread)",
+   "name_local": "makki di roti",
+   "name_local_script": "ਮੱਕੀ ਦੀ ਰੋਟੀ",
+   "category": "bread",
+   "occasion": "winter",
+   "story": "Maize-flour flatbread eaten with sarson da saag, jaggery and butter.",
+   "origin_claimed_by": [
+    "people:punjabis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Punjabi_cuisine",
+    "https://www.outlookindia.com/traveller/cuisine/explore-indias-culinary-heritage-the-foods-of-punjab/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dal-makhani",
+   "name_english": "Dal makhani",
+   "name_local": "dal makhani",
+   "name_local_script": "ਦਾਲ ਮਖਣੀ",
+   "category": "main",
+   "occasion": "everyday, feasts",
+   "story": "Black gram and kidney beans slow-cooked with butter and cream; popularised by Kundan Lal Gujral of Moti Mahal.",
+   "origin_claimed_by": [
+    "people:punjabis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Punjabi_cuisine",
+    "https://www.outlookindia.com/traveller/cuisine/explore-indias-culinary-heritage-the-foods-of-punjab/",
+    "https://www.sbs.com.au/food/article/2021/11/17/punjabi-cuisine-symbol-its-people-bold-rich-and-bursting-life"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chole-bhature",
+   "name_english": "Chole bhature",
+   "name_local": "chole bhature",
+   "name_local_script": "ਛੋਲੇ ਭਟੂਰੇ",
+   "category": "main",
+   "occasion": "breakfast, weekends",
+   "story": "Spiced chickpea curry with puffy fried bread.",
+   "origin_claimed_by": [
+    "people:punjabis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.outlookindia.com/traveller/cuisine/explore-indias-culinary-heritage-the-foods-of-punjab/",
+    "https://www.sbs.com.au/food/article/2021/11/17/punjabi-cuisine-symbol-its-people-bold-rich-and-bursting-life",
+    "https://theculturetrip.com/asia/india/articles/a-foodies-guide-to-punjabi-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tandoori-chicken",
+   "name_english": "Tandoori chicken",
+   "name_local": "tandoori murgh",
+   "name_local_script": null,
+   "category": "grill",
+   "occasion": "feasts",
+   "story": "Yoghurt-spiced chicken roasted in the tandoor, made famous by Moti Mahal in Delhi.",
+   "origin_claimed_by": [
+    "people:punjabis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Punjabi_cuisine",
+    "https://theculturetrip.com/asia/india/articles/a-foodies-guide-to-punjabi-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:amritsari-kulcha",
+   "name_english": "Amritsari kulcha",
+   "name_local": "kulcha",
+   "name_local_script": "ਕੁਲਚਾ",
+   "category": "bread",
+   "occasion": "breakfast",
+   "story": "Stuffed leavened flatbread baked in the tandoor, a speciality of Amritsar.",
+   "origin_claimed_by": [
+    "people:punjabis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.outlookindia.com/traveller/cuisine/explore-indias-culinary-heritage-the-foods-of-punjab/",
+    "https://www.incredibleindia.gov.in/en/punjab/amritsar/a-foodies-wonderland"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lassi",
+   "name_english": "Lassi",
+   "name_local": "lassi",
+   "name_local_script": "ਲੱਸੀ",
+   "category": "drink",
+   "occasion": "everyday",
+   "story": "Yoghurt drink, sweet or salted.",
+   "origin_claimed_by": [
+    "people:punjabis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Punjabi_cuisine",
+    "https://www.outlookindia.com/traveller/cuisine/explore-indias-culinary-heritage-the-foods-of-punjab/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sarson-da-saag",
+   "people_id": "people:punjabis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:makki-di-roti",
+   "people_id": "people:punjabis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dal-makhani",
+   "people_id": "people:punjabis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chole-bhature",
+   "people_id": "people:punjabis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tandoori-chicken",
+   "people_id": "people:punjabis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:amritsari-kulcha",
+   "people_id": "people:punjabis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lassi",
+   "people_id": "people:punjabis",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

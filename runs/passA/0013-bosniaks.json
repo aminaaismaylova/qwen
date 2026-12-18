@@ -1,0 +1,179 @@
+{
+ "peoples": [
+  {
+   "id": "people:bosniaks",
+   "name_english": "Bosniaks",
+   "name_own_language": "Bošnjaci",
+   "also_known_as": [],
+   "language": "Bosnian",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "South Slavic Muslim people of Bosnia and Herzegovina and the Sandžak region of Serbia and Montenegro, with diaspora in Turkey, Austria and beyond.",
+   "food_philosophy": "Ottoman, Austro-Hungarian and Balkan influences: slow-cooked meat and vegetables, pies, grilled meat, coffee culture.",
+   "meal_customs": "Bosnian coffee for guests; iftar meals in Ramadan; ćevapi eaten in somun bread.",
+   "festival_foods": [
+    "baklava and sweets at Bajram",
+    "begova čorba at celebrations"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina_cuisine",
+    "https://theculturetrip.com/europe/bosnia-herzegovina/articles/10-traditional-bosnian-dishes-you-need-to-try",
+    "https://wander-lush.org/traditional-bosnian-food-drinks-desserts/",
+    "https://www.chasingthedonkey.com/bosnian-food"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:begova-corba",
+   "name_english": "Begova čorba (bey's soup)",
+   "name_local": "begova čorba",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "celebrations",
+   "story": "Thick chicken and okra soup finished with sour cream, from Ottoman times.",
+   "origin_claimed_by": [
+    "people:bosniaks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina_cuisine",
+    "https://theculturetrip.com/europe/bosnia-herzegovina/articles/10-traditional-bosnian-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bosanski-lonac",
+   "name_english": "Bosanski lonac (Bosnian pot)",
+   "name_local": "bosanski lonac",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday, gatherings",
+   "story": "Meat and vegetables layered in a pot and cooked slowly; said to go back to medieval miners.",
+   "origin_claimed_by": [
+    "people:bosniaks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina_cuisine",
+    "https://theculturetrip.com/europe/bosnia-herzegovina/articles/10-traditional-bosnian-dishes-you-need-to-try",
+    "https://wander-lush.org/traditional-bosnian-food-drinks-desserts/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sogan-dolma",
+   "name_english": "Sogan dolma (stuffed onions)",
+   "name_local": "sogan dolma",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Mostar speciality",
+   "story": "Onions stuffed with seasoned minced meat.",
+   "origin_claimed_by": [
+    "people:bosniaks"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://theculturetrip.com/europe/bosnia-herzegovina/articles/10-traditional-bosnian-dishes-you-need-to-try",
+    "https://wander-lush.org/traditional-bosnian-food-drinks-desserts/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tarhana",
+   "name_english": "Tarhana (soup)",
+   "name_local": "tarhana",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Soup of dried fermented grain dough or homemade pasta, shared with Turkey and the Balkans.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://theculturetrip.com/europe/bosnia-herzegovina/articles/10-traditional-bosnian-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sucuk",
+   "name_english": "Sucuk / sudžuk (spicy beef sausage)",
+   "name_local": "sudžuk",
+   "name_local_script": null,
+   "category": "sausage",
+   "occasion": "everyday",
+   "story": "Dry spicy beef sausage, shared with Turkey and the Balkans.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.chasingthedonkey.com/bosnian-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:borek",
+   "people_id": "people:bosniaks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cevapi",
+   "people_id": "people:bosniaks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:begova-corba",
+   "people_id": "people:bosniaks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bosanski-lonac",
+   "people_id": "people:bosniaks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:manti",
+   "people_id": "people:bosniaks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sogan-dolma",
+   "people_id": "people:bosniaks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:stuffed-peppers",
+   "people_id": "people:bosniaks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:moussaka",
+   "people_id": "people:bosniaks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tarhana",
+   "people_id": "people:bosniaks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sucuk",
+   "people_id": "people:bosniaks",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

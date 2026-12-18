@@ -1,0 +1,226 @@
+{
+ "peoples": [
+  {
+   "id": "people:lebanese",
+   "name_english": "Lebanese",
+   "name_own_language": "Lubnāniyyūn (لبنانيون)",
+   "also_known_as": [
+    "Lebanese people"
+   ],
+   "language": "Arabic (Lebanese Arabic); French and Armenian also spoken",
+   "religion_main": "Christianity (Maronite, Orthodox, Catholic) and Islam (Sunni, Shia), plus Druze",
+   "history_short": "People of Lebanon on the eastern Mediterranean coast, with one of the world's largest diasporas (Brazil, Argentina, West Africa, the Caribbean, North America, Australia), much of it dating from the late 19th century.",
+   "food_philosophy": "Fresh herbs, olive oil, lemon, garlic, bulgur and grilled meats; a meal is a generous spread to be shared.",
+   "meal_customs": "Meals often start with mezze, from three or four plates at home to dozens in restaurants, eaten with flatbread; breakfast is often manakish.",
+   "festival_foods": [
+    "kibbeh and stuffed vine leaves at family feasts",
+    "ma'amoul at Easter and Eid"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lebanese_cuisine",
+    "https://www.nationalgeographic.com/travel/article/what-to-eat-lebanon",
+    "https://www.masterclass.com/articles/guide-to-traditional-lebanese-cuisine",
+    "https://www.sbs.com.au/food/article/the-lowdown-lebanese-cuisine/53v8i01bk"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kibbeh",
+   "name_english": "Kibbeh",
+   "name_local": "kibbeh / kubba",
+   "name_local_script": "كبة",
+   "category": "main",
+   "occasion": "everyday and feasts",
+   "story": "Bulgur pounded with minced lamb and spices, shaped into shells, baked trays or eaten raw; called the national dish of Lebanon and also of Syria.",
+   "origin_claimed_by": [
+    "people:lebanese",
+    "country:SY"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lebanese_cuisine",
+    "https://www.nationalgeographic.com/travel/article/what-to-eat-lebanon"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kibbeh-nayyeh",
+   "name_english": "Kibbeh nayyeh (raw kibbeh)",
+   "name_local": "kibbeh nayyeh",
+   "name_local_script": "كبة نية",
+   "category": "mezze",
+   "occasion": "Sunday lunches, feasts",
+   "story": "Raw lamb pounded with fine bulgur and spices, served with olive oil and onion.",
+   "origin_claimed_by": [
+    "people:lebanese",
+    "country:SY"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lebanese_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tabbouleh",
+   "name_english": "Tabbouleh",
+   "name_local": "tabbouleh",
+   "name_local_script": "تبولة",
+   "category": "salad",
+   "occasion": "everyday, mezze",
+   "story": "Finely chopped parsley with tomato, mint, bulgur, lemon and olive oil; Lebanese versions are herb-heavy.",
+   "origin_claimed_by": [
+    "people:lebanese",
+    "country:SY"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/what-to-eat-lebanon",
+    "https://www.masterclass.com/articles/guide-to-traditional-lebanese-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fattoush",
+   "name_english": "Fattoush",
+   "name_local": "fattoush",
+   "name_local_script": "فتوش",
+   "category": "salad",
+   "occasion": "everyday",
+   "story": "Bread salad that reuses fried or toasted flatbread with vegetables, sumac and herbs.",
+   "origin_claimed_by": [
+    "people:lebanese",
+    "country:SY"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/what-to-eat-lebanon"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hummus",
+   "name_english": "Hummus",
+   "name_local": "hummus bi tahina",
+   "name_local_script": "حمص بطحينة",
+   "category": "mezze",
+   "occasion": "everyday",
+   "story": "Chickpea purée with tahini, lemon and garlic, eaten across the Levant; Lebanon and Syria both see it as a national symbol, and other Levantine peoples claim it too.",
+   "origin_claimed_by": [
+    "people:lebanese",
+    "country:SY"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/what-to-eat-lebanon",
+    "https://www.masterclass.com/articles/guide-to-traditional-lebanese-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:manakish",
+   "name_english": "Manakish",
+   "name_local": "man'oushe",
+   "name_local_script": "مناقيش",
+   "category": "bread",
+   "occasion": "breakfast",
+   "story": "Flatbread baked with za'atar and olive oil, cheese or minced meat; a breakfast eaten by all classes.",
+   "origin_claimed_by": [
+    "people:lebanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/what-to-eat-lebanon",
+    "https://www.masterclass.com/articles/guide-to-traditional-lebanese-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:meze",
+   "name_english": "Meze (small shared dishes)",
+   "name_local": "mezze / meze",
+   "name_local_script": "مازة",
+   "category": "meal format",
+   "occasion": "start of a meal, gatherings",
+   "story": "An array of small hot and cold dishes shared at the start of a meal, found across the eastern Mediterranean and Turkey.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lebanese_cuisine",
+    "https://en.wikipedia.org/wiki/Turkish_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:knafeh",
+   "name_english": "Knafeh",
+   "name_local": "knafeh",
+   "name_local_script": "كنافة",
+   "category": "dessert",
+   "occasion": "breakfast, celebrations",
+   "story": "Cheese or cream under shredded or semolina pastry soaked in syrup.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.finedininglovers.com/explore/articles/lebanese-dishes-you-must-try-hummus-kanafa"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kibbeh",
+   "people_id": "people:lebanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kibbeh-nayyeh",
+   "people_id": "people:lebanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tabbouleh",
+   "people_id": "people:lebanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fattoush",
+   "people_id": "people:lebanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hummus",
+   "people_id": "people:lebanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:manakish",
+   "people_id": "people:lebanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:meze",
+   "people_id": "people:lebanese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:knafeh",
+   "people_id": "people:lebanese",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -11,6 +11,9 @@ Commands:
                      remove_people_country, remove_queue, set_needs_split)
                      without touching the current queue item
   unverified         list every row whose basis is general_knowledge
+  batch [n]          Pass A: the next n PEOPLE items in Pass A order
+  later              list peoples found during Pass A (not queued)
+  pass [A|B]         show or set the current pass
   export             export every table to CSV in ./export
   status             show done / pending counts
 """
@@ -47,6 +50,8 @@ TABLES = {
     "dishes": (["id", "name_english", "name_local", "name_local_script",
                 "category", "occasion", "story", "origin_claimed_by",
                 "confidence", "sources", "basis"], ["id"]),
+    "dish_people": (["dish_id", "people_id", "is_origin_claim", "basis"],
+                    ["dish_id", "people_id"]),
     "variants": (["id", "dish_id", "people_id", "what_is_different",
                   "ingredients", "steps", "time_min", "difficulty_1to3",
                   "diet_tags", "basis"], ["id"]),
@@ -86,6 +91,10 @@ def init():
         status TEXT NOT NULL DEFAULT 'pending',
         added_at TEXT NOT NULL,
         UNIQUE (mode, item))""")
+    con.execute("""CREATE TABLE IF NOT EXISTS later (
+        item TEXT PRIMARY KEY, mode TEXT, reason TEXT, found_while TEXT,
+        needs_split INTEGER DEFAULT 0, parent_id TEXT, added_at TEXT)""")
+    con.execute("CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT)")
     qcols = {r[1] for r in con.execute("PRAGMA table_info(queue)")}
     if "needs_split" not in qcols:
         con.execute("ALTER TABLE queue ADD COLUMN needs_split INTEGER NOT NULL DEFAULT 0")
@@ -111,6 +120,30 @@ def now():
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
+def get_pass(con):
+    try:
+        r = con.execute("SELECT value FROM meta WHERE key='pass'").fetchone()
+    except sqlite3.OperationalError:
+        return None
+    return r[0] if r else None
+
+
+# Pass A order: non-umbrella first, then most countries linked, then most
+# majority links, then queue order.
+PASS_A_ORDER = """
+SELECT q.id, q.item FROM queue q
+LEFT JOIN (SELECT people_id, COUNT(*) n,
+                  SUM(type='majority') m FROM people_country GROUP BY people_id) l
+       ON l.people_id = q.item
+WHERE q.status='pending' AND q.mode='PEOPLE'
+ORDER BY q.needs_split ASC, COALESCE(l.n,0) DESC, COALESCE(l.m,0) DESC, q.id ASC"""
+
+
+def pending_people(con, n=None):
+    rows = con.execute(PASS_A_ORDER).fetchall()
+    return rows if n is None else rows[:n]
+
+
 def known(con, table):
     return [r[0] for r in con.execute(f"SELECT id FROM {table} ORDER BY id")]
 
@@ -119,6 +152,11 @@ def cmd_next():
     con = connect()
     row = con.execute("SELECT id, mode, item, reason, needs_split, parent_id FROM queue "
                       "WHERE status='pending' ORDER BY id LIMIT 1").fetchone()
+    if get_pass(con) == "A":
+        nxt = pending_people(con, 1)
+        if nxt:
+            row = con.execute("SELECT id, mode, item, reason, needs_split, parent_id "
+                              "FROM queue WHERE id=?", (nxt[0][0],)).fetchone()
     if not row:
         print("Queue empty: nothing pending.")
         return
@@ -138,6 +176,8 @@ def cmd_next():
             "SELECT country_id, type, region_in_country FROM people_country "
             "WHERE people_id=? ORDER BY country_id", (item,))]
         print("KNOWN_LINKS: " + json.dumps(links, ensure_ascii=False))
+        if get_pass(con) == "A":
+            print("PASS: A (light: culture card + 10 dishes, no variants)")
     print("KNOWN_PEOPLES: " + json.dumps(known(con, "peoples")))
     print("KNOWN_DISHES: " + json.dumps(known(con, "dishes")))
 
@@ -203,6 +243,14 @@ def validate(data, known_dishes, extra_keys=()):
         if r.get("id") in known_dishes:
             warnings.append(f"dishes[{i}]: {r.get('id')} already known, will be skipped")
         new_dish_ids.add(r.get("id"))
+    for i, r in enumerate(data.get("dish_people", [])):
+        where = f"dish_people[{i}]"
+        check_id("dish", r.get("dish_id"), where)
+        check_id("people", r.get("people_id"), where)
+        if r.get("is_origin_claim") not in (True, False):
+            errors.append(f"{where}: is_origin_claim must be true or false")
+        if r.get("dish_id") not in known_dishes and r.get("dish_id") not in new_dish_ids:
+            errors.append(f"{where}: dish {r.get('dish_id')} is neither known nor in this file")
     for i, r in enumerate(data.get("variants", [])):
         where = f"variants[{i}]"
         check_id("variant", r.get("id"), where)
@@ -282,6 +330,8 @@ def write_rows(con, data):
                     row["needs_split"] = bool(q and q[0])
                 if not row.get("parent_id") and q and q[1]:
                     row["parent_id"] = q[1]
+            if isinstance(row.get("is_origin_claim"), bool):
+                row["is_origin_claim"] = "true" if row["is_origin_claim"] else "false"
             if isinstance(row.get("needs_split"), bool):
                 row["needs_split"] = "true" if row["needs_split"] else "false"
             vals = [to_cell(row.get(c)) for c in cols]
@@ -294,8 +344,21 @@ def write_rows(con, data):
                 skip += 1
         report[table] = (ins, skip)
     qi = qs = 0
+    pass_a = get_pass(con) == "A"
     for q in data.get("new_queue", []):
         split = 1 if q.get("needs_split") else 0
+        if pass_a:
+            inq = con.execute("SELECT 1 FROM queue WHERE mode=? AND item=?",
+                              (q["mode"], q["item"])).fetchone()
+            if not inq:  # queue is capped during Pass A
+                cur = con.execute(
+                    "INSERT OR IGNORE INTO later (item, mode, reason, found_while, "
+                    "needs_split, parent_id, added_at) VALUES (?,?,?,?,?,?,?)",
+                    (q["item"], q["mode"], q.get("reason"), data.get("_item"), split,
+                     q.get("parent_id"), now()))
+                report.setdefault("later", [0, 0])
+                report["later"][0 if cur.rowcount else 1] += 1
+                continue
         cur = con.execute(
             "INSERT OR IGNORE INTO queue (mode, item, reason, status, added_at, "
             "needs_split) VALUES (?, ?, ?, 'pending', ?, ?)",
@@ -309,6 +372,8 @@ def write_rows(con, data):
         if q.get("parent_id"):
             set_parent(con, q["item"], q["parent_id"])
     report["new_queue"] = (qi, qs)
+    if "later" in report:
+        report["later"] = tuple(report["later"])
     return report
 
 
@@ -396,6 +461,12 @@ def cmd_save(path, queue_id=None):
                                 "AND mode='COUNTRY' AND item=?", (names[0],)).fetchone()
             if match:
                 current = match
+    pids = [p.get("id") for p in data.get("peoples", [])]
+    if queue_id is None and pids and (not current or current[2] not in pids):
+        match = con.execute("SELECT id, mode, item FROM queue WHERE status='pending' "
+                            "AND mode='PEOPLE' AND item=?", (pids[0],)).fetchone()
+        if match:
+            current = match
     if not current:
         sys.exit("No pending queue item to mark done.")
     if current[1] == "COUNTRY":
@@ -403,7 +474,11 @@ def cmd_save(path, queue_id=None):
         if names and current[2] not in names:
             sys.exit(f"File is for {names}, but queue item is {current[2]!r}. "
                      "Use: save <file> --id <queue id>")
+    if current[1] == "PEOPLE" and get_pass(con) == "A" and data.get("variants"):
+        sys.exit("Pass A: no variants yet (they come in Pass B).")
+    data.pop("_item", None)
     check_or_exit(con, data)
+    data["_item"] = current[2]
     with con:
         report = write_rows(con, data)
         con.execute("UPDATE queue SET status='done' WHERE id=?", (current[0],))
@@ -485,10 +560,41 @@ def cmd_unverified():
           (f"   (rows with no basis set: {missing})" if missing else ""))
 
 
+def cmd_batch(n=20):
+    con = connect()
+    rows = pending_people(con, n)
+    for qid, item in rows:
+        q = con.execute("SELECT needs_split, parent_id FROM queue WHERE id=?",
+                        (qid,)).fetchone()
+        links = con.execute("SELECT country_id, type FROM people_country WHERE "
+                            "people_id=? ORDER BY country_id", (item,)).fetchall()
+        lk = ", ".join(f"{c.removeprefix('country:')}:{t[:3]}" for c, t in links)
+        flags = (" [needs_split]" if q[0] else "") + (f" parent={q[1]}" if q[1] else "")
+        print(f"#{qid} {item}{flags}  ({len(links)}) {lk}")
+    print(f"{len(rows)} shown; {len(pending_people(con))} PEOPLE pending in Pass A order")
+
+
+def cmd_later():
+    con = connect()
+    rows = con.execute("SELECT item, found_while, reason FROM later ORDER BY item").fetchall()
+    for r in rows:
+        print(f"  {r[0]:36s} found while {r[1] or '?':30s} {r[2] or ''}")
+    print(f"{len(rows)} peoples on the later list")
+
+
+def cmd_pass(value=None):
+    con = connect()
+    if value:
+        with con:
+            con.execute("INSERT OR REPLACE INTO meta (key, value) VALUES ('pass', ?)",
+                        (value,))
+    print("PASS:", get_pass(con) or "(none)")
+
+
 def cmd_export():
     os.makedirs(EXPORT_DIR, exist_ok=True)
     con = connect()
-    for table in list(TABLES) + ["queue"]:
+    for table in list(TABLES) + ["queue", "later"]:
         cur = con.execute(f"SELECT * FROM {table}")
         cols = [d[0] for d in cur.description]
         out = os.path.join(EXPORT_DIR, f"{table}.csv")
@@ -535,6 +641,12 @@ def main():
         cmd_plan(int(args[1]) if len(args) > 1 else 10)
     elif cmd == "patch" and len(args) == 2:
         cmd_patch(args[1])
+    elif cmd == "batch":
+        cmd_batch(int(args[1]) if len(args) > 1 else 20)
+    elif cmd == "later":
+        cmd_later()
+    elif cmd == "pass":
+        cmd_pass(args[1] if len(args) > 1 else None)
     elif cmd == "unverified":
         cmd_unverified()
     elif cmd == "export":

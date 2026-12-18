@@ -1,0 +1,274 @@
+{
+ "peoples": [
+  {
+   "id": "people:portuguese",
+   "name_english": "Portuguese",
+   "name_own_language": "Portugueses",
+   "also_known_as": [],
+   "language": "Portuguese",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Portugal, with large long-standing communities in Brazil, France, Luxembourg, Switzerland, southern Africa, Venezuela and North America.",
+   "food_philosophy": "Sea and pork: salt cod, sardines, shellfish, olive oil, garlic, bay and coriander; simple slow food shared at long tables.",
+   "meal_customs": "Long Sunday family lunches; soup to start most meals; pastries and coffee through the day.",
+   "festival_foods": [
+    "bacalhau on Christmas Eve (consoada)",
+    "grilled sardines at the June saints' festivals"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-portugal",
+    "https://www.afar.com/magazine/iconic-portuguese-dishes-and-where-to-try-them",
+    "https://expatica.com/pt/lifestyle/food-drink/portuguese-cuisine-105178"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bacalhau",
+   "name_english": "Bacalhau (salt cod)",
+   "name_local": "bacalhau",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday, Christmas Eve",
+   "story": "Dried salt cod, said to be cooked in 365 ways, one for every day of the year.",
+   "origin_claimed_by": [
+    "people:portuguese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-portugal",
+    "https://www.afar.com/magazine/iconic-portuguese-dishes-and-where-to-try-them"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bacalhau-a-bras",
+   "name_english": "Bacalhau à Brás",
+   "name_local": "bacalhau à Brás",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Shredded salt cod with matchstick potatoes, onion and egg, from Lisbon.",
+   "origin_claimed_by": [
+    "people:portuguese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-portugal",
+    "https://www.afar.com/magazine/iconic-portuguese-dishes-and-where-to-try-them"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:caldo-verde",
+   "name_english": "Caldo verde",
+   "name_local": "caldo verde",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday, festivals",
+   "story": "Potato and kale soup with slices of chouriço, from the Minho.",
+   "origin_claimed_by": [
+    "people:portuguese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-portugal"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cozido-a-portuguesa",
+   "name_english": "Cozido à portuguesa",
+   "name_local": "cozido à portuguesa",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "Sunday, winter",
+   "story": "Boiled meats, sausages and vegetables in one pot, a dish for gathering the family.",
+   "origin_claimed_by": [
+    "people:portuguese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.afar.com/magazine/iconic-portuguese-dishes-and-where-to-try-them",
+    "https://expatica.com/pt/lifestyle/food-drink/portuguese-cuisine-105178"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pastel-de-nata",
+   "name_english": "Pastel de nata",
+   "name_local": "pastel de nata",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "everyday",
+   "story": "Custard tart in flaky pastry, from the Jerónimos Monastery in Belém, Lisbon.",
+   "origin_claimed_by": [
+    "people:portuguese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-portugal",
+    "https://www.afar.com/magazine/iconic-portuguese-dishes-and-where-to-try-them"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:francesinha",
+   "name_english": "Francesinha",
+   "name_local": "francesinha",
+   "name_local_script": null,
+   "category": "sandwich",
+   "occasion": "everyday",
+   "story": "Porto sandwich of meats under melted cheese and a beer-tomato sauce, often with an egg.",
+   "origin_claimed_by": [
+    "people:portuguese"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.afar.com/magazine/iconic-portuguese-dishes-and-where-to-try-them"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sardinhas-assadas",
+   "name_english": "Grilled sardines",
+   "name_local": "sardinhas assadas",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "June saints' festivals",
+   "story": "Sardines grilled over charcoal, eaten on bread at the summer festivals.",
+   "origin_claimed_by": [
+    "people:portuguese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-portugal",
+    "https://www.afar.com/magazine/iconic-portuguese-dishes-and-where-to-try-them"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cataplana",
+   "name_english": "Cataplana de marisco",
+   "name_local": "cataplana",
+   "name_local_script": null,
+   "category": "seafood",
+   "occasion": "Algarve, summer",
+   "story": "Seafood stew cooked in a hinged copper pan of the same name.",
+   "origin_claimed_by": [
+    "people:portuguese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-portugal",
+    "https://www.afar.com/magazine/iconic-portuguese-dishes-and-where-to-try-them"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bifana",
+   "name_english": "Bifana",
+   "name_local": "bifana",
+   "name_local_script": null,
+   "category": "sandwich",
+   "occasion": "everyday",
+   "story": "Garlic-marinated pork in a bread roll.",
+   "origin_claimed_by": [
+    "people:portuguese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.afar.com/magazine/iconic-portuguese-dishes-and-where-to-try-them"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pasteis-de-bacalhau",
+   "name_english": "Pastéis de bacalhau (cod fritters)",
+   "name_local": "pastéis / bolinhos de bacalhau",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "snacks, parties",
+   "story": "Fried fritters of salt cod and potato.",
+   "origin_claimed_by": [
+    "people:portuguese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-portugal",
+    "https://www.afar.com/magazine/iconic-portuguese-dishes-and-where-to-try-them"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bacalhau",
+   "people_id": "people:portuguese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bacalhau-a-bras",
+   "people_id": "people:portuguese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:caldo-verde",
+   "people_id": "people:portuguese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cozido-a-portuguesa",
+   "people_id": "people:portuguese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pastel-de-nata",
+   "people_id": "people:portuguese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:francesinha",
+   "people_id": "people:portuguese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sardinhas-assadas",
+   "people_id": "people:portuguese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cataplana",
+   "people_id": "people:portuguese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bifana",
+   "people_id": "people:portuguese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pasteis-de-bacalhau",
+   "people_id": "people:portuguese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

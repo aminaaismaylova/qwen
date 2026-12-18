@@ -1,0 +1,209 @@
+{
+ "peoples": [
+  {
+   "id": "people:croats",
+   "name_english": "Croats",
+   "name_own_language": "Hrvati",
+   "also_known_as": [],
+   "language": "Croatian",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "South Slavic people of Croatia and Bosnia and Herzegovina, with diaspora in Germany, Austria, Australia and Chile.",
+   "food_philosophy": "No single national dish: Mediterranean coastal cooking of fish, olive oil and wine, and continental cooking of meat, dairy and pastries.",
+   "meal_customs": "Long family lunches; fish on Fridays and Christmas Eve.",
+   "festival_foods": [
+    "bakalar and fritule at Christmas",
+    "sarma at New Year"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Croatian_cuisine",
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-croatia",
+    "https://www.chasingthedonkey.com/fuzi/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:peka",
+   "name_english": "Peka (food under the bell)",
+   "name_local": "peka / ispod čripnje",
+   "name_local_script": null,
+   "category": "roast",
+   "occasion": "family gatherings",
+   "story": "Meat, octopus or vegetables baked under a bell-shaped lid covered with embers.",
+   "origin_claimed_by": [
+    "people:croats"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Croatian_cuisine",
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-croatia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:crni-rizot",
+   "name_english": "Black risotto",
+   "name_local": "crni rižot",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "coast, everyday",
+   "story": "Rice cooked with cuttlefish or squid and its ink.",
+   "origin_claimed_by": [
+    "people:croats"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-croatia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pasticada",
+   "name_english": "Pašticada",
+   "name_local": "pašticada",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "weddings, holidays",
+   "story": "Dalmatian beef marinated and slow-cooked in a sweet-sour wine sauce, served with gnocchi.",
+   "origin_claimed_by": [
+    "people:croats"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-croatia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:strukli",
+   "name_english": "Štrukli",
+   "name_local": "štrukli",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "everyday",
+   "story": "Dough rolled around fresh cheese, boiled or baked; from Zagreb and Zagorje.",
+   "origin_claimed_by": [
+    "people:croats"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-croatia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fritule",
+   "name_english": "Fritule",
+   "name_local": "fritule",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "Christmas",
+   "story": "Small fried doughnuts, a Christmas tradition.",
+   "origin_claimed_by": [
+    "people:croats"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-croatia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:brudet",
+   "name_english": "Brudet (fish stew)",
+   "name_local": "brudet / brodet",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "coast",
+   "story": "Mixed fish stewed in wine and tomato, served with polenta.",
+   "origin_claimed_by": [
+    "people:croats"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Croatian_cuisine",
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fuzi",
+   "name_english": "Fuži (Istrian pasta)",
+   "name_local": "fuži",
+   "name_local_script": null,
+   "category": "pasta",
+   "occasion": "Istria, Sundays",
+   "story": "Hand-folded pasta quills from Istria, often with truffles or game sauce.",
+   "origin_claimed_by": [
+    "people:croats",
+    "people:italians-istrian"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.chasingthedonkey.com/fuzi/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:peka",
+   "people_id": "people:croats",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:crni-rizot",
+   "people_id": "people:croats",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pasticada",
+   "people_id": "people:croats",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:strukli",
+   "people_id": "people:croats",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fritule",
+   "people_id": "people:croats",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sarma",
+   "people_id": "people:croats",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:brudet",
+   "people_id": "people:croats",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fuzi",
+   "people_id": "people:croats",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

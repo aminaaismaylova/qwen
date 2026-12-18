@@ -1,0 +1,184 @@
+{
+ "peoples": [
+  {
+   "id": "people:serbs",
+   "name_english": "Serbs",
+   "name_own_language": "Srbi (Срби)",
+   "also_known_as": [],
+   "language": "Serbian",
+   "religion_main": "Christianity (Serbian Orthodox)",
+   "history_short": "South Slavic people of Serbia, Bosnia and Herzegovina, Montenegro and Croatia, with a diaspora in Austria, Germany and Australia.",
+   "food_philosophy": "Meat grilled over coals, dairy (kajmak), peppers and baked breads and pies; autumn is the season of preserving.",
+   "meal_customs": "Bread and salt for guests; slava (family patron-saint day) feasts.",
+   "festival_foods": [
+    "česnica bread at Christmas",
+    "slava cake (slavski kolač) and žito"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Serbian_cuisine",
+    "https://www.chasingthedonkey.com/balkan-food-best-serbian-food/",
+    "https://theculturetrip.com/europe/serbia/articles/11-traditional-serbian-dishes-you-need-to-try",
+    "https://www.pastemagazine.com/travel/cuisine/serbian-delicacies"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cevapi",
+   "name_english": "Ćevapi",
+   "name_local": "ćevapi / ćevapčići",
+   "name_local_script": "ћевапи",
+   "category": "grill",
+   "occasion": "everyday",
+   "story": "Small grilled minced-meat sausages in flatbread with onion and kajmak; Bosniaks and Serbs both see it as their own.",
+   "origin_claimed_by": [
+    "people:bosniaks",
+    "people:serbs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Serbian_cuisine",
+    "https://www.chasingthedonkey.com/balkan-food-best-serbian-food/",
+    "https://theculturetrip.com/europe/bosnia-herzegovina/articles/10-traditional-bosnian-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pljeskavica",
+   "name_english": "Pljeskavica",
+   "name_local": "pljeskavica",
+   "name_local_script": "пљескавица",
+   "category": "grill",
+   "occasion": "everyday",
+   "story": "Large grilled patty of mixed minced meat.",
+   "origin_claimed_by": [
+    "people:serbs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Serbian_cuisine",
+    "https://www.chasingthedonkey.com/balkan-food-best-serbian-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gibanica",
+   "name_english": "Gibanica (cheese pie)",
+   "name_local": "gibanica",
+   "name_local_script": "гибаница",
+   "category": "pie",
+   "occasion": "breakfast, holidays",
+   "story": "Phyllo pie with white cheese and eggs, widely seen as a national dish.",
+   "origin_claimed_by": [
+    "people:serbs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.chasingthedonkey.com/balkan-food-best-serbian-food/",
+    "https://theculturetrip.com/europe/serbia/articles/11-traditional-serbian-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ajvar",
+   "name_english": "Ajvar",
+   "name_local": "ajvar",
+   "name_local_script": "ајвар",
+   "category": "relish",
+   "occasion": "autumn preserving",
+   "story": "Roasted red pepper relish made in autumn; Serbs and Macedonians both claim it.",
+   "origin_claimed_by": [
+    "people:serbs",
+    "country:MK"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.chasingthedonkey.com/balkan-food-best-serbian-food/",
+    "https://theculturetrip.com/europe/serbia/articles/11-traditional-serbian-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kajmak",
+   "name_english": "Kajmak",
+   "name_local": "kajmak",
+   "name_local_script": "кајмак",
+   "category": "dairy",
+   "occasion": "everyday",
+   "story": "Rich clotted dairy spread served with grilled meat and bread.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.chasingthedonkey.com/balkan-food-best-serbian-food/",
+    "https://theculturetrip.com/europe/serbia/articles/11-traditional-serbian-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:proja",
+   "name_english": "Proja (cornbread)",
+   "name_local": "proja",
+   "name_local_script": "проја",
+   "category": "bread",
+   "occasion": "breakfast",
+   "story": "Cornbread baked with cheese or kajmak.",
+   "origin_claimed_by": [
+    "people:serbs"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Serbian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cevapi",
+   "people_id": "people:serbs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pljeskavica",
+   "people_id": "people:serbs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sarma",
+   "people_id": "people:serbs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gibanica",
+   "people_id": "people:serbs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ajvar",
+   "people_id": "people:serbs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kajmak",
+   "people_id": "people:serbs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:proja",
+   "people_id": "people:serbs",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

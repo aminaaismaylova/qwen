@@ -73,3 +73,13 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 28 | Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Yemen, Zambia, Zimbabwe, Palestine, Taiwan | 91 | 14 | 15% |  |
 | 29 | Kosovo | 8 | 0 | 0% |  |
 | 30 | United States | 53 | 9 | 17% | re-checked 7 links before save (30% to 17%) |
+
+## Pass A (light: culture card + 10 dishes, no recipes)
+
+Rules: 20 PEOPLE items per batch, order = most-linked and majority peoples first,
+umbrella (needs_split) entries last. Queue is capped: newly found peoples go to the
+"later" list (`helper.py later`). Unconfirmed % counts peoples + dishes + dish_people rows.
+
+| Batch | Peoples | Rows | Unconfirmed | Unconfirmed % | Notes |
+|---|---|---|---|---|---|
+| A1 | Roma, Lebanese, Armenians, Ashkenazi Jews, Ukrainians, Portuguese, Russians, Greeks, Poles, Serbs, Punjabis, Turks, Bosniaks, Germans, Croats, Koreans, Assyrians, Cantonese, Uzbeks, Kinh (Vietnamese) | 313 | 5 | 2% | setup: prompt.txt Pass A, prompt_full.txt, dish_people + later tables |

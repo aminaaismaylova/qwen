@@ -1,0 +1,194 @@
+{
+ "peoples": [
+  {
+   "id": "people:uzbeks",
+   "name_english": "Uzbeks",
+   "name_own_language": "Oʻzbeklar",
+   "also_known_as": [],
+   "language": "Uzbek",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Turkic people of Uzbekistan and neighbouring Central Asian countries and Afghanistan; heirs of the Silk Road oasis cities.",
+   "food_philosophy": "Bread (non) is sacred; mutton, rice, noodles, dumplings and fresh fruit; dishes cooked in the kazan and tandyr.",
+   "meal_customs": "Tea and bread first for every guest; plov cooked by men for big gatherings; never set bread upside down.",
+   "festival_foods": [
+    "sumalak and halim at Navruz",
+    "plov at weddings and funerals"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Uzbek_cuisine",
+    "https://gov.uz/en/pages/national_foods",
+    "https://www.advantour.com/uzbekistan/dishes.htm",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-uzbekistan"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:plov",
+   "name_english": "Plov (pilaf)",
+   "name_local": "palov / osh",
+   "name_local_script": "палов",
+   "category": "rice",
+   "occasion": "weddings, gatherings",
+   "story": "Rice cooked with mutton, carrots and onions in a kazan; the culture and tradition of palov was inscribed by UNESCO in 2016 (Uzbekistan) alongside Tajik oshi palav.",
+   "origin_claimed_by": [
+    "people:uzbeks",
+    "people:tajiks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Uzbek_cuisine",
+    "https://gov.uz/en/pages/national_foods",
+    "https://www.advantour.com/uzbekistan/dishes.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:samsa",
+   "name_english": "Samsa",
+   "name_local": "somsa",
+   "name_local_script": "сомса",
+   "category": "pastry",
+   "occasion": "everyday",
+   "story": "Pastry filled with meat and onion, baked in the tandyr; many regional forms.",
+   "origin_claimed_by": [
+    "people:uzbeks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://gov.uz/en/pages/national_foods",
+    "https://www.advantour.com/uzbekistan/dishes.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lagman",
+   "name_english": "Lagman (hand-pulled noodles)",
+   "name_local": "lagʻmon",
+   "name_local_script": "лағмон",
+   "category": "noodles",
+   "occasion": "everyday",
+   "story": "Hand-pulled noodles in a stew of lamb and vegetables, from the Uyghur tradition.",
+   "origin_claimed_by": [
+    "people:uyghurs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.advantour.com/uzbekistan/dishes.htm",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-uzbekistan"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:non",
+   "name_english": "Non (tandyr bread)",
+   "name_local": "non",
+   "name_local_script": "нон",
+   "category": "bread",
+   "occasion": "every meal",
+   "story": "Round flatbread stamped in the centre and baked in a clay tandyr.",
+   "origin_claimed_by": [
+    "people:uzbeks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://gov.uz/en/pages/national_foods",
+    "https://www.advantour.com/uzbekistan/dishes.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chuchvara",
+   "name_english": "Chuchvara (small dumplings)",
+   "name_local": "chuchvara",
+   "name_local_script": "чучвара",
+   "category": "dumplings",
+   "occasion": "everyday",
+   "story": "Small meat dumplings, boiled or in broth.",
+   "origin_claimed_by": [
+    "people:uzbeks"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.advantour.com/uzbekistan/dishes.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sumalak",
+   "name_english": "Sumalak (sprouted wheat pudding)",
+   "name_local": "sumalak",
+   "name_local_script": "сумалак",
+   "category": "dessert",
+   "occasion": "Navruz",
+   "story": "Sprouted wheat cooked all night by women at Navruz.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Uzbek_cuisine"
+   ],
+   "basis": "general_knowledge"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:plov",
+   "people_id": "people:uzbeks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:samsa",
+   "people_id": "people:uzbeks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lagman",
+   "people_id": "people:uzbeks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:shashlik",
+   "people_id": "people:uzbeks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:manti",
+   "people_id": "people:uzbeks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:non",
+   "people_id": "people:uzbeks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:shurpa",
+   "people_id": "people:uzbeks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chuchvara",
+   "people_id": "people:uzbeks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sumalak",
+   "people_id": "people:uzbeks",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

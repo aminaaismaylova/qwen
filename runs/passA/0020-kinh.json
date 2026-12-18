@@ -1,0 +1,206 @@
+{
+ "peoples": [
+  {
+   "id": "people:kinh",
+   "name_english": "Kinh (Vietnamese)",
+   "name_own_language": "Người Kinh / Người Việt",
+   "also_known_as": [
+    "Viet",
+    "Vietnamese"
+   ],
+   "language": "Vietnamese",
+   "religion_main": "Folk religion and ancestor worship, Buddhism, Catholicism",
+   "history_short": "The majority people of Vietnam, about 85% of the population; large communities abroad since 1975 in the US, France, Australia and Canada.",
+   "food_philosophy": "Balance of fresh herbs, rice, fish sauce and sour, sweet, salty and spicy tastes; regional cooking of North, Centre and South.",
+   "meal_customs": "Rice with shared dishes and soup; ancestral altar offerings; street food at all hours.",
+   "festival_foods": [
+    "bánh chưng at Tết (Lunar New Year)",
+    "mooncakes at Mid-Autumn"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.vietnamairlines.com/en/useful-information/travel-guide/traditional-food-in-vietnam",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-vietnam",
+    "https://e.vnexpress.net/projects/nine-vietnamese-dishes-that-have-captured-the-world-s-imagination-4027097/index.html",
+    "https://theculturetrip.com/asia/vietnam/articles/top-10-traditional-vietnamese-dishes-you-need-to-try"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pho",
+   "name_english": "Phở",
+   "name_local": "phở",
+   "name_local_script": null,
+   "category": "noodle soup",
+   "occasion": "breakfast, everyday",
+   "story": "Rice noodle soup with beef or chicken broth and herbs, the national dish, with North–South differences.",
+   "origin_claimed_by": [
+    "people:kinh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.vietnamairlines.com/en/useful-information/travel-guide/traditional-food-in-vietnam",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-vietnam",
+    "https://e.vnexpress.net/projects/nine-vietnamese-dishes-that-have-captured-the-world-s-imagination-4027097/index.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:banh-mi",
+   "name_english": "Bánh mì",
+   "name_local": "bánh mì",
+   "name_local_script": null,
+   "category": "sandwich",
+   "occasion": "street food",
+   "story": "Baguette sandwich born under French rule, filled with chả lụa, grilled pork, pickles and herbs.",
+   "origin_claimed_by": [
+    "people:kinh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-vietnam",
+    "https://e.vnexpress.net/projects/nine-vietnamese-dishes-that-have-captured-the-world-s-imagination-4027097/index.html",
+    "https://theculturetrip.com/asia/vietnam/articles/top-10-traditional-vietnamese-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:goi-cuon",
+   "name_english": "Gỏi cuốn (summer rolls)",
+   "name_local": "gỏi cuốn",
+   "name_local_script": null,
+   "category": "roll",
+   "occasion": "everyday",
+   "story": "Rice paper rolled around shrimp, pork, noodles and herbs.",
+   "origin_claimed_by": [
+    "people:kinh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://e.vnexpress.net/projects/nine-vietnamese-dishes-that-have-captured-the-world-s-imagination-4027097/index.html",
+    "https://theculturetrip.com/asia/vietnam/articles/top-10-traditional-vietnamese-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bun-cha",
+   "name_english": "Bún chả",
+   "name_local": "bún chả",
+   "name_local_script": null,
+   "category": "noodles",
+   "occasion": "lunch, Hanoi",
+   "story": "Grilled pork with rice vermicelli, herbs and fish-sauce dip; a Hanoi speciality.",
+   "origin_claimed_by": [
+    "people:kinh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-vietnam",
+    "https://e.vnexpress.net/projects/nine-vietnamese-dishes-that-have-captured-the-world-s-imagination-4027097/index.html",
+    "https://theculturetrip.com/asia/vietnam/articles/top-10-traditional-vietnamese-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:com-tam",
+   "name_english": "Cơm tấm (broken rice)",
+   "name_local": "cơm tấm",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "breakfast, Saigon",
+   "story": "Broken rice with grilled pork, a Saigon staple.",
+   "origin_claimed_by": [
+    "people:kinh"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://theculturetrip.com/asia/vietnam/articles/top-10-traditional-vietnamese-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:banh-chung",
+   "name_english": "Bánh chưng",
+   "name_local": "bánh chưng",
+   "name_local_script": null,
+   "category": "rice cake",
+   "occasion": "Tết",
+   "story": "Square sticky-rice cake with mung bean and pork wrapped in leaves for Tết.",
+   "origin_claimed_by": [
+    "people:kinh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/asia/vietnam/articles/top-10-traditional-vietnamese-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:nuoc-mam",
+   "name_english": "Nước mắm (fish sauce)",
+   "name_local": "nước mắm",
+   "name_local_script": null,
+   "category": "condiment",
+   "occasion": "every meal",
+   "story": "Fermented fish sauce, base of the dipping sauce nước chấm.",
+   "origin_claimed_by": [
+    "people:kinh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-vietnam",
+    "https://e.vnexpress.net/projects/nine-vietnamese-dishes-that-have-captured-the-world-s-imagination-4027097/index.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pho",
+   "people_id": "people:kinh",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:banh-mi",
+   "people_id": "people:kinh",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:goi-cuon",
+   "people_id": "people:kinh",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bun-cha",
+   "people_id": "people:kinh",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:com-tam",
+   "people_id": "people:kinh",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:banh-chung",
+   "people_id": "people:kinh",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:nuoc-mam",
+   "people_id": "people:kinh",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

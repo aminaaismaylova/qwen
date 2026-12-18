@@ -1,0 +1,179 @@
+{
+ "peoples": [
+  {
+   "id": "people:germans",
+   "name_english": "Germans",
+   "name_own_language": "Deutsche",
+   "also_known_as": [],
+   "language": "German",
+   "religion_main": "Christianity (Protestant and Catholic); many non-religious",
+   "history_short": "People of Germany, with old communities across Central and Eastern Europe and large descendant communities in the Americas and Australia.",
+   "food_philosophy": "Regional cooking of bread, potatoes, pork, sausages, cabbage and beer; strong local traditions of each land (Bavaria, Swabia, Franconia, Rhineland and others).",
+   "meal_customs": "Abendbrot (bread supper); Kaffee und Kuchen in the afternoon; beer gardens and regional fairs.",
+   "festival_foods": [
+    "Stollen and Lebkuchen at Christmas",
+    "roast goose at St Martin's and Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_German_dishes",
+    "https://amp.cnn.com/cnn/travel/article/german-food",
+    "https://expatica.com/de/lifestyle/food-drink/german-cuisine-261290",
+    "https://www.tastingtable.com/1929819/classic-german-dishes-to-try/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sauerbraten",
+   "name_english": "Sauerbraten",
+   "name_local": "Sauerbraten",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Sunday, holidays",
+   "story": "Beef marinated for days in vinegar or wine with spices, then braised; regional versions in Franconia, Thuringia, Rhineland and Swabia.",
+   "origin_claimed_by": [
+    "people:germans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_German_dishes",
+    "https://amp.cnn.com/cnn/travel/article/german-food",
+    "https://expatica.com/de/lifestyle/food-drink/german-cuisine-261290"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bratwurst",
+   "name_english": "Bratwurst",
+   "name_local": "Bratwurst",
+   "name_local_script": null,
+   "category": "sausage",
+   "occasion": "everyday, fairs",
+   "story": "Grilled or fried sausage of pork, veal or beef with many regional kinds.",
+   "origin_claimed_by": [
+    "people:germans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/article/german-food",
+    "https://expatica.com/de/lifestyle/food-drink/german-cuisine-261290"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:spaetzle",
+   "name_english": "Spätzle",
+   "name_local": "Spätzle",
+   "name_local_script": null,
+   "category": "noodles",
+   "occasion": "everyday",
+   "story": "Soft egg noodles from Swabia; with melted cheese as Käsespätzle.",
+   "origin_claimed_by": [
+    "people:germans-swabian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/article/german-food",
+    "https://expatica.com/de/lifestyle/food-drink/german-cuisine-261290",
+    "https://www.tastingtable.com/1929819/classic-german-dishes-to-try/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:schnitzel",
+   "name_english": "Schnitzel",
+   "name_local": "Schnitzel",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Thin breaded cutlet; the German version is usually pork or turkey, the Austrian Wiener Schnitzel veal.",
+   "origin_claimed_by": [
+    "country:AT",
+    "people:germans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/article/german-food",
+    "https://expatica.com/de/lifestyle/food-drink/german-cuisine-261290"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sauerkraut",
+   "name_english": "Sauerkraut",
+   "name_local": "Sauerkraut",
+   "name_local_script": null,
+   "category": "preserve",
+   "occasion": "everyday",
+   "story": "Fermented white cabbage, eaten across Central and Eastern Europe.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/article/german-food",
+    "https://expatica.com/de/lifestyle/food-drink/german-cuisine-261290"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kartoffelsalat",
+   "name_english": "Kartoffelsalat (potato salad)",
+   "name_local": "Kartoffelsalat",
+   "name_local_script": null,
+   "category": "salad",
+   "occasion": "Christmas Eve, picnics",
+   "story": "Potato salad, in the south with vinegar and broth rather than mayonnaise.",
+   "origin_claimed_by": [
+    "people:germans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://expatica.com/de/lifestyle/food-drink/german-cuisine-261290",
+    "https://www.tastingtable.com/1929819/classic-german-dishes-to-try/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sauerbraten",
+   "people_id": "people:germans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bratwurst",
+   "people_id": "people:germans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:spaetzle",
+   "people_id": "people:germans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:schnitzel",
+   "people_id": "people:germans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sauerkraut",
+   "people_id": "people:germans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kartoffelsalat",
+   "people_id": "people:germans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

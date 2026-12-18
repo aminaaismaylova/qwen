@@ -1,0 +1,189 @@
+{
+ "peoples": [
+  {
+   "id": "people:armenians",
+   "name_english": "Armenians",
+   "name_own_language": "Hayer (Հայեր)",
+   "also_known_as": [
+    "Hay"
+   ],
+   "language": "Armenian (Eastern and Western)",
+   "religion_main": "Christianity (Armenian Apostolic Church)",
+   "history_short": "An ancient people of the Armenian Highlands; after the 1915 genocide a large diaspora formed in the Middle East, Russia, France, the Americas and beyond.",
+   "food_philosophy": "Bread is sacred and present at every meal; slow-cooked grain dishes, grilled meat, stuffed vegetables and fresh herbs; recipes are carried and kept alive in the diaspora.",
+   "meal_customs": "Long tables for guests with many toasts; lavash and herbs on the table at every meal.",
+   "festival_foods": [
+    "ghapama at Christmas",
+    "harisa at festivals",
+    "khash on winter mornings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Armenian_cuisine",
+    "https://armenia.travel/articles/explore-armenias-must-try-dishes/",
+    "https://www.fodors.com/news/photos/15-dishes-you-must-try-in-armenia",
+    "https://www.familysearch.org/en/blog/armenian-foods-to-try"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:lavash",
+   "name_english": "Lavash",
+   "name_local": "lavash",
+   "name_local_script": "լավաշ",
+   "category": "bread",
+   "occasion": "every meal, weddings",
+   "story": "Thin flatbread baked on the walls of a tonir; UNESCO lists it as Armenian heritage, and a related flatbread-making tradition is jointly listed by Azerbaijan, Iran, Kazakhstan, Kyrgyzstan and Turkey.",
+   "origin_claimed_by": [
+    "people:armenians",
+    "country:AZ",
+    "country:IR",
+    "country:KZ",
+    "country:KG",
+    "country:TR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Armenian_cuisine",
+    "https://armenia.travel/articles/explore-armenias-must-try-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:harees",
+   "name_english": "Harees / harisa (wheat and meat porridge)",
+   "name_local": "harisa",
+   "name_local_script": "հարիսա",
+   "category": "porridge",
+   "occasion": "festivals",
+   "story": "Cracked wheat cooked very slowly with lamb or chicken until smooth; Armenians make it for festivals, and harees is eaten across the Arab world.",
+   "origin_claimed_by": [
+    "people:armenians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://armenia.travel/articles/explore-armenias-must-try-dishes/",
+    "https://www.fodors.com/news/photos/15-dishes-you-must-try-in-armenia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:khorovats",
+   "name_english": "Khorovats (Armenian barbecue)",
+   "name_local": "khorovats",
+   "name_local_script": "խորոված",
+   "category": "grill",
+   "occasion": "parties, gatherings",
+   "story": "Marinated pork, lamb or chicken grilled over charcoal, the centrepiece of gatherings.",
+   "origin_claimed_by": [
+    "people:armenians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://armenia.travel/articles/explore-armenias-must-try-dishes/",
+    "https://www.fodors.com/news/photos/15-dishes-you-must-try-in-armenia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dolma",
+   "name_english": "Dolma (stuffed vine leaves and vegetables)",
+   "name_local": "tolma / dolma",
+   "name_local_script": "տոլմա",
+   "category": "main",
+   "occasion": "everyday and feasts",
+   "story": "Vine leaves, cabbage or vegetables stuffed with minced meat or rice and herbs; Armenians, Turks, Azerbaijanis and others all claim it.",
+   "origin_claimed_by": [
+    "people:armenians",
+    "country:TR",
+    "country:AZ"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.fodors.com/news/photos/15-dishes-you-must-try-in-armenia",
+    "https://www.familysearch.org/en/blog/armenian-foods-to-try",
+    "https://en.wikipedia.org/wiki/Turkish_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ghapama",
+   "name_english": "Ghapama (stuffed pumpkin)",
+   "name_local": "ghapama",
+   "name_local_script": "ղափամա",
+   "category": "main",
+   "occasion": "Christmas, New Year",
+   "story": "A pumpkin filled with rice, dried fruit, nuts, cinnamon and honey and baked.",
+   "origin_claimed_by": [
+    "people:armenians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://armenia.travel/articles/explore-armenias-must-try-dishes/",
+    "https://www.fodors.com/news/photos/15-dishes-you-must-try-in-armenia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:khash",
+   "name_english": "Khash (trotter soup)",
+   "name_local": "khash",
+   "name_local_script": "խաշ",
+   "category": "soup",
+   "occasion": "winter mornings, gatherings",
+   "story": "Cow or sheep feet cooked overnight, eaten with garlic, dried lavash and toasts; eaten also in Georgia, Azerbaijan and Iran.",
+   "origin_claimed_by": [
+    "people:armenians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://armenia.travel/articles/explore-armenias-must-try-dishes/",
+    "https://www.fodors.com/news/photos/15-dishes-you-must-try-in-armenia"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:lavash",
+   "people_id": "people:armenians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:harees",
+   "people_id": "people:armenians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khorovats",
+   "people_id": "people:armenians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dolma",
+   "people_id": "people:armenians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ghapama",
+   "people_id": "people:armenians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khash",
+   "people_id": "people:armenians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

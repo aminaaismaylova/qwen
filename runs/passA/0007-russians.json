@@ -1,0 +1,278 @@
+{
+ "peoples": [
+  {
+   "id": "people:russians",
+   "name_english": "Russians",
+   "name_own_language": "Russkiye (Русские)",
+   "also_known_as": [],
+   "language": "Russian",
+   "religion_main": "Christianity (Russian Orthodox)",
+   "history_short": "East Slavic people of Russia; Russian communities also live across the former Soviet Union.",
+   "food_philosophy": "Soups, grains, rye bread, cabbage, mushrooms, berries and fermented foods for long winters; borrowed widely from the peoples of the empire.",
+   "meal_customs": "Soup as the first course at lunch; zakuski (cold starters) for guests; tea from the samovar.",
+   "festival_foods": [
+    "blini at Maslenitsa",
+    "kulich and paskha at Easter",
+    "Olivier salad at New Year"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Russian_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Russian_dishes",
+    "https://www.babbel.com/en/magazine/russian-cuisine",
+    "https://www.sbs.com.au/food/article/what-you-need-to-know-about-russian-food/2wjn6o6zv",
+    "https://globalvoices.org/2014/06/10/russian-cuisine-from-vinegret-to-kulich/print/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:shchi",
+   "name_english": "Shchi (cabbage soup)",
+   "name_local": "shchi",
+   "name_local_script": "щи",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Cabbage or sauerkraut soup, the main first course for over a thousand years, served with sour cream.",
+   "origin_claimed_by": [
+    "people:russians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Russian_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Russian_dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kasha",
+   "name_english": "Kasha (grain porridge)",
+   "name_local": "kasha",
+   "name_local_script": "каша",
+   "category": "porridge",
+   "occasion": "everyday",
+   "story": "Porridge of buckwheat, millet, barley or oats, eaten across Eastern Europe.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Russian_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Russian_dishes",
+    "https://www.babbel.com/en/magazine/russian-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pelmeni",
+   "name_english": "Pelmeni",
+   "name_local": "pelmeni",
+   "name_local_script": "пельмени",
+   "category": "dumplings",
+   "occasion": "everyday, winter",
+   "story": "Small dumplings of minced meat, linked with Siberia and the Urals; the dish has Asian roots.",
+   "origin_claimed_by": [
+    "people:russians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Russian_dishes",
+    "https://www.babbel.com/en/magazine/russian-cuisine",
+    "https://www.sbs.com.au/food/article/what-you-need-to-know-about-russian-food/2wjn6o6zv"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:blini",
+   "name_english": "Blini",
+   "name_local": "bliny",
+   "name_local_script": "блины",
+   "category": "pancakes",
+   "occasion": "Maslenitsa, everyday",
+   "story": "Thin yeasted pancakes, the food of the pre-Lent festival Maslenitsa.",
+   "origin_claimed_by": [
+    "people:russians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.babbel.com/en/magazine/russian-cuisine",
+    "https://www.sbs.com.au/food/article/what-you-need-to-know-about-russian-food/2wjn6o6zv"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pirozhki",
+   "name_english": "Pirozhki",
+   "name_local": "pirozhki",
+   "name_local_script": "пирожки",
+   "category": "pastry",
+   "occasion": "everyday",
+   "story": "Small baked or fried buns filled with meat, potato, cabbage or curd.",
+   "origin_claimed_by": [
+    "people:russians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Russian_dishes",
+    "https://www.babbel.com/en/magazine/russian-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:okroshka",
+   "name_english": "Okroshka (cold kvass soup)",
+   "name_local": "okroshka",
+   "name_local_script": "окрошка",
+   "category": "soup",
+   "occasion": "summer",
+   "story": "Cold soup of vegetables and meat in kvass or kefir, eaten in summer heat.",
+   "origin_claimed_by": [
+    "people:russians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Russian_dishes",
+    "https://www.babbel.com/en/magazine/russian-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:olivier-salad",
+   "name_english": "Olivier salad",
+   "name_local": "salat Olivye",
+   "name_local_script": "салат Оливье",
+   "category": "salad",
+   "occasion": "New Year",
+   "story": "Potato salad created in the 1860s by Lucien Olivier at Moscow's Hermitage restaurant; known abroad as Russian salad.",
+   "origin_claimed_by": [
+    "people:russians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Russian_dishes",
+    "https://www.babbel.com/en/magazine/russian-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:shashlik",
+   "name_english": "Shashlik",
+   "name_local": "shashlyk",
+   "name_local_script": "шашлык",
+   "category": "grill",
+   "occasion": "summer, outings",
+   "story": "Skewered marinated meat grilled outdoors, eaten across the Caucasus, Central Asia and Russia.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.expatica.com/ru/about/cuisine/summer-recipes-shashlik-and-its-side-dishes-104729",
+    "https://www.advantour.com/uzbekistan/dishes.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kulich",
+   "name_english": "Kulich (Easter bread)",
+   "name_local": "kulich",
+   "name_local_script": "кулич",
+   "category": "bread",
+   "occasion": "Easter",
+   "story": "Tall Easter bread blessed in church.",
+   "origin_claimed_by": [
+    "people:russians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://globalvoices.org/2014/06/10/russian-cuisine-from-vinegret-to-kulich/print/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:vinegret",
+   "name_english": "Vinegret (beet salad)",
+   "name_local": "vinegret",
+   "name_local_script": "винегрет",
+   "category": "salad",
+   "occasion": "everyday, holidays",
+   "story": "Salad of beets, potatoes, carrots and pickles with oil.",
+   "origin_claimed_by": [
+    "people:russians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://globalvoices.org/2014/06/10/russian-cuisine-from-vinegret-to-kulich/print/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:shchi",
+   "people_id": "people:russians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kasha",
+   "people_id": "people:russians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pelmeni",
+   "people_id": "people:russians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:blini",
+   "people_id": "people:russians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pirozhki",
+   "people_id": "people:russians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:okroshka",
+   "people_id": "people:russians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:olivier-salad",
+   "people_id": "people:russians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:shashlik",
+   "people_id": "people:russians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kulich",
+   "people_id": "people:russians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:vinegret",
+   "people_id": "people:russians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:borscht",
+   "people_id": "people:russians",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

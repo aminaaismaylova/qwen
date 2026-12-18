@@ -1,0 +1,197 @@
+{
+ "peoples": [
+  {
+   "id": "people:roma",
+   "name_english": "Roma",
+   "name_own_language": "Roma / Rroma (sing. Rom)",
+   "also_known_as": [
+    "Romani people",
+    "Sinti, Kale, Manouche and other branches"
+   ],
+   "language": "Romani (many dialects), plus the language of each country",
+   "religion_main": "Varies by country: Christianity (Orthodox, Catholic, Pentecostal) and Islam",
+   "history_short": "A people of north-west Indian origin who reached Europe around the 11th–14th centuries and now live in nearly every European country, often for centuries.",
+   "food_philosophy": "There is no single Romani cuisine: cooking follows the region where a community has lived for generations (Balkan, Turkish, Central European), with slow one-pot stews and soups that grew from cooking over embers in an iron cauldron. In many communities ritual purity rules shape who prepares food and how.",
+   "meal_customs": "Large shared family meals; hospitality to guests is central. Many traditional families avoid food prepared by non-Roma.",
+   "festival_foods": [
+    "stuffed peppers and sarma at holidays",
+    "feasts for weddings, baptisms and the patron saint's day"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romani_cuisine",
+    "https://www.finedininglovers.com/explore/articles/inside-culinary-traditions-roma-people",
+    "https://romi.hr/features/print/flavours-and-traditions-exploring-roma-cuisine",
+    "https://www.pastemagazine.com/food/i-am-the-first-generation/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sarma",
+   "name_english": "Sarma (stuffed cabbage or vine leaves)",
+   "name_local": "sarma",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "holidays, family feasts",
+   "story": "Leaves of pickled cabbage or vine rolled around minced meat and rice and cooked slowly; the name comes from Turkish 'wrapped'. Eaten across the Balkans, Turkey and by Roma communities.",
+   "origin_claimed_by": [
+    "country:TR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romani_cuisine",
+    "https://www.chasingthedonkey.com/balkan-food-best-serbian-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:goulash",
+   "name_english": "Goulash",
+   "name_local": "gulyás",
+   "name_local_script": "gulyás",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Paprika-spiced meat stew from the Hungarian plains, adopted widely in Central Europe; Roma cooks keep their own versions.",
+   "origin_claimed_by": [
+    "people:hungarians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romani_cuisine",
+    "https://romi.hr/features/print/flavours-and-traditions-exploring-roma-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:guvec",
+   "name_english": "Güveç / djuvech (meat and vegetable stew)",
+   "name_local": "güveç, đuveč",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Meat and vegetables slow-cooked in an earthenware pot, found from Turkey through the Balkans.",
+   "origin_claimed_by": [
+    "country:TR"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romani_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:shurpa",
+   "name_english": "Shurpa (meat soup)",
+   "name_local": "shurpa, şorba",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday, guests",
+   "story": "A hearty soup of fatty meat and vegetables, known from the Balkans to Central Asia.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romani_cuisine",
+    "https://www.advantour.com/uzbekistan/dishes.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:saviako",
+   "name_english": "Saviako (Romani filled pastry)",
+   "name_local": "saviako",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "festive",
+   "story": "A Romani pastry named in Romani cuisine sources.",
+   "origin_claimed_by": [
+    "people:roma"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romani_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pirogo",
+   "name_english": "Pirogo (Romani noodle-cheese cake)",
+   "name_local": "pirogo",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "festive",
+   "story": "A baked dessert of egg noodles, cottage cheese, eggs, raisins and walnuts.",
+   "origin_claimed_by": [
+    "people:roma"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romani_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:stuffed-peppers",
+   "name_english": "Stuffed peppers",
+   "name_local": "punjene paprike, sarmi od piperki",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "holidays",
+   "story": "Peppers filled with meat and rice and baked or simmered in tomato sauce, a holiday dish in many Balkan and Roma homes.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.finedininglovers.com/explore/articles/inside-culinary-traditions-roma-people"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sarma",
+   "people_id": "people:roma",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:goulash",
+   "people_id": "people:roma",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:guvec",
+   "people_id": "people:roma",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:shurpa",
+   "people_id": "people:roma",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:saviako",
+   "people_id": "people:roma",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pirogo",
+   "people_id": "people:roma",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:stuffed-peppers",
+   "people_id": "people:roma",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

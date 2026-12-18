@@ -1,0 +1,210 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-ashkenazi",
+   "name_english": "Ashkenazi Jews",
+   "name_own_language": "Ashkenazim (אשכנזים)",
+   "also_known_as": [
+    "Ashkenazic Jews"
+   ],
+   "language": "Yiddish (historically), Hebrew, and local languages",
+   "religion_main": "Judaism",
+   "history_short": "Jewish communities of the Rhineland that spread to Central and Eastern Europe; after migration and the Holocaust most now live in Israel and the Americas.",
+   "food_philosophy": "Food follows kashrut (no mixing of meat and milk) and the Sabbath, when cooking is not allowed, which created slow-cooked dishes; Eastern European cooking shows Slavic influence, Western cooking Alsatian and Austro-Hungarian.",
+   "meal_customs": "Friday-night Sabbath dinner with challah and soup; holiday meals follow the Jewish calendar.",
+   "festival_foods": [
+    "gefilte fish at Rosh Hashanah and Passover",
+    "latkes at Hanukkah",
+    "matzah ball soup at Passover",
+    "cholent on the Sabbath"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ashkenazi_Jewish_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Jewish_cuisine_dishes",
+    "https://www.myjewishlearning.com/article/ashkenazic-cuisine/",
+    "https://aish.com/what-is-ashkenazi-food/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:gefilte-fish",
+   "name_english": "Gefilte fish",
+   "name_local": "gefilte fish",
+   "name_local_script": "געפֿילטע פֿיש",
+   "category": "fish",
+   "occasion": "Sabbath, Rosh Hashanah, Passover",
+   "story": "Minced fish shaped into balls or loaves and poached; the name means 'stuffed fish'.",
+   "origin_claimed_by": [
+    "people:jews-ashkenazi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ashkenazi_Jewish_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Jewish_cuisine_dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cholent",
+   "name_english": "Cholent",
+   "name_local": "tsholnt",
+   "name_local_script": "טשאָלנט",
+   "category": "stew",
+   "occasion": "Sabbath lunch",
+   "story": "A stew of meat, beans and barley put on before the Sabbath and cooked slowly overnight; the Sephardi counterpart is hamin.",
+   "origin_claimed_by": [
+    "people:jews-ashkenazi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ashkenazi_Jewish_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Jewish_cuisine_dishes",
+    "https://www.myjewishlearning.com/article/ashkenazic-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:latkes",
+   "name_english": "Latkes (potato pancakes)",
+   "name_local": "latkes",
+   "name_local_script": "לאַטקעס",
+   "category": "fried",
+   "occasion": "Hanukkah",
+   "story": "Grated potato pancakes fried in oil, eaten with sour cream or apple sauce.",
+   "origin_claimed_by": [
+    "people:jews-ashkenazi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ashkenazi_Jewish_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Jewish_cuisine_dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kugel",
+   "name_english": "Kugel",
+   "name_local": "kugel",
+   "name_local_script": "קוגל",
+   "category": "casserole",
+   "occasion": "Sabbath, holidays",
+   "story": "Baked pudding of noodles or potato, savoury or sweet; began as a dish cooked on top of the cholent pot.",
+   "origin_claimed_by": [
+    "people:jews-ashkenazi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ashkenazi_Jewish_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Jewish_cuisine_dishes",
+    "https://www.myjewishlearning.com/article/ashkenazic-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bagel",
+   "name_english": "Bagel",
+   "name_local": "beygl",
+   "name_local_script": "בייגל",
+   "category": "bread",
+   "occasion": "breakfast",
+   "story": "Boiled then baked ring of yeast dough from Poland, brought to North America by Jewish immigrants.",
+   "origin_claimed_by": [
+    "people:jews-ashkenazi",
+    "country:PL"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Jewish_cuisine_dishes",
+    "https://www.myjewishlearning.com/article/ashkenazic-cuisine/",
+    "https://aish.com/what-is-ashkenazi-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:matzah-ball-soup",
+   "name_english": "Matzah ball soup",
+   "name_local": "kneydlekh",
+   "name_local_script": "קניידלעך",
+   "category": "soup",
+   "occasion": "Passover, Sabbath",
+   "story": "Chicken soup with dumplings of matzah meal; the traditional Passover soup.",
+   "origin_claimed_by": [
+    "people:jews-ashkenazi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ashkenazi_Jewish_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Jewish_cuisine_dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:challah",
+   "name_english": "Challah",
+   "name_local": "khale",
+   "name_local_script": "חלה",
+   "category": "bread",
+   "occasion": "Sabbath, holidays",
+   "story": "Braided egg bread blessed at the Sabbath and holiday table.",
+   "origin_claimed_by": [
+    "people:jews-ashkenazi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Jewish_cuisine_dishes"
+   ],
+   "basis": "general_knowledge"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:gefilte-fish",
+   "people_id": "people:jews-ashkenazi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cholent",
+   "people_id": "people:jews-ashkenazi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:latkes",
+   "people_id": "people:jews-ashkenazi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kugel",
+   "people_id": "people:jews-ashkenazi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bagel",
+   "people_id": "people:jews-ashkenazi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:matzah-ball-soup",
+   "people_id": "people:jews-ashkenazi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:challah",
+   "people_id": "people:jews-ashkenazi",
+   "is_origin_claim": true,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

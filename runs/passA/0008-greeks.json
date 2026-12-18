@@ -1,0 +1,208 @@
+{
+ "peoples": [
+  {
+   "id": "people:greeks",
+   "name_english": "Greeks",
+   "name_own_language": "Éllines (Έλληνες)",
+   "also_known_as": [
+    "Hellenes"
+   ],
+   "language": "Greek",
+   "religion_main": "Christianity (Greek Orthodox)",
+   "history_short": "People of Greece and Cyprus with ancient communities around the eastern Mediterranean and Black Sea, and a large diaspora in the US, Australia, Germany and Canada.",
+   "food_philosophy": "Olive oil, herbs, vegetables, pulses and fish; baked rather than fried, with few heavy sauces; food is shared.",
+   "meal_customs": "Long shared meals; mezedes with drinks; fasting periods of the Orthodox calendar give many plant-based dishes.",
+   "festival_foods": [
+    "lamb and magiritsa at Easter",
+    "vasilopita at New Year"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visitgreece.gr/blog/travel-tips/623/introduction-to-greek-cuisine/",
+    "https://amp.cnn.com/cnn/travel/best-greek-food-dishes",
+    "https://www.roughguides.com/article/11-greek-foods-you-need-to-try/",
+    "https://theculturetrip.com/europe/greece/articles/12-delicious-greek-dishes-you-have-to-try"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:moussaka",
+   "name_english": "Moussaka",
+   "name_local": "mousakás",
+   "name_local_script": "μουσακάς",
+   "category": "main",
+   "occasion": "Sunday, family",
+   "story": "Layered aubergine, spiced meat sauce, potato and béchamel; versions are also found in Turkey, the Balkans and the Middle East.",
+   "origin_claimed_by": [
+    "people:greeks",
+    "country:TR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/best-greek-food-dishes",
+    "https://www.roughguides.com/article/11-greek-foods-you-need-to-try/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:souvlaki",
+   "name_english": "Souvlaki",
+   "name_local": "souvláki",
+   "name_local_script": "σουβλάκι",
+   "category": "grill",
+   "occasion": "street food",
+   "story": "Small skewers of pork or chicken, on the stick or wrapped in pita with tzatziki.",
+   "origin_claimed_by": [
+    "people:greeks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/best-greek-food-dishes",
+    "https://www.roughguides.com/article/11-greek-foods-you-need-to-try/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:spanakopita",
+   "name_english": "Spanakopita",
+   "name_local": "spanakópita",
+   "name_local_script": "σπανακόπιτα",
+   "category": "pie",
+   "occasion": "everyday, fasting",
+   "story": "Spinach and feta pie in phyllo.",
+   "origin_claimed_by": [
+    "people:greeks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/best-greek-food-dishes",
+    "https://www.roughguides.com/article/11-greek-foods-you-need-to-try/",
+    "https://theculturetrip.com/europe/greece/articles/12-delicious-greek-dishes-you-have-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fasolada",
+   "name_english": "Fasolada (bean soup)",
+   "name_local": "fasoláda",
+   "name_local_script": "φασολάδα",
+   "category": "soup",
+   "occasion": "everyday, fasting",
+   "story": "White bean soup with tomato and olive oil, which fed people during the wartime occupation.",
+   "origin_claimed_by": [
+    "people:greeks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/best-greek-food-dishes",
+    "https://www.roughguides.com/article/11-greek-foods-you-need-to-try/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tzatziki",
+   "name_english": "Tzatziki",
+   "name_local": "tzatzíki",
+   "name_local_script": "τζατζίκι",
+   "category": "dip",
+   "occasion": "with grilled meat",
+   "story": "Yoghurt with cucumber, garlic, olive oil and mint.",
+   "origin_claimed_by": [
+    "people:greeks",
+    "country:TR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/best-greek-food-dishes",
+    "https://www.roughguides.com/article/11-greek-foods-you-need-to-try/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:avgolemono",
+   "name_english": "Avgolemono",
+   "name_local": "avgolémono",
+   "name_local_script": "αυγολέμονο",
+   "category": "sauce/soup",
+   "occasion": "everyday, Easter",
+   "story": "Egg-and-lemon sauce for meat and fish, or a soup on its own.",
+   "origin_claimed_by": [
+    "people:greeks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/best-greek-food-dishes",
+    "https://www.roughguides.com/article/11-greek-foods-you-need-to-try/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:baklava",
+   "name_english": "Baklava",
+   "name_local": "baklavas / baklava",
+   "name_local_script": "μπακλαβάς",
+   "category": "dessert",
+   "occasion": "holidays, celebrations",
+   "story": "Layers of thin pastry with chopped nuts soaked in syrup or honey; Turks, Greeks and others claim it.",
+   "origin_claimed_by": [
+    "country:TR",
+    "people:greeks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turkish_cuisine",
+    "https://www.barcelo.com/guia-turismo/en/turkey/istanbul/things-to-do/typical-turkish-food/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:moussaka",
+   "people_id": "people:greeks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:souvlaki",
+   "people_id": "people:greeks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:spanakopita",
+   "people_id": "people:greeks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fasolada",
+   "people_id": "people:greeks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tzatziki",
+   "people_id": "people:greeks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:avgolemono",
+   "people_id": "people:greeks",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:baklava",
+   "people_id": "people:greeks",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
