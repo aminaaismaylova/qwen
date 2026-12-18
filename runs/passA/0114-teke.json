@@ -1,0 +1,40 @@
+{
+ "peoples": [
+  {
+   "id": "people:teke",
+   "name_english": "Teke",
+   "name_own_language": "Bateke",
+   "also_known_as": [],
+   "language": "Teke languages",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Bantu people of the Teke Plateaux in the Republic of Congo, DR Congo and south-eastern Gabon, heirs of the Tio kingdom (Makoko).",
+   "food_philosophy": "Tubers (cassava, yam, potato), with hunting, fishing and trade; detailed Teke food studies were not found.",
+   "meal_customs": "Shared cassava dishes.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Teke_people",
+    "https://ueaeprints.uea.ac.uk/id/eprint/67911/1/James_Green_-_Material_Values_of_the_Teke_Peoples_of_West_Central_Africa_Complete_5_31_18.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:chikwangue",
+   "people_id": "people:teke",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:saka-saka",
+   "people_id": "people:teke",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

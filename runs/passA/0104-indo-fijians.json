@@ -1,0 +1,104 @@
+{
+ "peoples": [
+  {
+   "id": "people:indo-fijians",
+   "name_english": "Indo-Fijians",
+   "name_own_language": "Fiji Indians",
+   "also_known_as": [
+    "Girmitiya descendants"
+   ],
+   "language": "Fiji Hindi, English",
+   "religion_main": "Hinduism, Islam, Christianity",
+   "history_short": "Descendants of indentured labourers (girmitiya) brought from India to Fiji's sugar plantations from 1879, with large communities in Australia, New Zealand, the US and Canada after the coups of 1987 and 2000.",
+   "food_philosophy": "Curries and roti changed over a century by Pacific ingredients: coconut, local fish and clams, Fijian curry powder.",
+   "meal_customs": "Rice, dhal and a curry daily; masala tea in most homes.",
+   "festival_foods": [
+    "duck and goat curry at parties and Diwali"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fijian_cuisine",
+    "https://www.sbs.com.au/food/recipe/indo-fijian-fish-curry/sc4pgbzpx",
+    "https://www.lacademie.com/fijian-foods/",
+    "https://www.sbs.com.au/food/recipe/sigatoka-club-nakai-curry-and-roti/c8ctsjy07"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:fiji-roti-curry",
+   "name_english": "Roti and curry",
+   "name_local": "roti",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "breakfast, lunch",
+   "story": "Soft roti with goat, chicken or vegetable curry; brought by Indian immigrants and adapted.",
+   "origin_claimed_by": [
+    "people:indo-fijians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fijian_cuisine",
+    "https://www.sbs.com.au/food/recipe/sigatoka-club-nakai-curry-and-roti/c8ctsjy07"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fish-suruwa",
+   "name_english": "Fish suruwa (coconut fish curry)",
+   "name_local": "suruwa",
+   "name_local_script": null,
+   "category": "curry",
+   "occasion": "everyday",
+   "story": "Fish in thin curry gravy, often with coconut, curry leaves and mustard seeds.",
+   "origin_claimed_by": [
+    "people:indo-fijians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/recipe/indo-fijian-fish-curry/sc4pgbzpx",
+    "https://www.lacademie.com/fijian-foods/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fiji-goat-curry",
+   "name_english": "Goat curry (Fiji style)",
+   "name_local": "bakra curry",
+   "name_local_script": null,
+   "category": "curry",
+   "occasion": "parties",
+   "story": "Goat curry, a staple of Indo-Fijian festive meals.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.lacademie.com/fijian-foods/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:fiji-roti-curry",
+   "people_id": "people:indo-fijians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fish-suruwa",
+   "people_id": "people:indo-fijians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fiji-goat-curry",
+   "people_id": "people:indo-fijians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

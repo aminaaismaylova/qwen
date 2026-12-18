@@ -1,0 +1,61 @@
+{
+ "peoples": [
+  {
+   "id": "people:toubou",
+   "name_english": "Toubou",
+   "name_own_language": "Tedaga / Dazaga",
+   "also_known_as": [
+    "Tubu",
+    "Teda",
+    "Daza"
+   ],
+   "language": "Tedaga, Dazaga",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Saharan people of the Tibesti and Ennedi (northern Chad), southern Libya and north-east Niger; camel herders and oasis farmers.",
+   "food_philosophy": "Dates in spring and summer, milk products in late summer and autumn, gathered wild fruits and seeds in winter.",
+   "meal_customs": "Hospitality of milk and dates; oasis gardens of dates, grain and legumes.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toubou_people",
+    "https://joshuaproject.net/people_groups/print/15316/LY",
+    "https://countrystudies.us/chad/23.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dates-toubou",
+   "name_english": "Dates",
+   "name_local": "tamar",
+   "name_local_script": null,
+   "category": "fruit",
+   "occasion": "spring and summer staple",
+   "story": "Dates from oasis palms, the main food of the warm season.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://joshuaproject.net/people_groups/print/15316/LY"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dates-toubou",
+   "people_id": "people:toubou",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:camel-milk",
+   "people_id": "people:toubou",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

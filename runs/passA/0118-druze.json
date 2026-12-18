@@ -1,0 +1,99 @@
+{
+ "peoples": [
+  {
+   "id": "people:druze",
+   "name_english": "Druze",
+   "name_own_language": "Al-Muwaḥḥidūn / Durūz (الدروز)",
+   "also_known_as": [
+    "Bani Maʿruf"
+   ],
+   "language": "Arabic",
+   "religion_main": "Druze faith",
+   "history_short": "Arabic-speaking religious community of Mount Lebanon, Jabal al-Arab (Suwayda) in Syria, the Galilee and Carmel in Israel, and the Golan Heights; linked here as a self-identified people.",
+   "food_philosophy": "Levantine seasonal cooking: wheat and bulgur, olive oil, herbs, yogurt and kishk; meat once for special occasions.",
+   "meal_customs": "Thin Druze pita baked by women on the domed saj; hospitality to every guest.",
+   "festival_foods": [
+    "mansaf at weddings and feasts",
+    "kishk soup in winter"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.israel21c.org/?p=100029",
+    "https://www.tabletmag.com/sections/food/articles/taste-of-druze-cuisine",
+    "https://www.foodrepublic.com/2015/03/18/eating-druze-seasonal-cooking-is-a-virtue-in-galilee-the-tuscany-of-israel",
+    "https://huffingtonpost.co.uk/amp/entry/dining-with-the-druze_b_6457796"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:druze-pita",
+   "name_english": "Druze pita (saj bread)",
+   "name_local": "khubz saj",
+   "name_local_script": "خبز صاج",
+   "category": "bread",
+   "occasion": "every day",
+   "story": "Very thin bread baked on a domed saj, often with labneh or za'atar.",
+   "origin_claimed_by": [
+    "people:druze"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.foodrepublic.com/2015/03/18/eating-druze-seasonal-cooking-is-a-virtue-in-galilee-the-tuscany-of-israel",
+    "https://huffingtonpost.co.uk/amp/entry/dining-with-the-druze_b_6457796"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kishk-soup",
+   "name_english": "Kishk soup",
+   "name_local": "kishk",
+   "name_local_script": "كشك",
+   "category": "soup",
+   "occasion": "winter",
+   "story": "Soup of fermented bulgur and yogurt powder.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.israel21c.org/?p=100029"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:druze-pita",
+   "people_id": "people:druze",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mansaf",
+   "people_id": "people:druze",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kibbeh",
+   "people_id": "people:druze",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dolma",
+   "people_id": "people:druze",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kishk-soup",
+   "people_id": "people:druze",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

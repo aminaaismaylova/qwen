@@ -1,0 +1,101 @@
+{
+ "peoples": [
+  {
+   "id": "people:yazidis",
+   "name_english": "Yazidis",
+   "name_own_language": "Êzîdî",
+   "also_known_as": [
+    "Ezidis"
+   ],
+   "language": "Kurmanji (Kurdish), Arabic",
+   "religion_main": "Yazidism",
+   "history_short": "Ethno-religious people of Sinjar and Shekhan in northern Iraq, with communities in Armenia, Georgia, Syria, Turkey and Germany; survivors of the 2014 genocide by ISIS. Linked here by self-identification, with no parent.",
+   "food_philosophy": "Bulgur, lamb, rice and kubba; festival dishes cooked in big pots for the community.",
+   "meal_customs": "Shared festival meals; food keeps displaced families connected to Sinjar.",
+   "festival_foods": [
+    "smat at festivals",
+    "lamb tashrib and meat pie at Sere Sal (New Year)",
+    "sour kubbah at Ezi Feast"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://journalofethnicfoods.biomedcentral.com/track/pdf/10.1186/s42779-019-0038-y",
+    "https://www.npr.org/sections/thesalt/2018/04/15/600242825/for-yazidis-in-u-s-new-year-holiday-brings-taste-of-lamb-and-the-home-they-fled",
+    "https://www.sbs.com.au/food/article/2021/04/15/feels-home-yazidi-pie-filled-memories-new-year-iraq",
+    "https://shafaq.com/en/Report/Between-ritual-and-remembrance-Yazidis-mark-Ezi-Feast"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:smat",
+   "name_english": "Smat (festival bulgur)",
+   "name_local": "smat",
+   "name_local_script": null,
+   "category": "grain",
+   "occasion": "festivals",
+   "story": "Bulgur, meat, chickpeas and onion cooked in a big pot over open fire.",
+   "origin_claimed_by": [
+    "people:yazidis"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://journalofethnicfoods.biomedcentral.com/track/pdf/10.1186/s42779-019-0038-y"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:yazidi-new-year-pie",
+   "name_english": "New Year meat pie",
+   "name_local": "kiliçe",
+   "name_local_script": null,
+   "category": "pie",
+   "occasion": "Sere Sal",
+   "story": "Meat pie baked for the Yazidi New Year.",
+   "origin_claimed_by": [
+    "people:yazidis"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.sbs.com.au/food/article/2021/04/15/feels-home-yazidi-pie-filled-memories-new-year-iraq"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:smat",
+   "people_id": "people:yazidis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tashrib",
+   "people_id": "people:yazidis",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:yazidi-new-year-pie",
+   "people_id": "people:yazidis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kibbeh",
+   "people_id": "people:yazidis",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dolma",
+   "people_id": "people:yazidis",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

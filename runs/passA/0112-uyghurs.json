@@ -1,0 +1,137 @@
+{
+ "peoples": [
+  {
+   "id": "people:uyghurs",
+   "name_english": "Uyghurs",
+   "name_own_language": "Uyghurlar (ئۇيغۇرلار)",
+   "also_known_as": [],
+   "language": "Uyghur",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Turkic people of the oases of the Tarim Basin and Turpan in Xinjiang (China), with communities in Kazakhstan, Kyrgyzstan, Uzbekistan, Turkey and beyond.",
+   "food_philosophy": "Lamb, wheat noodles and nan from the tunur oven, rice polo, fruit and nuts of the oases; halal.",
+   "meal_customs": "Polo eaten by hand; tea and nan offered to every guest; dastikhan spread for guests.",
+   "festival_foods": [
+    "polo at weddings and banquets"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Uyghur_cuisine",
+    "https://www.saveur.com/uyghur-western-chinese-food",
+    "https://learningenglish.voanews.com/a/uyghur-food-in-america/3978852.html",
+    "https://dcist.com/story/17/01/26/uyghur-cuisine-explainer"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:polo",
+   "name_english": "Polo (Uyghur pilaf)",
+   "name_local": "polu",
+   "name_local_script": "پولۇ",
+   "category": "rice",
+   "occasion": "weddings, banquets",
+   "story": "Rice with carrots, onion and lamb, sometimes raisins or apricots; Uyghur form of the Central Asian pilaf.",
+   "origin_claimed_by": [
+    "people:uyghurs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Uyghur_cuisine",
+    "https://learningenglish.voanews.com/a/uyghur-food-in-america/3978852.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kawap",
+   "name_english": "Kawap (kebabs)",
+   "name_local": "kawap",
+   "name_local_script": "كاۋاپ",
+   "category": "grilled meat",
+   "occasion": "street food",
+   "story": "Spiced lamb skewers grilled over fire; tunur kawap is roasted in the clay oven.",
+   "origin_claimed_by": [
+    "people:uyghurs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Uyghur_cuisine",
+    "https://dcist.com/story/17/01/26/uyghur-cuisine-explainer"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:uyghur-nan",
+   "name_english": "Uyghur nan",
+   "name_local": "nan",
+   "name_local_script": "نان",
+   "category": "bread",
+   "occasion": "every meal",
+   "story": "Flatbreads from the tunur oven (girde, hemek, toqach); one of the oldest parts of the cuisine.",
+   "origin_claimed_by": [
+    "people:uyghurs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Uyghur_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:qatlama",
+   "name_english": "Qatlama (layered bread)",
+   "name_local": "qatlima",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Pan-fried layered bread.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Uyghur_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:polo",
+   "people_id": "people:uyghurs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lagman",
+   "people_id": "people:uyghurs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:samsa",
+   "people_id": "people:uyghurs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kawap",
+   "people_id": "people:uyghurs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:uyghur-nan",
+   "people_id": "people:uyghurs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:qatlama",
+   "people_id": "people:uyghurs",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

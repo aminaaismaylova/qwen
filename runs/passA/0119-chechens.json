@@ -1,0 +1,106 @@
+{
+ "peoples": [
+  {
+   "id": "people:chechens",
+   "name_english": "Chechens",
+   "name_own_language": "Noxçiy (Нохчий)",
+   "also_known_as": [
+    "Nokhchi"
+   ],
+   "language": "Chechen",
+   "religion_main": "Islam (Sunni, Sufi)",
+   "history_short": "Indigenous Nakh people of the North Caucasus (Chechnya), deported to Kazakhstan in 1944 and returned from 1957; diaspora in Jordan, Turkey, Kazakhstan and Europe.",
+   "food_philosophy": "Simple, filling mountain dishes: boiled meat, dough dumplings, garlic sauces, cheese and pumpkin.",
+   "meal_customs": "Guests honoured with meat and galnash; elders served first.",
+   "festival_foods": [
+    "zhizhig galnash at feasts"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chechen_cuisine",
+    "https://en.wikipedia.org/wiki/Zhizhig-galnash",
+    "https://www.saveur.com/recipes/zhizhig-galnash-beefy-chechen-noodles"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:zhizhig-galnash",
+   "name_english": "Zhizhig galnash",
+   "name_local": "zhizhig-galnash",
+   "name_local_script": "жижиг-галнаш",
+   "category": "main",
+   "occasion": "everyday, feasts",
+   "story": "Boiled meat with flour dumplings, broth and garlic sauce; the national dish.",
+   "origin_claimed_by": [
+    "people:chechens"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chechen_cuisine",
+    "https://en.wikipedia.org/wiki/Zhizhig-galnash",
+    "https://www.saveur.com/recipes/zhizhig-galnash-beefy-chechen-noodles"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chepalgash",
+   "name_english": "Chepalgash",
+   "name_local": "chepalgash",
+   "name_local_script": "чепалгаш",
+   "category": "bread",
+   "occasion": "everyday, mourning",
+   "story": "Thin flatbread filled with cottage cheese and wild garlic, soaked in butter; Chechen and Ingush.",
+   "origin_claimed_by": [
+    "people:chechens",
+    "people:ingush"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chechen_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:khingalsh",
+   "name_english": "Khingalsh (pumpkin pie)",
+   "name_local": "khingalsh",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "autumn",
+   "story": "Flatbread filled with sweet pumpkin.",
+   "origin_claimed_by": [
+    "people:chechens"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chechen_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:zhizhig-galnash",
+   "people_id": "people:chechens",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chepalgash",
+   "people_id": "people:chechens",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khingalsh",
+   "people_id": "people:chechens",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

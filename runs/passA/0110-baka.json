@@ -1,0 +1,77 @@
+{
+ "peoples": [
+  {
+   "id": "people:baka",
+   "name_english": "Baka",
+   "name_own_language": "Baka",
+   "also_known_as": [],
+   "language": "Baka",
+   "religion_main": "Traditional beliefs (Jengi), Christianity",
+   "history_short": "Forest people of south-eastern Cameroon, northern Gabon and the Republic of Congo, recognised as Indigenous; access to forest is shrinking through logging concessions.",
+   "food_philosophy": "Wild yams, honey, game, fish, leaves, nuts and insects, now alongside farmed plantain and cassava and bought rice.",
+   "meal_customs": "Long forest trips in the dry season to collect wild yams; men gather honey.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://openknowledge.fao.org/server/api/core/bitstreams/b4f735d8-7008-423c-b28a-300ab920c241/content/src/html/sec1_3.html",
+    "https://openknowledge.fao.org/server/api/core/bitstreams/b4f735d8-7008-423c-b28a-300ab920c241/content/src/html/sec1_2.html",
+    "https://edepot.wur.nl/519348"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:wild-yams",
+   "name_english": "Wild yams",
+   "name_local": "ngbe",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "dry season",
+   "story": "Wild yam tubers dug in the forest, roasted or boiled.",
+   "origin_claimed_by": [
+    "people:baka"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://openknowledge.fao.org/server/api/core/bitstreams/b4f735d8-7008-423c-b28a-300ab920c241/content/src/html/sec1_3.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3868657"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:forest-honey",
+   "name_english": "Wild forest honey",
+   "name_local": "poki",
+   "name_local_script": null,
+   "category": "honey",
+   "occasion": "minor dry season",
+   "story": "Honey from wild bees gathered by men in the forest.",
+   "origin_claimed_by": [
+    "people:baka"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://openknowledge.fao.org/server/api/core/bitstreams/b4f735d8-7008-423c-b28a-300ab920c241/content/src/html/sec1_2.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:wild-yams",
+   "people_id": "people:baka",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:forest-honey",
+   "people_id": "people:baka",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

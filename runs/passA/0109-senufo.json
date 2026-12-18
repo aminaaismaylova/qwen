@@ -1,0 +1,64 @@
+{
+ "peoples": [
+  {
+   "id": "people:senufo",
+   "name_english": "Senufo",
+   "name_own_language": "Senambele",
+   "also_known_as": [
+    "Siena"
+   ],
+   "language": "Senufo languages",
+   "religion_main": "Traditional religion (Poro society), Islam, Christianity",
+   "history_short": "Gur-speaking farmers of northern Côte d'Ivoire (Korhogo), south-eastern Mali (Sikasso) and western Burkina Faso, famous for the Poro initiation society and art.",
+   "food_philosophy": "Cereal porridge with vegetable sauces of okra, eggplant and shea butter; yams; honey as sweetener.",
+   "meal_customs": "Shared tô from a common dish; farming work groups fed communally.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://spurlock.illinois.edu/exhibits/online/senufo/food1.html",
+    "https://en.wikipedia.org/wiki/Senufo_people",
+    "https://spurlock.illinois.edu/exhibits/online/senufo/occupations1.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:fonio",
+   "name_english": "Fonio",
+   "name_local": "fonio",
+   "name_local_script": null,
+   "category": "grain",
+   "occasion": "everyday",
+   "story": "Tiny ancient West African grain cooked like couscous; Guinea grows most of the world's fonio.",
+   "origin_claimed_by": [
+    "country:GN",
+    "country:ML",
+    "country:BF"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://spurlock.illinois.edu/exhibits/online/senufo/occupations1.html",
+    "https://en.wikipedia.org/wiki/Cuisine_of_Guinea"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:to",
+   "people_id": "people:senufo",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fonio",
+   "people_id": "people:senufo",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

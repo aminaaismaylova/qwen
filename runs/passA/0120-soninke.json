@@ -1,0 +1,44 @@
+{
+ "peoples": [
+  {
+   "id": "people:soninke",
+   "name_english": "Soninke",
+   "name_own_language": "Soninkara / Sarakholle",
+   "also_known_as": [
+    "Sarakole",
+    "Marka"
+   ],
+   "language": "Soninke",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Mande people, heirs of the ancient Ghana Empire (Wagadu), in western Mali (Kayes), eastern Senegal and southern Mauritania; long tradition of migration to France.",
+   "food_philosophy": "Cereal-based farming food of millet, sorghum, rice and groundnuts; Soninke-specific dishes not documented in the sources found.",
+   "meal_customs": "Shared bowl meals; remittances from migrants feed home villages.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK2003_29.pdf",
+    "https://en.wikipedia.org/wiki/Soninke_people",
+    "https://afrique.le360.ma/culture/mali-darachides-et-de-fonio-le-djouka-se-mange-a-toutes-les-sauces_SMQWIX7LR5HFZG4PLXWTIULGPU/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:to",
+   "people_id": "people:soninke",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mafe",
+   "people_id": "people:soninke",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

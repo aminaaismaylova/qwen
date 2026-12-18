@@ -1,0 +1,53 @@
+{
+ "peoples": [
+  {
+   "id": "people:kissi",
+   "name_english": "Kissi",
+   "name_own_language": "Kisi",
+   "also_known_as": [],
+   "language": "Kissi",
+   "religion_main": "Traditional beliefs, Christianity, Islam",
+   "history_short": "Mel-speaking rice farmers of the forest borderlands of Guinea (Guéckédou), Sierra Leone (Kailahun) and Liberia (Lofa).",
+   "food_philosophy": "Rice as staple, grown in swamps and on hillsides, with groundnuts, cassava leaves and vegetables; Kissi-specific dishes are not documented in the sources found.",
+   "meal_customs": "Rice with every meal.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.joshuaproject.net/people_groups/15046/SL",
+    "https://en.wikipedia.org/wiki/Kissi_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cassava-leaf-stew",
+   "name_english": "Cassava leaf stew",
+   "name_local": "plasas",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Pounded cassava leaves cooked in palm oil with fish or meat, eaten with rice; a primary staple in Sierra Leone.",
+   "origin_claimed_by": [
+    "country:SL",
+    "country:LR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sierra_Leonean_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cassava-leaf-stew",
+   "people_id": "people:kissi",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

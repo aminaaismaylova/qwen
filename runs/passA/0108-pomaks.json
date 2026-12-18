@@ -1,0 +1,78 @@
+{
+ "peoples": [
+  {
+   "id": "people:pomaks",
+   "name_english": "Pomaks",
+   "name_own_language": "Pomatsi / Pomaklar",
+   "also_known_as": [],
+   "language": "Bulgarian (Rhodope dialects), Greek, Turkish",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Bulgarian-speaking Muslims of the Rhodope mountains in Bulgaria, Greek Thrace and Turkey; self-identification varies (Pomak, Bulgarian, Turkish).",
+   "food_philosophy": "Rhodope mountain food of potatoes, beans, rice pies and dairy; Pomak-specific attribution of dishes is only weakly documented.",
+   "meal_customs": "Shared family baking in the saç; village fairs.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Patatnik",
+    "https://theculturetrip.com/europe/bulgaria/articles/a-regional-guide-to-bulgarian-cuisine",
+    "https://bulgariandialectology.berkeley.edu/thematic-content/banitsa-rice"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:patatnik",
+   "name_english": "Patatnik",
+   "name_local": "пататник",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Grated potatoes, onions and mild mint baked slowly, from the Rhodopes.",
+   "origin_claimed_by": [
+    "country:BG"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Patatnik",
+    "https://theculturetrip.com/europe/bulgaria/articles/a-regional-guide-to-bulgarian-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:klin",
+   "name_english": "Klin (rice banitsa)",
+   "name_local": "клин",
+   "name_local_script": null,
+   "category": "pie",
+   "occasion": "holidays",
+   "story": "Rhodope pie of pastry with rice, milk and eggs.",
+   "origin_claimed_by": [
+    "country:BG"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://theculturetrip.com/europe/bulgaria/articles/a-regional-guide-to-bulgarian-cuisine",
+    "https://bulgariandialectology.berkeley.edu/thematic-content/banitsa-rice"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:patatnik",
+   "people_id": "people:pomaks",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:klin",
+   "people_id": "people:pomaks",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

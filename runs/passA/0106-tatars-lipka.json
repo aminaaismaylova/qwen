@@ -1,0 +1,97 @@
+{
+ "peoples": [
+  {
+   "id": "people:tatars-lipka",
+   "name_english": "Lipka Tatars",
+   "name_own_language": "Lipka Tatarlar / Tatarzy polscy",
+   "also_known_as": [
+    "Polish-Lithuanian Tatars"
+   ],
+   "language": "Polish, Belarusian, Lithuanian (Tatar language lost)",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Tatars settled in the Grand Duchy of Lithuania from the 14th century as soldiers; communities in Podlasie (Kruszyniany, Bohoniki), Lithuania and Belarus.",
+   "food_philosophy": "Dumplings and layered pies kept for centuries alongside Polish and Lithuanian food; no pork.",
+   "meal_customs": "Feasts after mosque holidays; food sold by Tatar farms to visitors.",
+   "festival_foods": [
+    "pierekaczewnik at weddings and Eid"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://tonic.vice.com/en/article/pawymv/polands-tatar-food-is-a-dumpling-wonderland",
+    "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/pierekaczewnik/",
+    "https://culture.pl/en/article/the-food-of-eastern-poland",
+    "https://visit.podlaskie.eu/en/tourism/taste-podlaskie"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:tatars"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pierekaczewnik",
+   "name_english": "Pierekaczewnik",
+   "name_local": "pierekaczewnik",
+   "name_local_script": null,
+   "category": "pie",
+   "occasion": "holidays",
+   "story": "Snail-shaped pie of thin rolled dough layers with meat or sweet filling, baked two hours; EU Traditional Speciality Guaranteed.",
+   "origin_claimed_by": [
+    "people:tatars-lipka"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/pierekaczewnik/",
+    "https://culture.pl/en/article/the-food-of-eastern-poland",
+    "https://visit.podlaskie.eu/en/tourism/taste-podlaskie"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kolduny-tatarskie",
+   "name_english": "Tatar kołduny",
+   "name_local": "kołduny tatarskie",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "everyday",
+   "story": "Small meat dumplings cooked in broth.",
+   "origin_claimed_by": [
+    "people:tatars-lipka"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://tonic.vice.com/en/article/pawymv/polands-tatar-food-is-a-dumpling-wonderland",
+    "https://culture.pl/en/article/the-food-of-eastern-poland"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pierekaczewnik",
+   "people_id": "people:tatars-lipka",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kolduny-tatarskie",
+   "people_id": "people:tatars-lipka",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cheburek",
+   "people_id": "people:tatars-lipka",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:manti",
+   "people_id": "people:tatars-lipka",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

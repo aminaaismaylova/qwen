@@ -1,0 +1,81 @@
+{
+ "peoples": [
+  {
+   "id": "people:huwala",
+   "name_english": "Huwala",
+   "name_own_language": "Al-Hawala (الهولة)",
+   "also_known_as": [],
+   "language": "Arabic (Gulf), historically Persian",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Sunni Arab families who lived on the Persian coast of the Gulf and returned to Bahrain, Qatar and the UAE; Gulf cuisine with Persian influence.",
+   "food_philosophy": "Gulf rice dishes with Persian and Indian spice, dried lime, fish and dates; Huwala-specific dishes are not documented in the sources found.",
+   "meal_customs": "Shared tray meals and coffee hospitality.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bahraini_cuisine",
+    "https://www.afar.com/places/haji-gatwa-manama",
+    "https://en.wikipedia.org/wiki/Kuwaiti_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mahyawa",
+   "name_english": "Mahyawa (fermented fish sauce)",
+   "name_local": "mahyawa",
+   "name_local_script": "مهياوة",
+   "category": "condiment",
+   "occasion": "breakfast",
+   "story": "Fermented fish sauce of southern Iran, eaten on flatbread in Bahrain and Kuwait.",
+   "origin_claimed_by": [
+    "country:IR"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bahraini_cuisine",
+    "https://www.afar.com/places/haji-gatwa-manama",
+    "https://en.wikipedia.org/wiki/Kuwaiti_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:machboos",
+   "name_english": "Machboos",
+   "name_local": "majbūs",
+   "name_local_script": "مجبوس",
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "Spiced rice with meat or fish; national dish of Bahrain and shared across the Gulf.",
+   "origin_claimed_by": [
+    "country:BH",
+    "country:KW",
+    "country:QA",
+    "country:AE"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bahraini_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mahyawa",
+   "people_id": "people:huwala",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:machboos",
+   "people_id": "people:huwala",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

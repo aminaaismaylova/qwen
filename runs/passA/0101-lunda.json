@@ -1,0 +1,80 @@
+{
+ "peoples": [
+  {
+   "id": "people:lunda",
+   "name_english": "Lunda",
+   "name_own_language": "Aruund / Alunda",
+   "also_known_as": [],
+   "language": "Lunda (Chilunda), Ruund",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Bantu people of the former Lunda Empire (Mwata Yamvo), in north-west Zambia (Mwinilunga), north-east Angola (Lunda Norte and Sul) and south-west DR Congo.",
+   "food_philosophy": "'We are cassava eaters': cassava flour for nshima, with leaves, maize, sweet potato and pumpkin; shifting cultivation.",
+   "meal_customs": "Nshima eaten by hand with relish from a shared dish.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.fao.org/4/ad012e/AD012E12.htm",
+    "https://www.aegis-eu.org/archive/ecas4/ecas-4/panels/61-80/panel-74/Iva-Pesa-Full-paper.pdf",
+    "https://en.wikipedia.org/wiki/Zambian_cuisine",
+    "https://fly.taag.com/en-gb/destinations/destination-guide/destination/saurimo/kisaca"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:nshima",
+   "name_english": "Nshima (stiff porridge)",
+   "name_local": "nshima",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Stiff porridge of maize or cassava flour eaten by hand with relish; national staple of Zambia, cassava-based among the Lunda.",
+   "origin_claimed_by": [
+    "country:ZM",
+    "country:MW"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.fao.org/4/ad012e/AD012E12.htm",
+    "https://www.aegis-eu.org/archive/ecas4/ecas-4/panels/61-80/panel-74/Iva-Pesa-Full-paper.pdf",
+    "https://en.wikipedia.org/wiki/Zambian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kisaca",
+   "name_english": "Kisaca (cassava leaves)",
+   "name_local": "kisaca",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Crushed cassava leaves sautéed with onion and palm oil, with fish or funge; from Lunda Sul.",
+   "origin_claimed_by": [
+    "people:lunda"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://fly.taag.com/en-gb/destinations/destination-guide/destination/saurimo/kisaca"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:nshima",
+   "people_id": "people:lunda",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kisaca",
+   "people_id": "people:lunda",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

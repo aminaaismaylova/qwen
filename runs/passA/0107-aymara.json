@@ -1,0 +1,116 @@
+{
+ "peoples": [
+  {
+   "id": "people:aymara",
+   "name_english": "Aymara",
+   "name_own_language": "Aymara / Jaqi",
+   "also_known_as": [],
+   "language": "Aymara, Spanish",
+   "religion_main": "Christianity (Catholic) with Andean beliefs (Pachamama)",
+   "history_short": "Indigenous Andean people of the Altiplano around Lake Titicaca in Bolivia, Peru and northern Chile.",
+   "food_philosophy": "Freeze-dried potatoes (chuño, tunta), quinoa, lake fish and alpaca; food for high altitude.",
+   "meal_customs": "Offerings to Pachamama; communal meals (apthapi) where everyone brings food.",
+   "festival_foods": [
+    "dishes at Alasitas and harvest festivals"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bolivian_cuisine",
+    "https://mdpi.com/2571-9408/7/10/254",
+    "https://www.meteored.cl/noticias/ocio/la-cocina-aymara-transformo-la-quinua-y-la-papa-en-platos-capaces-de-desafiar-las-duras-condiciones-del-altiplano.html",
+    "https://m.roughguides.com/bolivia/eating-drinking/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:qarasina",
+   "name_english": "Qarasiña (quinoa bread)",
+   "name_local": "qarasiña",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Quinoa-flour bread of the Lake Titicaca shore communities.",
+   "origin_claimed_by": [
+    "people:aymara"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://mdpi.com/2571-9408/7/10/254"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:wallake",
+   "name_english": "Wallake (lake fish soup)",
+   "name_local": "wallaq'i",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Pre-colonial soup of karachi fish from Lake Titicaca with k'oa mint.",
+   "origin_claimed_by": [
+    "people:aymara"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.meteored.cl/noticias/ocio/la-cocina-aymara-transformo-la-quinua-y-la-papa-en-platos-capaces-de-desafiar-las-duras-condiciones-del-altiplano.html",
+    "https://m.roughguides.com/bolivia/eating-drinking/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chairo",
+   "name_english": "Chairo",
+   "name_local": "chairo",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Soup of chuño, meat and vegetables from La Paz.",
+   "origin_claimed_by": [
+    "country:BO"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bolivian_cuisine",
+    "https://www.meteored.cl/noticias/ocio/la-cocina-aymara-transformo-la-quinua-y-la-papa-en-platos-capaces-de-desafiar-las-duras-condiciones-del-altiplano.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:chuno",
+   "people_id": "people:aymara",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:quinoa",
+   "people_id": "people:aymara",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:qarasina",
+   "people_id": "people:aymara",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:wallake",
+   "people_id": "people:aymara",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chairo",
+   "people_id": "people:aymara",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

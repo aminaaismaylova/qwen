@@ -1,0 +1,57 @@
+{
+ "peoples": [
+  {
+   "id": "people:lahu",
+   "name_english": "Lahu",
+   "name_own_language": "La hu",
+   "also_known_as": [
+    "Musser"
+   ],
+   "language": "Lahu",
+   "religion_main": "Traditional religion (G'ui sha), Christianity, Buddhism",
+   "history_short": "Tibeto-Burman highland people of Yunnan (Lancang), Myanmar, northern Thailand (Chiang Rai) and Laos.",
+   "food_philosophy": "Rice with side dishes; boiling, stir-frying and grilling, rarely deep-frying; chilli spice paste 'a hpe'.",
+   "meal_customs": "Rice and shared side dishes; hunting and swidden traditions.",
+   "festival_foods": [
+    "rice and pork at the Lahu New Year"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://isac.w3.kanazawa-u.ac.jp/publication/doc/3_1_nishimoto_yoichi.pdf",
+    "https://en.wikipedia.org/wiki/Lahu_people",
+    "https://www.tni.org/en/article/people-food-and-land"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:a-hpe",
+   "name_english": "A hpe (chilli paste)",
+   "name_local": "a hpe",
+   "name_local_script": null,
+   "category": "condiment",
+   "occasion": "every meal",
+   "story": "Chilli-based spice paste, the most distinctive feature of Lahu food.",
+   "origin_claimed_by": [
+    "people:lahu"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://isac.w3.kanazawa-u.ac.jp/publication/doc/3_1_nishimoto_yoichi.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:a-hpe",
+   "people_id": "people:lahu",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

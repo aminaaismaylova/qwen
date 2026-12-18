@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:rusyns",
+   "name_english": "Rusyns",
+   "name_own_language": "Rusyny (Русины)",
+   "also_known_as": [
+    "Carpatho-Rusyns",
+    "Ruthenians",
+    "Lemkos (related)"
+   ],
+   "language": "Rusyn",
+   "religion_main": "Christianity (Greek Catholic, Orthodox)",
+   "history_short": "East Slavic highlanders of the Carpathians (Prešov region of Slovakia, Zakarpattia, south-east Poland, Hungary), with Pannonian Rusyns in Serbia and a large community in Pennsylvania; identity self-identified.",
+   "food_philosophy": "Mountain farm food: potatoes, cabbage, dumplings, sheep cheese, mushrooms; Greek Catholic fasts.",
+   "meal_customs": "Twelve-dish Christmas Eve supper (Svjatyj večer) starting with krachun bread.",
+   "festival_foods": [
+    "krachun bread and meatless dishes at Christmas Eve",
+    "paska at Easter"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://rusinmn.org/carpatho-rusyn-recipes/",
+    "https://thepameltingpot.blogspot.com/2015/03",
+    "https://en.wikipedia.org/wiki/Cabbage_roll",
+    "https://www.karpaty.info/en/info/useful/cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:krachun",
+   "name_english": "Krachun (Christmas bread)",
+   "name_local": "крачун",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "Christmas Eve",
+   "story": "Ritual round bread opening the Christmas Eve supper.",
+   "origin_claimed_by": [
+    "people:rusyns"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://rusinmn.org/carpatho-rusyn-recipes/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:krachun",
+   "people_id": "people:rusyns",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:golabki",
+   "people_id": "people:rusyns",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pierogi",
+   "people_id": "people:rusyns",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:paska",
+   "people_id": "people:rusyns",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,58 @@
+{
+ "peoples": [
+  {
+   "id": "people:herero",
+   "name_english": "Herero",
+   "name_own_language": "Ovaherero",
+   "also_known_as": [
+    "Mbanderu (subgroup)"
+   ],
+   "language": "Otjiherero",
+   "religion_main": "Christianity, ancestor veneration (holy fire)",
+   "history_short": "Bantu cattle-herding people of central and northern Namibia, Botswana and southern Angola; victims of the 1904–08 genocide by German colonial forces.",
+   "food_philosophy": "Cattle and milk at the centre of life; sour milk with maize porridge.",
+   "meal_customs": "Women milk the cows and churn sour milk in calabashes; girls learn early.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Omaere",
+    "https://en.wikipedia.org/wiki/Herero_people",
+    "https://www.namibian.com.na/fermented-milk/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:omaere",
+   "name_english": "Omaere (sour milk)",
+   "name_local": "omaere",
+   "name_local_script": null,
+   "category": "dairy",
+   "occasion": "every day",
+   "story": "Thick fermented milk churned in a calabash (ondjupa), eaten with oruhere maize porridge; also Himba and Mbanderu.",
+   "origin_claimed_by": [
+    "people:herero",
+    "people:himba"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Omaere",
+    "https://en.wikipedia.org/wiki/Herero_people",
+    "https://www.namibian.com.na/fermented-milk/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:omaere",
+   "people_id": "people:herero",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

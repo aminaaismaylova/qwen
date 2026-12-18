@@ -1,0 +1,123 @@
+{
+ "peoples": [
+  {
+   "id": "people:maya-chorti",
+   "name_english": "Ch'orti' Maya",
+   "name_own_language": "Ch'orti'",
+   "also_known_as": [],
+   "language": "Ch'orti', Spanish",
+   "religion_main": "Christianity (Catholic) with Maya beliefs",
+   "history_short": "Maya people of Chiquimula (Guatemala), Copán (Honduras) and western El Salvador; Copán was the classic-era centre of their region.",
+   "food_philosophy": "Maize and beans from the milpa, native herbs, squash seeds and chilli; maize drinks.",
+   "meal_customs": "Tortillas at every meal; lack of maize and beans defines hunger.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.fao.org/3/cb5131en/online/src/html/sec8_2.html",
+    "https://en.wikipedia.org/wiki/Chʼortiʼ_people",
+    "https://www.fao.org/3/cb5131en/online/src/html/sec8_3.html"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:maya"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tortilla-maize",
+   "name_english": "Maize tortillas",
+   "name_local": "waj",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "every meal",
+   "story": "Flatbread of nixtamalised maize, base of Mesoamerican meals.",
+   "origin_claimed_by": [
+    "country:MX",
+    "country:GT",
+    "people:maya"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.fao.org/3/cb5131en/online/src/html/sec8_2.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chilate",
+   "name_english": "Chilate",
+   "name_local": "chilate",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "everyday, ritual",
+   "story": "Maize drink, sometimes with cacao.",
+   "origin_claimed_by": [
+    "people:maya-chorti"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chʼortiʼ_people"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chuchitos",
+   "name_english": "Chuchitos",
+   "name_local": "chuchitos",
+   "name_local_script": null,
+   "category": "tamale",
+   "occasion": "everyday",
+   "story": "Small tamales of maize dough with sauce.",
+   "origin_claimed_by": [
+    "country:GT"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.fao.org/3/cb5131en/online/src/html/sec8_2.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pinol",
+   "name_english": "Pinol",
+   "name_local": "pinol",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "everyday",
+   "story": "Hot drink of toasted maize flour, like atol.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.fao.org/3/cb5131en/online/src/html/sec8_2.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tortilla-maize",
+   "people_id": "people:maya-chorti",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chilate",
+   "people_id": "people:maya-chorti",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chuchitos",
+   "people_id": "people:maya-chorti",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pinol",
+   "people_id": "people:maya-chorti",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
