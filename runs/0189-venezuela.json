@@ -1,0 +1,134 @@
+{
+ "countries": [
+  {
+   "id": "country:VE",
+   "name": "Venezuela",
+   "region": "South America (Caribbean coast)",
+   "staples": [
+    "maize (arepa, hallaca)",
+    "black beans (caraotas)",
+    "rice",
+    "plantain",
+    "cassava (casabe)",
+    "beef and cheese"
+   ],
+   "key_flavours": [
+    "onion, garlic, sweet peppers (sofrito)",
+    "cumin",
+    "annatto (onoto)",
+    "papelón (cane sugar)"
+   ],
+   "food_customs": "Arepas are eaten daily; pabellón criollo is the national dish. Hallacas made together by the family at Christmas, pan de jamón and ensalada de gallina define December. Afro-Venezuelan Barlovento cooking with coconut and cacao, Andean pisca and Wayuu and Warao cassava and fish traditions add regional depth; Italian, Portuguese and Canarian heritage shaped urban food.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indigenous_peoples_in_Venezuela",
+    "https://minorityrights.org/communities/wayuu/",
+    "https://minorityrights.org/communities/warao-and-karina/",
+    "https://webarchive.archive.unhcr.org/20240423215641mp_/https://www.refworld.org/docid/4954ce6821.html",
+    "https://en.wikipedia.org/wiki/Venezuelan_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:venezuelans",
+   "country_id": "country:VE",
+   "region_in_country": "Whole country (mestizo/pardo majority)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wayuu",
+   "country_id": "country:VE",
+   "region_in_country": "Zulia (Guajira peninsula)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:warao",
+   "country_id": "country:VE",
+   "region_in_country": "Orinoco Delta (Delta Amacuro)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pemon",
+   "country_id": "country:VE",
+   "region_in_country": "Gran Sabana (Bolívar)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:karina",
+   "country_id": "country:VE",
+   "region_in_country": "Anzoátegui, Bolívar, Monagas",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yanomami",
+   "country_id": "country:VE",
+   "region_in_country": "Amazonas (upper Orinoco)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-venezuelans",
+   "country_id": "country:VE",
+   "region_in_country": "Barlovento (Miranda), Caribbean coast (Aragua, Carabobo, Yaracuy)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:VE",
+   "region_in_country": "Caracas, Valencia, Maracay",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:VE",
+   "region_in_country": "Caracas and Valencia (mostly Madeiran)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:canarians",
+   "country_id": "country:VE",
+   "region_in_country": "Caracas and the plains",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:venezuelans",
+   "reason": "majority people in Venezuela",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:warao",
+   "reason": "indigenous people in Venezuela"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pemon",
+   "reason": "indigenous people in Venezuela"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:karina",
+   "reason": "indigenous people in Venezuela"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-venezuelans",
+   "reason": "minority people in Venezuela"
+  }
+ ]
+}

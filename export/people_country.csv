@@ -2048,3 +2048,94 @@ people:tamils,country:GB,London,diaspora,general_knowledge
 people:somalis,country:GB,"London, Bristol, Cardiff",diaspora,general_knowledge
 people:nigerians-british,country:GB,London,diaspora,general_knowledge
 people:poles,country:GB,London and across the UK (post-war and post-2004),diaspora,general_knowledge
+people:uruguayans,country:UY,Whole country (mostly Spanish and Italian descent),majority,source
+people:afro-uruguayans,country:UY,"Montevideo (Barrio Sur, Palermo) and Rivera, Artigas",minority,source
+people:italians,country:UY,Montevideo and across the country,diaspora,source
+people:basques,country:UY,Montevideo and interior,diaspora,general_knowledge
+people:jews-ashkenazi,country:UY,Montevideo,minority,source
+people:armenians,country:UY,Montevideo,diaspora,source
+people:uzbeks,country:UZ,Whole country,majority,source
+people:tajiks,country:UZ,"Samarkand, Bukhara, Surkhandarya, Fergana valley",minority,source
+people:karakalpaks,country:UZ,Karakalpakstan,indigenous,source
+people:kazakhs,country:UZ,"Tashkent region, Karakalpakstan, Navoi",minority,source
+people:russians,country:UZ,Tashkent and cities,minority,source
+people:kyrgyz,country:UZ,"Fergana valley (Andijan, Namangan)",minority,source
+people:tatars-volga,country:UZ,Tashkent and cities,minority,source
+people:tatars-crimean,country:UZ,"Tashkent, Samarkand, Fergana (deported 1944)",minority,source
+people:koryo-saram,country:UZ,Tashkent region,minority,source
+people:turks-meskhetian,country:UZ,Fergana valley and Tashkent,minority,source
+people:jews-bukharan,country:UZ,Bukhara and Samarkand,minority,general_knowledge
+people:ni-vanuatu,country:VU,All islands (over 100 language communities),majority,source
+people:polynesian-outliers-vanuatu,country:VU,"Futuna, Aniwa, Mele and Ifira",indigenous,general_knowledge
+people:chinese-vanuatu,country:VU,Port Vila and Luganville,minority,general_knowledge
+people:venezuelans,country:VE,Whole country (mestizo/pardo majority),majority,source
+people:wayuu,country:VE,Zulia (Guajira peninsula),indigenous,source
+people:warao,country:VE,Orinoco Delta (Delta Amacuro),indigenous,source
+people:pemon,country:VE,Gran Sabana (Bolívar),indigenous,source
+people:karina,country:VE,"Anzoátegui, Bolívar, Monagas",indigenous,source
+people:yanomami,country:VE,Amazonas (upper Orinoco),indigenous,source
+people:afro-venezuelans,country:VE,"Barlovento (Miranda), Caribbean coast (Aragua, Carabobo, Yaracuy)",minority,source
+people:italians,country:VE,"Caracas, Valencia, Maracay",diaspora,general_knowledge
+people:portuguese,country:VE,Caracas and Valencia (mostly Madeiran),diaspora,general_knowledge
+people:canarians,country:VE,Caracas and the plains,diaspora,general_knowledge
+people:kinh,country:VN,Whole country (lowlands and cities),majority,source
+people:tay,country:VN,"North-east (Cao Bằng, Lạng Sơn)",indigenous,source
+people:thai-vietnam,country:VN,"North-west (Sơn La, Điện Biên)",indigenous,source
+people:muong,country:VN,Hòa Bình and Thanh Hóa,indigenous,source
+people:hmong,country:VN,"Hà Giang, Lào Cai (high mountains)",indigenous,source
+people:khmer-krom,country:VN,"Mekong Delta (Sóc Trăng, Trà Vinh)",indigenous,source
+people:nung,country:VN,"North-east (Lạng Sơn, Cao Bằng)",indigenous,source
+people:dao,country:VN,Northern mountains,indigenous,source
+people:hoa,country:VN,Ho Chi Minh City (Chợ Lớn),minority,source
+people:cham,country:VN,"Ninh Thuận, Bình Thuận, An Giang",indigenous,source
+people:ede,country:VN,Central Highlands (Đắk Lắk),indigenous,general_knowledge
+people:jarai,country:VN,Central Highlands (Gia Lai),indigenous,general_knowledge
+people:arabs-yemeni,country:YE,"Whole country (highland, Tihama and southern communities)",majority,source
+people:hadramis,country:YE,Hadramawt and Shabwah,majority,source
+people:mehri,country:YE,Al-Mahra governorate,indigenous,source
+people:soqotri,country:YE,Socotra archipelago,indigenous,source
+people:muhamasheen,country:YE,"Sana'a, Taiz, Aden, Hodeidah (self-name; 'Akhdam' is a slur)",minority,source
+people:jews-yemenite,country:YE,Sana'a (very few remaining),minority,source
+people:bemba,country:ZM,"Northern, Muchinga, Luapula and Copperbelt provinces",majority,source
+people:tonga-zambezi,country:ZM,Southern province (Zambezi valley and plateau),majority,source
+people:chewa,country:ZM,Eastern province,minority,source
+people:lozi,country:ZM,Western province (Barotse floodplain),minority,source
+people:nsenga,country:ZM,Eastern province (Petauke),minority,source
+people:tumbuka,country:ZM,Eastern province (Lundazi),minority,source
+people:ngoni,country:ZM,Eastern province (Chipata),minority,source
+people:lala,country:ZM,Central province (Serenje),minority,source
+people:kaonde,country:ZM,North-Western province,minority,source
+people:lunda,country:ZM,Luapula and North-Western provinces,minority,source
+people:indian-zambians,country:ZM,Lusaka and Copperbelt,minority,general_knowledge
+people:shona,country:ZW,"Mashonaland, Manicaland, Masvingo, Midlands",majority,source
+people:ndebele-northern,country:ZW,Matabeleland (Bulawayo),minority,source
+people:kalanga,country:ZW,Matabeleland South (Plumtree),minority,source
+people:tonga-zambezi,country:ZW,"Binga, Kariba (Zambezi valley)",minority,source
+people:venda,country:ZW,Beitbridge (south),minority,general_knowledge
+people:tshwa,country:ZW,Matabeleland North (Tsholotsho),indigenous,source
+people:ndau,country:ZW,Chipinge (Manicaland),minority,general_knowledge
+people:palestinians,country:PS,"West Bank, Gaza and East Jerusalem (annexed by Israel; not internationally recognised) (Muslim and Christian)",majority,source
+people:samaritans,country:PS,"Kiryat Luza (Mount Gerizim, Nablus)",indigenous,source
+people:bedouin-west-bank,country:PS,Area C of the West Bank and Jerusalem hills (incl. Jahalin),indigenous,source
+people:armenians,country:PS,"Armenian Quarter, East Jerusalem (annexed by Israel; not internationally recognised), and Bethlehem",minority,source
+people:dom,country:PS,Jerusalem Old City and Gaza,minority,general_knowledge
+people:afro-palestinians,country:PS,Jerusalem Old City (near al-Aqsa),minority,general_knowledge
+people:hoklo-taiwanese,country:TW,"Whole island, esp. west and south",majority,source
+people:han-hakka,country:TW,"Taoyuan, Hsinchu, Miaoli, Pingtung (Liudui)",minority,source
+people:waishengren,country:TW,Taipei and cities (post-1945 arrivals and descendants),minority,source
+people:amis,country:TW,"East coast (Hualien, Taitung)",indigenous,source
+people:atayal,country:TW,Northern mountains,indigenous,source
+people:paiwan,country:TW,"Southern mountains (Pingtung, Taitung)",indigenous,source
+people:bunun,country:TW,Central mountains,indigenous,source
+people:truku,country:TW,Hualien,indigenous,source
+people:tao,country:TW,Orchid Island (Lanyu; officially Yami),indigenous,source
+people:puyuma,country:TW,Taitung,indigenous,source
+people:rukai,country:TW,"Pingtung, Kaohsiung, Taitung mountains",indigenous,source
+people:tsou,country:TW,Alishan (Chiayi),indigenous,source
+people:seediq,country:TW,Nantou and Hualien,indigenous,source
+people:saisiyat,country:TW,Hsinchu and Miaoli,indigenous,source
+people:kavalan,country:TW,Hualien and Yilan,indigenous,source
+people:thao,country:TW,Sun Moon Lake (Nantou),indigenous,source
+people:sakizaya,country:TW,Hualien,indigenous,source
+people:hla-alua,country:TW,Kaohsiung (Taoyuan district),indigenous,source
+people:kanakanavu,country:TW,Kaohsiung (Namasia),indigenous,source

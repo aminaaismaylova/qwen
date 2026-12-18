@@ -1,0 +1,264 @@
+{
+ "countries": [
+  {
+   "id": "country:TW",
+   "name": "Taiwan",
+   "region": "East Asia",
+   "staples": [
+    "rice",
+    "pork",
+    "soy (tofu, soy milk)",
+    "seafood",
+    "noodles",
+    "sweet potatoes and vegetables"
+   ],
+   "key_flavours": [
+    "soy sauce and rice wine",
+    "basil (three-cup)",
+    "five-spice",
+    "shacha sauce",
+    "fermented and pickled greens (Hakka)"
+   ],
+   "food_customs": "Self-governing; status disputed; claimed by the PRC. Night markets (beef noodle soup, lu rou fan, oyster omelette, stinky tofu) are central; Hoklo festival banquets (bando), Hakka lei cha and preserved greens, waishengren dumplings and beef noodle soup, and Indigenous millet wine and harvest festivals (Amis Ilisin, Paiwan Masalut) reflect the island's communities. Lunar New Year, Ghost Month offerings and Mid-Autumn barbecues are major food occasions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Han_Taiwanese",
+    "https://en.wikipedia.org/wiki/Taiwanese_indigenous_peoples",
+    "https://minorityrights.org/?p=839",
+    "https://centeringtaiwan.pitt.edu/?p=346",
+    "https://en.wikipedia.org/wiki/Taiwanese_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:hoklo-taiwanese",
+   "country_id": "country:TW",
+   "region_in_country": "Whole island, esp. west and south",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-hakka",
+   "country_id": "country:TW",
+   "region_in_country": "Taoyuan, Hsinchu, Miaoli, Pingtung (Liudui)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:waishengren",
+   "country_id": "country:TW",
+   "region_in_country": "Taipei and cities (post-1945 arrivals and descendants)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:amis",
+   "country_id": "country:TW",
+   "region_in_country": "East coast (Hualien, Taitung)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:atayal",
+   "country_id": "country:TW",
+   "region_in_country": "Northern mountains",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:paiwan",
+   "country_id": "country:TW",
+   "region_in_country": "Southern mountains (Pingtung, Taitung)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bunun",
+   "country_id": "country:TW",
+   "region_in_country": "Central mountains",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:truku",
+   "country_id": "country:TW",
+   "region_in_country": "Hualien",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tao",
+   "country_id": "country:TW",
+   "region_in_country": "Orchid Island (Lanyu; officially Yami)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:puyuma",
+   "country_id": "country:TW",
+   "region_in_country": "Taitung",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rukai",
+   "country_id": "country:TW",
+   "region_in_country": "Pingtung, Kaohsiung, Taitung mountains",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tsou",
+   "country_id": "country:TW",
+   "region_in_country": "Alishan (Chiayi)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:seediq",
+   "country_id": "country:TW",
+   "region_in_country": "Nantou and Hualien",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:saisiyat",
+   "country_id": "country:TW",
+   "region_in_country": "Hsinchu and Miaoli",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kavalan",
+   "country_id": "country:TW",
+   "region_in_country": "Hualien and Yilan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:thao",
+   "country_id": "country:TW",
+   "region_in_country": "Sun Moon Lake (Nantou)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sakizaya",
+   "country_id": "country:TW",
+   "region_in_country": "Hualien",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hla-alua",
+   "country_id": "country:TW",
+   "region_in_country": "Kaohsiung (Taoyuan district)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kanakanavu",
+   "country_id": "country:TW",
+   "region_in_country": "Kaohsiung (Namasia)",
+   "type": "indigenous",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:hoklo-taiwanese",
+   "reason": "majority people in Taiwan",
+   "parent_id": "people:han-hokkien"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:waishengren",
+   "reason": "minority people in Taiwan",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:amis",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:atayal",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:paiwan",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bunun",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:truku",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tao",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:puyuma",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rukai",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tsou",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:seediq",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:saisiyat",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kavalan",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:thao",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sakizaya",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hla-alua",
+   "reason": "indigenous people in Taiwan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kanakanavu",
+   "reason": "indigenous people in Taiwan"
+  }
+ ]
+}

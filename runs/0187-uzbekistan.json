@@ -1,0 +1,121 @@
+{
+ "countries": [
+  {
+   "id": "country:UZ",
+   "name": "Uzbekistan",
+   "region": "Central Asia",
+   "staples": [
+    "rice (osh)",
+    "wheat bread (non)",
+    "mutton and beef",
+    "carrots and onions",
+    "dairy (qatiq, suzma)",
+    "melons, grapes and dried fruit"
+   ],
+   "key_flavours": [
+    "cumin",
+    "coriander",
+    "barberries",
+    "black pepper",
+    "sesame and nigella"
+   ],
+   "food_customs": "Osh (plov, UNESCO-listed) is cooked by men in large kazans for weddings, circumcision feasts, funerals and Navruz; sumalak (sprouted-wheat pudding) is made communally for Navruz. Non bread is sacred, and green tea and a dastarkhan of fruit and sweets greet every guest. Samarkand, Bukhara, Fergana and Khorezm have regional plov styles; Korean (morkovcha) and Tatar dishes are part of urban food.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20240419061246mp_/https://www.refworld.org/docid/4954ce1723.html",
+    "https://www.refworld.org/node/106088",
+    "https://minorityrights.org/minorities/karakalpaks/",
+    "https://thediplomat.com/2022/08/uzbekistans-ethnic-minorities-out-of-sight-but-not-out-of-mind",
+    "https://en.wikipedia.org/wiki/Uzbek_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:uzbeks",
+   "country_id": "country:UZ",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tajiks",
+   "country_id": "country:UZ",
+   "region_in_country": "Samarkand, Bukhara, Surkhandarya, Fergana valley",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:karakalpaks",
+   "country_id": "country:UZ",
+   "region_in_country": "Karakalpakstan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kazakhs",
+   "country_id": "country:UZ",
+   "region_in_country": "Tashkent region, Karakalpakstan, Navoi",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:UZ",
+   "region_in_country": "Tashkent and cities",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kyrgyz",
+   "country_id": "country:UZ",
+   "region_in_country": "Fergana valley (Andijan, Namangan)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tatars-volga",
+   "country_id": "country:UZ",
+   "region_in_country": "Tashkent and cities",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tatars-crimean",
+   "country_id": "country:UZ",
+   "region_in_country": "Tashkent, Samarkand, Fergana (deported 1944)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:koryo-saram",
+   "country_id": "country:UZ",
+   "region_in_country": "Tashkent region",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turks-meskhetian",
+   "country_id": "country:UZ",
+   "region_in_country": "Fergana valley and Tashkent",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-bukharan",
+   "country_id": "country:UZ",
+   "region_in_country": "Bukhara and Samarkand",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:karakalpaks",
+   "reason": "indigenous people in Uzbekistan"
+  }
+ ]
+}

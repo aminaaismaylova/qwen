@@ -43,6 +43,8 @@ One row per batch. Links = people_country rows for those countries (current valu
 - Syria: the Golan Heights get "occupied by Israel since 1967; annexation not internationally recognised". Kurdish areas use place names only, with no AANES or Rojava label. Druze, Alawites and Ismailis are linked as self-identified peoples.
 - Turkey: peoples follow self-identification. Zazas are not a Kurdish child. Alevis are noted in region text, not linked as a people.
 - UK: English, Scots, Welsh, Cornish, Irish, Ulster Scots and Irish Travellers are linked by self-identification. Northern Ireland is named neutrally, with no constitutional comment.
+- Palestine: Israeli settlers are not linked. The row notes "Israeli settlements, considered illegal under international law by the UN, are not included".
+- Yemen: regions use governorate names only, with no note on who controls them.
 
 ## Batch log (continued)
 
@@ -68,3 +70,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 25 | Singapore, Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka | 90 | 21 | 23% | re-checked 5 links before save (29% to 23%) |
 | 26 | Sudan, Suriname, Sweden, Switzerland, Syria, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo | 98 | 22 | 22% |  |
 | 27 | Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom | 94 | 23 | 24% |  |
+| 28 | Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Yemen, Zambia, Zimbabwe, Palestine, Taiwan | 91 | 14 | 15% |  |

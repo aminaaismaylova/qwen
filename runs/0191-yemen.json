@@ -1,0 +1,96 @@
+{
+ "countries": [
+  {
+   "id": "country:YE",
+   "name": "Yemen",
+   "region": "Western Asia (Arabian Peninsula)",
+   "staples": [
+    "wheat and sorghum (bread, bint al-sahn, aseeda)",
+    "lamb",
+    "fenugreek (hulba)",
+    "rice (Hadramawt mandi)",
+    "honey (Do'an)",
+    "coffee (qishr)"
+   ],
+   "key_flavours": [
+    "hawaij spice mix",
+    "zhug (green chilli paste)",
+    "fenugreek froth",
+    "cumin and cardamom"
+   ],
+   "food_customs": "Saltah (meat broth stew topped with whipped fenugreek, served bubbling in a stone pot) is the national midday dish; bint al-sahn (honey layered bread) and fahsa are shared at gatherings. Hadrami mandi, Tihama fish and Socotra's own island diet are regional. Coffee and qishr hospitality and Ramadan, Eid and wedding feasts are central.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20240329091510mp_/https://www.refworld.org/docid/4954ce4523.html",
+    "https://minorityrights.org/communities/muhamasheen/",
+    "https://www.refworld.org/reference/countryrep/mrgi/2018/en/107722",
+    "https://lup.lub.lu.se/search/files/77051062/Minorities_in_Yemen_reality_and_challenges_.pdf",
+    "https://en.wikipedia.org/wiki/Yemeni_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:arabs-yemeni",
+   "country_id": "country:YE",
+   "region_in_country": "Whole country (highland, Tihama and southern communities)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hadramis",
+   "country_id": "country:YE",
+   "region_in_country": "Hadramawt and Shabwah",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mehri",
+   "country_id": "country:YE",
+   "region_in_country": "Al-Mahra governorate",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:soqotri",
+   "country_id": "country:YE",
+   "region_in_country": "Socotra archipelago",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:muhamasheen",
+   "country_id": "country:YE",
+   "region_in_country": "Sana'a, Taiz, Aden, Hodeidah (self-name; 'Akhdam' is a slur)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-yemenite",
+   "country_id": "country:YE",
+   "region_in_country": "Sana'a (very few remaining)",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-yemeni",
+   "reason": "majority people in Yemen",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:soqotri",
+   "reason": "indigenous people in Yemen"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:muhamasheen",
+   "reason": "minority people in Yemen"
+  }
+ ]
+}

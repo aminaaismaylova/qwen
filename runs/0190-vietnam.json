@@ -1,0 +1,164 @@
+{
+ "countries": [
+  {
+   "id": "country:VN",
+   "name": "Vietnam",
+   "region": "South-East Asia",
+   "staples": [
+    "rice and rice noodles",
+    "fish sauce (nước mắm)",
+    "pork",
+    "fish and seafood",
+    "fresh herbs and greens",
+    "soy and tofu"
+   ],
+   "key_flavours": [
+    "fish sauce",
+    "fresh herbs (rau răm, Thai basil, mint, perilla)",
+    "lime and chilli",
+    "lemongrass",
+    "star anise and cinnamon (phở)"
+   ],
+   "food_customs": "Phở, bún, cơm and many herb-heavy dishes; northern, central (Huế) and southern cuisines differ in balance and spice. Tết Nguyên Đán brings bánh chưng and bánh tét made by the family, and ancestral altars receive offerings. Upland peoples (Tày, Thái, Hmong, Dao) have sticky rice, smoked meats and corn wine traditions; Khmer and Cham of the south have their own festivals and curries.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_ethnic_groups_in_Vietnam",
+    "https://minorityrights.org/country/vietnam",
+    "https://www.undp.org/sites/g/files/zskgke326/files/migration/vn/Final-report-on-the-Overview-of-socio-economic-status-of-53-ethnic-minorities-E.pdf",
+    "https://webarchive.archive.unhcr.org/20240419204145mp_/https://www.refworld.org/docid/4954ce1123.html",
+    "https://en.wikipedia.org/wiki/Vietnamese_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:kinh",
+   "country_id": "country:VN",
+   "region_in_country": "Whole country (lowlands and cities)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tay",
+   "country_id": "country:VN",
+   "region_in_country": "North-east (Cao Bằng, Lạng Sơn)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:thai-vietnam",
+   "country_id": "country:VN",
+   "region_in_country": "North-west (Sơn La, Điện Biên)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:muong",
+   "country_id": "country:VN",
+   "region_in_country": "Hòa Bình and Thanh Hóa",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hmong",
+   "country_id": "country:VN",
+   "region_in_country": "Hà Giang, Lào Cai (high mountains)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:khmer-krom",
+   "country_id": "country:VN",
+   "region_in_country": "Mekong Delta (Sóc Trăng, Trà Vinh)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nung",
+   "country_id": "country:VN",
+   "region_in_country": "North-east (Lạng Sơn, Cao Bằng)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dao",
+   "country_id": "country:VN",
+   "region_in_country": "Northern mountains",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hoa",
+   "country_id": "country:VN",
+   "region_in_country": "Ho Chi Minh City (Chợ Lớn)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cham",
+   "country_id": "country:VN",
+   "region_in_country": "Ninh Thuận, Bình Thuận, An Giang",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ede",
+   "country_id": "country:VN",
+   "region_in_country": "Central Highlands (Đắk Lắk)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jarai",
+   "country_id": "country:VN",
+   "region_in_country": "Central Highlands (Gia Lai)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:tay",
+   "reason": "indigenous people in Vietnam"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:thai-vietnam",
+   "reason": "indigenous people in Vietnam"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:muong",
+   "reason": "indigenous people in Vietnam"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:khmer-krom",
+   "reason": "indigenous people in Vietnam",
+   "parent_id": "people:khmer"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nung",
+   "reason": "indigenous people in Vietnam"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dao",
+   "reason": "indigenous people in Vietnam"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hoa",
+   "reason": "minority people in Vietnam"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ede",
+   "reason": "indigenous people in Vietnam"
+  }
+ ]
+}

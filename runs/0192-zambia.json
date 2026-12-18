@@ -1,0 +1,145 @@
+{
+ "countries": [
+  {
+   "id": "country:ZM",
+   "name": "Zambia",
+   "region": "Southern Africa",
+   "staples": [
+    "maize (nshima)",
+    "cassava (north-west and north)",
+    "groundnuts",
+    "beans and greens (rape, pumpkin leaves)",
+    "fish (kapenta, bream)",
+    "sweet potatoes"
+   ],
+   "key_flavours": [
+    "groundnut (ifisashi)",
+    "tomato and onion relish",
+    "dried fish",
+    "salt"
+   ],
+   "food_customs": "Nshima eaten by hand with relish (ndiwo) of greens, beans, fish or meat is the core of every meal. Traditional ceremonies are major food occasions: Kuomboka (Lozi), Ncwala (Ngoni first fruits), Kulamba (Chewa), Mutomboko (Lunda) and Shimunenga (Ila).",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/countries/zambia/summaries",
+    "https://en.wikipedia.org/wiki/Demographics_of_Zambia",
+    "https://en.wikipedia.org/wiki/Tonga_people_(Zambia_and_Zimbabwe)",
+    "https://worldatlas.com/articles/largest-ethnic-groups-in-zambia.html",
+    "https://en.wikipedia.org/wiki/Zambian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:bemba",
+   "country_id": "country:ZM",
+   "region_in_country": "Northern, Muchinga, Luapula and Copperbelt provinces",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tonga-zambezi",
+   "country_id": "country:ZM",
+   "region_in_country": "Southern province (Zambezi valley and plateau)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chewa",
+   "country_id": "country:ZM",
+   "region_in_country": "Eastern province",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lozi",
+   "country_id": "country:ZM",
+   "region_in_country": "Western province (Barotse floodplain)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nsenga",
+   "country_id": "country:ZM",
+   "region_in_country": "Eastern province (Petauke)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tumbuka",
+   "country_id": "country:ZM",
+   "region_in_country": "Eastern province (Lundazi)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ngoni",
+   "country_id": "country:ZM",
+   "region_in_country": "Eastern province (Chipata)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lala",
+   "country_id": "country:ZM",
+   "region_in_country": "Central province (Serenje)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kaonde",
+   "country_id": "country:ZM",
+   "region_in_country": "North-Western province",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lunda",
+   "country_id": "country:ZM",
+   "region_in_country": "Luapula and North-Western provinces",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indian-zambians",
+   "country_id": "country:ZM",
+   "region_in_country": "Lusaka and Copperbelt",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:bemba",
+   "reason": "majority people in Zambia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tonga-zambezi",
+   "reason": "majority people in Zambia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nsenga",
+   "reason": "minority people in Zambia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lala",
+   "reason": "minority people in Zambia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kaonde",
+   "reason": "minority people in Zambia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indian-zambians",
+   "reason": "minority people in Zambia"
+  }
+ ]
+}

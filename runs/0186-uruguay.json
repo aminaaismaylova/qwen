@@ -1,0 +1,90 @@
+{
+ "countries": [
+  {
+   "id": "country:UY",
+   "name": "Uruguay",
+   "region": "South America (Río de la Plata)",
+   "staples": [
+    "beef (asado)",
+    "wheat (bread, pasta)",
+    "dairy (dulce de leche)",
+    "yerba mate",
+    "potatoes"
+   ],
+   "key_flavours": [
+    "chimichurri",
+    "oregano",
+    "garlic",
+    "smoke (parrilla)"
+   ],
+   "food_customs": "Asado on Sundays and holidays, chivito, milanesa, pasta from Italian heritage and constant mate drinking define daily life. Afro-Uruguayan candombe culture (UNESCO-listed) marks Carnival and the Llamadas parades; Noquis del 29 (gnocchi on the 29th) is an Italian-origin custom.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Afro-Uruguayans",
+    "https://minorityrights.org/communities/afro-uruguayans/",
+    "https://www.refworld.org/reference/countryrep/mrgi/2008/en/64158",
+    "https://en.wikipedia.org/wiki/Uruguayans",
+    "https://en.wikipedia.org/wiki/Uruguayan_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:uruguayans",
+   "country_id": "country:UY",
+   "region_in_country": "Whole country (mostly Spanish and Italian descent)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-uruguayans",
+   "country_id": "country:UY",
+   "region_in_country": "Montevideo (Barrio Sur, Palermo) and Rivera, Artigas",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:UY",
+   "region_in_country": "Montevideo and across the country",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:basques",
+   "country_id": "country:UY",
+   "region_in_country": "Montevideo and interior",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:UY",
+   "region_in_country": "Montevideo",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:UY",
+   "region_in_country": "Montevideo",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:uruguayans",
+   "reason": "majority people in Uruguay",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-uruguayans",
+   "reason": "minority people in Uruguay"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "countries": [
+  {
+   "id": "country:ZW",
+   "name": "Zimbabwe",
+   "region": "Southern Africa",
+   "staples": [
+    "maize (sadza)",
+    "greens (covo, rape, pumpkin leaves)",
+    "beans and groundnuts",
+    "sorghum and millet",
+    "beef and goat",
+    "kapenta (dried fish)"
+   ],
+   "key_flavours": [
+    "groundnut butter (dovi)",
+    "tomato and onion relish",
+    "dried vegetables (mufushwa)"
+   ],
+   "food_customs": "Sadza with relish (usavi/isitshebo) of greens, beans or meat is the daily meal; maputi and mazhanje are seasonal treats. Doro (sorghum beer) is brewed for bira ancestral ceremonies and harvest gatherings. Ndebele, Kalanga, Tonga and Venda communities keep their own dishes and ceremonies.",
+   "sources": [
+    "https://minorityrights.org/country/Zimbabwe",
+    "https://en.wikipedia.org/wiki/Tonga_people_(Zambia_and_Zimbabwe)",
+    "https://www.cia.gov/the-world-factbook/countries/zimbabwe/summaries",
+    "https://en.wikipedia.org/wiki/Zimbabwean_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:shona",
+   "country_id": "country:ZW",
+   "region_in_country": "Mashonaland, Manicaland, Masvingo, Midlands",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ndebele-northern",
+   "country_id": "country:ZW",
+   "region_in_country": "Matabeleland (Bulawayo)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kalanga",
+   "country_id": "country:ZW",
+   "region_in_country": "Matabeleland South (Plumtree)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tonga-zambezi",
+   "country_id": "country:ZW",
+   "region_in_country": "Binga, Kariba (Zambezi valley)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:venda",
+   "country_id": "country:ZW",
+   "region_in_country": "Beitbridge (south)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tshwa",
+   "country_id": "country:ZW",
+   "region_in_country": "Matabeleland North (Tsholotsho)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ndau",
+   "country_id": "country:ZW",
+   "region_in_country": "Chipinge (Manicaland)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:ndebele-northern",
+   "reason": "minority people in Zimbabwe"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tshwa",
+   "reason": "indigenous people in Zimbabwe"
+  }
+ ]
+}

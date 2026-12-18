@@ -1,0 +1,72 @@
+{
+ "countries": [
+  {
+   "id": "country:VU",
+   "name": "Vanuatu",
+   "region": "Oceania (Melanesia)",
+   "staples": [
+    "yam",
+    "taro",
+    "breadfruit",
+    "coconut",
+    "bananas and cassava",
+    "pork, fish and chicken"
+   ],
+   "key_flavours": [
+    "coconut cream",
+    "smoke (earth oven)",
+    "island cabbage"
+   ],
+   "food_customs": "Laplap (grated yam, taro or banana baked with coconut cream in leaves) is the national dish, cooked in earth ovens for feasts, grade-taking ceremonies and church events. Kava is drunk in the nakamal at dusk; yam harvests and pig exchanges mark kastom life across the many island cultures.",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/countries/vanuatu/summaries",
+    "https://en.wikipedia.org/wiki/Vanuatuan_cuisine",
+    "https://en.wikipedia.org/wiki/Culture_of_Vanuatu"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:ni-vanuatu",
+   "country_id": "country:VU",
+   "region_in_country": "All islands (over 100 language communities)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:polynesian-outliers-vanuatu",
+   "country_id": "country:VU",
+   "region_in_country": "Futuna, Aniwa, Mele and Ifira",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:chinese-vanuatu",
+   "country_id": "country:VU",
+   "region_in_country": "Port Vila and Luganville",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:ni-vanuatu",
+   "reason": "majority people in Vanuatu",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:polynesian-outliers-vanuatu",
+   "reason": "indigenous people in Vanuatu"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-vanuatu",
+   "reason": "minority people in Vanuatu"
+  }
+ ]
+}

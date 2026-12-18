@@ -1,0 +1,94 @@
+{
+ "countries": [
+  {
+   "id": "country:PS",
+   "name": "Palestine",
+   "region": "Western Asia (Levant)",
+   "staples": [
+    "wheat (taboon bread, freekeh, maftoul)",
+    "olive oil and olives",
+    "chickpeas",
+    "lamb and chicken",
+    "yogurt and labneh",
+    "za'atar and greens"
+   ],
+   "key_flavours": [
+    "sumac",
+    "za'atar",
+    "allspice and cardamom",
+    "dill and chilli (Gaza)"
+   ],
+   "food_customs": "Musakhan (taboon bread with sumac chicken and onions, made with new olive oil) marks the olive harvest; maqluba, mansaf, fatteh and Gaza's sumagiyya and zibdiyit gambari are home dishes. Knafeh from Nablus is festive, and maamoul is baked for Eid and Easter. The olive harvest is a family and community event. Covers the West Bank, East Jerusalem and Gaza; Israeli settlements, considered illegal under international law by the UN, are not included.",
+   "sources": [
+    "https://minorityrights.org/country/Palestine",
+    "https://www.refworld.org/reference/countryrep/mrgi/2018/en/65019",
+    "https://webarchive.archive.unhcr.org/20191026125744mp_/https://www.refworld.org/publisher,MRGI,,ISR,5796082e6,0.html",
+    "https://en.wikipedia.org/wiki/Palestinian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:palestinians",
+   "country_id": "country:PS",
+   "region_in_country": "West Bank, Gaza and East Jerusalem (annexed by Israel; not internationally recognised) (Muslim and Christian)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:samaritans",
+   "country_id": "country:PS",
+   "region_in_country": "Kiryat Luza (Mount Gerizim, Nablus)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bedouin-west-bank",
+   "country_id": "country:PS",
+   "region_in_country": "Area C of the West Bank and Jerusalem hills (incl. Jahalin)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:PS",
+   "region_in_country": "Armenian Quarter, East Jerusalem (annexed by Israel; not internationally recognised), and Bethlehem",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dom",
+   "country_id": "country:PS",
+   "region_in_country": "Jerusalem Old City and Gaza",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:afro-palestinians",
+   "country_id": "country:PS",
+   "region_in_country": "Jerusalem Old City (near al-Aqsa)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:bedouin-west-bank",
+   "reason": "indigenous people in Palestine"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dom",
+   "reason": "minority people in Palestine"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-palestinians",
+   "reason": "minority people in Palestine"
+  }
+ ]
+}
