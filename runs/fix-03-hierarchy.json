@@ -1,0 +1,230 @@
+{
+ "merge_people": [
+  {
+   "from": "people:han-mandarin",
+   "into": "people:han-northern"
+  }
+ ],
+ "set_parent": [
+  {
+   "people_id": "people:han-cantonese",
+   "parent_id": "people:han"
+  },
+  {
+   "people_id": "people:han-northern",
+   "parent_id": "people:han"
+  },
+  {
+   "people_id": "people:han-taiwanese",
+   "parent_id": "people:han"
+  },
+  {
+   "people_id": "people:han-shandong",
+   "parent_id": "people:han"
+  },
+  {
+   "people_id": "people:han-sichuanese",
+   "parent_id": "people:han"
+  },
+  {
+   "people_id": "people:han-hunanese",
+   "parent_id": "people:han"
+  },
+  {
+   "people_id": "people:han-wu",
+   "parent_id": "people:han"
+  },
+  {
+   "people_id": "people:han-huizhou",
+   "parent_id": "people:han"
+  },
+  {
+   "people_id": "people:han-hokkien",
+   "parent_id": "people:han"
+  },
+  {
+   "people_id": "people:han-teochew",
+   "parent_id": "people:han"
+  },
+  {
+   "people_id": "people:han-hakka",
+   "parent_id": "people:han"
+  },
+  {
+   "people_id": "people:tatars-crimean",
+   "parent_id": "people:tatars"
+  },
+  {
+   "people_id": "people:tatars-lipka",
+   "parent_id": "people:tatars"
+  },
+  {
+   "people_id": "people:tatars-volga",
+   "parent_id": "people:tatars"
+  },
+  {
+   "people_id": "people:amazigh-kabyle",
+   "parent_id": "people:amazigh"
+  },
+  {
+   "people_id": "people:amazigh-chaoui",
+   "parent_id": "people:amazigh"
+  },
+  {
+   "people_id": "people:amazigh-mozabite",
+   "parent_id": "people:amazigh"
+  },
+  {
+   "people_id": "people:amazigh-chenoua",
+   "parent_id": "people:amazigh"
+  },
+  {
+   "people_id": "people:amazigh-zenati-gourara",
+   "parent_id": "people:amazigh"
+  },
+  {
+   "people_id": "people:amazigh-riffian",
+   "parent_id": "people:amazigh"
+  },
+  {
+   "people_id": "people:tuareg",
+   "parent_id": "people:amazigh"
+  },
+  {
+   "people_id": "people:arabs-afghan",
+   "parent_id": "people:arabs"
+  },
+  {
+   "people_id": "people:arabs-algerian",
+   "parent_id": "people:arabs"
+  },
+  {
+   "people_id": "people:arabs-bahraini",
+   "parent_id": "people:arabs"
+  },
+  {
+   "people_id": "people:arabs-moroccan",
+   "parent_id": "people:arabs"
+  },
+  {
+   "people_id": "people:arabs-shuwa",
+   "parent_id": "people:arabs"
+  },
+  {
+   "people_id": "people:roma-balkan",
+   "parent_id": "people:roma"
+  },
+  {
+   "people_id": "people:roma-burgenland",
+   "parent_id": "people:roma"
+  },
+  {
+   "people_id": "people:roma-ruska",
+   "parent_id": "people:roma"
+  },
+  {
+   "people_id": "people:roma-kalderash",
+   "parent_id": "people:roma"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "parent_id": "people:jews"
+  },
+  {
+   "people_id": "people:jews-sephardic",
+   "parent_id": "people:jews"
+  },
+  {
+   "people_id": "people:jews-mountain",
+   "parent_id": "people:jews"
+  },
+  {
+   "people_id": "people:greeks-pontic",
+   "parent_id": "people:greeks"
+  },
+  {
+   "people_id": "people:kurds-kurmanji",
+   "parent_id": "people:kurds"
+  },
+  {
+   "people_id": "people:kyrgyz-pamir",
+   "parent_id": "people:kyrgyz"
+  },
+  {
+   "people_id": "people:croats-burgenland",
+   "parent_id": "people:croats"
+  },
+  {
+   "people_id": "people:germans-volga",
+   "parent_id": "people:germans"
+  },
+  {
+   "people_id": "people:welsh-patagonian",
+   "parent_id": "people:welsh"
+  },
+  {
+   "people_id": "people:maya-qeqchi",
+   "parent_id": "people:maya"
+  },
+  {
+   "people_id": "people:maya-mopan",
+   "parent_id": "people:maya"
+  },
+  {
+   "people_id": "people:maya-yucatec",
+   "parent_id": "people:maya"
+  },
+  {
+   "people_id": "people:mennonites-low-german",
+   "parent_id": "people:mennonites"
+  },
+  {
+   "people_id": "people:georgians-ingiloy",
+   "parent_id": "people:georgians"
+  },
+  {
+   "people_id": "people:turks-meskhetian",
+   "parent_id": "people:turks"
+  },
+  {
+   "people_id": "people:malays-bruneian",
+   "parent_id": "people:malays"
+  },
+  {
+   "people_id": "people:indo-guyanese",
+   "parent_id": "people:guyanese"
+  },
+  {
+   "people_id": "people:badiu",
+   "parent_id": "people:cape-verdeans"
+  },
+  {
+   "people_id": "people:chilotes",
+   "parent_id": "people:chileans"
+  },
+  {
+   "people_id": "people:paisas",
+   "parent_id": "people:colombians"
+  },
+  {
+   "people_id": "people:cundiboyacenses",
+   "parent_id": "people:colombians"
+  },
+  {
+   "people_id": "people:costenos",
+   "parent_id": "people:colombians"
+  },
+  {
+   "people_id": "people:vallunos",
+   "parent_id": "people:colombians"
+  },
+  {
+   "people_id": "people:santandereanos",
+   "parent_id": "people:colombians"
+  },
+  {
+   "people_id": "people:llaneros",
+   "parent_id": "people:colombians"
+  }
+ ]
+}

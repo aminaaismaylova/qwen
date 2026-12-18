@@ -39,7 +39,7 @@ TABLES = {
     "peoples": (["id", "name_english", "name_own_language", "also_known_as",
                  "language", "religion_main", "history_short",
                  "food_philosophy", "meal_customs", "festival_foods",
-                 "confidence", "sources", "needs_split", "basis"], ["id"]),
+                 "confidence", "sources", "needs_split", "parent_id", "basis"], ["id"]),
     "people_country": (["people_id", "country_id", "region_in_country",
                         "type", "basis"], ["people_id", "country_id"]),
     "dishes": (["id", "name_english", "name_local", "name_local_script",
@@ -87,6 +87,8 @@ def init():
     qcols = {r[1] for r in con.execute("PRAGMA table_info(queue)")}
     if "needs_split" not in qcols:
         con.execute("ALTER TABLE queue ADD COLUMN needs_split INTEGER NOT NULL DEFAULT 0")
+    if "parent_id" not in qcols:
+        con.execute("ALTER TABLE queue ADD COLUMN parent_id TEXT")
     added = 0
     with open(SEED, encoding="utf-8") as f:
         for line in f:
@@ -113,12 +115,12 @@ def known(con, table):
 
 def cmd_next():
     con = connect()
-    row = con.execute("SELECT id, mode, item, reason, needs_split FROM queue "
+    row = con.execute("SELECT id, mode, item, reason, needs_split, parent_id FROM queue "
                       "WHERE status='pending' ORDER BY id LIMIT 1").fetchone()
     if not row:
         print("Queue empty: nothing pending.")
         return
-    qid, mode, item, reason, split = row
+    qid, mode, item, reason, split, parent = row
     print(f"QUEUE_ID: {qid}")
     print(f"MODE: {mode}")
     print(f"ITEM: {item}")
@@ -126,11 +128,20 @@ def cmd_next():
         print(f"REASON: {reason}")
     if mode == "PEOPLE":
         print(f"NEEDS_SPLIT: {'true' if split else 'false'}")
+        print(f"PARENT_ID: {parent or ''}")
+        kids = [r[0] for r in con.execute("SELECT item FROM queue WHERE parent_id=? "
+                                          "ORDER BY item", (item,))]
+        print("CHILDREN: " + json.dumps(kids))
+        links = [list(r) for r in con.execute(
+            "SELECT country_id, type, region_in_country FROM people_country "
+            "WHERE people_id=? ORDER BY country_id", (item,))]
+        print("KNOWN_LINKS: " + json.dumps(links, ensure_ascii=False))
     print("KNOWN_PEOPLES: " + json.dumps(known(con, "peoples")))
     print("KNOWN_DISHES: " + json.dumps(known(con, "dishes")))
 
 
-PATCH_KEYS = ("remove_people_country", "remove_queue", "set_needs_split", "set_basis")
+PATCH_KEYS = ("remove_people_country", "remove_queue", "set_needs_split", "set_basis",
+              "set_parent", "merge_people")
 
 
 def validate(data, known_dishes, extra_keys=()):
@@ -177,6 +188,8 @@ def validate(data, known_dishes, extra_keys=()):
         check_id("people", r.get("id"), f"peoples[{i}]")
         if r.get("needs_split") not in (None, True, False):
             errors.append(f"peoples[{i}]: needs_split must be true or false")
+        if r.get("parent_id"):
+            check_id("people", r["parent_id"], f"peoples[{i}].parent_id")
     for i, r in enumerate(data.get("people_country", [])):
         check_id("people", r.get("people_id"), f"people_country[{i}]")
         check_id("country", r.get("country_id"), f"people_country[{i}]")
@@ -221,6 +234,8 @@ def validate(data, known_dishes, extra_keys=()):
             check_id("people", q["item"], f"new_queue[{i}]")
         if isinstance(q, dict) and q.get("needs_split") not in (None, True, False):
             errors.append(f"new_queue[{i}]: needs_split must be true or false")
+        if isinstance(q, dict) and q.get("parent_id"):
+            check_id("people", q["parent_id"], f"new_queue[{i}].parent_id")
     return errors, warnings
 
 
@@ -258,10 +273,13 @@ def write_rows(con, data):
         ins = skip = 0
         for row in data.get(table, []):
             row = dict(row)
-            if table == "peoples" and row.get("needs_split") is None:
-                q = con.execute("SELECT needs_split FROM queue WHERE mode='PEOPLE' "
-                                "AND item=?", (row["id"],)).fetchone()
-                row["needs_split"] = bool(q and q[0])
+            if table == "peoples":
+                q = con.execute("SELECT needs_split, parent_id FROM queue WHERE "
+                                "mode='PEOPLE' AND item=?", (row["id"],)).fetchone()
+                if row.get("needs_split") is None:
+                    row["needs_split"] = bool(q and q[0])
+                if not row.get("parent_id") and q and q[1]:
+                    row["parent_id"] = q[1]
             if isinstance(row.get("needs_split"), bool):
                 row["needs_split"] = "true" if row["needs_split"] else "false"
             vals = [to_cell(row.get(c)) for c in cols]
@@ -286,6 +304,8 @@ def write_rows(con, data):
             qs += 1
             if split:
                 set_split(con, q["item"])
+        if q.get("parent_id"):
+            set_parent(con, q["item"], q["parent_id"])
     report["new_queue"] = (qi, qs)
     return report
 
@@ -294,6 +314,40 @@ def set_split(con, people_id):
     con.execute("UPDATE queue SET needs_split=1 WHERE mode='PEOPLE' AND item=?",
                 (people_id,))
     con.execute("UPDATE peoples SET needs_split='true' WHERE id=?", (people_id,))
+
+
+def set_parent(con, people_id, parent_id):
+    """Set a people's parent in queue and peoples; make sure the parent is queued."""
+    con.execute("UPDATE queue SET parent_id=? WHERE mode='PEOPLE' AND item=?",
+                (parent_id, people_id))
+    con.execute("UPDATE peoples SET parent_id=? WHERE id=?", (parent_id, people_id))
+    con.execute("INSERT OR IGNORE INTO queue (mode, item, reason, status, added_at) "
+                "VALUES ('PEOPLE', ?, 'parent entry (shared culture of its children)', "
+                "'pending', ?)", (parent_id, now()))
+
+
+def merge_people(con, old, new):
+    """Move everything from people id `old` onto `new`, then drop `old`."""
+    for (cid,) in con.execute("SELECT country_id FROM people_country WHERE people_id=?",
+                              (old,)).fetchall():
+        clash = con.execute("SELECT 1 FROM people_country WHERE people_id=? AND "
+                            "country_id=?", (new, cid)).fetchone()
+        if clash:
+            con.execute("DELETE FROM people_country WHERE people_id=? AND country_id=?",
+                        (old, cid))
+        else:
+            con.execute("UPDATE people_country SET people_id=? WHERE people_id=? AND "
+                        "country_id=?", (new, old, cid))
+    con.execute("UPDATE variants SET people_id=? WHERE people_id=?", (new, old))
+    con.execute("UPDATE queue SET parent_id=? WHERE parent_id=?", (new, old))
+    con.execute("UPDATE peoples SET parent_id=? WHERE parent_id=?", (new, old))
+    old_q = con.execute("SELECT needs_split FROM queue WHERE mode='PEOPLE' AND item=?",
+                        (old,)).fetchone()
+    if old_q and old_q[0]:
+        set_split(con, new)
+    con.execute("DELETE FROM queue WHERE mode='PEOPLE' AND item=? AND status='pending'",
+                (old,))
+    con.execute("DELETE FROM peoples WHERE id=?", (old,))
 
 
 def print_report(report):
@@ -343,6 +397,10 @@ def cmd_patch(path):
                                 (b["basis"], b["id"])).rowcount
             if not n:
                 print("WARN: set_basis matched nothing:", b)
+        for m in data.get("merge_people", []):
+            merge_people(con, m["from"], m["into"])
+        for sp in data.get("set_parent", []):
+            set_parent(con, sp["people_id"], sp["parent_id"])
         for pid in data.get("set_needs_split", []):
             set_split(con, pid)
             flagged += 1

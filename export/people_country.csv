@@ -107,7 +107,7 @@ people:serbs,country:AT,Vienna and cities; guest-worker migration since 1960s,di
 people:bosniaks,country:AT,"Vienna, Upper Austria, Salzburg",diaspora,source
 people:croats,country:AT,"Vienna and cities (migrants, separate from Burgenland Croats)",diaspora,source
 people:jews-ashkenazi,country:AT,Vienna,minority,general_knowledge
-people:han-mandarin,country:AU,"Sydney, Melbourne; Mandarin most spoken non-English language (685,274, 2021); large wave since 1989",diaspora,source
+people:han-northern,country:AU,"Sydney, Melbourne; Mandarin most spoken non-English language (685,274, 2021); large wave since 1989",diaspora,source
 people:tamils,country:AU,"Sydney (Homebush, Pendle Hill), Melbourne; Sri Lankan Tamils since 1983 and Indian Tamils",diaspora,general_knowledge
 people:gujaratis,country:AU,"Sydney (Harris Park), Melbourne; incl. East African Gujaratis since 1970s",diaspora,general_knowledge
 people:germans,country:AU,"Barossa Valley and Adelaide Hills (Lutheran settlers since 1839), plus post-war migrants",diaspora,source
@@ -378,7 +378,7 @@ people:germans,country:CA,"Prairies, Ontario (Kitchener-Waterloo)",diaspora,sour
 people:poles,country:CA,"Prairies, Ontario",diaspora,source
 people:mennonites-low-german,country:CA,"Manitoba, Ontario, Saskatchewan",minority,general_knowledge
 people:han-cantonese,country:CA,"Vancouver, Toronto; since 1850s, large Hong Kong wave 1980s-90s",diaspora,source
-people:han-mandarin,country:CA,"Toronto, Vancouver; since 1990s",diaspora,general_knowledge
+people:han-northern,country:CA,"Toronto, Vancouver; since 1990s",diaspora,general_knowledge
 people:punjabis,country:CA,"Greater Vancouver (Surrey), Brampton",diaspora,general_knowledge
 people:tamils,country:CA,"Toronto (Scarborough, Markham); since 1980s",diaspora,general_knowledge
 people:gujaratis,country:CA,"Toronto, Montreal",diaspora,general_knowledge

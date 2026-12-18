@@ -47,7 +47,7 @@ OUTPUT: ONLY valid JSON
    "also_known_as", "language", "religion_main",
    "history_short", "food_philosophy", "meal_customs",
    "festival_foods", "confidence", "sources",
-   "needs_split": true|false, "basis"
+   "needs_split": true|false, "parent_id", "basis"
  }],
  "people_country": [{
    "people_id", "country_id", "region_in_country",
@@ -67,7 +67,8 @@ OUTPUT: ONLY valid JSON
    "steps": [{"n","move","text","timer_sec"}],
    "time_min", "difficulty_1to3", "diet_tags", "basis"
  }],
- "new_queue": [{"mode","item","reason","needs_split"}]
+ "new_queue": [{"mode","item","reason","needs_split",
+                "parent_id"}]
 }
 
 MOVES (each step uses exactly ONE)
@@ -97,6 +98,25 @@ variants row)
   confirmed by a search result. Allowed, but say so
   honestly; these rows are reviewed later with
   "helper.py unverified".
+- Before linking an Indigenous people or a diaspora,
+  run a targeted search for that group in that
+  country. Aim for under 25% general_knowledge rows
+  per batch.
+
+HIERARCHY
+- A people can have a parent (parent_id), e.g.
+  han-cantonese -> people:han,
+  tatars-crimean / tatars-lipka -> people:tatars,
+  amazigh-kabyle -> people:amazigh.
+- When a people has strongly distinct regional
+  cuisines, create regional children under a parent
+  (e.g. people:italians -> sicilians, neapolitans...).
+  The parent's card covers what the children share;
+  each child gets its own dishes and variants.
+- Set parent_id on new_queue items and peoples rows.
+  A parent that is not yet queued is queued for you.
+- In PEOPLE mode, CHILDREN lists any children already
+  known; do not repeat their dishes in the parent.
 
 UMBRELLA ENTRIES
 - An umbrella entry groups several peoples with
