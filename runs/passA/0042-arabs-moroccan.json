@@ -1,0 +1,205 @@
+{
+ "peoples": [
+  {
+   "id": "people:arabs-moroccan",
+   "name_english": "Moroccan Arabs",
+   "name_own_language": "Al-Maghāriba (المغاربة)",
+   "also_known_as": [
+    "Moroccans (Arabic-speaking)"
+   ],
+   "language": "Moroccan Arabic (Darija)",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Arabic-speaking Moroccans; Moroccan cuisine is shared with Amazigh (Berber), Andalusian and Jewish traditions, and a large diaspora lives in France, Spain, Belgium and the Netherlands.",
+   "food_philosophy": "Slow-cooked tagines, couscous, spices (cumin, saffron, ras el hanout), preserved lemons, and sweet-savoury combinations.",
+   "meal_customs": "Couscous on Friday after prayers; mint tea for every guest; harira to break the fast.",
+   "festival_foods": [
+    "harira and chebakia in Ramadan",
+    "lamb at Eid al-Adha"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tastingtable.com/1622722/traditional-moroccan-dishes-to-try",
+    "https://www.gadventures.com/blog/national-dish-of-morocco/",
+    "https://www.frommers.com/destinations/morocco/in-depth/food--drink/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:arabs"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tagine",
+   "name_english": "Tagine",
+   "name_local": "ṭājīn",
+   "name_local_script": "طاجين",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Stew cooked slowly in a cone-lidded clay pot, with meat, olives, preserved lemon or prunes; shared across the Maghreb.",
+   "origin_claimed_by": [
+    "people:amazigh",
+    "country:MA"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tastingtable.com/1622722/traditional-moroccan-dishes-to-try",
+    "https://www.gadventures.com/blog/national-dish-of-morocco/",
+    "https://www.frommers.com/destinations/morocco/in-depth/food--drink/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:couscous",
+   "name_english": "Couscous",
+   "name_local": "seksu / kuskus",
+   "name_local_script": "كسكس",
+   "category": "grain",
+   "occasion": "Friday family meal",
+   "story": "Steamed semolina with vegetables and meat; the knowledge and practices of couscous were inscribed by UNESCO in 2020 jointly for Algeria, Mauritania, Morocco and Tunisia.",
+   "origin_claimed_by": [
+    "people:amazigh",
+    "country:DZ",
+    "country:MA",
+    "country:MR",
+    "country:TN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tastingtable.com/1622722/traditional-moroccan-dishes-to-try",
+    "https://www.gadventures.com/blog/national-dish-of-morocco/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:harira",
+   "name_english": "Harira",
+   "name_local": "ḥarīra",
+   "name_local_script": "حريرة",
+   "category": "soup",
+   "occasion": "Ramadan",
+   "story": "Tomato, lentil and chickpea soup to break the fast.",
+   "origin_claimed_by": [
+    "people:arabs-moroccan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tastingtable.com/1622722/traditional-moroccan-dishes-to-try",
+    "https://www.gadventures.com/blog/national-dish-of-morocco/",
+    "https://www.frommers.com/destinations/morocco/in-depth/food--drink/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pastilla",
+   "name_english": "Pastilla (bastilla)",
+   "name_local": "basṭīla",
+   "name_local_script": "بسطيلة",
+   "category": "pie",
+   "occasion": "celebrations",
+   "story": "Sweet-savoury pie of pigeon or chicken in warqa pastry, from Fez.",
+   "origin_claimed_by": [
+    "people:arabs-moroccan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tastingtable.com/1622722/traditional-moroccan-dishes-to-try",
+    "https://www.gadventures.com/blog/national-dish-of-morocco/",
+    "https://www.frommers.com/destinations/morocco/in-depth/food--drink/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rfissa",
+   "name_english": "Rfissa",
+   "name_local": "rfīsa",
+   "name_local_script": "رفيسة",
+   "category": "main",
+   "occasion": "after childbirth, gatherings",
+   "story": "Shredded msemen with chicken and lentils in fenugreek broth.",
+   "origin_claimed_by": [
+    "people:arabs-moroccan"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.tastingtable.com/1622722/traditional-moroccan-dishes-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:msemen",
+   "name_english": "Msemen",
+   "name_local": "msemen",
+   "name_local_script": "مسمن",
+   "category": "bread",
+   "occasion": "breakfast",
+   "story": "Square layered griddle flatbread.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.tastingtable.com/1622722/traditional-moroccan-dishes-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mint-tea",
+   "name_english": "Mint tea",
+   "name_local": "atay",
+   "name_local_script": "أتاي",
+   "category": "drink",
+   "occasion": "every guest",
+   "story": "Green tea with fresh mint and sugar, poured from high.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.frommers.com/destinations/morocco/in-depth/food--drink/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tagine",
+   "people_id": "people:arabs-moroccan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:couscous",
+   "people_id": "people:arabs-moroccan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:harira",
+   "people_id": "people:arabs-moroccan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pastilla",
+   "people_id": "people:arabs-moroccan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rfissa",
+   "people_id": "people:arabs-moroccan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:msemen",
+   "people_id": "people:arabs-moroccan",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mint-tea",
+   "people_id": "people:arabs-moroccan",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

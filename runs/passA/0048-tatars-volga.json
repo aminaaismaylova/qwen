@@ -1,0 +1,161 @@
+{
+ "peoples": [
+  {
+   "id": "people:tatars-volga",
+   "name_english": "Volga Tatars",
+   "name_own_language": "Tatarlar (Татарлар)",
+   "also_known_as": [
+    "Kazan Tatars"
+   ],
+   "language": "Tatar",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Turkic people of Tatarstan and the Volga–Ural region, heirs of Volga Bulgaria and the Kazan Khanate, with communities across Russia and Central Asia.",
+   "food_philosophy": "Many baked pies and dough dishes; beef, lamb, horse, goose and dairy; no pork.",
+   "meal_customs": "Tea with pies for guests; wedding tables with chak-chak and gubadia.",
+   "festival_foods": [
+    "chak-chak at weddings",
+    "gubadia at celebrations",
+    "Sabantuy feasts"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tatar_cuisine",
+    "https://theculturetrip.com/europe/russia/articles/10-tatar-dishes-you-must-try-at-least-once-in-your-life",
+    "https://www.themoscowtimes.com/2025/02/08/delicious-nourishing-and-beautiful-the-three-corners-of-a-tatar-pie-a87913",
+    "https://rbth.com/arts/2013/02/14/exploring_the_tatar_cuisine_22881.html"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:tatars"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:echpochmak",
+   "name_english": "Echpochmak (triangle pie)",
+   "name_local": "öçpoçmaq",
+   "name_local_script": "өчпочмак",
+   "category": "pastry",
+   "occasion": "everyday, tea",
+   "story": "Triangular pie of meat, potato and onion with broth poured in before baking.",
+   "origin_claimed_by": [
+    "people:tatars-volga"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tatar_cuisine",
+    "https://theculturetrip.com/europe/russia/articles/10-tatar-dishes-you-must-try-at-least-once-in-your-life",
+    "https://www.themoscowtimes.com/2025/02/08/delicious-nourishing-and-beautiful-the-three-corners-of-a-tatar-pie-a87913"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chak-chak",
+   "name_english": "Chak-chak",
+   "name_local": "çäkçäk",
+   "name_local_script": "чәкчәк",
+   "category": "dessert",
+   "occasion": "weddings",
+   "story": "Fried dough pieces bound with honey; also made by Bashkirs.",
+   "origin_claimed_by": [
+    "people:tatars-volga",
+    "people:bashkirs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tatar_cuisine",
+    "https://theculturetrip.com/europe/russia/articles/10-tatar-dishes-you-must-try-at-least-once-in-your-life",
+    "https://rbth.com/arts/2013/02/14/exploring_the_tatar_cuisine_22881.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:belish",
+   "name_english": "Belish (meat pie)",
+   "name_local": "bäleş",
+   "name_local_script": "бәлеш",
+   "category": "pie",
+   "occasion": "feasts",
+   "story": "Large or small closed pie of meat and potato, with duck or goose on special days.",
+   "origin_claimed_by": [
+    "people:tatars-volga"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/russia/articles/10-tatar-dishes-you-must-try-at-least-once-in-your-life",
+    "https://www.themoscowtimes.com/2025/02/08/delicious-nourishing-and-beautiful-the-three-corners-of-a-tatar-pie-a87913"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gubadia",
+   "name_english": "Gubadia (layered wedding pie)",
+   "name_local": "göbädiä",
+   "name_local_script": "гөбәдия",
+   "category": "pie",
+   "occasion": "weddings",
+   "story": "Round layered pie of rice, minced meat, eggs, raisins and dried curd (qort).",
+   "origin_claimed_by": [
+    "people:tatars-volga"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/russia/articles/10-tatar-dishes-you-must-try-at-least-once-in-your-life",
+    "https://www.themoscowtimes.com/2025/02/08/delicious-nourishing-and-beautiful-the-three-corners-of-a-tatar-pie-a87913",
+    "https://rbth.com/arts/2013/02/14/exploring_the_tatar_cuisine_22881.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kystybyi",
+   "name_english": "Kystybyi (filled flatbread)",
+   "name_local": "qıstıbıy",
+   "name_local_script": "кыстыбый",
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Flatbread folded around millet porridge or mashed potato.",
+   "origin_claimed_by": [
+    "people:tatars-volga"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://theculturetrip.com/europe/russia/articles/10-tatar-dishes-you-must-try-at-least-once-in-your-life"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:echpochmak",
+   "people_id": "people:tatars-volga",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chak-chak",
+   "people_id": "people:tatars-volga",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:belish",
+   "people_id": "people:tatars-volga",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gubadia",
+   "people_id": "people:tatars-volga",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kystybyi",
+   "people_id": "people:tatars-volga",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,126 @@
+{
+ "peoples": [
+  {
+   "id": "people:mandinka",
+   "name_english": "Mandinka",
+   "name_own_language": "Mandinkalu",
+   "also_known_as": [
+    "Mandingo"
+   ],
+   "language": "Mandinka",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Mande people of the Senegambia region (Gambia, Senegal, Guinea-Bissau), heirs of the Mali Empire and of the kora and griot traditions.",
+   "food_philosophy": "Rice with sauces of groundnut, okra and leaves; fish and peanuts; one shared bowl.",
+   "meal_customs": "Meals eaten from a common bowl with the right hand; elders served first.",
+   "festival_foods": [
+    "rice and meat dishes at Tobaski (Eid al-Adha)"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gambian_cuisine",
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-domoda-fascinating-facts-gambia/",
+    "https://travelfoodatlas.com/?p=70035"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:domoda",
+   "name_english": "Domoda (groundnut stew)",
+   "name_local": "domoda",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Peanut stew with vegetables and meat over rice; national dish of the Gambia.",
+   "origin_claimed_by": [
+    "people:mandinka"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gambian_cuisine",
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-domoda-fascinating-facts-gambia/",
+    "https://travelfoodatlas.com/?p=70035"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:superkanja",
+   "name_english": "Superkanja (okra stew)",
+   "name_local": "supa kanja",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Okra stew with palm oil, fish and meat.",
+   "origin_claimed_by": [
+    "people:mandinka"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gambian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:benachin",
+   "name_english": "Benachin (one-pot rice)",
+   "name_local": "benachin",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "Rice cooked in one pot with tomato, fish or meat; Gambian counterpart of jollof; the name is Wolof.",
+   "origin_claimed_by": [
+    "people:wolof"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gambian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chere",
+   "name_english": "Chere (millet couscous)",
+   "name_local": "chere / thiéré",
+   "name_local_script": null,
+   "category": "grain",
+   "occasion": "everyday",
+   "story": "Steamed millet couscous with sauces.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gambian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:domoda",
+   "people_id": "people:mandinka",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:superkanja",
+   "people_id": "people:mandinka",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:benachin",
+   "people_id": "people:mandinka",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chere",
+   "people_id": "people:mandinka",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

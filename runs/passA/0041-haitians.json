@@ -1,0 +1,158 @@
+{
+ "peoples": [
+  {
+   "id": "people:haitians",
+   "name_english": "Haitians",
+   "name_own_language": "Ayisyen",
+   "also_known_as": [],
+   "language": "Haitian Creole (Kreyòl), French",
+   "religion_main": "Christianity (Catholic, Protestant) and Vodou",
+   "history_short": "People of Haiti, the first Black republic (independence 1804), with long-standing communities in the Dominican Republic, the US, Canada, Cuba and the Bahamas.",
+   "food_philosophy": "Creole cooking of rice and beans, fried pork, plantains, pikliz, and epis seasoning; West African, French and Taíno roots.",
+   "meal_customs": "Large Sunday family meals; soup joumou shared with neighbours on 1 January.",
+   "festival_foods": [
+    "soup joumou on Independence Day (1 January)",
+    "griot at celebrations"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Griot_(food)",
+    "https://www.tastingtable.com/2144810/haitian-dishes-try-once/",
+    "https://www.luxurytravelmagazine.com/news-articles/5-traditional-haitian-dishes-you-should-try",
+    "https://uncorneredmarket.com/haitian-food/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:griot",
+   "name_english": "Griot (fried pork)",
+   "name_local": "griyo",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "celebrations, weekends",
+   "story": "Citrus-marinated pork shoulder simmered then fried, with pikliz and plantains; for some the national dish with rice and beans.",
+   "origin_claimed_by": [
+    "people:haitians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Griot_(food)",
+    "https://www.tastingtable.com/2144810/haitian-dishes-try-once/",
+    "https://www.luxurytravelmagazine.com/news-articles/5-traditional-haitian-dishes-you-should-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:diri-ak-djon-djon",
+   "name_english": "Diri ak djon djon (black mushroom rice)",
+   "name_local": "diri djon djon",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "special family dinners",
+   "story": "Rice cooked with the black djon djon mushrooms of northern Haiti.",
+   "origin_claimed_by": [
+    "people:haitians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tastingtable.com/2144810/haitian-dishes-try-once/",
+    "https://www.luxurytravelmagazine.com/news-articles/5-traditional-haitian-dishes-you-should-try",
+    "https://uncorneredmarket.com/haitian-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:soup-joumou",
+   "name_english": "Soup joumou (squash soup)",
+   "name_local": "soup joumou",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "1 January",
+   "story": "Squash and beef soup once forbidden to enslaved people, eaten to celebrate independence; UNESCO-listed in 2021.",
+   "origin_claimed_by": [
+    "people:haitians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tastingtable.com/2144810/haitian-dishes-try-once/",
+    "https://www.luxurytravelmagazine.com/news-articles/5-traditional-haitian-dishes-you-should-try",
+    "https://uncorneredmarket.com/haitian-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pikliz",
+   "name_english": "Pikliz",
+   "name_local": "pikliz",
+   "name_local_script": null,
+   "category": "condiment",
+   "occasion": "with fried food",
+   "story": "Spicy pickled cabbage, carrot and scotch bonnet in vinegar.",
+   "origin_claimed_by": [
+    "people:haitians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Griot_(food)",
+    "https://www.tastingtable.com/2144810/haitian-dishes-try-once/",
+    "https://www.luxurytravelmagazine.com/news-articles/5-traditional-haitian-dishes-you-should-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:legume",
+   "name_english": "Legim (vegetable stew)",
+   "name_local": "legim",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Thick stew of mashed vegetables, often with meat, served with rice.",
+   "origin_claimed_by": [
+    "people:haitians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.luxurytravelmagazine.com/news-articles/5-traditional-haitian-dishes-you-should-try",
+    "https://uncorneredmarket.com/haitian-food/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:griot",
+   "people_id": "people:haitians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:diri-ak-djon-djon",
+   "people_id": "people:haitians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:soup-joumou",
+   "people_id": "people:haitians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pikliz",
+   "people_id": "people:haitians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:legume",
+   "people_id": "people:haitians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

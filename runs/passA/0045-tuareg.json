@@ -1,0 +1,108 @@
+{
+ "peoples": [
+  {
+   "id": "people:tuareg",
+   "name_english": "Tuareg",
+   "name_own_language": "Kel Tamasheq / Imuhagh",
+   "also_known_as": [
+    "Imazighen of the Sahara"
+   ],
+   "language": "Tamasheq (Tuareg Berber)",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Amazigh pastoral people of the central Sahara and Sahel (Niger, Mali, Algeria, Libya, Burkina Faso).",
+   "food_philosophy": "Milk, millet and dates from the herds and oases; bread baked in sand; tea as ritual of hospitality.",
+   "meal_customs": "Three rounds of sweet green tea, poured to froth; men often prepare the tea.",
+   "festival_foods": [
+    "boiled goat for festivals and guests",
+    "eghajira at special occasions"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Taguella",
+    "https://en.wikipedia.org/wiki/Eghajira",
+    "https://atlasobscura.com/foods/taguella-sand-baked-bread",
+    "https://moxon.net/mali/tuareg_tea.html"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:amazigh"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:taguella",
+   "name_english": "Taguella (sand-baked bread)",
+   "name_local": "taguella",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Flatbread baked under hot sand and embers, broken and served with sauce or milk.",
+   "origin_claimed_by": [
+    "people:tuareg"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Taguella",
+    "https://en.wikipedia.org/wiki/Eghajira",
+    "https://atlasobscura.com/foods/taguella-sand-baked-bread"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:eghajira",
+   "name_english": "Eghajira",
+   "name_local": "eghajira",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "special occasions",
+   "story": "Thick drink of pounded millet, dates, goat cheese and water.",
+   "origin_claimed_by": [
+    "people:tuareg"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eghajira"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tuareg-tea",
+   "name_english": "Tuareg tea",
+   "name_local": "ataï",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "every guest",
+   "story": "Strong sweet green tea served in three rounds.",
+   "origin_claimed_by": [
+    "people:tuareg"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://moxon.net/mali/tuareg_tea.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:taguella",
+   "people_id": "people:tuareg",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:eghajira",
+   "people_id": "people:tuareg",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tuareg-tea",
+   "people_id": "people:tuareg",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

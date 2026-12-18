@@ -1,0 +1,138 @@
+{
+ "peoples": [
+  {
+   "id": "people:germans-volga",
+   "name_english": "Volga Germans",
+   "name_own_language": "Wolgadeutsche",
+   "also_known_as": [
+    "Germans from Russia"
+   ],
+   "language": "German (Volga dialects), Russian",
+   "religion_main": "Christianity (Lutheran, Catholic)",
+   "history_short": "Germans who settled on the Volga from 1764 at the invitation of Catherine II; deported to Siberia and Kazakhstan in 1941; communities in Germany, Kazakhstan, Russia, the US Plains and Argentina.",
+   "food_philosophy": "German farm cooking mixed with Russian and Ukrainian dishes: cabbage, dough and meat, carried to the Americas.",
+   "meal_customs": "Large church and harvest meals; baking on Saturdays.",
+   "festival_foods": [
+    "kuchen at weddings and holidays",
+    "bierocks at harvest"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bierock",
+    "https://www.volgagermans.org/culture/food-and-drink",
+    "https://roadsandkingdoms.com/2015/keep-on-bierockin-in-the-free-world/",
+    "https://www.ndsu.edu/agriculture/extension/publications/exploring-north-dakotas-foodways-germans-russia",
+    "https://www.themoscowtimes.com/2024/09/14/a-savory-strudel-from-german-colonists-on-the-volga-a86371"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:germans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bierock",
+   "name_english": "Bierock (runza)",
+   "name_local": "Bierock / Pirog",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "everyday, harvest",
+   "story": "Yeast buns filled with beef, cabbage and onion; the name is linked to Russian pirog; also called runza in Nebraska.",
+   "origin_claimed_by": [
+    "people:germans-volga"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bierock",
+    "https://www.volgagermans.org/culture/food-and-drink",
+    "https://roadsandkingdoms.com/2015/keep-on-bierockin-in-the-free-world/",
+    "https://www.ndsu.edu/agriculture/extension/publications/exploring-north-dakotas-foodways-germans-russia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kuchen",
+   "name_english": "Kuchen (Riwwelkuchen)",
+   "name_local": "Kuchen",
+   "name_local_script": null,
+   "category": "cake",
+   "occasion": "holidays, Sundays",
+   "story": "Yeast cake with crumble topping or custard and fruit.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.volgagermans.org/culture/food-and-drink",
+    "https://www.ndsu.edu/agriculture/extension/publications/exploring-north-dakotas-foodways-germans-russia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fleischkuekle",
+   "name_english": "Fleischkuekle",
+   "name_local": "Fleischkuechle",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "everyday",
+   "story": "Fried dough turnovers with ground meat, made by Black Sea and Volga Germans in the Dakotas.",
+   "origin_claimed_by": [
+    "people:germans-volga"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.ndsu.edu/agriculture/extension/publications/exploring-north-dakotas-foodways-germans-russia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:volga-strudel",
+   "name_english": "Strudel (Volga savoury rolls)",
+   "name_local": "Strudel",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Steamed dough rolls cooked over potatoes and meat.",
+   "origin_claimed_by": [
+    "people:germans-volga"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.themoscowtimes.com/2024/09/14/a-savory-strudel-from-german-colonists-on-the-volga-a86371"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bierock",
+   "people_id": "people:germans-volga",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kuchen",
+   "people_id": "people:germans-volga",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fleischkuekle",
+   "people_id": "people:germans-volga",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:golabki",
+   "people_id": "people:germans-volga",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:volga-strudel",
+   "people_id": "people:germans-volga",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

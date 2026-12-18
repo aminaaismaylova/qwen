@@ -1,0 +1,101 @@
+{
+ "peoples": [
+  {
+   "id": "people:aromanians",
+   "name_english": "Aromanians",
+   "name_own_language": "Armãnji",
+   "also_known_as": [
+    "Vlachs"
+   ],
+   "language": "Aromanian",
+   "religion_main": "Christianity (Orthodox)",
+   "history_short": "Romance-speaking people of the southern Balkans (Greece, Albania, North Macedonia, Bulgaria, Romania), historically transhumant shepherds and traders.",
+   "food_philosophy": "Shepherd cooking of cheese, pies and lamb, with Mediterranean and Middle Eastern influences.",
+   "meal_customs": "Pies baked for guests and feasts.",
+   "festival_foods": [
+    "pies at village festivals"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aromanian_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:batzina",
+   "name_english": "Batzina (Aromanian pie)",
+   "name_local": "batzina",
+   "name_local_script": null,
+   "category": "pie",
+   "occasion": "everyday",
+   "story": "Thin cornmeal and cheese pie from the Aspropotamos area near Metsovo.",
+   "origin_claimed_by": [
+    "people:aromanians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aromanian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:leek-pie",
+   "name_english": "Leek pie",
+   "name_local": "plãcintã cu pras",
+   "name_local_script": null,
+   "category": "pie",
+   "occasion": "everyday",
+   "story": "Vegetable pies, especially of leek, made by Aromanians of Dobruja.",
+   "origin_claimed_by": [
+    "people:aromanians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aromanian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:metsovone",
+   "name_english": "Metsovone (smoked cheese)",
+   "name_local": "metsovone",
+   "name_local_script": null,
+   "category": "dairy",
+   "occasion": "everyday",
+   "story": "Smoked cheese of the Aromanian village of Metsovo, Greece.",
+   "origin_claimed_by": [
+    "people:aromanians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aromanian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:batzina",
+   "people_id": "people:aromanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:leek-pie",
+   "people_id": "people:aromanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:metsovone",
+   "people_id": "people:aromanians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

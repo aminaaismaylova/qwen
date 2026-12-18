@@ -1,0 +1,204 @@
+{
+ "peoples": [
+  {
+   "id": "people:dutch",
+   "name_english": "Dutch",
+   "name_own_language": "Nederlanders",
+   "also_known_as": [],
+   "language": "Dutch",
+   "religion_main": "Mostly non-religious; Christianity (Catholic, Protestant)",
+   "history_short": "People of the Netherlands, with descendant communities in Canada, the US, New Zealand, Australia and South Africa.",
+   "food_philosophy": "Simple farm cooking of potatoes, vegetables, dairy and fish; colonial links brought Indonesian dishes into daily life.",
+   "meal_customs": "Bread with toppings at lunch; early warm dinner; coffee with a biscuit.",
+   "festival_foods": [
+    "oliebollen at New Year's Eve",
+    "hutspot on 3 October in Leiden",
+    "stamppot in winter"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.iamexpat.nl/lifestyle/dutch-food-cuisine-dishes/traditional-foods-netherlands",
+    "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-foods-to-try",
+    "https://www.sbs.com.au/food/article/about-dutch-food/0uwps8hma"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:stamppot",
+   "name_english": "Stamppot",
+   "name_local": "stamppot",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "winter",
+   "story": "Potatoes mashed with kale, sauerkraut or endive, with smoked sausage.",
+   "origin_claimed_by": [
+    "people:dutch"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.iamexpat.nl/lifestyle/dutch-food-cuisine-dishes/traditional-foods-netherlands",
+    "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-foods-to-try",
+    "https://www.sbs.com.au/food/article/about-dutch-food/0uwps8hma"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hutspot",
+   "name_english": "Hutspot",
+   "name_local": "hutspot",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "3 October, winter",
+   "story": "Potatoes, carrots and onions mashed together.",
+   "origin_claimed_by": [
+    "people:dutch"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.iamexpat.nl/lifestyle/dutch-food-cuisine-dishes/traditional-foods-netherlands",
+    "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-foods-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:erwtensoep",
+   "name_english": "Erwtensoep (snert)",
+   "name_local": "erwtensoep / snert",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "winter",
+   "story": "Thick split pea soup with smoked sausage and bacon.",
+   "origin_claimed_by": [
+    "people:dutch"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.iamexpat.nl/lifestyle/dutch-food-cuisine-dishes/traditional-foods-netherlands",
+    "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-foods-to-try",
+    "https://www.sbs.com.au/food/article/about-dutch-food/0uwps8hma"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hollandse-nieuwe",
+   "name_english": "Raw herring",
+   "name_local": "Hollandse nieuwe / haring",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "early summer",
+   "story": "Lightly brined raw herring eaten with onions and pickles.",
+   "origin_claimed_by": [
+    "people:dutch"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-foods-to-try",
+    "https://www.sbs.com.au/food/article/about-dutch-food/0uwps8hma"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bitterballen",
+   "name_english": "Bitterballen",
+   "name_local": "bitterballen",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "bars",
+   "story": "Fried balls of thick meat ragout, with mustard.",
+   "origin_claimed_by": [
+    "people:dutch"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-foods-to-try",
+    "https://www.sbs.com.au/food/article/about-dutch-food/0uwps8hma"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:stroopwafel",
+   "name_english": "Stroopwafel",
+   "name_local": "stroopwafel",
+   "name_local_script": null,
+   "category": "sweet",
+   "occasion": "everyday",
+   "story": "Two thin waffles with caramel syrup, from Gouda.",
+   "origin_claimed_by": [
+    "people:dutch"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-foods-to-try",
+    "https://www.sbs.com.au/food/article/about-dutch-food/0uwps8hma"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:poffertjes",
+   "name_english": "Poffertjes",
+   "name_local": "poffertjes",
+   "name_local_script": null,
+   "category": "sweet",
+   "occasion": "fairs",
+   "story": "Small puffed pancakes with butter and sugar.",
+   "origin_claimed_by": [
+    "people:dutch"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.iamexpat.nl/lifestyle/dutch-food-cuisine-dishes/traditional-foods-netherlands",
+    "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-foods-to-try"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:stamppot",
+   "people_id": "people:dutch",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hutspot",
+   "people_id": "people:dutch",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:erwtensoep",
+   "people_id": "people:dutch",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hollandse-nieuwe",
+   "people_id": "people:dutch",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bitterballen",
+   "people_id": "people:dutch",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:stroopwafel",
+   "people_id": "people:dutch",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:poffertjes",
+   "people_id": "people:dutch",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

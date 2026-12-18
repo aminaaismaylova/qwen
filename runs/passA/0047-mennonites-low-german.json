@@ -1,0 +1,112 @@
+{
+ "peoples": [
+  {
+   "id": "people:mennonites-low-german",
+   "name_english": "Low German Mennonites",
+   "name_own_language": "Plautdietsche Mennoniten",
+   "also_known_as": [
+    "Russian Mennonites"
+   ],
+   "language": "Plautdietsch (Low German)",
+   "religion_main": "Christianity (Anabaptist Mennonite)",
+   "history_short": "Anabaptists from the Netherlands and Prussia who settled in Ukraine (Russian Empire) from 1789, then migrated to Canada, the US, Mexico, Paraguay, Bolivia and Belize.",
+   "food_philosophy": "Farm cooking carried through many migrations: double-baked buns, dumplings with cottage cheese, borscht and sausage, adopted from Prussia and Ukraine.",
+   "meal_customs": "Faspa: light afternoon meal on Sundays with zwieback; communal church meals.",
+   "festival_foods": [
+    "New Year's cookies (portzelky)",
+    "zwieback on Sundays"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mennonite_cuisine",
+    "https://goesselmuseum.com/what-is-faspa-",
+    "https://www.wikiwand.com/en/Russian_Mennonite_zwieback"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:mennonites"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:zwieback",
+   "name_english": "Zwieback (double buns)",
+   "name_local": "Tweebak",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "Sunday faspa",
+   "story": "Two-layered buns baked Saturday for Sunday; kept for months on migrations.",
+   "origin_claimed_by": [
+    "people:mennonites-low-german"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mennonite_cuisine",
+    "https://goesselmuseum.com/what-is-faspa-",
+    "https://www.wikiwand.com/en/Russian_Mennonite_zwieback"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:vereniki",
+   "name_english": "Vereniki (cottage cheese dumplings)",
+   "name_local": "Wareniki",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "everyday",
+   "story": "Dumplings of dry cottage cheese with cream gravy, adopted in Ukraine.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mennonite_cuisine",
+    "https://goesselmuseum.com/what-is-faspa-"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:faspa",
+   "name_english": "Faspa (afternoon meal)",
+   "name_local": "Faspa",
+   "name_local_script": null,
+   "category": "meal format",
+   "occasion": "Sundays",
+   "story": "Light afternoon meal of zwieback, jam, cheese and coffee.",
+   "origin_claimed_by": [
+    "people:mennonites-low-german"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://goesselmuseum.com/what-is-faspa-"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:zwieback",
+   "people_id": "people:mennonites-low-german",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:vereniki",
+   "people_id": "people:mennonites-low-german",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:borscht",
+   "people_id": "people:mennonites-low-german",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:faspa",
+   "people_id": "people:mennonites-low-german",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

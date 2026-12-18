@@ -1,0 +1,141 @@
+{
+ "peoples": [
+  {
+   "id": "people:montenegrins",
+   "name_english": "Montenegrins",
+   "name_own_language": "Crnogorci (Црногорци)",
+   "also_known_as": [],
+   "language": "Montenegrin",
+   "religion_main": "Christianity (Orthodox)",
+   "history_short": "South Slavic people of Montenegro (self-identified as Montenegrins), with communities in Serbia, Bosnia and Albania.",
+   "food_philosophy": "Mountain cooking of cured ham, cheese, cornmeal and lamb under the bell; coastal fish and olive oil.",
+   "meal_customs": "Long meals with rakija; meat cooked under the sač for gatherings.",
+   "festival_foods": [
+    "lamb ispod sača at celebrations"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Montenegrin_cuisine",
+    "https://theculturetrip.com/europe/montenegro/articles/10-traditional-montenegrin-dishes-you-need-to-try",
+    "https://www.trafalgar.com/real-word/9-tastiest-traditional-montenegrin-dishes-montenegro-food/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kacamak",
+   "name_english": "Kačamak",
+   "name_local": "kačamak",
+   "name_local_script": "качамак",
+   "category": "porridge",
+   "occasion": "everyday",
+   "story": "Cornmeal and potato porridge with kajmak and sour milk; called the national dish.",
+   "origin_claimed_by": [
+    "people:montenegrins"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Montenegrin_cuisine",
+    "https://theculturetrip.com/europe/montenegro/articles/10-traditional-montenegrin-dishes-you-need-to-try",
+    "https://www.trafalgar.com/real-word/9-tastiest-traditional-montenegrin-dishes-montenegro-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:njeguski-prsut",
+   "name_english": "Njeguški pršut",
+   "name_local": "njeguški pršut",
+   "name_local_script": null,
+   "category": "cured meat",
+   "occasion": "with cheese",
+   "story": "Ham from Njeguši, air-dried in mountain wind and smoked over beech.",
+   "origin_claimed_by": [
+    "people:montenegrins"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Montenegrin_cuisine",
+    "https://theculturetrip.com/europe/montenegro/articles/10-traditional-montenegrin-dishes-you-need-to-try",
+    "https://www.trafalgar.com/real-word/9-tastiest-traditional-montenegrin-dishes-montenegro-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cicvara",
+   "name_english": "Cicvara",
+   "name_local": "cicvara",
+   "name_local_script": null,
+   "category": "porridge",
+   "occasion": "everyday",
+   "story": "Cornmeal stewed in kajmak or young cheese.",
+   "origin_claimed_by": [
+    "people:montenegrins",
+    "people:serbs"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Montenegrin_cuisine",
+    "https://theculturetrip.com/europe/montenegro/articles/10-traditional-montenegrin-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ispod-saca",
+   "name_english": "Ispod sača (under the bell)",
+   "name_local": "ispod sača",
+   "name_local_script": null,
+   "category": "roast",
+   "occasion": "gatherings",
+   "story": "Lamb or veal with potatoes baked under a domed lid with coals; related to Croatian peka.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/montenegro/articles/10-traditional-montenegrin-dishes-you-need-to-try",
+    "https://www.trafalgar.com/real-word/9-tastiest-traditional-montenegrin-dishes-montenegro-food/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kacamak",
+   "people_id": "people:montenegrins",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:njeguski-prsut",
+   "people_id": "people:montenegrins",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cicvara",
+   "people_id": "people:montenegrins",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ispod-saca",
+   "people_id": "people:montenegrins",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kajmak",
+   "people_id": "people:montenegrins",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cevapi",
+   "people_id": "people:montenegrins",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,128 @@
+{
+ "peoples": [
+  {
+   "id": "people:cape-verdeans",
+   "name_english": "Cape Verdeans",
+   "name_own_language": "Kabuverdianus",
+   "also_known_as": [],
+   "language": "Cape Verdean Creole (Kriolu), Portuguese",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Creole people of the Cape Verde islands, of African and Portuguese descent, with a diaspora larger than the home population (US New England, Portugal, Luxembourg, Senegal).",
+   "food_philosophy": "Maize, beans and fish; slow stews; island traditions with West African and Portuguese roots.",
+   "meal_customs": "Cachupa simmered all day; leftover cachupa fried for breakfast.",
+   "festival_foods": [
+    "xerém de festa at weddings and the June drum festivals",
+    "canja at New Year"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine",
+    "https://revista.drclas.harvard.edu/cachupa",
+    "https://www.chefspencil.com/top-20-foods-of-cape-verde/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cachupa",
+   "name_english": "Cachupa",
+   "name_local": "katxupa",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday, festivals",
+   "story": "Slow stew of hominy maize and beans with fish or meat; cachupa rica and cachupa pobre; the national dish.",
+   "origin_claimed_by": [
+    "people:cape-verdeans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine",
+    "https://revista.drclas.harvard.edu/cachupa",
+    "https://www.chefspencil.com/top-20-foods-of-cape-verde/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:xerem",
+   "name_english": "Xerém",
+   "name_local": "xerém",
+   "name_local_script": null,
+   "category": "porridge",
+   "occasion": "weddings, festivals",
+   "story": "Cornmeal porridge with fish, meat or coconut milk.",
+   "origin_claimed_by": [
+    "people:cape-verdeans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:canja",
+   "name_english": "Canja (chicken and rice soup)",
+   "name_local": "canja",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "illness, mourning, New Year",
+   "story": "Chicken and rice soup.",
+   "origin_claimed_by": [
+    "people:cape-verdeans",
+    "people:portuguese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pastel-com-diabo-dentro",
+   "name_english": "Pastel com diabo dentro",
+   "name_local": "pastel ku diabu dentu",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "snacks",
+   "story": "Fried pastry of tuna with chilli, 'with the devil inside'.",
+   "origin_claimed_by": [
+    "people:cape-verdeans"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cachupa",
+   "people_id": "people:cape-verdeans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:xerem",
+   "people_id": "people:cape-verdeans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:canja",
+   "people_id": "people:cape-verdeans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pastel-com-diabo-dentro",
+   "people_id": "people:cape-verdeans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

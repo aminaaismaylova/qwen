@@ -1,0 +1,208 @@
+{
+ "peoples": [
+  {
+   "id": "people:catalans",
+   "name_english": "Catalans",
+   "name_own_language": "Catalans",
+   "also_known_as": [],
+   "language": "Catalan",
+   "religion_main": "Christianity (Catholic); many non-religious",
+   "history_short": "People of Catalonia, Andorra, Roussillon (France) and Alghero (Sardinia), with a long Mediterranean trading history.",
+   "food_philosophy": "Mar i muntanya (sea and mountain); sofregit, picada and allioli; seasonal outdoor feasts.",
+   "meal_customs": "Calçotadas in spring; Sunday family meals.",
+   "festival_foods": [
+    "calçots at calçotadas (late winter to spring)",
+    "crema catalana on St Joseph's day",
+    "panellets at All Saints"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Catalan_cuisine",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/04/21/838629-typical-dishes-of-catalonia-the-most-emblematic-dishes-of-each-province",
+    "https://theculturetrip.com/europe/spain/articles/9-traditional-catalan-dishes-you-need-to-try",
+    "https://meet.barcelona.cat/en/discover-barcelona/live-barcelona/food-and-drink/catalan-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pa-amb-tomaquet",
+   "name_english": "Pa amb tomàquet",
+   "name_local": "pa amb tomàquet",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "every meal",
+   "story": "Bread rubbed with tomato, olive oil and salt.",
+   "origin_claimed_by": [
+    "people:catalans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Catalan_cuisine",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/04/21/838629-typical-dishes-of-catalonia-the-most-emblematic-dishes-of-each-province",
+    "https://theculturetrip.com/europe/spain/articles/9-traditional-catalan-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:escalivada",
+   "name_english": "Escalivada",
+   "name_local": "escalivada",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Roasted aubergine, pepper and onion in olive oil.",
+   "origin_claimed_by": [
+    "people:catalans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Catalan_cuisine",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/04/21/838629-typical-dishes-of-catalonia-the-most-emblematic-dishes-of-each-province",
+    "https://theculturetrip.com/europe/spain/articles/9-traditional-catalan-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:calcots",
+   "name_english": "Calçots with romesco",
+   "name_local": "calçotada",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "spring calçotada",
+   "story": "Charred green onions dipped in romesco sauce, from Valls.",
+   "origin_claimed_by": [
+    "people:catalans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Catalan_cuisine",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/04/21/838629-typical-dishes-of-catalonia-the-most-emblematic-dishes-of-each-province",
+    "https://theculturetrip.com/europe/spain/articles/9-traditional-catalan-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:romesco",
+   "name_english": "Romesco sauce",
+   "name_local": "romesco",
+   "name_local_script": null,
+   "category": "sauce",
+   "occasion": "with calçots and fish",
+   "story": "Sauce of nuts, roasted peppers, garlic, bread and oil from Tarragona.",
+   "origin_claimed_by": [
+    "people:catalans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Catalan_cuisine",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/04/21/838629-typical-dishes-of-catalonia-the-most-emblematic-dishes-of-each-province"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:crema-catalana",
+   "name_english": "Crema catalana",
+   "name_local": "crema catalana",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "St Joseph's day",
+   "story": "Custard under burnt sugar.",
+   "origin_claimed_by": [
+    "people:catalans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Catalan_cuisine",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/04/21/838629-typical-dishes-of-catalonia-the-most-emblematic-dishes-of-each-province",
+    "https://theculturetrip.com/europe/spain/articles/9-traditional-catalan-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:suquet",
+   "name_english": "Suquet de peix",
+   "name_local": "suquet",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "coast",
+   "story": "Fishermen's stew of fish and potato.",
+   "origin_claimed_by": [
+    "people:catalans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/spain/articles/9-traditional-catalan-dishes-you-need-to-try",
+    "https://meet.barcelona.cat/en/discover-barcelona/live-barcelona/food-and-drink/catalan-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:botifarra-amb-mongetes",
+   "name_english": "Botifarra amb mongetes",
+   "name_local": "botifarra amb mongetes",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Pork sausage with white beans.",
+   "origin_claimed_by": [
+    "people:catalans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Catalan_cuisine",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/04/21/838629-typical-dishes-of-catalonia-the-most-emblematic-dishes-of-each-province",
+    "https://theculturetrip.com/europe/spain/articles/9-traditional-catalan-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pa-amb-tomaquet",
+   "people_id": "people:catalans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:escalivada",
+   "people_id": "people:catalans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:calcots",
+   "people_id": "people:catalans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:romesco",
+   "people_id": "people:catalans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:crema-catalana",
+   "people_id": "people:catalans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:suquet",
+   "people_id": "people:catalans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:botifarra-amb-mongetes",
+   "people_id": "people:catalans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

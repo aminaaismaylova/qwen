@@ -1,0 +1,123 @@
+{
+ "peoples": [
+  {
+   "id": "people:kurds-kurmanji",
+   "name_english": "Kurmanji-speaking Kurds",
+   "name_own_language": "Kurmanc",
+   "also_known_as": [
+    "Northern Kurds"
+   ],
+   "language": "Kurmanji (Northern Kurdish)",
+   "religion_main": "Islam (Sunni); Yazidi and Alevi minorities",
+   "history_short": "Kurds speaking Kurmanji, living in south-east Turkey, northern Syria, northern Iraq (Duhok) and north-west Iran, with diasporas in Germany and elsewhere.",
+   "food_philosophy": "Mountain and pastoral cooking of wheat, rice, yogurt, lamb and herbs; stuffed vegetables and kubba.",
+   "meal_customs": "Large shared trays for guests; Newroz picnics.",
+   "festival_foods": [
+    "Newroz (21 March) feasts",
+    "dolma and meat at Eid"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kurdish_cuisine",
+    "https://thekurdishproject.org/history-and-culture/kurdish-culture/kurdish-food/",
+    "https://kurdishcentral.org/cuisine/",
+    "https://www.sbs.com.au/language/kurdish/en/article/sharing-kurdish-culture-around-the-world-through-its-unique-cuisine/g9ebaoi9t"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:kurds"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kellane",
+   "name_english": "Kellane (filled flatbread)",
+   "name_local": "kellane",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Flatbread filled with spring onion and herbs.",
+   "origin_claimed_by": [
+    "people:kurds-kurmanji"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://kurdishcentral.org/cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tirsh-u-pivaz",
+   "name_english": "Tirş û pîvaz",
+   "name_local": "tirş û pîvaz",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Sour stew of onions, tomatoes and meat.",
+   "origin_claimed_by": [
+    "people:kurds-kurmanji"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://kurdishcentral.org/cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kurdish-biryani",
+   "name_english": "Kurdish biryani",
+   "name_local": "biryanî",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "Eid, weddings",
+   "story": "Rice with nuts, raisins, vermicelli and meat wrapped in dough or served on trays.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kurdish_cuisine",
+    "https://thekurdishproject.org/history-and-culture/kurdish-culture/kurdish-food/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dolma",
+   "people_id": "people:kurds-kurmanji",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kibbeh",
+   "people_id": "people:kurds-kurmanji",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kofte",
+   "people_id": "people:kurds-kurmanji",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kellane",
+   "people_id": "people:kurds-kurmanji",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tirsh-u-pivaz",
+   "people_id": "people:kurds-kurmanji",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kurdish-biryani",
+   "people_id": "people:kurds-kurmanji",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

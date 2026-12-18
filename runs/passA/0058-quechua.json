@@ -1,0 +1,183 @@
+{
+ "peoples": [
+  {
+   "id": "people:quechua",
+   "name_english": "Quechua",
+   "name_own_language": "Runakuna",
+   "also_known_as": [
+    "Quechua-speaking peoples",
+    "Kichwa (Ecuador)"
+   ],
+   "language": "Quechua (Runa Simi), Spanish",
+   "religion_main": "Christianity (Catholic) with Andean beliefs (Pachamama)",
+   "history_short": "Indigenous Andean peoples of Peru, Bolivia, Ecuador, Argentina and Chile who speak Quechua languages; heirs of the Inca state and earlier Andean cultures.",
+   "food_philosophy": "Thousands of potato varieties, maize, quinoa and freeze-dried foods from high altitude; food is shared with Pachamama (Mother Earth).",
+   "meal_customs": "Communal work (ayni, minka) followed by shared meals; offerings to Pachamama before eating.",
+   "festival_foods": [
+    "pachamanca at festivals",
+    "chicha de jora at celebrations"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inca_cuisine",
+    "https://peru.info/en-us/gastronomy/blogperu/2/45/5-andean-recipes-that-you-cannot-miss",
+    "https://www.fao.org/quinoa-2013/publications/recipe-books/fao/traditional-high-andean-cuisine/",
+    "https://link.springer.com/article/10.1186/s13002-024-00705-9"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:chuno",
+   "name_english": "Chuño (freeze-dried potato)",
+   "name_local": "ch'uñu",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "stored food",
+   "story": "Potatoes freeze-dried by night frost and sun, stored for years.",
+   "origin_claimed_by": [
+    "people:quechua",
+    "people:aymara"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inca_cuisine",
+    "https://www.fao.org/quinoa-2013/publications/recipe-books/fao/traditional-high-andean-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pachamanca",
+   "name_english": "Pachamanca",
+   "name_local": "pachamanka",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "festivals",
+   "story": "Meat, potatoes and herbs cooked on hot stones in an earth oven.",
+   "origin_claimed_by": [
+    "people:quechua",
+    "country:PE"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://peru.info/en-us/gastronomy/blogperu/2/45/5-andean-recipes-that-you-cannot-miss",
+    "https://www.fao.org/quinoa-2013/publications/recipe-books/fao/traditional-high-andean-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:huatia",
+   "name_english": "Huatia (earth-oven potatoes)",
+   "name_local": "watya",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "harvest",
+   "story": "Potatoes baked in a clod-of-earth oven at harvest.",
+   "origin_claimed_by": [
+    "people:quechua"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://peru.info/en-us/gastronomy/blogperu/2/45/5-andean-recipes-that-you-cannot-miss",
+    "https://www.fao.org/quinoa-2013/publications/recipe-books/fao/traditional-high-andean-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cuy",
+   "name_english": "Cuy (guinea pig)",
+   "name_local": "quwi",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "festivals",
+   "story": "Roasted or fried guinea pig, raised in Andean homes.",
+   "origin_claimed_by": [
+    "people:quechua",
+    "country:PE",
+    "country:EC",
+    "country:BO"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inca_cuisine",
+    "https://peru.info/en-us/gastronomy/blogperu/2/45/5-andean-recipes-that-you-cannot-miss"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chicha-de-jora",
+   "name_english": "Chicha de jora",
+   "name_local": "aqha",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "celebrations, offerings",
+   "story": "Fermented maize drink, offered to Pachamama.",
+   "origin_claimed_by": [
+    "people:quechua"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inca_cuisine",
+    "https://link.springer.com/article/10.1186/s13002-024-00705-9"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:quinoa",
+   "name_english": "Quinoa dishes",
+   "name_local": "kinwa",
+   "name_local_script": null,
+   "category": "grain",
+   "occasion": "everyday",
+   "story": "Andean grain cooked as soup, porridge or salad.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.fao.org/quinoa-2013/publications/recipe-books/fao/traditional-high-andean-cuisine/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:chuno",
+   "people_id": "people:quechua",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pachamanca",
+   "people_id": "people:quechua",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:huatia",
+   "people_id": "people:quechua",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cuy",
+   "people_id": "people:quechua",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chicha-de-jora",
+   "people_id": "people:quechua",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:quinoa",
+   "people_id": "people:quechua",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

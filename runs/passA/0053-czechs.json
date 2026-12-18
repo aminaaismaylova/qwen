@@ -1,0 +1,158 @@
+{
+ "peoples": [
+  {
+   "id": "people:czechs",
+   "name_english": "Czechs",
+   "name_own_language": "Češi",
+   "also_known_as": [],
+   "language": "Czech",
+   "religion_main": "Mostly non-religious; Christianity (Catholic)",
+   "history_short": "West Slavic people of Bohemia and Moravia, with communities in Slovakia, Austria and Croatia and descendants in Texas and the Midwest.",
+   "food_philosophy": "Pork, dumplings, cabbage, sauces and beer; sweet baked goods.",
+   "meal_customs": "Soup at the start of lunch; Christmas carp; pub culture.",
+   "festival_foods": [
+    "fried carp and potato salad at Christmas",
+    "vánočka at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mzv.gov.cz/telaviv/en/culture/useful_links/czech_cuisine/index.html",
+    "https://www.inyourpocket.com/czech-republic/prague/articles/czech-cuisine-what-to-expect-on-the-menu",
+    "https://theculturetrip.com/europe/czech-republic/articles/10-traditional-czech-dishes-you-need-to-try"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:vepro-knedlo-zelo",
+   "name_english": "Vepřo knedlo zelo",
+   "name_local": "vepřo-knedlo-zelo",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Sunday",
+   "story": "Roast pork with bread dumplings and sauerkraut.",
+   "origin_claimed_by": [
+    "people:czechs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.inyourpocket.com/czech-republic/prague/articles/czech-cuisine-what-to-expect-on-the-menu",
+    "https://theculturetrip.com/europe/czech-republic/articles/10-traditional-czech-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:svickova",
+   "name_english": "Svíčková",
+   "name_local": "svíčková na smetaně",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Sunday, weddings",
+   "story": "Marinated beef in root-vegetable cream sauce with dumplings and cranberries.",
+   "origin_claimed_by": [
+    "people:czechs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mzv.gov.cz/telaviv/en/culture/useful_links/czech_cuisine/index.html",
+    "https://www.inyourpocket.com/czech-republic/prague/articles/czech-cuisine-what-to-expect-on-the-menu",
+    "https://theculturetrip.com/europe/czech-republic/articles/10-traditional-czech-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:knedliky",
+   "name_english": "Knedlíky (bread dumplings)",
+   "name_local": "knedlíky",
+   "name_local_script": null,
+   "category": "side",
+   "occasion": "everyday",
+   "story": "Sliced steamed bread dumplings.",
+   "origin_claimed_by": [
+    "people:czechs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mzv.gov.cz/telaviv/en/culture/useful_links/czech_cuisine/index.html",
+    "https://www.inyourpocket.com/czech-republic/prague/articles/czech-cuisine-what-to-expect-on-the-menu"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kulajda",
+   "name_english": "Kulajda",
+   "name_local": "kulajda",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Creamy dill soup with mushrooms, potatoes and egg, from South Bohemia.",
+   "origin_claimed_by": [
+    "people:czechs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/czech-republic/articles/10-traditional-czech-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kolache",
+   "name_english": "Koláče",
+   "name_local": "koláče",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "celebrations",
+   "story": "Round pastries with poppy seed, curd or jam.",
+   "origin_claimed_by": [
+    "people:czechs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mzv.gov.cz/telaviv/en/culture/useful_links/czech_cuisine/index.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:vepro-knedlo-zelo",
+   "people_id": "people:czechs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:svickova",
+   "people_id": "people:czechs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:knedliky",
+   "people_id": "people:czechs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:goulash",
+   "people_id": "people:czechs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kulajda",
+   "people_id": "people:czechs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kolache",
+   "people_id": "people:czechs",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

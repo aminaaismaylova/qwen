@@ -1,0 +1,128 @@
+{
+ "peoples": [
+  {
+   "id": "people:circassians",
+   "name_english": "Circassians",
+   "name_own_language": "Adyghe (Адыгэ)",
+   "also_known_as": [
+    "Adyghe",
+    "Cherkess"
+   ],
+   "language": "Adyghe and Kabardian (Circassian)",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Indigenous people of the north-west Caucasus; most were expelled by the Russian Empire in the 1860s, so the largest communities now live in Turkey, Jordan, Syria and Israel.",
+   "food_philosophy": "Seasonal food: dairy and vegetables in summer, millet and flour dishes in winter; Circassian cheese and chicken in sauce; carried through exile.",
+   "meal_customs": "Strict table etiquette with elders served first; hospitality; dishes kept alive in the diaspora.",
+   "festival_foods": [
+    "haliva at holidays"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circassian_cuisine",
+    "https://en.wikipedia.org/wiki/Circassian_cheese",
+    "https://www.thenationalnews.com/lifestyle/food/breaking-the-fast-circassian-style-beetroot-soup-pineapple-salad-and-tea-1.739102"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:circassian-cheese",
+   "name_english": "Circassian cheese",
+   "name_local": "Adyghe kwaya",
+   "name_local_script": null,
+   "category": "dairy",
+   "occasion": "everyday",
+   "story": "Fresh or smoked cow's-milk cheese of the North Caucasus and diaspora.",
+   "origin_claimed_by": [
+    "people:circassians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circassian_cheese"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:haliva",
+   "name_english": "Haliva (fried turnovers)",
+   "name_local": "khalyzh'o",
+   "name_local_script": "хьэлжъо",
+   "category": "pastry",
+   "occasion": "holidays",
+   "story": "Fried pastries of toasted millet or wheat flour dough with cheese or potato.",
+   "origin_claimed_by": [
+    "people:circassians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circassian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lakum",
+   "name_english": "Lakum (fried bread)",
+   "name_local": "lakum",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "festive",
+   "story": "Fried dough bread.",
+   "origin_claimed_by": [
+    "people:circassians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circassian_cuisine",
+    "https://www.thenationalnews.com/lifestyle/food/breaking-the-fast-circassian-style-beetroot-soup-pineapple-salad-and-tea-1.739102"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:halguane",
+   "name_english": "Halguane (tea bread)",
+   "name_local": "halguane",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "tea",
+   "story": "Traditional Circassian tea bread.",
+   "origin_claimed_by": [
+    "people:circassians"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circassian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:circassian-cheese",
+   "people_id": "people:circassians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:haliva",
+   "people_id": "people:circassians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lakum",
+   "people_id": "people:circassians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:halguane",
+   "people_id": "people:circassians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

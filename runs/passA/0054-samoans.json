@@ -1,0 +1,176 @@
+{
+ "peoples": [
+  {
+   "id": "people:samoans",
+   "name_english": "Samoans",
+   "name_own_language": "Tagata Sāmoa",
+   "also_known_as": [],
+   "language": "Samoan",
+   "religion_main": "Christianity (Congregational, Catholic, Methodist, LDS)",
+   "history_short": "Polynesian people of Samoa and American Samoa, with large communities in New Zealand, Australia, Hawai'i and California.",
+   "food_philosophy": "Fa'a Sāmoa: food from the earth oven (umu), taro, breadfruit, coconut cream and fish; feasts express respect and family obligations.",
+   "meal_customs": "Sunday to'ona'i after church with food from the umu; chiefs served first.",
+   "festival_foods": [
+    "umu feasts on Sunday and White Sunday"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nps.gov/npsa/learn/historyculture/samoan-food-and-culture.htm",
+    "https://www.intrepidtravel.com/uk/samoa/samoan-food",
+    "https://www.airnewzealand.com/en-nz/destination-samoa-food-and-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:umu",
+   "name_english": "Umu (earth oven feast)",
+   "name_local": "umu",
+   "name_local_script": null,
+   "category": "meal format",
+   "occasion": "Sundays, feasts",
+   "story": "Food baked on hot stones in a shallow pit: pig, taro, breadfruit, palusami.",
+   "origin_claimed_by": [
+    "people:samoans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nps.gov/npsa/learn/historyculture/samoan-food-and-culture.htm",
+    "https://www.intrepidtravel.com/uk/samoa/samoan-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:palusami",
+   "name_english": "Palusami",
+   "name_local": "palusami",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Sunday umu",
+   "story": "Taro leaves wrapped around coconut cream and baked in the umu.",
+   "origin_claimed_by": [
+    "people:samoans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nps.gov/npsa/learn/historyculture/samoan-food-and-culture.htm",
+    "https://www.intrepidtravel.com/uk/samoa/samoan-food",
+    "https://www.airnewzealand.com/en-nz/destination-samoa-food-and-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:oka",
+   "name_english": "Oka (raw fish in coconut cream)",
+   "name_local": "oka",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Raw fish in citrus and coconut cream with onion.",
+   "origin_claimed_by": [
+    "people:samoans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nps.gov/npsa/learn/historyculture/samoan-food-and-culture.htm",
+    "https://www.intrepidtravel.com/uk/samoa/samoan-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sapasui",
+   "name_english": "Sapasui (Samoan chop suey)",
+   "name_local": "sapasui",
+   "name_local_script": null,
+   "category": "noodles",
+   "occasion": "feasts",
+   "story": "Vermicelli with meat, soy and garlic, of Chinese inspiration.",
+   "origin_claimed_by": [
+    "people:samoans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nps.gov/npsa/learn/historyculture/samoan-food-and-culture.htm",
+    "https://www.intrepidtravel.com/uk/samoa/samoan-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:faausi",
+   "name_english": "Fa'ausi (coconut caramel bread)",
+   "name_local": "fa'ausi",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "feasts",
+   "story": "Coconut bread in caramel and coconut sauce.",
+   "origin_claimed_by": [
+    "people:samoans"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.intrepidtravel.com/uk/samoa/samoan-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:koko-alaisa",
+   "name_english": "Koko alaisa (cocoa rice)",
+   "name_local": "koko alaisa",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "breakfast, comfort",
+   "story": "Rice cooked with Samoan cocoa (koko Sāmoa).",
+   "origin_claimed_by": [
+    "people:samoans"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.intrepidtravel.com/uk/samoa/samoan-food",
+    "https://www.airnewzealand.com/en-nz/destination-samoa-food-and-cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:umu",
+   "people_id": "people:samoans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:palusami",
+   "people_id": "people:samoans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:oka",
+   "people_id": "people:samoans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sapasui",
+   "people_id": "people:samoans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:faausi",
+   "people_id": "people:samoans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:koko-alaisa",
+   "people_id": "people:samoans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

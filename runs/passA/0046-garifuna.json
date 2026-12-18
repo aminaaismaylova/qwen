@@ -1,0 +1,153 @@
+{
+ "peoples": [
+  {
+   "id": "people:garifuna",
+   "name_english": "Garifuna",
+   "name_own_language": "Garínagu",
+   "also_known_as": [],
+   "language": "Garifuna (Arawakan), Spanish, English",
+   "religion_main": "Christianity (Catholic) with ancestral dügü rites",
+   "history_short": "Afro-Indigenous people descended from West Africans and Island Caribs of St Vincent, exiled to the Central American coast in 1797 (Honduras, Belize, Guatemala, Nicaragua); UNESCO-listed language, dance and music.",
+   "food_philosophy": "Cassava, coconut, plantain and fish from the sea; 'Garifuna' is linked to 'cassava-eating people'.",
+   "meal_customs": "Women's groups grate and bake cassava bread together; ancestral ceremonies with food offerings.",
+   "festival_foods": [
+    "hudut at gatherings",
+    "ereba at ceremonies"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://festival.si.edu/blog/garifuna-hudut-fish-stew-recipe",
+    "https://www.saveur.com/article/Travels/Honduras-Coast-Garifuna",
+    "https://www.travelbelize.org/5-garifuna-must-eats/",
+    "https://remezcla.com/features/culture/garifuna-food-culture-new-york-city/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:hudut",
+   "name_english": "Hudut (fish in coconut broth with mashed plantain)",
+   "name_local": "hudutu",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday, gatherings",
+   "story": "Fried fish in coconut broth (sere) with mashed green and ripe plantain (machuca).",
+   "origin_claimed_by": [
+    "people:garifuna"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://festival.si.edu/blog/garifuna-hudut-fish-stew-recipe",
+    "https://www.saveur.com/article/Travels/Honduras-Coast-Garifuna",
+    "https://www.travelbelize.org/5-garifuna-must-eats/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ereba",
+   "name_english": "Ereba (cassava bread)",
+   "name_local": "ereba",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "ceremonies, everyday",
+   "story": "Hard flatbread of grated cassava, made by groups of women.",
+   "origin_claimed_by": [
+    "people:garifuna"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.saveur.com/article/Travels/Honduras-Coast-Garifuna",
+    "https://www.travelbelize.org/5-garifuna-must-eats/",
+    "https://remezcla.com/features/culture/garifuna-food-culture-new-york-city/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sere",
+   "name_english": "Sere (coconut fish soup)",
+   "name_local": "sere",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Coconut milk soup with fish, okra and herbs.",
+   "origin_claimed_by": [
+    "people:garifuna"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.travelbelize.org/5-garifuna-must-eats/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tapado",
+   "name_english": "Tapado (seafood coconut stew)",
+   "name_local": "tapado",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "coast",
+   "story": "Seafood and plantain stew in coconut milk, from Livingston and the Honduran coast.",
+   "origin_claimed_by": [
+    "people:garifuna"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.saveur.com/article/Travels/Honduras-Coast-Garifuna"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:darasa",
+   "name_english": "Darasa (green banana tamale)",
+   "name_local": "darasa",
+   "name_local_script": null,
+   "category": "tamale",
+   "occasion": "everyday",
+   "story": "Grated green banana with coconut milk wrapped in leaves.",
+   "origin_claimed_by": [
+    "people:garifuna"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.travelbelize.org/5-garifuna-must-eats/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:hudut",
+   "people_id": "people:garifuna",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ereba",
+   "people_id": "people:garifuna",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sere",
+   "people_id": "people:garifuna",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tapado",
+   "people_id": "people:garifuna",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:darasa",
+   "people_id": "people:garifuna",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

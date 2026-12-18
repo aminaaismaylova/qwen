@@ -1,0 +1,89 @@
+{
+ "peoples": [
+  {
+   "id": "people:kyrgyz",
+   "name_english": "Kyrgyz",
+   "name_own_language": "Kyrgyzdar (Кыргыздар)",
+   "also_known_as": [],
+   "language": "Kyrgyz",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Turkic nomadic people of the Tian Shan mountains (Kyrgyzstan), with communities in China, Tajikistan and Uzbekistan.",
+   "food_philosophy": "Meat (mutton, horse, beef), dairy and bread from yurt life; meat parts are given by honour.",
+   "meal_customs": "Dastorkon for guests; beshbarmak at gatherings; kymyz in summer pastures.",
+   "festival_foods": [
+    "beshbarmak at celebrations",
+    "boorsok at weddings and funerals"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kyrgyz_cuisine",
+    "https://www.advantour.com/kyrgyzstan/dishes/meat-dishes.htm",
+    "https://eurasia.travel/kyrgyzstan/food/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kuurdak",
+   "name_english": "Kuurdak",
+   "name_local": "kuurdak",
+   "name_local_script": "куурдак",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Fried meat and offal with onion and potatoes.",
+   "origin_claimed_by": [
+    "people:kyrgyz",
+    "people:kazakhs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kyrgyz_cuisine",
+    "https://www.advantour.com/kyrgyzstan/dishes/meat-dishes.htm",
+    "https://eurasia.travel/kyrgyzstan/food/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:beshbarmak",
+   "people_id": "people:kyrgyz",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kuurdak",
+   "people_id": "people:kyrgyz",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:baursak",
+   "people_id": "people:kyrgyz",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kumis",
+   "people_id": "people:kyrgyz",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lagman",
+   "people_id": "people:kyrgyz",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:manti",
+   "people_id": "people:kyrgyz",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

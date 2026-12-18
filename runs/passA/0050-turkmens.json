@@ -1,0 +1,143 @@
+{
+ "peoples": [
+  {
+   "id": "people:turkmens",
+   "name_english": "Turkmens",
+   "name_own_language": "Türkmenler",
+   "also_known_as": [],
+   "language": "Turkmen",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Turkic people of Turkmenistan and neighbouring Iran and Afghanistan, historically tribal pastoralists of the Karakum oases.",
+   "food_philosophy": "Mutton, bread (çörek), rice, meat pies baked in sand or tamdyr; green tea.",
+   "meal_customs": "Bread is sacred; guests are seated in the place of honour; dograma at sacrifices.",
+   "festival_foods": [
+    "dograma at holidays and sadaka",
+    "palaw at weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turkmen_cuisine",
+    "https://central-asia.guide/turkmenistan/turkmen-culture/turkmen-food/",
+    "https://archive.aramcoworld.com/issue/200601/turkmenistan.on.a.plate.htm",
+    "https://www.advantour.com/turkmenistan/cuisine/holiday-dishes.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dograma",
+   "name_english": "Dograma",
+   "name_local": "dogramа",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "holidays, sacrifices",
+   "story": "Torn flatbread with boiled mutton and onion in broth; often called the national dish.",
+   "origin_claimed_by": [
+    "people:turkmens"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turkmen_cuisine",
+    "https://central-asia.guide/turkmenistan/turkmen-culture/turkmen-food/",
+    "https://archive.aramcoworld.com/issue/200601/turkmenistan.on.a.plate.htm",
+    "https://www.advantour.com/turkmenistan/cuisine/holiday-dishes.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ishlekli",
+   "name_english": "Işlekli (sand-baked meat pie)",
+   "name_local": "işlekli",
+   "name_local_script": null,
+   "category": "pie",
+   "occasion": "herders",
+   "story": "Meat pie baked buried in hot sand and embers.",
+   "origin_claimed_by": [
+    "people:turkmens"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://central-asia.guide/turkmenistan/turkmen-culture/turkmen-food/",
+    "https://archive.aramcoworld.com/issue/200601/turkmenistan.on.a.plate.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fitchi",
+   "name_english": "Fitchi (meat pie)",
+   "name_local": "fiçi",
+   "name_local_script": null,
+   "category": "pie",
+   "occasion": "everyday",
+   "story": "Baked pie of thin dough with minced meat and onion.",
+   "origin_claimed_by": [
+    "people:turkmens"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://central-asia.guide/turkmenistan/turkmen-culture/turkmen-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chorek",
+   "name_english": "Çörek (tamdyr bread)",
+   "name_local": "çörek",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "every meal",
+   "story": "Round bread baked in a tamdyr, the most important thing on the table.",
+   "origin_claimed_by": [
+    "people:turkmens"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turkmen_cuisine",
+    "https://central-asia.guide/turkmenistan/turkmen-culture/turkmen-food/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:plov",
+   "people_id": "people:turkmens",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dograma",
+   "people_id": "people:turkmens",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ishlekli",
+   "people_id": "people:turkmens",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fitchi",
+   "people_id": "people:turkmens",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:qutab",
+   "people_id": "people:turkmens",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chorek",
+   "people_id": "people:turkmens",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
