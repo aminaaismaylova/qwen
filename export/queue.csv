@@ -194,7 +194,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 193,COUNTRY,Zimbabwe,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 194,COUNTRY,Palestine,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 195,COUNTRY,Taiwan,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
-196,COUNTRY,Kosovo,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
+196,COUNTRY,Kosovo,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 197,PEOPLE,people:pashtuns,majority people of Afghanistan,pending,2026-12-18T09:07:26+00:00,0,
 198,PEOPLE,people:tajiks,major people of Afghanistan,pending,2026-12-18T09:07:26+00:00,0,
 199,PEOPLE,people:hazaras,major people of Afghanistan,pending,2026-12-18T09:07:26+00:00,0,
@@ -1568,3 +1568,4 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2575,PEOPLE,people:sakizaya,indigenous people in Taiwan,pending,2026-12-18T19:52:42+00:00,0,
 2576,PEOPLE,people:hla-alua,indigenous people in Taiwan,pending,2026-12-18T19:52:42+00:00,0,
 2577,PEOPLE,people:kanakanavu,indigenous people in Taiwan,pending,2026-12-18T19:52:42+00:00,0,
+2578,PEOPLE,people:ashkali,minority people in Kosovo,pending,2026-12-18T19:53:12+00:00,0,

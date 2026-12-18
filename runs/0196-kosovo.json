@@ -1,0 +1,100 @@
+{
+ "countries": [
+  {
+   "id": "country:XK",
+   "name": "Kosovo",
+   "region": "South-Eastern Europe (Balkans)",
+   "staples": [
+    "wheat (flija, pite, bread)",
+    "dairy (kajmak, cheese, yogurt)",
+    "beans",
+    "peppers (ajvar, speca me maze)",
+    "lamb and beef",
+    "corn bread (leqenik)"
+   ],
+   "key_flavours": [
+    "paprika",
+    "garlic",
+    "kajmak and butter",
+    "mint"
+   ],
+   "food_customs": "Kosovo declared independence in 2008; recognised by about half of UN members, not by Serbia. Flija (layered crêpe pie baked under a saç lid, often made communally outdoors) is the best-known dish; pite, tavë kosi, pasul and grilled meats are everyday foods. Weddings, Bajram and Christmas and Easter (among Serbs and Catholic Albanians) are central food occasions; Prizren, Gora and Peja have distinct regional traditions.",
+   "sources": [
+    "https://kryeministri.rks-gov.net/en/blog/the-first-final-results-from-the-census-of-population-households-and-housing-in-kosovo-are-presented/",
+    "https://en.wikipedia.org/wiki/Demographics_of_Kosovo",
+    "https://kosovoteam.un.org/en/291461-counting-1602515-people-2024-census-and-its-impact-kosovo%E2%80%99s-development",
+    "https://en.wikipedia.org/wiki/Kosovan_cuisine",
+    "https://en.wikipedia.org/wiki/Flia",
+    "https://visitkosovo.rks-gov.net/page/cfare-te-beni-ushqimet-dhe-pijet-tradicionale"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:albanians",
+   "country_id": "country:XK",
+   "region_in_country": "Whole territory",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:serbs",
+   "country_id": "country:XK",
+   "region_in_country": "North (Mitrovica North, Zvečan, Leposavić, Zubin Potok) and enclaves (Gračanica, Štrpce); largely boycotted the 2024 census",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bosniaks",
+   "country_id": "country:XK",
+   "region_in_country": "Prizren, Peja, Mitrovica",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turks",
+   "country_id": "country:XK",
+   "region_in_country": "Prizren, Mamuşa",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ashkali",
+   "country_id": "country:XK",
+   "region_in_country": "Ferizaj, Pristina, Fushë Kosovë (self-identified)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:balkan-egyptians",
+   "country_id": "country:XK",
+   "region_in_country": "Gjakova, Peja (self-identified)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gorani",
+   "country_id": "country:XK",
+   "region_in_country": "Gora (Dragash municipality)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:XK",
+   "region_in_country": "Prizren, Mitrovica and across Kosovo",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:ashkali",
+   "reason": "minority people in Kosovo"
+  }
+ ]
+}

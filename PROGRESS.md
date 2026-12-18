@@ -71,3 +71,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 26 | Sudan, Suriname, Sweden, Switzerland, Syria, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo | 98 | 22 | 22% |  |
 | 27 | Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom | 94 | 23 | 24% |  |
 | 28 | Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Yemen, Zambia, Zimbabwe, Palestine, Taiwan | 91 | 14 | 15% |  |
+| 29 | Kosovo | 8 | 0 | 0% |  |
