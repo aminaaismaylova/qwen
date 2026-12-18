@@ -1,0 +1,131 @@
+{
+ "countries": [
+  {
+   "id": "country:NE",
+   "name": "Niger",
+   "region": "West Africa (Sahel)",
+   "staples": [
+    "millet and sorghum (tuwo, fura)",
+    "rice",
+    "cowpeas",
+    "milk and dairy (pastoralists)",
+    "groundnuts",
+    "onions"
+   ],
+   "key_flavours": [
+    "baobab leaf (kuka)",
+    "dawadawa (locust bean)",
+    "chilli",
+    "ginger",
+    "dried meat (kilishi)"
+   ],
+   "food_customs": "Millet boule (tuwo, hura/fura) with sauces of baobab leaf, okra or groundnut is the daily meal; pastoral Fulani, Tuareg and Arab communities rely on milk, meat and tea ceremonies. Kilishi, grilled brochettes and sweet tea are shared at markets; Tabaski (Eid al-Adha) and Ramadan define the festive year, and the Cure Salée gathers herders at In-Gall.",
+   "sources": [
+    "https://minorityrights.org/5522/niger/niger-overview.html",
+    "https://www.cia.gov/the-world-factbook/countries/niger/summaries",
+    "https://webarchive.archive.unhcr.org/20240424044558mp_/https://www.refworld.org/docid/4954ce61c.html",
+    "https://worldatlas.com/articles/largest-ethnic-groups-in-niger.html",
+    "https://en.wikipedia.org/wiki/Cuisine_of_Niger"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:hausa",
+   "country_id": "country:NE",
+   "region_in_country": "South and centre (Maradi, Zinder, Tahoua)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:zarma",
+   "country_id": "country:NE",
+   "region_in_country": "West (Niamey, Dosso, Tillabéri)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:songhai",
+   "country_id": "country:NE",
+   "region_in_country": "Tillabéri along the Niger river",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tuareg",
+   "country_id": "country:NE",
+   "region_in_country": "Agadez, Tahoua and the Aïr",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:NE",
+   "region_in_country": "Across the country (pastoral and settled)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wodaabe",
+   "country_id": "country:NE",
+   "region_in_country": "Tahoua, Agadez and Zinder (pastoral)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kanuri",
+   "country_id": "country:NE",
+   "region_in_country": "Diffa and eastern Zinder (Lake Chad)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:toubou",
+   "country_id": "country:NE",
+   "region_in_country": "Kawar and Tibesti borderlands (east)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arabs-diffa",
+   "country_id": "country:NE",
+   "region_in_country": "Diffa and Tahoua (Mahamid and other Arab groups)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gourmantche",
+   "country_id": "country:NE",
+   "region_in_country": "Say and Téra (south-west)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:buduma",
+   "country_id": "country:NE",
+   "region_in_country": "Lake Chad islands",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:zarma",
+   "reason": "majority people in Niger"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:wodaabe",
+   "reason": "indigenous people in Niger"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-diffa",
+   "reason": "minority people in Niger"
+  }
+ ]
+}

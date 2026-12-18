@@ -1,0 +1,80 @@
+{
+ "countries": [
+  {
+   "id": "country:PW",
+   "name": "Palau",
+   "region": "Oceania (Micronesia)",
+   "staples": [
+    "taro",
+    "cassava",
+    "fish and reef seafood",
+    "coconut",
+    "rice",
+    "pumpkin and yams"
+   ],
+   "key_flavours": [
+    "coconut cream",
+    "pandan",
+    "soy (Japanese influence)",
+    "lime"
+   ],
+   "food_customs": "Taro, grown and harvested by women, is the core staple; reef fish are grilled, steamed in coconut cream or eaten raw. Food exchange is central to customs (ocheraol house-building feasts, first-birth ceremonies, funerals). Japanese colonial rule and Filipino and American contact added rice, sashimi, tinola and canned foods.",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/countries/palau/summaries",
+    "https://webarchive.archive.unhcr.org/20191103174833oe_/https://www.refworld.org/docid/4954ce3d13.html",
+    "https://en.wikipedia.org/wiki/Filipinos_in_Palau",
+    "https://www.fao.org/newsroom/story/Agritourism-promotes-food-traditions-in-Palau/en"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:palauans",
+   "country_id": "country:PW",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sonsorolese-tobian",
+   "country_id": "country:PW",
+   "region_in_country": "Sonsorol and Hatohobei states (Southwest Islands)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:filipinos",
+   "country_id": "country:PW",
+   "region_in_country": "Koror",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-palauans",
+   "country_id": "country:PW",
+   "region_in_country": "Koror",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:palauans",
+   "reason": "majority people in Palau"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sonsorolese-tobian",
+   "reason": "indigenous people in Palau"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-palauans",
+   "reason": "minority people in Palau"
+  }
+ ]
+}

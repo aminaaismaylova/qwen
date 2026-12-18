@@ -1,0 +1,98 @@
+{
+ "countries": [
+  {
+   "id": "country:MK",
+   "name": "North Macedonia",
+   "region": "Southern Europe (Balkans)",
+   "staples": [
+    "white beans (tavče gravče)",
+    "peppers (ajvar)",
+    "wheat (burek, pita, bread)",
+    "cheese (sirenje, kaškaval)",
+    "lamb and pork",
+    "Ohrid trout"
+   ],
+   "key_flavours": [
+    "paprika and dried red pepper",
+    "savory and mint",
+    "yogurt",
+    "garlic"
+   ],
+   "food_customs": "Tavče gravče baked in clay and ajvar made in autumn are national markers; burek with yogurt is a breakfast food. Pastrmajlija, Ohrid trout and Prespa apples are regional. Christian and Muslim communities share many dishes; Easter, Christmas, Bajram and slava-like feasts bring pita, sarma and sweets such as baklava and tulumbi.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2021_North_Macedonia_census",
+    "https://eurydice.eacea.ec.europa.eu/eurypedia/republic-north-macedonia/population-demographic-situation-languages-and-religions",
+    "https://wtop.com/europe/2022/03/north-macedonias-population-shrank-by-nearly-10-since-2002/",
+    "https://en.wikipedia.org/wiki/Macedonian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:macedonians",
+   "country_id": "country:MK",
+   "region_in_country": "Whole country (self-identified)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:albanians",
+   "country_id": "country:MK",
+   "region_in_country": "North-west (Tetovo, Gostivar, Debar), Skopje, Struga",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turks",
+   "country_id": "country:MK",
+   "region_in_country": "Gostivar, Centar Župa, Plasnica, Skopje",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:MK",
+   "region_in_country": "Šuto Orizari (Skopje) and across the country",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:serbs",
+   "country_id": "country:MK",
+   "region_in_country": "Kumanovo, Skopje (north)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bosniaks",
+   "country_id": "country:MK",
+   "region_in_country": "Skopje area",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:aromanians",
+   "country_id": "country:MK",
+   "region_in_country": "Kruševo, Bitola, Štip",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:torbesh",
+   "country_id": "country:MK",
+   "region_in_country": "Western highlands (Macedonian-speaking Muslims; self-identification varies)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:torbesh",
+   "reason": "minority people in North Macedonia"
+  }
+ ]
+}

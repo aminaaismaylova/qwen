@@ -1,0 +1,154 @@
+{
+ "countries": [
+  {
+   "id": "country:NZ",
+   "name": "New Zealand",
+   "region": "Oceania (Polynesia)",
+   "staples": [
+    "lamb and beef",
+    "seafood (pāua, kina, green-lipped mussels, tītī)",
+    "kūmara",
+    "dairy",
+    "root vegetables (hāngī)"
+   ],
+   "key_flavours": [
+    "smoke and earth-oven (hāngī)",
+    "coconut cream (Pacific)",
+    "Marmite and Vegemite",
+    "Asian spices (Chinese and Indian communities)"
+   ],
+   "food_customs": "Māori kai traditions (hāngī earth ovens, boil-up, rēwena bread, seafood gathering) carry deep importance at marae gatherings, tangihanga and celebrations; manaakitanga, caring for guests through food, is central. Pākehā food (roasts, pavlova, meat pies, fish and chips) and large Pacific (umu, lu pulu, palusami), Chinese and Indian communities shape everyday eating.",
+   "sources": [
+    "https://www.stats.govt.nz/assets/2023-Census/2023-Census-ethnicity-infographics/Pacific-Peoples-ethnicities-in-Aotearoa-New-Zealand.pdf",
+    "https://www.stats.govt.nz/assets/2023-Census/2023-Census-ethnicity-infographics/People-of-Asian-ethnicities-living-in-Aotearoa-New-Zealand.pdf",
+    "https://en.wikipedia.org/wiki/2018_New_Zealand_census",
+    "https://webarchive.archive.unhcr.org/20240424105709mp_/https://www.refworld.org/docid/4954ce3f23.html",
+    "https://en.wikipedia.org/wiki/New_Zealand_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:maori",
+   "country_id": "country:NZ",
+   "region_in_country": "Whole country, esp. North Island (Te Ika-a-Māui)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pakeha",
+   "country_id": "country:NZ",
+   "region_in_country": "Whole country (New Zealanders of European descent)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:samoans",
+   "country_id": "country:NZ",
+   "region_in_country": "Auckland (South Auckland), Wellington",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tongans",
+   "country_id": "country:NZ",
+   "region_in_country": "Auckland",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cook-islands-maori",
+   "country_id": "country:NZ",
+   "region_in_country": "Auckland, Wellington",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:niueans",
+   "country_id": "country:NZ",
+   "region_in_country": "Auckland",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fijians-itaukei",
+   "country_id": "country:NZ",
+   "region_in_country": "Auckland",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:chinese-new-zealanders",
+   "country_id": "country:NZ",
+   "region_in_country": "Auckland, Wellington, Otago (since the 1860s gold rush)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indo-fijians",
+   "country_id": "country:NZ",
+   "region_in_country": "Auckland",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:punjabis",
+   "country_id": "country:NZ",
+   "region_in_country": "Auckland, Bay of Plenty",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gujaratis",
+   "country_id": "country:NZ",
+   "region_in_country": "Auckland, Wellington",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:filipinos",
+   "country_id": "country:NZ",
+   "region_in_country": "Auckland, Christchurch",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dutch",
+   "country_id": "country:NZ",
+   "region_in_country": "Whole country (post-war migration)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:pakeha",
+   "reason": "majority people in New Zealand",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:cook-islands-maori",
+   "reason": "diaspora people in New Zealand"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:niueans",
+   "reason": "diaspora people in New Zealand"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:fijians-itaukei",
+   "reason": "diaspora people in New Zealand"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-new-zealanders",
+   "reason": "diaspora people in New Zealand"
+  }
+ ]
+}

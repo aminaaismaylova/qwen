@@ -1467,3 +1467,89 @@ people:kohistanis,country:PK,Kohistan (upper Indus),indigenous,source
 people:hindus-sindhi,country:PK,"Tharparkar, Umerkot and lower Sindh (Hindu communities incl. Meghwar, Kolhi, Bheel)",minority,source
 people:christians-punjabi,country:PK,Punjab towns and Karachi,minority,general_knowledge
 people:parsis,country:PK,Karachi,minority,general_knowledge
+people:dutch,country:NL,Whole country,majority,source
+people:frisians,country:NL,Friesland (Fryslân) province,indigenous,source
+people:indo-dutch,country:NL,"Whole country, esp. The Hague",diaspora,source
+people:moluccans,country:NL,"Moluccan neighbourhoods (wijken) across the country, since 1951",diaspora,general_knowledge
+people:surinamese-creoles,country:NL,"Amsterdam (Bijlmer), Rotterdam, The Hague",diaspora,source
+people:indo-surinamese,country:NL,"The Hague, Rotterdam, Amsterdam",diaspora,source
+people:javanese-surinamese,country:NL,"The Hague, Rotterdam",diaspora,general_knowledge
+people:turks,country:NL,"Amsterdam, Rotterdam, The Hague, Utrecht and other cities",diaspora,source
+people:amazigh-riffian,country:NL,"Amsterdam, Rotterdam, Utrecht (most Moroccan-Dutch are of Riffian origin)",diaspora,source
+people:dutch-caribbean-creoles,country:NL,"Rotterdam and other cities (Curaçao, Aruba, Bonaire, Sint Maarten origin)",diaspora,source
+people:chinese-dutch,country:NL,"Amsterdam Zeedijk, The Hague Chinatown; Chinees-Indisch restaurants nationwide",diaspora,general_knowledge
+people:jews-ashkenazi,country:NL,Amsterdam,minority,general_knowledge
+people:maori,country:NZ,"Whole country, esp. North Island (Te Ika-a-Māui)",indigenous,source
+people:pakeha,country:NZ,Whole country (New Zealanders of European descent),majority,source
+people:samoans,country:NZ,"Auckland (South Auckland), Wellington",diaspora,source
+people:tongans,country:NZ,Auckland,diaspora,source
+people:cook-islands-maori,country:NZ,"Auckland, Wellington",diaspora,source
+people:niueans,country:NZ,Auckland,diaspora,source
+people:fijians-itaukei,country:NZ,Auckland,diaspora,general_knowledge
+people:chinese-new-zealanders,country:NZ,"Auckland, Wellington, Otago (since the 1860s gold rush)",diaspora,source
+people:indo-fijians,country:NZ,Auckland,diaspora,general_knowledge
+people:punjabis,country:NZ,"Auckland, Bay of Plenty",diaspora,source
+people:gujaratis,country:NZ,"Auckland, Wellington",diaspora,general_knowledge
+people:filipinos,country:NZ,"Auckland, Christchurch",diaspora,source
+people:dutch,country:NZ,Whole country (post-war migration),diaspora,general_knowledge
+people:nicaraguans,country:NI,Pacific and central regions (mestizo majority),majority,source
+people:miskito,country:NI,"North Caribbean Coast Autonomous Region (Bilwi, Río Coco)",indigenous,source
+people:mayangna,country:NI,Bosawás and North Caribbean region,indigenous,source
+people:rama,country:NI,Rama Cay and South Caribbean region,indigenous,source
+people:garifuna,country:NI,Orinoco and Pearl Lagoon (South Caribbean region),indigenous,source
+people:creoles-nicaraguan,country:NI,"Bluefields, Corn Islands, Pearl Lagoon",indigenous,source
+people:chorotega,country:NI,"Masaya, Madriz, Nueva Segovia (Pacific/central)",indigenous,source
+people:subtiava,country:NI,León (Sutiava),indigenous,general_knowledge
+people:hausa,country:NE,"South and centre (Maradi, Zinder, Tahoua)",majority,source
+people:zarma,country:NE,"West (Niamey, Dosso, Tillabéri)",majority,source
+people:songhai,country:NE,Tillabéri along the Niger river,minority,source
+people:tuareg,country:NE,"Agadez, Tahoua and the Aïr",indigenous,source
+people:fulani,country:NE,Across the country (pastoral and settled),minority,source
+people:wodaabe,country:NE,"Tahoua, Agadez and Zinder (pastoral)",indigenous,general_knowledge
+people:kanuri,country:NE,Diffa and eastern Zinder (Lake Chad),minority,source
+people:toubou,country:NE,Kawar and Tibesti borderlands (east),indigenous,source
+people:arabs-diffa,country:NE,Diffa and Tahoua (Mahamid and other Arab groups),minority,source
+people:gourmantche,country:NE,Say and Téra (south-west),minority,source
+people:buduma,country:NE,Lake Chad islands,indigenous,general_knowledge
+people:koreans,country:KP,Whole country,majority,source
+people:chinese-north-korean,country:KP,"Pyongyang, Sinuiju, Chongjin (hwagyo community)",diaspora,source
+people:macedonians,country:MK,Whole country (self-identified),majority,source
+people:albanians,country:MK,"North-west (Tetovo, Gostivar, Debar), Skopje, Struga",majority,source
+people:turks,country:MK,"Gostivar, Centar Župa, Plasnica, Skopje",minority,source
+people:roma,country:MK,Šuto Orizari (Skopje) and across the country,minority,source
+people:serbs,country:MK,"Kumanovo, Skopje (north)",minority,source
+people:bosniaks,country:MK,Skopje area,minority,source
+people:aromanians,country:MK,"Kruševo, Bitola, Štip",minority,source
+people:torbesh,country:MK,Western highlands (Macedonian-speaking Muslims; self-identification varies),minority,general_knowledge
+people:norwegians,country:NO,Whole country,majority,source
+people:sami,country:NO,"Sápmi: Finnmark, Troms, Nordland, Trøndelag",indigenous,source
+people:kvens,country:NO,"Northern Norway (Troms, Finnmark)",minority,source
+people:forest-finns,country:NO,"Finnskogen (Hedmark/Innlandet, east)",minority,source
+people:roma,country:NO,Oslo,minority,source
+people:romani-tater,country:NO,Across Norway,minority,source
+people:jews-ashkenazi,country:NO,"Oslo, Trondheim",minority,source
+people:punjabis,country:NO,"Oslo (Groruddalen, Grønland); Pakistani-Norwegians since c. 1970",diaspora,source
+people:vietnamese,country:NO,"Oslo, Bergen (since late 1970s)",diaspora,general_knowledge
+people:arabs-omani,country:OM,Whole country,majority,source
+people:baloch,country:OM,"Batinah coast, Muscat, Sur",minority,source
+people:lawatiya,country:OM,Muttrah (Sur al-Lawatiya) and Batinah coast,minority,source
+people:swahili,country:OM,Muscat and Batinah (Zanzibari Omani returnees),minority,source
+people:jibbali,country:OM,Dhofar mountains,indigenous,source
+people:mehri,country:OM,"Dhofar (west, near Yemen border)",indigenous,source
+people:kumzari,country:OM,"Kumzar, Musandam",indigenous,source
+people:zadjali,country:OM,Muscat and Batinah,minority,source
+people:palauans,country:PW,Whole country,majority,source
+people:sonsorolese-tobian,country:PW,Sonsorol and Hatohobei states (Southwest Islands),indigenous,source
+people:filipinos,country:PW,Koror,diaspora,source
+people:chinese-palauans,country:PW,Koror,minority,source
+people:panamanians,country:PA,Whole country (mestizo majority),majority,source
+people:ngabe,country:PA,"Comarca Ngäbe-Buglé, Bocas del Toro, Chiriquí",indigenous,source
+people:bugle,country:PA,Comarca Ngäbe-Buglé,indigenous,source
+people:guna,country:PA,"Guna Yala, Madungandí, Wargandí",indigenous,source
+people:embera,country:PA,"Comarca Emberá-Wounaan (Darién), Chagres",indigenous,source
+people:wounaan,country:PA,Darién,indigenous,source
+people:naso,country:PA,Bocas del Toro (Teribe river),indigenous,source
+people:bribri,country:PA,Bocas del Toro (Sixaola),indigenous,source
+people:afro-antillean-panamanians,country:PA,"Colón, Bocas del Toro, Río Abajo (Panama City)",minority,source
+people:afro-colonial-panamanians,country:PA,"Darién, Colón coast (Congo tradition)",minority,general_knowledge
+people:chinese-panamanians,country:PA,"Panama City, Colón",diaspora,source

@@ -1,0 +1,157 @@
+{
+ "countries": [
+  {
+   "id": "country:PA",
+   "name": "Panama",
+   "region": "Central America",
+   "staples": [
+    "rice",
+    "maize (tortillas, tamales, chicheme)",
+    "plantain",
+    "yuca and ñame",
+    "chicken and beef",
+    "fish and seafood"
+   ],
+   "key_flavours": [
+    "culantro (cilantro)",
+    "achiote",
+    "coconut milk (Caribbean coast)",
+    "ají chombo (Scotch bonnet)",
+    "oregano"
+   ],
+   "food_customs": "Rice is central to every meal; sancocho de gallina is the national soup, with tamales and arroz con pollo at Christmas and family events. The Caribbean coast (Colón, Bocas del Toro) has an Afro-Antillean coconut cuisine (rondón, patí, johnny cake), and Chinese chifa restaurants are a long-standing urban institution. Indigenous comarcas keep their own maize, banana and fish traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indigenous_peoples_of_Panama",
+    "https://webarchive.archive.unhcr.org/20240416170230mp_/https://www.refworld.org/docid/4954ce3823.html",
+    "https://www.tourismpanama.com/culture-cuisine/tastes-of-panama/afro-flavors/",
+    "https://en.wikipedia.org/wiki/Panamanians",
+    "https://www.frommers.com/destinations/panama/in-depth/food--drink/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:panamanians",
+   "country_id": "country:PA",
+   "region_in_country": "Whole country (mestizo majority)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ngabe",
+   "country_id": "country:PA",
+   "region_in_country": "Comarca Ngäbe-Buglé, Bocas del Toro, Chiriquí",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bugle",
+   "country_id": "country:PA",
+   "region_in_country": "Comarca Ngäbe-Buglé",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:guna",
+   "country_id": "country:PA",
+   "region_in_country": "Guna Yala, Madungandí, Wargandí",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:embera",
+   "country_id": "country:PA",
+   "region_in_country": "Comarca Emberá-Wounaan (Darién), Chagres",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wounaan",
+   "country_id": "country:PA",
+   "region_in_country": "Darién",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:naso",
+   "country_id": "country:PA",
+   "region_in_country": "Bocas del Toro (Teribe river)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bribri",
+   "country_id": "country:PA",
+   "region_in_country": "Bocas del Toro (Sixaola)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-antillean-panamanians",
+   "country_id": "country:PA",
+   "region_in_country": "Colón, Bocas del Toro, Río Abajo (Panama City)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-colonial-panamanians",
+   "country_id": "country:PA",
+   "region_in_country": "Darién, Colón coast (Congo tradition)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:chinese-panamanians",
+   "country_id": "country:PA",
+   "region_in_country": "Panama City, Colón",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:panamanians",
+   "reason": "majority people in Panama",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bugle",
+   "reason": "indigenous people in Panama"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:guna",
+   "reason": "indigenous people in Panama"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:wounaan",
+   "reason": "indigenous people in Panama"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:naso",
+   "reason": "indigenous people in Panama"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-antillean-panamanians",
+   "reason": "minority people in Panama"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-colonial-panamanians",
+   "reason": "minority people in Panama"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-panamanians",
+   "reason": "diaspora people in Panama"
+  }
+ ]
+}

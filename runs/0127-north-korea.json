@@ -1,0 +1,57 @@
+{
+ "countries": [
+  {
+   "id": "country:KP",
+   "name": "North Korea",
+   "region": "East Asia",
+   "staples": [
+    "rice and maize",
+    "potatoes (north)",
+    "kimchi vegetables",
+    "buckwheat noodles",
+    "soybeans",
+    "fish"
+   ],
+   "key_flavours": [
+    "gochugaru (milder in the north)",
+    "garlic",
+    "sesame",
+    "fermented soybean (doenjang)",
+    "vinegar and mustard (naengmyeon)"
+   ],
+   "food_customs": "Cooking is generally milder and less salty than in the south; Pyongyang naengmyeon (cold buckwheat noodles), onban (warm rice in broth), sundae from Hamhung and potato dishes from Ryanggang are regional landmarks. Kimjang (winter kimchi making) is a shared household event; Chuseok and Lunar New Year bring tteok, rice cakes and memorial dishes.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20230518102439oe_/https://www.refworld.org/docid/4954ce6223.html",
+    "https://en.wikipedia.org/wiki/Minorities_in_North_Korea",
+    "https://www.koreatimes.co.kr/opinion/20071118/245-chinese-community-in-nk",
+    "https://en.wikipedia.org/wiki/North_Korean_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:koreans",
+   "country_id": "country:KP",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-north-korean",
+   "country_id": "country:KP",
+   "region_in_country": "Pyongyang, Sinuiju, Chongjin (hwagyo community)",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-north-korean",
+   "reason": "diaspora people in North Korea"
+  }
+ ]
+}

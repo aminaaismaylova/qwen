@@ -1,0 +1,159 @@
+{
+ "countries": [
+  {
+   "id": "country:NL",
+   "name": "Netherlands",
+   "region": "Western Europe",
+   "staples": [
+    "potatoes",
+    "bread and rye",
+    "dairy (Gouda, Edam, butter)",
+    "herring and other North Sea fish",
+    "kale, endive, carrots (stamppot)",
+    "rice (Indo and Surinamese dishes)"
+   ],
+   "key_flavours": [
+    "nutmeg and mace",
+    "cloves, cinnamon (speculaas)",
+    "mustard",
+    "sambal and ketjap (Indo)",
+    "Scotch bonnet and masala (Surinamese)"
+   ],
+   "food_customs": "Plain home cooking (stamppot, erwtensoep, hutspot) sits alongside a strong colonial and migrant layer: rijsttafel (on the national intangible heritage register since 2022), Surinamese roti and pom, Turkish and Moroccan bakeries and butchers. New herring (Hollandse Nieuwe), oliebollen at New Year, pepernoten and speculaas at Sinterklaas are seasonal food markers.",
+   "sources": [
+    "https://www.cbs.nl/en-gb/longread/statistische-trends/2022/new-classification-of-population-by-origin/5-the-new-classification-in-figures",
+    "https://www.cbs.nl/en-gb/news/2022/48/people-of-non-dutch-origin-relatively-often-live-in-large-cities",
+    "https://folklife.si.edu/magazine/rijsttafel-dutch-indonesian-identities",
+    "https://www.iamexpat.nl/lifestyle/lifestyle-news/surinamese-food-dishes-try-netherlands",
+    "https://berkleycenter.georgetown.edu/posts/food-for-thought-indonesian-cuisine-in-the-netherlands",
+    "https://en.wikipedia.org/wiki/Dutch_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:dutch",
+   "country_id": "country:NL",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:frisians",
+   "country_id": "country:NL",
+   "region_in_country": "Friesland (Fryslân) province",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indo-dutch",
+   "country_id": "country:NL",
+   "region_in_country": "Whole country, esp. The Hague",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:moluccans",
+   "country_id": "country:NL",
+   "region_in_country": "Moluccan neighbourhoods (wijken) across the country, since 1951",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:surinamese-creoles",
+   "country_id": "country:NL",
+   "region_in_country": "Amsterdam (Bijlmer), Rotterdam, The Hague",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indo-surinamese",
+   "country_id": "country:NL",
+   "region_in_country": "The Hague, Rotterdam, Amsterdam",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:javanese-surinamese",
+   "country_id": "country:NL",
+   "region_in_country": "The Hague, Rotterdam",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:turks",
+   "country_id": "country:NL",
+   "region_in_country": "Amsterdam, Rotterdam, The Hague, Utrecht and other cities",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:amazigh-riffian",
+   "country_id": "country:NL",
+   "region_in_country": "Amsterdam, Rotterdam, Utrecht (most Moroccan-Dutch are of Riffian origin)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dutch-caribbean-creoles",
+   "country_id": "country:NL",
+   "region_in_country": "Rotterdam and other cities (Curaçao, Aruba, Bonaire, Sint Maarten origin)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-dutch",
+   "country_id": "country:NL",
+   "region_in_country": "Amsterdam Zeedijk, The Hague Chinatown; Chinees-Indisch restaurants nationwide",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:NL",
+   "region_in_country": "Amsterdam",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:indo-dutch",
+   "reason": "diaspora people in Netherlands"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:moluccans",
+   "reason": "diaspora people in Netherlands"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:surinamese-creoles",
+   "reason": "diaspora people in Netherlands"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indo-surinamese",
+   "reason": "diaspora people in Netherlands"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:javanese-surinamese",
+   "reason": "diaspora people in Netherlands"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dutch-caribbean-creoles",
+   "reason": "diaspora people in Netherlands"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-dutch",
+   "reason": "diaspora people in Netherlands"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "countries": [
+  {
+   "id": "country:NI",
+   "name": "Nicaragua",
+   "region": "Central America",
+   "staples": [
+    "maize (tortillas, nacatamal, pinolillo)",
+    "red beans (gallo pinto)",
+    "rice",
+    "plantain",
+    "cassava and coconut (Caribbean coast)",
+    "beef and cheese (cuajada)"
+   ],
+   "key_flavours": [
+    "achiote",
+    "sour orange",
+    "garlic",
+    "coconut milk (Caribbean)",
+    "chile"
+   ],
+   "food_customs": "On the Pacific side, gallo pinto, nacatamales on Sunday and festive vigorón, indio viejo and drinks of maize and cacao (pinolillo, tiste) are everyday staples. The Caribbean coast has a separate coconut-based tradition (rondón, coconut bread) from Creole, Miskitu and Garífuna communities. La Purísima (December) and Semana Santa bring special foods.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20230518180125oe_/https://www.refworld.org/docid/4954ce1bc.html",
+    "https://www.refworld.org/reference/countryrep/mrgi/2008/en/64840",
+    "https://en.wikipedia.org/wiki/Afro-Nicaraguan",
+    "https://webimages.iadb.org/publications/english/document/Poverty-among-the-Indigenous-Peoples-of-Nicaragua.pdf",
+    "https://en.wikipedia.org/wiki/Nicaraguan_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:nicaraguans",
+   "country_id": "country:NI",
+   "region_in_country": "Pacific and central regions (mestizo majority)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:miskito",
+   "country_id": "country:NI",
+   "region_in_country": "North Caribbean Coast Autonomous Region (Bilwi, Río Coco)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mayangna",
+   "country_id": "country:NI",
+   "region_in_country": "Bosawás and North Caribbean region",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rama",
+   "country_id": "country:NI",
+   "region_in_country": "Rama Cay and South Caribbean region",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:garifuna",
+   "country_id": "country:NI",
+   "region_in_country": "Orinoco and Pearl Lagoon (South Caribbean region)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:creoles-nicaraguan",
+   "country_id": "country:NI",
+   "region_in_country": "Bluefields, Corn Islands, Pearl Lagoon",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chorotega",
+   "country_id": "country:NI",
+   "region_in_country": "Masaya, Madriz, Nueva Segovia (Pacific/central)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:subtiava",
+   "country_id": "country:NI",
+   "region_in_country": "León (Sutiava)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:nicaraguans",
+   "reason": "majority people in Nicaragua",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mayangna",
+   "reason": "indigenous people in Nicaragua"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rama",
+   "reason": "indigenous people in Nicaragua"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:creoles-nicaraguan",
+   "reason": "indigenous people in Nicaragua"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:subtiava",
+   "reason": "indigenous people in Nicaragua"
+  }
+ ]
+}

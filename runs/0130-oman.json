@@ -1,0 +1,125 @@
+{
+ "countries": [
+  {
+   "id": "country:OM",
+   "name": "Oman",
+   "region": "Western Asia (Arabian Peninsula)",
+   "staples": [
+    "rice",
+    "dates",
+    "goat, lamb and camel",
+    "fish (kingfish, sardines, dried shark)",
+    "wheat (khubz ragag)",
+    "halwa"
+   ],
+   "key_flavours": [
+    "Omani bzar spice mix",
+    "dried lime (loomi)",
+    "rosewater and saffron (halwa)",
+    "cardamom (kahwa)",
+    "frankincense (Dhofar)"
+   ],
+   "food_customs": "Kahwa coffee with dates is the core of hospitality. Shuwa (meat marinated and slow-cooked in an underground pit for a day or two) and harees and maqbous are festive, especially for Eid. Coastal communities rely on fish, Dhofar has its own frankincense and dairy culture, and Swahili, Baloch and Indian-origin communities brought dishes from across the Indian Ocean.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20240424142507mp_/https://www.refworld.org/docid/4954ce3a22.html",
+    "https://en.wikipedia.org/wiki/Omani_Baloch",
+    "https://almuntaqa.dohainstitute.org/en/issue003/Documents/almuntaqa-03-2018-al-ismaili.pdf",
+    "https://www.oman.de/en/oman-country-and-people/society/the-omani-society/",
+    "https://en.wikipedia.org/wiki/Omani_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:arabs-omani",
+   "country_id": "country:OM",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:baloch",
+   "country_id": "country:OM",
+   "region_in_country": "Batinah coast, Muscat, Sur",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lawatiya",
+   "country_id": "country:OM",
+   "region_in_country": "Muttrah (Sur al-Lawatiya) and Batinah coast",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:swahili",
+   "country_id": "country:OM",
+   "region_in_country": "Muscat and Batinah (Zanzibari Omani returnees)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jibbali",
+   "country_id": "country:OM",
+   "region_in_country": "Dhofar mountains",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mehri",
+   "country_id": "country:OM",
+   "region_in_country": "Dhofar (west, near Yemen border)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kumzari",
+   "country_id": "country:OM",
+   "region_in_country": "Kumzar, Musandam",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:zadjali",
+   "country_id": "country:OM",
+   "region_in_country": "Muscat and Batinah",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-omani",
+   "reason": "majority people in Oman"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lawatiya",
+   "reason": "minority people in Oman"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jibbali",
+   "reason": "indigenous people in Oman"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mehri",
+   "reason": "indigenous people in Oman"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kumzari",
+   "reason": "indigenous people in Oman"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:zadjali",
+   "reason": "minority people in Oman"
+  }
+ ]
+}

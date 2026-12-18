@@ -1,0 +1,122 @@
+{
+ "countries": [
+  {
+   "id": "country:NO",
+   "name": "Norway",
+   "region": "Northern Europe (Scandinavia)",
+   "staples": [
+    "fish (cod, salmon, herring)",
+    "potatoes",
+    "lamb and mutton",
+    "dairy (brunost, rømme)",
+    "flatbread and lefse",
+    "berries"
+   ],
+   "key_flavours": [
+    "dill",
+    "juniper",
+    "salt-curing and drying",
+    "sour cream",
+    "caraway"
+   ],
+   "food_customs": "Preserved foods (tørrfisk, lutefisk, rakfisk, pinnekjøtt, fenalår) mark Christmas and winter; fårikål is the national autumn dish. Sámi reindeer herding gives bidos, suovas and dried meat. Kven and Forest Finn traditions bring Finnish rye and fish dishes in the north and east. Pakistani-Norwegian food has been part of Oslo since the 1970s.",
+   "sources": [
+    "https://www.regjeringen.no/en/topics/indigenous-peoples-and-minorities/national-minorities/",
+    "https://cms12.regjeringen.no/contentassets/43addb80b4a045c6b581a41ea1951754/white-paper-no.-12-national-minorities-in-norway.pdf",
+    "https://en.wikipedia.org/wiki/Norwegians_with_Pakistani_background",
+    "https://ssb.no/en/befolkning/artikler-og-publikasjoner/lower-growth-in-the-number-of-immigrants",
+    "https://en.wikipedia.org/wiki/Norwegian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:norwegians",
+   "country_id": "country:NO",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sami",
+   "country_id": "country:NO",
+   "region_in_country": "Sápmi: Finnmark, Troms, Nordland, Trøndelag",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kvens",
+   "country_id": "country:NO",
+   "region_in_country": "Northern Norway (Troms, Finnmark)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:forest-finns",
+   "country_id": "country:NO",
+   "region_in_country": "Finnskogen (Hedmark/Innlandet, east)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:NO",
+   "region_in_country": "Oslo",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:romani-tater",
+   "country_id": "country:NO",
+   "region_in_country": "Across Norway",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:NO",
+   "region_in_country": "Oslo, Trondheim",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:punjabis",
+   "country_id": "country:NO",
+   "region_in_country": "Oslo (Groruddalen, Grønland); Pakistani-Norwegians since c. 1970",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:vietnamese",
+   "country_id": "country:NO",
+   "region_in_country": "Oslo, Bergen (since late 1970s)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:norwegians",
+   "reason": "majority people in Norway"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kvens",
+   "reason": "minority people in Norway"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:forest-finns",
+   "reason": "minority people in Norway"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:romani-tater",
+   "reason": "minority people in Norway"
+  }
+ ]
+}
