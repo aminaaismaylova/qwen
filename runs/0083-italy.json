@@ -1,0 +1,365 @@
+{
+ "countries": [
+  {
+   "id": "country:IT",
+   "name": "Italy",
+   "region": "Southern Europe",
+   "staples": [
+    "durum and soft wheat (pasta, bread, pizza)",
+    "rice (north)",
+    "maize (polenta, north)",
+    "olive oil",
+    "tomatoes",
+    "cheese",
+    "cured meats",
+    "legumes",
+    "vegetables",
+    "wine"
+   ],
+   "key_flavours": [
+    "olive oil",
+    "garlic",
+    "basil, oregano, rosemary",
+    "parmigiano and pecorino",
+    "anchovy",
+    "chilli (south)",
+    "butter (north)",
+    "balsamic and wine vinegar"
+   ],
+   "food_customs": "Cuisine is strongly regional, based on local products and seasonality; meals run antipasto, primo, secondo with contorno, dolce. Sunday family lunch is central. Feasts: Christmas Eve fish (south), panettone and pandoro, Easter colomba and lamb, Carnival fritters, Saint Joseph zeppole; sagre celebrate local foods. Twelve historic linguistic minorities are recognised by Law 482/1999.",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/things-to-eat-best-food-regional-dishes",
+    "https://www.irishtimes.com/life-and-style/food-and-drink/italy-s-food-is-delizioso-from-top-to-toe-1.1890192",
+    "https://axl.cefan.ulaval.ca/europe/italie_loi1999.htm",
+    "https://en.wikipedia.org/wiki/Languages_of_Italy",
+    "https://2014-2020.ita-slo.eu/en/all-news/news/primis-protection-linguistic-minorities-italy",
+    "https://en.wikipedia.org/wiki/Chinese_people_in_Italy",
+    "https://cittadiprato.it/EN/Sezioni/308/Plural-cultures",
+    "https://integrazionemigranti.gov.it/AnteprimaPDF.aspx?id=2914"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:italians",
+   "country_id": "country:IT",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sicilians",
+   "country_id": "country:IT",
+   "region_in_country": "Sicily",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:neapolitans",
+   "country_id": "country:IT",
+   "region_in_country": "Naples and Campania",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:apulians",
+   "country_id": "country:IT",
+   "region_in_country": "Apulia",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tuscans",
+   "country_id": "country:IT",
+   "region_in_country": "Tuscany",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:emilians-romagnols",
+   "country_id": "country:IT",
+   "region_in_country": "Emilia-Romagna",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ligurians",
+   "country_id": "country:IT",
+   "region_in_country": "Liguria",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:piedmontese",
+   "country_id": "country:IT",
+   "region_in_country": "Piedmont",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:venetians",
+   "country_id": "country:IT",
+   "region_in_country": "Veneto",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lombards",
+   "country_id": "country:IT",
+   "region_in_country": "Lombardy",
+   "type": "majority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:romans",
+   "country_id": "country:IT",
+   "region_in_country": "Rome and Lazio",
+   "type": "majority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:sardinians",
+   "country_id": "country:IT",
+   "region_in_country": "Sardinia",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:friulians",
+   "country_id": "country:IT",
+   "region_in_country": "Friuli",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ladins",
+   "country_id": "country:IT",
+   "region_in_country": "Dolomite valleys (South Tyrol, Trentino, Belluno)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:south-tyroleans",
+   "country_id": "country:IT",
+   "region_in_country": "South Tyrol (German-speaking)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arbereshe",
+   "country_id": "country:IT",
+   "region_in_country": "Villages of Calabria, Sicily, Apulia, Basilicata, Molise",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:slovenes",
+   "country_id": "country:IT",
+   "region_in_country": "Trieste, Gorizia, Udine provinces",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:occitans",
+   "country_id": "country:IT",
+   "region_in_country": "Occitan valleys of Piedmont; Guardia Piemontese (Calabria)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:griko",
+   "country_id": "country:IT",
+   "region_in_country": "Salento (Grecìa Salentina) and Bovesia (Calabria)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:valdostans",
+   "country_id": "country:IT",
+   "region_in_country": "Aosta Valley (Franco-Provençal and French speakers)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:croats-molise",
+   "country_id": "country:IT",
+   "region_in_country": "Molise villages",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:catalans",
+   "country_id": "country:IT",
+   "region_in_country": "Alghero (Sardinia)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:IT",
+   "region_in_country": "Across Italy (Roma and Sinti)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-italian",
+   "country_id": "country:IT",
+   "region_in_country": "Rome (Ghetto), Venice, Livorno, Milan",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:chinese-italians",
+   "country_id": "country:IT",
+   "region_in_country": "Prato, Milan (Via Paolo Sarpi), Rome; mostly Wenzhou origin, since late 1980s",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:albanians",
+   "country_id": "country:IT",
+   "region_in_country": "Whole country (since 1991)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arabs-moroccan",
+   "country_id": "country:IT",
+   "region_in_country": "Whole country (since 1980s)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:filipinos",
+   "country_id": "country:IT",
+   "region_in_country": "Rome, Milan (since 1970s)",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:italians",
+   "reason": "majority people in Italy",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sicilians",
+   "reason": "majority people in Italy",
+   "parent_id": "people:italians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:neapolitans",
+   "reason": "majority people in Italy",
+   "parent_id": "people:italians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:apulians",
+   "reason": "majority people in Italy",
+   "parent_id": "people:italians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tuscans",
+   "reason": "majority people in Italy",
+   "parent_id": "people:italians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:emilians-romagnols",
+   "reason": "majority people in Italy",
+   "parent_id": "people:italians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ligurians",
+   "reason": "majority people in Italy",
+   "parent_id": "people:italians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:piedmontese",
+   "reason": "majority people in Italy",
+   "parent_id": "people:italians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:venetians",
+   "reason": "majority people in Italy",
+   "parent_id": "people:italians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lombards",
+   "reason": "majority people in Italy",
+   "parent_id": "people:italians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:romans",
+   "reason": "majority people in Italy",
+   "parent_id": "people:italians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sardinians",
+   "reason": "indigenous people in Italy"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:friulians",
+   "reason": "minority people in Italy"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ladins",
+   "reason": "minority people in Italy"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:south-tyroleans",
+   "reason": "minority people in Italy"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:arbereshe",
+   "reason": "minority people in Italy",
+   "parent_id": "people:albanians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:griko",
+   "reason": "minority people in Italy"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:valdostans",
+   "reason": "minority people in Italy"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:croats-molise",
+   "reason": "minority people in Italy",
+   "parent_id": "people:croats"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-italian",
+   "reason": "minority people in Italy",
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-italians",
+   "reason": "diaspora people in Italy",
+   "parent_id": "people:han"
+  }
+ ]
+}

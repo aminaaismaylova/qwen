@@ -1,0 +1,88 @@
+{
+ "countries": [
+  {
+   "id": "country:KW",
+   "name": "Kuwait",
+   "region": "Western Asia (Arabian Gulf)",
+   "staples": [
+    "rice (machboos)",
+    "fish (zubaidi, hamour)",
+    "lamb and chicken",
+    "wheat (harees, flatbreads)",
+    "dates"
+   ],
+   "key_flavours": [
+    "loomi (dried lime)",
+    "baharat",
+    "saffron",
+    "cardamom",
+    "rosewater"
+   ],
+   "food_customs": "Machboos rice with fish or meat is the national dish; diwaniya gatherings and Arabic coffee with dates anchor hospitality. Ramadan brings harees, jareesh and gabgaba gatherings at mid-month (girgian sweets for children). Most residents are non-citizens, and South Asian and Arab expatriate communities shape daily food.",
+   "sources": [
+    "https://theculturetrip.com/asia/kuwait/articles/food-and-cultural-diversity-in-kuwait-local-or-global",
+    "https://www.ebsco.com/research-starters/geography-and-cartography/kuwait",
+    "https://minorityrights.org/communities/bidoon/",
+    "https://www.gov.uk/government/publications/kuwait-country-policy-and-information-notes/country-policy-and-information-note-kuwait-bidoons-august-2024-accessible"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:arabs-kuwaiti",
+   "country_id": "country:KW",
+   "region_in_country": "Whole country (citizens)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bidoon",
+   "country_id": "country:KW",
+   "region_in_country": "Jahra and Ahmadi (stateless residents; citizenship claims unresolved)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ajam-kuwaiti",
+   "country_id": "country:KW",
+   "region_in_country": "Kuwait City (Kuwaitis of Persian origin)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:malayalis",
+   "country_id": "country:KW",
+   "region_in_country": "Whole country (Indian community since 1950s)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:egyptians",
+   "country_id": "country:KW",
+   "region_in_country": "Whole country",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-kuwaiti",
+   "reason": "majority people in Kuwait",
+   "parent_id": "people:arabs"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bidoon",
+   "reason": "minority people in Kuwait"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ajam-kuwaiti",
+   "reason": "minority people in Kuwait"
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "countries": [
+  {
+   "id": "country:KE",
+   "name": "Kenya",
+   "region": "East Africa",
+   "staples": [
+    "maize (ugali)",
+    "beans",
+    "sukuma wiki (collard greens)",
+    "potatoes",
+    "rice (coast)",
+    "sorghum and millet",
+    "milk",
+    "fish (Lake Victoria, coast)",
+    "bananas (matoke)"
+   ],
+   "key_flavours": [
+    "coconut (coast)",
+    "tamarind",
+    "pilau masala",
+    "fermented milk (mursik)",
+    "tomato and onion (kachumbari)",
+    "chilli"
+   ],
+   "food_customs": "Ugali with greens or stew is the everyday meal across many communities; nyama choma is the social food of weekends and celebrations. Swahili coastal cooking uses coconut and spices. Fermented milk (mursik) holds ceremonial meaning for Kalenjin; Luo households eat fish daily. Kenyan Asians, recognised in 2017 as Kenya's 44th tribe, gave samosa and chapati to national food.",
+   "sources": [
+    "https://nairobinews.nation.co.ke/kikuyu-most-populous-tribe-in-kenya-census-report/",
+    "https://www.citizen.digital/news/census-2019-kikuyu-kenyan-somali-mijikenda-among-10-most-populous-tribes-in-kenya-323823",
+    "https://festival.si.edu/2014/kenya/foodways-swahili-coastal-cuisine/smithsonian",
+    "https://en.wikipedia.org/wiki/Indians_in_Kenya",
+    "https://www.slurrp.com/article/how-indian-food-made-a-place-for-itself-in-kenya-1668425570821",
+    "https://k24.digital/lifestyle/how-kenyan-traditional-foods-tell-the-story-of-culture",
+    "https://www.foodrepublic.com/2016/04/11/kenyan-food-primer-10-essential-dishes-and-drinks"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:kikuyu",
+   "country_id": "country:KE",
+   "region_in_country": "Central Kenya (Mount Kenya, Nyeri, Murang'a, Kiambu), Nairobi",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:luhya",
+   "country_id": "country:KE",
+   "region_in_country": "Western Kenya (Kakamega, Bungoma, Vihiga)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kalenjin",
+   "country_id": "country:KE",
+   "region_in_country": "Rift Valley highlands",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:luo",
+   "country_id": "country:KE",
+   "region_in_country": "Lake Victoria basin (Kisumu, Siaya, Homa Bay, Migori)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kamba",
+   "country_id": "country:KE",
+   "region_in_country": "Machakos, Kitui, Makueni",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:somalis",
+   "country_id": "country:KE",
+   "region_in_country": "North Eastern (Garissa, Wajir, Mandera), Nairobi (Eastleigh)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kisii",
+   "country_id": "country:KE",
+   "region_in_country": "Kisii and Nyamira",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mijikenda",
+   "country_id": "country:KE",
+   "region_in_country": "Coast (Kilifi, Kwale)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:meru",
+   "country_id": "country:KE",
+   "region_in_country": "Meru and Tharaka-Nithi",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maasai",
+   "country_id": "country:KE",
+   "region_in_country": "Kajiado, Narok",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:swahili",
+   "country_id": "country:KE",
+   "region_in_country": "Coast (Mombasa, Lamu, Malindi)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kenyan-asians",
+   "country_id": "country:KE",
+   "region_in_country": "Nairobi, Mombasa, Kisumu (Gujarati, Punjabi, Goan and other South Asian heritage)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turkana",
+   "country_id": "country:KE",
+   "region_in_country": "Turkana (northwest)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:samburu",
+   "country_id": "country:KE",
+   "region_in_country": "Samburu",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:borana",
+   "country_id": "country:KE",
+   "region_in_country": "Marsabit and Isiolo",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:kikuyu",
+   "reason": "majority people in Kenya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:luhya",
+   "reason": "majority people in Kenya",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kalenjin",
+   "reason": "majority people in Kenya",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:luo",
+   "reason": "majority people in Kenya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kamba",
+   "reason": "majority people in Kenya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kisii",
+   "reason": "majority people in Kenya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mijikenda",
+   "reason": "indigenous people in Kenya",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:meru",
+   "reason": "majority people in Kenya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maasai",
+   "reason": "indigenous people in Kenya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:swahili",
+   "reason": "indigenous people in Kenya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kenyan-asians",
+   "reason": "minority people in Kenya",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:turkana",
+   "reason": "indigenous people in Kenya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:samburu",
+   "reason": "indigenous people in Kenya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:borana",
+   "reason": "indigenous people in Kenya",
+   "parent_id": "people:oromo"
+  }
+ ]
+}

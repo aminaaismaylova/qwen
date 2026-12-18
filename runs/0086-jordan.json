@@ -1,0 +1,100 @@
+{
+ "countries": [
+  {
+   "id": "country:JO",
+   "name": "Jordan",
+   "region": "Western Asia (Levant)",
+   "staples": [
+    "wheat (shrak, khubz)",
+    "rice",
+    "lamb",
+    "jameed (dried yogurt)",
+    "olive oil",
+    "lentils and chickpeas",
+    "dairy"
+   ],
+   "key_flavours": [
+    "jameed sourness",
+    "za'atar",
+    "sumac",
+    "cardamom coffee",
+    "baharat",
+    "olive oil"
+   ],
+   "food_customs": "Mansaf (lamb in jameed sauce over rice and bread) is the national dish, eaten communally by hand at weddings, funerals and reconciliations, and tied to Bedouin heritage. Hospitality centres on Arabic coffee. Ramadan iftars, Eid ma'amoul and knafeh are major. Circassian and Chechen communities keep their own Caucasus dishes.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20240419124702mp_/https://www.refworld.org/docid/4954ce4ec.html",
+    "https://en.wikipedia.org/wiki/Circassians_in_Jordan",
+    "https://en.wikipedia.org/wiki/Chechens_in_Jordan",
+    "https://atlasobscura.com/articles/the-women-keeping-circassian-cuisine-alive-in-jordan",
+    "https://link.springer.com/chapter/10.1007%252F978-981-13-9166-8_6"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:arabs-jordanian",
+   "country_id": "country:JO",
+   "region_in_country": "Whole country (East Bank tribal and town families)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bedouin-jordanian",
+   "country_id": "country:JO",
+   "region_in_country": "Badia (desert), south and east; Wadi Rum",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:palestinians",
+   "country_id": "country:JO",
+   "region_in_country": "Amman, Zarqa, Irbid; refugee camps since 1948 and 1967 (most hold Jordanian citizenship; population share disputed)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:circassians",
+   "country_id": "country:JO",
+   "region_in_country": "Amman, Wadi al-Sir, Jerash, Zarqa, Na'ur",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chechens",
+   "country_id": "country:JO",
+   "region_in_country": "Zarqa, Sweileh, Azraq",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:JO",
+   "region_in_country": "Amman",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-jordanian",
+   "reason": "majority people in Jordan",
+   "parent_id": "people:arabs"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bedouin-jordanian",
+   "reason": "indigenous people in Jordan",
+   "parent_id": "people:arabs"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chechens",
+   "reason": "minority people in Jordan"
+  }
+ ]
+}

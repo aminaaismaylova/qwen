@@ -1,0 +1,254 @@
+{
+ "countries": [
+  {
+   "id": "country:IL",
+   "name": "Israel",
+   "region": "Western Asia (Levant)",
+   "staples": [
+    "wheat (pita, challah)",
+    "chickpeas (hummus, falafel)",
+    "eggplant",
+    "olive oil",
+    "vegetables and salads",
+    "dairy (labneh, white cheese)",
+    "poultry",
+    "fish"
+   ],
+   "key_flavours": [
+    "tahini",
+    "za'atar",
+    "sumac",
+    "lemon",
+    "garlic",
+    "cumin",
+    "skhug (chilli)",
+    "amba (pickled mango)"
+   ],
+   "food_customs": "Covers Israel within internationally recognised borders (West Bank and Gaza are handled under Palestine). Food reflects Jewish communities from many countries alongside Palestinian Arab, Druze, Bedouin and Circassian traditions. Kashrut and halal both shape menus; Shabbat brings cholent/hamin and challah. Festival foods: latkes and sufganiyot at Hanukkah, matzah at Passover, dairy at Shavuot, mufleta at Mimouna, and Ramadan iftars and Eid ma'amoul among Muslim citizens.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Israeli_cuisine",
+    "https://en.wikipedia.org/wiki/Mizrahi_Jewish_cuisine",
+    "https://www.jta.org/2015/01/28/culture/exploring-israels-ethnic-cuisine",
+    "https://www.sbs.com.au/food/article/beyond-falafel-a-street-food-tour-of-israel/0q82zonez",
+    "https://theculturetrip.com/middle-east/israel/articles/the-histories-origins-and-cultures-of-israels-jewish-community",
+    "https://www.myjewishlearning.com/article/jewish-indian-cuisine/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:israelis-jewish",
+   "country_id": "country:IL",
+   "region_in_country": "Whole country (modern Israeli Jewish cuisine)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:IL",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-moroccan",
+   "country_id": "country:IL",
+   "region_in_country": "Whole country; development towns of the Negev and Galilee",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-iraqi",
+   "country_id": "country:IL",
+   "region_in_country": "Whole country; Ramat Gan, Or Yehuda",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-yemenite",
+   "country_id": "country:IL",
+   "region_in_country": "Whole country; Rosh HaAyin, Kerem HaTeimanim (Tel Aviv)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-kurdish",
+   "country_id": "country:IL",
+   "region_in_country": "Jerusalem and whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-persian",
+   "country_id": "country:IL",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-georgian",
+   "country_id": "country:IL",
+   "region_in_country": "Ashdod, Lod, Ashkelon",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-bukharan",
+   "country_id": "country:IL",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-mountain",
+   "country_id": "country:IL",
+   "region_in_country": "Hadera, Sderot, Or Akiva",
+   "type": "majority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-ethiopian",
+   "country_id": "country:IL",
+   "region_in_country": "Netanya, Rehovot, Kiryat Gat and whole country (Beta Israel)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-sephardic",
+   "country_id": "country:IL",
+   "region_in_country": "Whole country (Ladino-speaking Balkan and Turkish heritage)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-bene-israel",
+   "country_id": "country:IL",
+   "region_in_country": "Dimona, Beersheba, Ramla",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-cochin",
+   "country_id": "country:IL",
+   "region_in_country": "Moshavim of the Negev and Galilee",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:palestinians",
+   "country_id": "country:IL",
+   "region_in_country": "Arab citizens of Israel: Galilee, Triangle, Negev, mixed cities (Haifa, Jaffa, Acre, Lod, Ramla); East Jerusalem (annexed by Israel; not internationally recognised)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:druze",
+   "country_id": "country:IL",
+   "region_in_country": "Galilee and Mount Carmel; Golan Heights (annexed by Israel; not internationally recognised)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bedouin-negev",
+   "country_id": "country:IL",
+   "region_in_country": "Negev (Naqab)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:circassians",
+   "country_id": "country:IL",
+   "region_in_country": "Kfar Kama and Rehaniya (Galilee)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:samaritans",
+   "country_id": "country:IL",
+   "region_in_country": "Holon (Israel); main community on Mount Gerizim is handled under Palestine",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:IL",
+   "region_in_country": "Haifa, Jaffa; Armenian Quarter of Jerusalem's Old City (East Jerusalem, annexed by Israel; not internationally recognised)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:israelis-jewish",
+   "reason": "majority people in Israel",
+   "needs_split": true,
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-moroccan",
+   "reason": "majority people in Israel",
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-iraqi",
+   "reason": "majority people in Israel",
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-yemenite",
+   "reason": "majority people in Israel",
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-kurdish",
+   "reason": "majority people in Israel",
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-georgian",
+   "reason": "majority people in Israel",
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-bukharan",
+   "reason": "majority people in Israel",
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-ethiopian",
+   "reason": "majority people in Israel",
+   "parent_id": "people:jews"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:druze",
+   "reason": "minority people in Israel"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bedouin-negev",
+   "reason": "indigenous people in Israel"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:circassians",
+   "reason": "minority people in Israel"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:samaritans",
+   "reason": "minority people in Israel"
+  }
+ ]
+}

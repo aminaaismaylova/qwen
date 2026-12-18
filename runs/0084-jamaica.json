@@ -1,0 +1,106 @@
+{
+ "countries": [
+  {
+   "id": "country:JM",
+   "name": "Jamaica",
+   "region": "Caribbean (Greater Antilles)",
+   "staples": [
+    "yam, cassava, breadfruit",
+    "rice and peas (kidney beans)",
+    "green banana and plantain",
+    "ackee",
+    "saltfish",
+    "chicken, goat, pork",
+    "flour dumplings",
+    "callaloo"
+   ],
+   "key_flavours": [
+    "Scotch bonnet",
+    "pimento (allspice)",
+    "thyme",
+    "escallion",
+    "jerk seasoning",
+    "curry",
+    "coconut milk"
+   ],
+   "food_customs": "Sunday dinner of rice and peas with chicken or curry goat is a fixture; ackee and saltfish is the national breakfast. Jerk cooking is credited to the Maroons. Rastafari keep the Ital diet. Christmas brings sorrel and black cake; Easter brings bun and cheese. Chinese, Indian and Lebanese-Syrian communities have shaped everyday food.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jamaican_cuisine",
+    "https://visitjamaica.com/feel-the-vibe/cuisine",
+    "https://www.my-island-jamaica.com/what-did-the-different-ethnic-groups-bring-to-jamaica.html",
+    "https://jamaicaobserver.com/columns/introducing-the-maroons-and-some-long-simmering-questions-part-1",
+    "https://www.nationalgeographic.com/travel/article/legendary-community-that-fought-for-its-freedom-in-jamaica"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:jamaicans",
+   "country_id": "country:JM",
+   "region_in_country": "Whole country (Afro-Jamaican majority)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maroons-jamaican",
+   "country_id": "country:JM",
+   "region_in_country": "Accompong (St Elizabeth), Moore Town, Charles Town, Scott's Hall",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-jamaicans",
+   "country_id": "country:JM",
+   "region_in_country": "Kingston and island-wide (from 19th c. indenture)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indo-jamaicans",
+   "country_id": "country:JM",
+   "region_in_country": "St Thomas, Clarendon, Westmoreland and island-wide",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:JM",
+   "region_in_country": "Kingston (Lebanese-Syrian Jamaicans)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rastafari",
+   "country_id": "country:JM",
+   "region_in_country": "Island-wide (Ital food tradition)",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:maroons-jamaican",
+   "reason": "indigenous people in Jamaica"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-jamaicans",
+   "reason": "minority people in Jamaica",
+   "parent_id": "people:han"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indo-jamaicans",
+   "reason": "minority people in Jamaica"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rastafari",
+   "reason": "minority people in Jamaica"
+  }
+ ]
+}

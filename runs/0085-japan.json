@@ -1,0 +1,108 @@
+{
+ "countries": [
+  {
+   "id": "country:JP",
+   "name": "Japan",
+   "region": "East Asia",
+   "staples": [
+    "rice",
+    "soybean (miso, soy sauce, tofu, natto)",
+    "fish and seafood",
+    "seaweed",
+    "noodles (soba, udon, ramen)",
+    "vegetables",
+    "pork (Okinawa, Kyushu)"
+   ],
+   "key_flavours": [
+    "umami (dashi from kombu and katsuobushi)",
+    "soy sauce",
+    "miso",
+    "mirin and sake",
+    "yuzu",
+    "wasabi",
+    "fermentation (koji)"
+   ],
+   "food_customs": "Washoku is built on rice, soup and side dishes (ichiju-sansai), seasonality and presentation. Meals open with itadakimasu. Festival foods: osechi at New Year, mochi, chirashi at Hinamatsuri, toshikoshi soba on New Year's Eve. Ainu (Hokkaido) and Ryukyuan (Okinawa) food traditions are distinct; Zainichi Korean, Chinese and Nikkei Brazilian communities have their own food districts.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Minority_cultures_of_Japan",
+    "https://webarchive.archive.unhcr.org/20230525150848oe_/https://www.refworld.org/docid/4954ce5c23.html",
+    "https://en.wikipedia.org/wiki/Ainu_cuisine",
+    "https://www.japan.travel/ar/gastronomy/article-indigenous-cuisine-on-the-menu/",
+    "https://www.anthropology-news.org/articles/stories-of-kimchi-and-zainichi-koreans-in-japan/",
+    "https://en.wikipedia.org/wiki/Yokohama_Chinatown",
+    "https://www.japantimes.co.jp/life/2020/10/03/food/brazilian-food-culture-nagoya"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:japanese",
+   "country_id": "country:JP",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ainu",
+   "country_id": "country:JP",
+   "region_in_country": "Hokkaido",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:okinawans",
+   "country_id": "country:JP",
+   "region_in_country": "Okinawa and Amami (Ryukyuans; indigenous status not recognised by the Japanese state)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:koreans-zainichi",
+   "country_id": "country:JP",
+   "region_in_country": "Osaka (Tsuruhashi, Ikuno), Tokyo, Kyoto, Kawasaki",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-japanese",
+   "country_id": "country:JP",
+   "region_in_country": "Yokohama, Kobe, Nagasaki Chinatowns; Tokyo",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nikkei-brazilians",
+   "country_id": "country:JP",
+   "region_in_country": "Hamamatsu, Toyota, Nagoya, Oizumi (since 1990)",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:ainu",
+   "reason": "indigenous people in Japan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:koreans-zainichi",
+   "reason": "diaspora people in Japan",
+   "parent_id": "people:koreans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-japanese",
+   "reason": "diaspora people in Japan",
+   "parent_id": "people:han"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nikkei-brazilians",
+   "reason": "diaspora people in Japan"
+  }
+ ]
+}

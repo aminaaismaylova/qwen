@@ -79,16 +79,16 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 78,COUNTRY,Indonesia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 79,COUNTRY,Iran,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 80,COUNTRY,Iraq,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
-81,COUNTRY,Ireland,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-82,COUNTRY,Israel,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-83,COUNTRY,Italy,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-84,COUNTRY,Jamaica,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-85,COUNTRY,Japan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-86,COUNTRY,Jordan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-87,COUNTRY,Kazakhstan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-88,COUNTRY,Kenya,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-89,COUNTRY,Kiribati,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-90,COUNTRY,Kuwait,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
+81,COUNTRY,Ireland,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+82,COUNTRY,Israel,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+83,COUNTRY,Italy,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+84,COUNTRY,Jamaica,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+85,COUNTRY,Japan,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+86,COUNTRY,Jordan,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+87,COUNTRY,Kazakhstan,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+88,COUNTRY,Kenya,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+89,COUNTRY,Kiribati,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+90,COUNTRY,Kuwait,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 91,COUNTRY,Kyrgyzstan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
 92,COUNTRY,Laos,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
 93,COUNTRY,Latvia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
@@ -947,3 +947,67 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1853,PEOPLE,people:jews-persian,minority people in Iran,pending,2026-12-18T10:21:51+00:00,0,people:jews
 1855,PEOPLE,people:zoroastrians-iranian,minority people in Iran,pending,2026-12-18T10:21:51+00:00,0,
 1856,PEOPLE,people:georgians-fereydani,minority people in Iran,pending,2026-12-18T10:21:51+00:00,0,people:georgians
+1858,PEOPLE,people:irish,majority people in Ireland,pending,2026-12-18T10:25:44+00:00,0,
+1859,PEOPLE,people:irish-travellers,indigenous people in Ireland,pending,2026-12-18T10:25:44+00:00,0,
+1860,PEOPLE,people:israelis-jewish,majority people in Israel,pending,2026-12-18T10:25:44+00:00,1,people:jews
+1862,PEOPLE,people:jews-moroccan,majority people in Israel,pending,2026-12-18T10:25:44+00:00,0,people:jews
+1864,PEOPLE,people:jews-iraqi,majority people in Israel,pending,2026-12-18T10:25:44+00:00,0,people:jews
+1866,PEOPLE,people:jews-yemenite,majority people in Israel,pending,2026-12-18T10:25:44+00:00,0,people:jews
+1868,PEOPLE,people:jews-kurdish,majority people in Israel,pending,2026-12-18T10:25:44+00:00,0,people:jews
+1870,PEOPLE,people:jews-georgian,majority people in Israel,pending,2026-12-18T10:25:44+00:00,0,people:jews
+1872,PEOPLE,people:jews-bukharan,majority people in Israel,pending,2026-12-18T10:25:44+00:00,0,people:jews
+1874,PEOPLE,people:jews-ethiopian,majority people in Israel,pending,2026-12-18T10:25:44+00:00,0,people:jews
+1876,PEOPLE,people:druze,minority people in Israel,pending,2026-12-18T10:25:44+00:00,0,
+1877,PEOPLE,people:bedouin-negev,indigenous people in Israel,pending,2026-12-18T10:25:44+00:00,0,
+1878,PEOPLE,people:circassians,minority people in Israel,pending,2026-12-18T10:25:44+00:00,0,
+1879,PEOPLE,people:samaritans,minority people in Israel,pending,2026-12-18T10:25:44+00:00,0,
+1881,PEOPLE,people:sicilians,majority people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:italians
+1883,PEOPLE,people:neapolitans,majority people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:italians
+1885,PEOPLE,people:apulians,majority people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:italians
+1887,PEOPLE,people:tuscans,majority people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:italians
+1889,PEOPLE,people:emilians-romagnols,majority people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:italians
+1891,PEOPLE,people:ligurians,majority people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:italians
+1893,PEOPLE,people:piedmontese,majority people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:italians
+1895,PEOPLE,people:venetians,majority people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:italians
+1897,PEOPLE,people:lombards,majority people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:italians
+1899,PEOPLE,people:romans,majority people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:italians
+1901,PEOPLE,people:sardinians,indigenous people in Italy,pending,2026-12-18T10:25:44+00:00,0,
+1902,PEOPLE,people:friulians,minority people in Italy,pending,2026-12-18T10:25:44+00:00,0,
+1903,PEOPLE,people:ladins,minority people in Italy,pending,2026-12-18T10:25:44+00:00,0,
+1904,PEOPLE,people:south-tyroleans,minority people in Italy,pending,2026-12-18T10:25:44+00:00,0,
+1905,PEOPLE,people:arbereshe,minority people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:albanians
+1907,PEOPLE,people:griko,minority people in Italy,pending,2026-12-18T10:25:44+00:00,0,
+1908,PEOPLE,people:valdostans,minority people in Italy,pending,2026-12-18T10:25:44+00:00,0,
+1909,PEOPLE,people:croats-molise,minority people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:croats
+1911,PEOPLE,people:jews-italian,minority people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:jews
+1913,PEOPLE,people:chinese-italians,diaspora people in Italy,pending,2026-12-18T10:25:44+00:00,0,people:han
+1915,PEOPLE,people:maroons-jamaican,indigenous people in Jamaica,pending,2026-12-18T10:25:45+00:00,0,
+1916,PEOPLE,people:chinese-jamaicans,minority people in Jamaica,pending,2026-12-18T10:25:45+00:00,0,people:han
+1918,PEOPLE,people:indo-jamaicans,minority people in Jamaica,pending,2026-12-18T10:25:45+00:00,0,
+1919,PEOPLE,people:rastafari,minority people in Jamaica,pending,2026-12-18T10:25:45+00:00,0,
+1920,PEOPLE,people:ainu,indigenous people in Japan,pending,2026-12-18T10:25:45+00:00,0,
+1921,PEOPLE,people:koreans-zainichi,diaspora people in Japan,pending,2026-12-18T10:25:45+00:00,0,people:koreans
+1923,PEOPLE,people:chinese-japanese,diaspora people in Japan,pending,2026-12-18T10:25:45+00:00,0,people:han
+1925,PEOPLE,people:nikkei-brazilians,diaspora people in Japan,pending,2026-12-18T10:25:45+00:00,0,
+1926,PEOPLE,people:arabs-jordanian,majority people in Jordan,pending,2026-12-18T10:25:45+00:00,0,people:arabs
+1928,PEOPLE,people:bedouin-jordanian,indigenous people in Jordan,pending,2026-12-18T10:25:45+00:00,0,people:arabs
+1930,PEOPLE,people:chechens,minority people in Jordan,pending,2026-12-18T10:25:45+00:00,0,
+1931,PEOPLE,people:koryo-saram,minority people in Kazakhstan,pending,2026-12-18T10:25:45+00:00,0,people:koreans
+1933,PEOPLE,people:dungans,minority people in Kazakhstan,pending,2026-12-18T10:25:45+00:00,0,people:hui
+1935,PEOPLE,people:kikuyu,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
+1936,PEOPLE,people:luhya,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,1,
+1937,PEOPLE,people:kalenjin,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,1,
+1938,PEOPLE,people:luo,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
+1939,PEOPLE,people:kamba,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
+1940,PEOPLE,people:kisii,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
+1941,PEOPLE,people:mijikenda,indigenous people in Kenya,pending,2026-12-18T10:25:45+00:00,1,
+1942,PEOPLE,people:meru,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
+1943,PEOPLE,people:maasai,indigenous people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
+1944,PEOPLE,people:swahili,indigenous people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
+1945,PEOPLE,people:kenyan-asians,minority people in Kenya,pending,2026-12-18T10:25:45+00:00,1,
+1946,PEOPLE,people:turkana,indigenous people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
+1947,PEOPLE,people:samburu,indigenous people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
+1948,PEOPLE,people:borana,indigenous people in Kenya,pending,2026-12-18T10:25:45+00:00,0,people:oromo
+1950,PEOPLE,people:arabs-kuwaiti,majority people in Kuwait,pending,2026-12-18T10:25:45+00:00,0,people:arabs
+1952,PEOPLE,people:bidoon,minority people in Kuwait,pending,2026-12-18T10:25:45+00:00,0,
+1953,PEOPLE,people:ajam-kuwaiti,minority people in Kuwait,pending,2026-12-18T10:25:45+00:00,0,

@@ -1,0 +1,156 @@
+{
+ "countries": [
+  {
+   "id": "country:KZ",
+   "name": "Kazakhstan",
+   "region": "Central Asia",
+   "staples": [
+    "meat (horse, mutton, beef)",
+    "dairy (kumys, kurt, shubat)",
+    "wheat (noodles, baursak, bread)",
+    "rice (plov)"
+   ],
+   "key_flavours": [
+    "boiled meat broth (sorpa)",
+    "fermented milk sourness",
+    "onion",
+    "black pepper",
+    "dried curd (kurt)"
+   ],
+   "food_customs": "Kazakh hospitality (qonaqzhailylyq) centres on the dastarkhan spread; beshbarmak of boiled meat and noodles is served to guests by rank, with the sheep's head honouring the eldest. Nauryz (spring equinox) brings nauryz kozhe. Kumys is drunk in summer. Koryo-saram, Uyghur, Dungan, Russian, Tatar and German communities have made their dishes part of everyday food.",
+   "sources": [
+    "https://stat.gov.kz/en/national/2021/",
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Kazakhstan",
+    "https://oq.gov.kz/en/qazalemnews/886",
+    "https://en.wikipedia.org/wiki/Koryo-saram_cuisine",
+    "https://theworld.org/stories/2022/11/03/kazakhstan-timeless-korean-recipes-are-loved-and-maintained",
+    "https://globalvoices.org/2024/10/12/the-dungan-gastronomical-footprint-in-central-asia/",
+    "https://en.tengrinews.kz/guidefoods/what-the-peoples-of-kazakhstan-will-treat-tourists-to-in-263528"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:kazakhs",
+   "country_id": "country:KZ",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:KZ",
+   "region_in_country": "North and east (Kostanay, Pavlodar, East Kazakhstan), Almaty, Astana",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:uzbeks",
+   "country_id": "country:KZ",
+   "region_in_country": "Turkistan and Shymkent (south)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:KZ",
+   "region_in_country": "North (Kostanay, Akmola)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:uyghurs",
+   "country_id": "country:KZ",
+   "region_in_country": "Almaty and Almaty region",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans-volga",
+   "country_id": "country:KZ",
+   "region_in_country": "North and centre (deported 1941)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tatars-volga",
+   "country_id": "country:KZ",
+   "region_in_country": "Cities across the country",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:koryo-saram",
+   "country_id": "country:KZ",
+   "region_in_country": "Almaty, Kyzylorda (deported 1937)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dungans",
+   "country_id": "country:KZ",
+   "region_in_country": "Zhambyl region (Masanchi), Almaty region",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:azerbaijanis",
+   "country_id": "country:KZ",
+   "region_in_country": "South (Shymkent, Zhambyl)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turks-meskhetian",
+   "country_id": "country:KZ",
+   "region_in_country": "South (deported 1944)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chechens",
+   "country_id": "country:KZ",
+   "region_in_country": "Central and north (deported 1944)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kurds",
+   "country_id": "country:KZ",
+   "region_in_country": "South (deported 1937 and 1944)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:belarusians",
+   "country_id": "country:KZ",
+   "region_in_country": "North",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tajiks",
+   "country_id": "country:KZ",
+   "region_in_country": "South (Turkistan region)",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:koryo-saram",
+   "reason": "minority people in Kazakhstan",
+   "parent_id": "people:koreans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dungans",
+   "reason": "minority people in Kazakhstan",
+   "parent_id": "people:hui"
+  }
+ ]
+}

@@ -1033,3 +1033,110 @@ people:zoroastrians-iranian,country:IR,"Yazd, Kerman, Tehran",minority,source
 people:georgians-fereydani,country:IR,Fereydunshahr and villages of Fereydan (Isfahan province),minority,source
 people:mandaeans,country:IR,Ahvaz and Khuzestan,minority,general_knowledge
 people:hazaras,country:IR,"Mashhad, Tehran, Qom, Isfahan (Afghan arrivals from late 19th c. and since 1979)",diaspora,source
+people:irish,country:IE,Whole country,majority,source
+people:irish-travellers,country:IE,Across Ireland (halting sites and housing),indigenous,source
+people:italians,country:IE,Dublin and towns (Italian-Irish community since late 19th c.),diaspora,general_knowledge
+people:israelis-jewish,country:IL,Whole country (modern Israeli Jewish cuisine),majority,source
+people:jews-ashkenazi,country:IL,Whole country,majority,source
+people:jews-moroccan,country:IL,Whole country; development towns of the Negev and Galilee,majority,source
+people:jews-iraqi,country:IL,"Whole country; Ramat Gan, Or Yehuda",majority,source
+people:jews-yemenite,country:IL,"Whole country; Rosh HaAyin, Kerem HaTeimanim (Tel Aviv)",majority,source
+people:jews-kurdish,country:IL,Jerusalem and whole country,majority,source
+people:jews-persian,country:IL,Whole country,majority,source
+people:jews-georgian,country:IL,"Ashdod, Lod, Ashkelon",majority,source
+people:jews-bukharan,country:IL,Whole country,majority,source
+people:jews-mountain,country:IL,"Hadera, Sderot, Or Akiva",majority,general_knowledge
+people:jews-ethiopian,country:IL,"Netanya, Rehovot, Kiryat Gat and whole country (Beta Israel)",majority,source
+people:jews-sephardic,country:IL,Whole country (Ladino-speaking Balkan and Turkish heritage),majority,source
+people:jews-bene-israel,country:IL,"Dimona, Beersheba, Ramla",majority,source
+people:jews-cochin,country:IL,Moshavim of the Negev and Galilee,majority,source
+people:palestinians,country:IL,"Arab citizens of Israel: Galilee, Triangle, Negev, mixed cities (Haifa, Jaffa, Acre, Lod, Ramla); East Jerusalem (annexed by Israel; not internationally recognised)",minority,source
+people:druze,country:IL,Galilee and Mount Carmel; Golan Heights (annexed by Israel; not internationally recognised),minority,source
+people:bedouin-negev,country:IL,Negev (Naqab),indigenous,source
+people:circassians,country:IL,Kfar Kama and Rehaniya (Galilee),minority,general_knowledge
+people:samaritans,country:IL,Holon (Israel); main community on Mount Gerizim is handled under Palestine,minority,general_knowledge
+people:armenians,country:IL,"Haifa, Jaffa; Armenian Quarter of Jerusalem's Old City (East Jerusalem, annexed by Israel; not internationally recognised)",minority,general_knowledge
+people:italians,country:IT,Whole country,majority,source
+people:sicilians,country:IT,Sicily,majority,source
+people:neapolitans,country:IT,Naples and Campania,majority,source
+people:apulians,country:IT,Apulia,majority,source
+people:tuscans,country:IT,Tuscany,majority,source
+people:emilians-romagnols,country:IT,Emilia-Romagna,majority,source
+people:ligurians,country:IT,Liguria,majority,source
+people:piedmontese,country:IT,Piedmont,majority,source
+people:venetians,country:IT,Veneto,majority,source
+people:lombards,country:IT,Lombardy,majority,general_knowledge
+people:romans,country:IT,Rome and Lazio,majority,general_knowledge
+people:sardinians,country:IT,Sardinia,indigenous,source
+people:friulians,country:IT,Friuli,minority,source
+people:ladins,country:IT,"Dolomite valleys (South Tyrol, Trentino, Belluno)",minority,source
+people:south-tyroleans,country:IT,South Tyrol (German-speaking),minority,source
+people:arbereshe,country:IT,"Villages of Calabria, Sicily, Apulia, Basilicata, Molise",minority,source
+people:slovenes,country:IT,"Trieste, Gorizia, Udine provinces",minority,source
+people:occitans,country:IT,Occitan valleys of Piedmont; Guardia Piemontese (Calabria),minority,source
+people:griko,country:IT,Salento (Grecìa Salentina) and Bovesia (Calabria),minority,source
+people:valdostans,country:IT,Aosta Valley (Franco-Provençal and French speakers),minority,source
+people:croats-molise,country:IT,Molise villages,minority,source
+people:catalans,country:IT,Alghero (Sardinia),minority,source
+people:roma,country:IT,Across Italy (Roma and Sinti),minority,general_knowledge
+people:jews-italian,country:IT,"Rome (Ghetto), Venice, Livorno, Milan",minority,general_knowledge
+people:chinese-italians,country:IT,"Prato, Milan (Via Paolo Sarpi), Rome; mostly Wenzhou origin, since late 1980s",diaspora,source
+people:albanians,country:IT,Whole country (since 1991),diaspora,source
+people:arabs-moroccan,country:IT,Whole country (since 1980s),diaspora,source
+people:filipinos,country:IT,"Rome, Milan (since 1970s)",diaspora,source
+people:jamaicans,country:JM,Whole country (Afro-Jamaican majority),majority,source
+people:maroons-jamaican,country:JM,"Accompong (St Elizabeth), Moore Town, Charles Town, Scott's Hall",indigenous,source
+people:chinese-jamaicans,country:JM,Kingston and island-wide (from 19th c. indenture),minority,source
+people:indo-jamaicans,country:JM,"St Thomas, Clarendon, Westmoreland and island-wide",minority,source
+people:lebanese,country:JM,Kingston (Lebanese-Syrian Jamaicans),minority,source
+people:rastafari,country:JM,Island-wide (Ital food tradition),minority,source
+people:japanese,country:JP,Whole country,majority,source
+people:ainu,country:JP,Hokkaido,indigenous,source
+people:okinawans,country:JP,Okinawa and Amami (Ryukyuans; indigenous status not recognised by the Japanese state),indigenous,source
+people:koreans-zainichi,country:JP,"Osaka (Tsuruhashi, Ikuno), Tokyo, Kyoto, Kawasaki",diaspora,source
+people:chinese-japanese,country:JP,"Yokohama, Kobe, Nagasaki Chinatowns; Tokyo",diaspora,source
+people:nikkei-brazilians,country:JP,"Hamamatsu, Toyota, Nagoya, Oizumi (since 1990)",diaspora,source
+people:arabs-jordanian,country:JO,Whole country (East Bank tribal and town families),majority,source
+people:bedouin-jordanian,country:JO,"Badia (desert), south and east; Wadi Rum",indigenous,source
+people:palestinians,country:JO,"Amman, Zarqa, Irbid; refugee camps since 1948 and 1967 (most hold Jordanian citizenship; population share disputed)",minority,source
+people:circassians,country:JO,"Amman, Wadi al-Sir, Jerash, Zarqa, Na'ur",minority,source
+people:chechens,country:JO,"Zarqa, Sweileh, Azraq",minority,source
+people:armenians,country:JO,Amman,minority,general_knowledge
+people:kazakhs,country:KZ,Whole country,majority,source
+people:russians,country:KZ,"North and east (Kostanay, Pavlodar, East Kazakhstan), Almaty, Astana",minority,source
+people:uzbeks,country:KZ,Turkistan and Shymkent (south),minority,source
+people:ukrainians,country:KZ,"North (Kostanay, Akmola)",minority,source
+people:uyghurs,country:KZ,Almaty and Almaty region,minority,source
+people:germans-volga,country:KZ,North and centre (deported 1941),minority,source
+people:tatars-volga,country:KZ,Cities across the country,minority,source
+people:koryo-saram,country:KZ,"Almaty, Kyzylorda (deported 1937)",minority,source
+people:dungans,country:KZ,"Zhambyl region (Masanchi), Almaty region",minority,source
+people:azerbaijanis,country:KZ,"South (Shymkent, Zhambyl)",minority,source
+people:turks-meskhetian,country:KZ,South (deported 1944),minority,source
+people:chechens,country:KZ,Central and north (deported 1944),minority,source
+people:kurds,country:KZ,South (deported 1937 and 1944),minority,source
+people:belarusians,country:KZ,North,minority,source
+people:tajiks,country:KZ,South (Turkistan region),minority,source
+people:kikuyu,country:KE,"Central Kenya (Mount Kenya, Nyeri, Murang'a, Kiambu), Nairobi",majority,source
+people:luhya,country:KE,"Western Kenya (Kakamega, Bungoma, Vihiga)",majority,source
+people:kalenjin,country:KE,Rift Valley highlands,majority,source
+people:luo,country:KE,"Lake Victoria basin (Kisumu, Siaya, Homa Bay, Migori)",majority,source
+people:kamba,country:KE,"Machakos, Kitui, Makueni",majority,source
+people:somalis,country:KE,"North Eastern (Garissa, Wajir, Mandera), Nairobi (Eastleigh)",indigenous,source
+people:kisii,country:KE,Kisii and Nyamira,majority,source
+people:mijikenda,country:KE,"Coast (Kilifi, Kwale)",indigenous,source
+people:meru,country:KE,Meru and Tharaka-Nithi,majority,source
+people:maasai,country:KE,"Kajiado, Narok",indigenous,source
+people:swahili,country:KE,"Coast (Mombasa, Lamu, Malindi)",indigenous,source
+people:kenyan-asians,country:KE,"Nairobi, Mombasa, Kisumu (Gujarati, Punjabi, Goan and other South Asian heritage)",minority,source
+people:turkana,country:KE,Turkana (northwest),indigenous,general_knowledge
+people:samburu,country:KE,Samburu,indigenous,general_knowledge
+people:borana,country:KE,Marsabit and Isiolo,indigenous,general_knowledge
+people:i-kiribati,country:KI,"Whole country (Gilbert, Phoenix and Line Islands)",majority,source
+people:banabans,country:KI,"Banaba island (most Banabans live on Rabi, Fiji)",indigenous,general_knowledge
+people:tuvaluans,country:KI,South Tarawa and Kiritimati,minority,source
+people:arabs-kuwaiti,country:KW,Whole country (citizens),majority,source
+people:bidoon,country:KW,Jahra and Ahmadi (stateless residents; citizenship claims unresolved),minority,source
+people:ajam-kuwaiti,country:KW,Kuwait City (Kuwaitis of Persian origin),minority,general_knowledge
+people:malayalis,country:KW,Whole country (Indian community since 1950s),diaspora,general_knowledge
+people:egyptians,country:KW,Whole country,diaspora,general_knowledge

@@ -21,6 +21,9 @@ One row per batch. Links = people_country rows for those countries (current valu
 - Greece: self-identification. Turks, Pomaks, Roma linked separately (region notes "officially recognised Muslim minority"); ethnic Macedonians linked as self-identified, not officially recognised.
 - Iraq: self-identification. Assyrians, Chaldeans, Syriacs separate (no shared parent); Yazidis, Shabak, Kaka'i separate from Kurds; Kirkuk, Sinjar, Nineveh Plains marked "(disputed territory)".
 - India: regions in disputed areas name the administering country plus a note, e.g. "Kashmir Valley (Indian-administered Jammu and Kashmir; disputed)", "Ladakh (Indian-administered; disputed)", "Arunachal Pradesh (administered by India; claimed by China)". Pakistan-administered areas are handled at Pakistan.
+- Israel: country:IL covers only Israel within internationally recognised borders. Arab citizens are linked as people:palestinians (Galilee, Triangle, Negev, mixed cities). Druze, Bedouin and Circassians are separate peoples. East Jerusalem and the Golan get the note "annexed by Israel; not internationally recognised". The West Bank and Gaza are handled only at Palestine.
+- Israeli Jews: each heritage community is linked separately as a child of people:jews, plus an umbrella people:israelis-jewish (needs_split) for modern Israeli food.
+- Japan: Ainu linked as indigenous. Ryukyuans linked as indigenous with the note "indigenous status not recognised by the Japanese state". Zainichi Koreans linked as diaspora.
 
 ## Batch log (continued)
 
@@ -32,3 +35,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 11 | India | 66 | 11 | 17% | 26% at save; 6 links confirmed by follow-up searches (fix-06) |
 | 12 | Indonesia | 29 | 4 | 14% |  |
 | 13 | Iran | 19 | 3 | 16% |  |
+| 14 | Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kazakhstan, Kenya, Kiribati, Kuwait | 107 | 17 | 16% |  |

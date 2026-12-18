@@ -1,0 +1,55 @@
+{
+ "countries": [
+  {
+   "id": "country:KI",
+   "name": "Kiribati",
+   "region": "Oceania (Micronesia)",
+   "staples": [
+    "coconut",
+    "fish and seafood",
+    "giant swamp taro (babai)",
+    "breadfruit",
+    "pandanus",
+    "rice and imported flour"
+   ],
+   "key_flavours": [
+    "coconut cream",
+    "toddy (karewe) sweetness",
+    "salt and sun-dried fish"
+   ],
+   "food_customs": "Food is shared in the maneaba (meeting house) at feasts, where babai taro is a prestige food. Coconut toddy (karewe) is drunk fresh or made into syrup. Fishing is central to daily life. Rising seas and salt intrusion threaten gardens and freshwater.",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/about/archives/2022/countries/kiribati",
+    "https://www.fao.org/4/aq040e/aq040e.pdf",
+    "https://en.wikipedia.org/wiki/Kiribati"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:i-kiribati",
+   "country_id": "country:KI",
+   "region_in_country": "Whole country (Gilbert, Phoenix and Line Islands)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:banabans",
+   "country_id": "country:KI",
+   "region_in_country": "Banaba island (most Banabans live on Rabi, Fiji)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tuvaluans",
+   "country_id": "country:KI",
+   "region_in_country": "South Tarawa and Kiritimati",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": []
+}

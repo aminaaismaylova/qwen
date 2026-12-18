@@ -1,0 +1,68 @@
+{
+ "countries": [
+  {
+   "id": "country:IE",
+   "name": "Ireland",
+   "region": "Northern Europe (British Isles)",
+   "staples": [
+    "potatoes",
+    "dairy (butter, milk, cheese)",
+    "beef and lamb",
+    "pork and bacon",
+    "oats",
+    "soda bread",
+    "seafood"
+   ],
+   "key_flavours": [
+    "butter and cream",
+    "smoked fish",
+    "savory herbs (parsley, thyme)",
+    "stout and whiskey in cooking"
+   ],
+   "food_customs": "Hearty home cooking built on pasture: stews, bacon and cabbage, colcannon. The full Irish breakfast and Sunday roast are weekly rituals; tea is drunk constantly. Festival foods include barmbrack at Halloween (Samhain), colcannon, Christmas cake and spiced beef, and Easter lamb. Irish Travellers (Mincéirí) are a recognised ethnic minority with their own traditions.",
+   "sources": [
+    "https://www.etbi.ie/wp-content/uploads/2024/02/EP-5-Traveller-Culture-History-Research-Report.pdf",
+    "https://en.wikipedia.org/wiki/Irish_cuisine",
+    "https://maynoothuniversity.ie/sites/default/files/assets/document//Danielle%20KeaneThesis.pdf"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:irish",
+   "country_id": "country:IE",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:irish-travellers",
+   "country_id": "country:IE",
+   "region_in_country": "Across Ireland (halting sites and housing)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:IE",
+   "region_in_country": "Dublin and towns (Italian-Irish community since late 19th c.)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:irish",
+   "reason": "majority people in Ireland"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:irish-travellers",
+   "reason": "indigenous people in Ireland"
+  }
+ ]
+}
