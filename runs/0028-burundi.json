@@ -1,0 +1,74 @@
+{
+ "countries": [
+  {
+   "id": "country:BI",
+   "name": "Burundi",
+   "region": "East / Central Africa (Great Lakes)",
+   "staples": [
+    "beans",
+    "cooking bananas (plantains)",
+    "cassava and cassava leaves",
+    "maize",
+    "sweet potato",
+    "sorghum",
+    "Lake Tanganyika fish (ndagala)",
+    "milk (pastoral heritage)"
+   ],
+   "key_flavours": [
+    "palm oil",
+    "onion and tomato",
+    "chili (pili-pili)",
+    "dried small fish"
+   ],
+   "food_customs": "Beans are eaten almost daily, often with bananas or cassava; isombe (pounded cassava leaves) and ndagala (small fish from Lake Tanganyika) are common. Cattle and milk carry high cultural value. Banana beer (urwarwa) and sorghum beer are shared at gatherings and ceremonies. The Hutu/Tutsi distinction and its origins are disputed; both groups share a language (Kirundi) and much of the cuisine.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Burundi",
+    "https://en.wikipedia.org/wiki/Burundian_cuisine",
+    "https://minorityrights.org/country/Burundi"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:hutu",
+   "country_id": "country:BI",
+   "region_in_country": "nationwide; c. 85%",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tutsi",
+   "country_id": "country:BI",
+   "region_in_country": "nationwide; c. 14-15%",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:twa",
+   "country_id": "country:BI",
+   "region_in_country": "nationwide; under 1%",
+   "type": "indigenous",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:hutu",
+   "reason": "majority people in Burundi"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tutsi",
+   "reason": "minority people in Burundi"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:twa",
+   "reason": "indigenous people in Burundi"
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "countries": [
+  {
+   "id": "country:TD",
+   "name": "Chad",
+   "region": "Central Africa (Sahel)",
+   "staples": [
+    "millet and sorghum (boule, esh)",
+    "cassava (south)",
+    "rice",
+    "groundnuts",
+    "dates (north)",
+    "okra and leafy greens",
+    "milk and dried meat (pastoralists)",
+    "fish (Lake Chad, Chari)"
+   ],
+   "key_flavours": [
+    "dried okra",
+    "groundnut",
+    "chili",
+    "onion",
+    "dried fish"
+   ],
+   "food_customs": "Boule, a stiff porridge of millet or sorghum (cassava in the south), is the national staple, eaten with sauces. The centre eats sorghum and millet; the north millet and dates; northern Arabs eat esh and aiyash with moulah sauces. Millet beer is drunk by non-Muslim southern communities. There is no single national cuisine: food follows the many peoples and ways of life (farming south, pastoral north).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Chad",
+    "https://en.wikipedia.org/wiki/Chadian_cuisine",
+    "https://www.chadembassy.ca/culture"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:sara",
+   "country_id": "country:TD",
+   "region_in_country": "south (Moyen-Chari, Logone); largest group",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arabs-shuwa",
+   "country_id": "country:TD",
+   "region_in_country": "centre and east (Chadian Arabs)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kanembu",
+   "country_id": "country:TD",
+   "region_in_country": "Kanem, Lake Chad",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kanuri",
+   "country_id": "country:TD",
+   "region_in_country": "Lake Chad",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:buduma",
+   "country_id": "country:TD",
+   "region_in_country": "Lake Chad islands",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maba",
+   "country_id": "country:TD",
+   "region_in_country": "Ouaddaï",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:masalit",
+   "country_id": "country:TD",
+   "region_in_country": "Ouaddaï, Sila",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gorane",
+   "country_id": "country:TD",
+   "region_in_country": "Borkou, Ennedi (Daza)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:toubou",
+   "country_id": "country:TD",
+   "region_in_country": "Tibesti (Teda)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:zaghawa",
+   "country_id": "country:TD",
+   "region_in_country": "Ennedi, Wadi Fira",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:masa",
+   "country_id": "country:TD",
+   "region_in_country": "Mayo-Kebbi",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:musgum",
+   "country_id": "country:TD",
+   "region_in_country": "Mayo-Kebbi, Logone",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hadjerai",
+   "country_id": "country:TD",
+   "region_in_country": "Guéra mountains",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:TD",
+   "region_in_country": "scattered pastoralists",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kotoko",
+   "country_id": "country:TD",
+   "region_in_country": "Chari-Logone",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:baguirmi",
+   "country_id": "country:TD",
+   "region_in_country": "Chari-Baguirmi",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:boulala",
+   "country_id": "country:TD",
+   "region_in_country": "Batha (Lake Fitri)",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:kanembu",
+   "reason": "minority people in Chad"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:buduma",
+   "reason": "indigenous people in Chad"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maba",
+   "reason": "minority people in Chad"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:masalit",
+   "reason": "minority people in Chad"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gorane",
+   "reason": "minority people in Chad"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:toubou",
+   "reason": "indigenous people in Chad"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:zaghawa",
+   "reason": "minority people in Chad"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:masa",
+   "reason": "minority people in Chad"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:musgum",
+   "reason": "minority people in Chad"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hadjerai",
+   "reason": "minority people in Chad"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:baguirmi",
+   "reason": "minority people in Chad"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:boulala",
+   "reason": "minority people in Chad"
+  }
+ ]
+}

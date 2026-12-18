@@ -1,0 +1,386 @@
+{
+ "countries": [
+  {
+   "id": "country:CA",
+   "name": "Canada",
+   "region": "North America",
+   "staples": [
+    "wheat",
+    "beef and pork",
+    "salmon, cod, lobster, mussels",
+    "potatoes",
+    "maple syrup",
+    "wild game and berries",
+    "dairy (cheese curds)",
+    "wild rice"
+   ],
+   "key_flavours": [
+    "maple",
+    "smoke",
+    "savory (Atlantic)",
+    "mustard",
+    "multicultural spices"
+   ],
+   "food_customs": "Canadian cuisine is regional and follows immigration history: Québécois (tourtière, poutine, sugar shacks), Acadian (rappie pie), Newfoundland (jiggs dinner, toutons, cod), Prairie (Ukrainian, German and Polish heritage), and Pacific (salmon, Asian influences). First Nations, Métis and Inuit food traditions go back at least 15,000 years; bannock is an adapted shared food. Toronto, Vancouver and Montreal have very large Chinese, South Asian, Caribbean, Filipino and other food scenes.",
+   "sources": [
+    "https://www150.statcan.gc.ca/n1/daily-quotidien/221026/dq221026b-eng.htm",
+    "https://en.wikipedia.org/wiki/Ethnic_origins_of_people_in_Canada",
+    "https://en.wikipedia.org/wiki/Canadian_cuisine",
+    "https://www.ctvnews.ca/lifestyle/article/canadian-cuisine-20-foods-that-reflect-the-countrys-size-and-diversity/",
+    "https://www.destinationtoronto.com/leisure-blog/post/canadian-flavours-toronto/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:anglo-canadians",
+   "country_id": "country:CA",
+   "region_in_country": "nationwide (English, Scottish, Irish heritage)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:quebecois",
+   "country_id": "country:CA",
+   "region_in_country": "Quebec",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:acadians",
+   "country_id": "country:CA",
+   "region_in_country": "New Brunswick, Nova Scotia, PEI",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:newfoundlanders",
+   "country_id": "country:CA",
+   "region_in_country": "Newfoundland and Labrador",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:metis",
+   "country_id": "country:CA",
+   "region_in_country": "Prairies, Ontario, BC",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:inuit",
+   "country_id": "country:CA",
+   "region_in_country": "Nunavut, Nunavik, Nunatsiavut, NWT",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cree",
+   "country_id": "country:CA",
+   "region_in_country": "Prairies, northern Ontario and Quebec",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:anishinaabe",
+   "country_id": "country:CA",
+   "region_in_country": "Ontario, Manitoba (Ojibwe, Odawa, Algonquin)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:haudenosaunee",
+   "country_id": "country:CA",
+   "region_in_country": "Ontario, Quebec (Six Nations, Akwesasne, Kahnawake)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:mikmaq",
+   "country_id": "country:CA",
+   "region_in_country": "Nova Scotia, New Brunswick, PEI, Newfoundland",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:dene",
+   "country_id": "country:CA",
+   "region_in_country": "NWT, northern Prairies",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:blackfoot",
+   "country_id": "country:CA",
+   "region_in_country": "southern Alberta (Siksika, Kainai, Piikani)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:coast-salish",
+   "country_id": "country:CA",
+   "region_in_country": "southern British Columbia",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:haida",
+   "country_id": "country:CA",
+   "region_in_country": "Haida Gwaii (BC)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:CA",
+   "region_in_country": "Prairies (Manitoba, Saskatchewan, Alberta), Toronto; since 1891",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans",
+   "country_id": "country:CA",
+   "region_in_country": "Prairies, Ontario (Kitchener-Waterloo)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:CA",
+   "region_in_country": "Prairies, Ontario",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mennonites-low-german",
+   "country_id": "country:CA",
+   "region_in_country": "Manitoba, Ontario, Saskatchewan",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:han-cantonese",
+   "country_id": "country:CA",
+   "region_in_country": "Vancouver, Toronto; since 1850s, large Hong Kong wave 1980s-90s",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-mandarin",
+   "country_id": "country:CA",
+   "region_in_country": "Toronto, Vancouver; since 1990s",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:punjabis",
+   "country_id": "country:CA",
+   "region_in_country": "Greater Vancouver (Surrey), Brampton",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tamils",
+   "country_id": "country:CA",
+   "region_in_country": "Toronto (Scarborough, Markham); since 1980s",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:gujaratis",
+   "country_id": "country:CA",
+   "region_in_country": "Toronto, Montreal",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:filipinos",
+   "country_id": "country:CA",
+   "region_in_country": "Winnipeg, Toronto, Vancouver",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jamaicans",
+   "country_id": "country:CA",
+   "region_in_country": "Toronto (Ontario holds over 4 in 5 Jamaican-Canadians)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:haitians",
+   "country_id": "country:CA",
+   "region_in_country": "Montreal",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:trinidadians",
+   "country_id": "country:CA",
+   "region_in_country": "Toronto",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:CA",
+   "region_in_country": "Toronto, Montreal",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:CA",
+   "region_in_country": "Toronto, Montreal (mostly Azorean)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:greeks",
+   "country_id": "country:CA",
+   "region_in_country": "Toronto (Danforth), Montreal",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:CA",
+   "region_in_country": "Montreal, Toronto, Winnipeg",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:CA",
+   "region_in_country": "Montreal, Ottawa",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kinh",
+   "country_id": "country:CA",
+   "region_in_country": "Montreal, Toronto, Vancouver",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:koreans",
+   "country_id": "country:CA",
+   "region_in_country": "Toronto, Vancouver",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:japanese",
+   "country_id": "country:CA",
+   "region_in_country": "Vancouver, Toronto",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:icelanders",
+   "country_id": "country:CA",
+   "region_in_country": "Manitoba (Gimli)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:dutch",
+   "country_id": "country:CA",
+   "region_in_country": "Ontario, Alberta",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:anglo-canadians",
+   "reason": "majority people in Canada",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:quebecois",
+   "reason": "majority people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:acadians",
+   "reason": "minority people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:newfoundlanders",
+   "reason": "minority people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:metis",
+   "reason": "indigenous people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:inuit",
+   "reason": "indigenous people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:cree",
+   "reason": "indigenous people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:anishinaabe",
+   "reason": "indigenous people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:haudenosaunee",
+   "reason": "indigenous people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mikmaq",
+   "reason": "indigenous people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dene",
+   "reason": "indigenous people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:blackfoot",
+   "reason": "indigenous people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:coast-salish",
+   "reason": "indigenous people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:haida",
+   "reason": "indigenous people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jamaicans",
+   "reason": "diaspora people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:trinidadians",
+   "reason": "diaspora people in Canada"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:icelanders",
+   "reason": "diaspora people in Canada"
+  }
+ ]
+}

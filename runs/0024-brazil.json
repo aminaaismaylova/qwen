@@ -1,0 +1,309 @@
+{
+ "countries": [
+  {
+   "id": "country:BR",
+   "name": "Brazil",
+   "region": "South America",
+   "staples": [
+    "rice and black / brown beans",
+    "cassava (farinha, tapioca)",
+    "beef",
+    "maize",
+    "dendê palm oil (Bahia)",
+    "Amazon fish, açaí, tucupi",
+    "coffee",
+    "tropical fruit"
+   ],
+   "key_flavours": [
+    "dendê oil and coconut milk (Bahia)",
+    "farofa",
+    "malagueta chili",
+    "coriander and cheiro-verde",
+    "tucupi and jambu (Amazon)",
+    "lime (caipirinha)"
+   ],
+   "food_customs": "Rice and beans is the daily base nearly everywhere; feijoada (black beans with pork) is called a national dish, with its origin debated. Regional cuisines differ sharply: Amazonian (Indigenous ingredients: cassava, açaí, tucupi), Bahian (Afro-Brazilian: dendê, coconut, acarajé, moqueca), Mineira, Nordestina, and the southern churrasco of the gaúchos with heavy German and Italian immigration. Japanese, Levantine and Italian immigrant foods are part of everyday Brazilian eating.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brazilian_cuisine",
+    "https://en.wikipedia.org/wiki/Feijoada",
+    "https://www.ciachef.edu/blog/brazilian-cuisine-bold-flavors-shaped-people-culture-climate/",
+    "https://www.nationalgeographic.com/travel/article/brazil-japan-diaspora-food-culture",
+    "https://en.wikipedia.org/wiki/Japanese_cuisine_in_S%C3%A3o_Paulo"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:brazilians",
+   "country_id": "country:BR",
+   "region_in_country": "nationwide; very diverse regional cultures",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-brazilians",
+   "country_id": "country:BR",
+   "region_in_country": "nationwide, esp. Bahia, Rio, Minas, Maranhão",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:quilombolas",
+   "country_id": "country:BR",
+   "region_in_country": "quilombo communities nationwide",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:guarani",
+   "country_id": "country:BR",
+   "region_in_country": "Mato Grosso do Sul, south and south-east",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tikuna",
+   "country_id": "country:BR",
+   "region_in_country": "Upper Solimões (Amazonas)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kaingang",
+   "country_id": "country:BR",
+   "region_in_country": "south (Paraná, Santa Catarina, Rio Grande do Sul, São Paulo)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:terena",
+   "country_id": "country:BR",
+   "region_in_country": "Mato Grosso do Sul",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:guajajara",
+   "country_id": "country:BR",
+   "region_in_country": "Maranhão",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:yanomami",
+   "country_id": "country:BR",
+   "region_in_country": "Roraima, Amazonas",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kayapo",
+   "country_id": "country:BR",
+   "region_in_country": "Pará, Mato Grosso",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:xavante",
+   "country_id": "country:BR",
+   "region_in_country": "Mato Grosso",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:macuxi",
+   "country_id": "country:BR",
+   "region_in_country": "Roraima",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:potiguara",
+   "country_id": "country:BR",
+   "region_in_country": "Paraíba",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:pataxo",
+   "country_id": "country:BR",
+   "region_in_country": "southern Bahia, Minas Gerais",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:BR",
+   "region_in_country": "nationwide; colonial and later migration",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:BR",
+   "region_in_country": "São Paulo, south, Espírito Santo",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans",
+   "country_id": "country:BR",
+   "region_in_country": "south (Santa Catarina, Rio Grande do Sul, Paraná)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pomeranians",
+   "country_id": "country:BR",
+   "region_in_country": "Espírito Santo, Santa Catarina, Rio Grande do Sul",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:japanese",
+   "country_id": "country:BR",
+   "region_in_country": "São Paulo (Liberdade), Paraná; 1.4 million+ of Japanese descent",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:okinawans",
+   "country_id": "country:BR",
+   "region_in_country": "São Paulo (Vila Carrão), Campo Grande",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:BR",
+   "region_in_country": "São Paulo, nationwide; since late 19th century",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:syrians",
+   "country_id": "country:BR",
+   "region_in_country": "São Paulo, nationwide; since late 19th century",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:BR",
+   "region_in_country": "Paraná (Prudentópolis)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:BR",
+   "region_in_country": "Paraná, Rio Grande do Sul",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:BR",
+   "region_in_country": "São Paulo (Bom Retiro, Higienópolis), Rio",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:koreans",
+   "country_id": "country:BR",
+   "region_in_country": "São Paulo (Bom Retiro); since 1960s",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:BR",
+   "region_in_country": "São Paulo",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:bolivians",
+   "country_id": "country:BR",
+   "region_in_country": "São Paulo; since 1980s",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:brazilians",
+   "reason": "majority people in Brazil",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-brazilians",
+   "reason": "majority people in Brazil"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:quilombolas",
+   "reason": "minority people in Brazil"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tikuna",
+   "reason": "indigenous people in Brazil"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kaingang",
+   "reason": "indigenous people in Brazil"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:terena",
+   "reason": "indigenous people in Brazil"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:guajajara",
+   "reason": "indigenous people in Brazil"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yanomami",
+   "reason": "indigenous people in Brazil"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kayapo",
+   "reason": "indigenous people in Brazil"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:xavante",
+   "reason": "indigenous people in Brazil"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:macuxi",
+   "reason": "indigenous people in Brazil"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:potiguara",
+   "reason": "indigenous people in Brazil"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pataxo",
+   "reason": "indigenous people in Brazil"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pomeranians",
+   "reason": "diaspora people in Brazil"
+  }
+ ]
+}

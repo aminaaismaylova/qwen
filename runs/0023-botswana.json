@@ -1,0 +1,135 @@
+{
+ "countries": [
+  {
+   "id": "country:BW",
+   "name": "Botswana",
+   "region": "Southern Africa",
+   "staples": [
+    "maize meal (pap / phaletšhe)",
+    "sorghum (bogobe)",
+    "beef",
+    "goat",
+    "samp and beans",
+    "mopane worms",
+    "wild melons and greens (morogo)",
+    "sour milk (madila)"
+   ],
+   "key_flavours": [
+    "salt",
+    "sour milk",
+    "beef fat"
+   ],
+   "food_customs": "Seswaa (beef pounded after long boiling with only salt and water in a three-legged pot), usually prepared by men, is the dish of weddings, funerals and national celebrations. Pap or bogobe (sorghum porridge) is the daily staple. Cattle are central to wealth and culture; sorghum and maize are the main crops. Foraged foods (mopane worms, wild greens, morama beans) remain important, especially among San and rural communities.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Botswana",
+    "https://en.wikipedia.org/wiki/Botswana_cuisine",
+    "https://en.wikipedia.org/wiki/Culture_of_Botswana"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:tswana",
+   "country_id": "country:BW",
+   "region_in_country": "nationwide; c. 73-79%",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kalanga",
+   "country_id": "country:BW",
+   "region_in_country": "north-east (Francistown), central; c. 11-18%",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:san",
+   "country_id": "country:BW",
+   "region_in_country": "Ghanzi and Kgalagadi districts (Basarwa)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:herero",
+   "country_id": "country:BW",
+   "region_in_country": "Ngamiland, Ghanzi (Ovaherero, Ovambanderu)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wayei",
+   "country_id": "country:BW",
+   "region_in_country": "Okavango Delta (Bayei)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hambukushu",
+   "country_id": "country:BW",
+   "region_in_country": "Okavango panhandle",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:basubiya",
+   "country_id": "country:BW",
+   "region_in_country": "Chobe (Veekuhane)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kgalagadi",
+   "country_id": "country:BW",
+   "region_in_country": "Kgalagadi district",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:batswapong",
+   "country_id": "country:BW",
+   "region_in_country": "Tswapong Hills",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:tswana",
+   "reason": "majority people in Botswana"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kalanga",
+   "reason": "minority people in Botswana"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:wayei",
+   "reason": "minority people in Botswana"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hambukushu",
+   "reason": "minority people in Botswana"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:basubiya",
+   "reason": "minority people in Botswana"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kgalagadi",
+   "reason": "minority people in Botswana"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:batswapong",
+   "reason": "minority people in Botswana"
+  }
+ ]
+}

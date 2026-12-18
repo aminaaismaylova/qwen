@@ -1,0 +1,267 @@
+{
+ "countries": [
+  {
+   "id": "country:CO",
+   "name": "Colombia",
+   "region": "South America",
+   "staples": [
+    "maize (arepas)",
+    "rice",
+    "potatoes (Andes)",
+    "beans",
+    "plantain and cassava",
+    "beef, pork, chicken",
+    "coconut and seafood (coasts)",
+    "tropical fruit",
+    "panela"
+   ],
+   "key_flavours": [
+    "hogao (tomato-onion sofrito)",
+    "guascas herb (ajiaco)",
+    "coriander",
+    "cumin",
+    "achiote",
+    "coconut milk (coasts)",
+    "ají sauce"
+   ],
+   "food_customs": "Cooking is strongly regional across six regions (Andean, Caribbean, Pacific, Orinoquía, Amazon, Insular). Ajiaco is the dish of Bogotá and the Altiplano; bandeja paisa comes from Antioquia and is often called the national dish; arepas have many regional forms. The Caribbean coast cooks fish, coconut rice and dishes with Arab influence (kibbeh); the Pacific coast has a rich Afro-Colombian cuisine. Roots are Indigenous, Spanish and African.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Race_and_ethnicity_in_Colombia",
+    "https://minorityrights.org/communities/afro-colombians/",
+    "https://en.wikipedia.org/wiki/Colombian_cuisine",
+    "https://www.lonelyplanet.com/articles/the-best-colombian-food",
+    "https://cancilleria.gov.co/libros/ColombianCuisineForTheWorld.pdf"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:paisas",
+   "country_id": "country:CO",
+   "region_in_country": "Antioquia, Caldas, Risaralda, Quindío (Paisa region)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cundiboyacenses",
+   "country_id": "country:CO",
+   "region_in_country": "Bogotá, Cundinamarca, Boyacá (Altiplano)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:costenos",
+   "country_id": "country:CO",
+   "region_in_country": "Caribbean coast (Barranquilla, Cartagena, Santa Marta)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:vallunos",
+   "country_id": "country:CO",
+   "region_in_country": "Valle del Cauca (Cali)",
+   "type": "majority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:santandereanos",
+   "country_id": "country:CO",
+   "region_in_country": "Santander, Norte de Santander",
+   "type": "majority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:llaneros",
+   "country_id": "country:CO",
+   "region_in_country": "Orinoquía plains (Meta, Casanare)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:afro-colombians",
+   "country_id": "country:CO",
+   "region_in_country": "Pacific coast (Chocó, Valle, Cauca, Nariño), Caribbean, cities; 9.3% (2018)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:raizales",
+   "country_id": "country:CO",
+   "region_in_country": "San Andrés, Providencia and Santa Catalina",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:palenqueros",
+   "country_id": "country:CO",
+   "region_in_country": "San Basilio de Palenque (Bolívar)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wayuu",
+   "country_id": "country:CO",
+   "region_in_country": "La Guajira; largest Indigenous people",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:zenu",
+   "country_id": "country:CO",
+   "region_in_country": "Córdoba, Sucre",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pastos",
+   "country_id": "country:CO",
+   "region_in_country": "Nariño",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:embera",
+   "country_id": "country:CO",
+   "region_in_country": "Chocó, Antioquia, Risaralda",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nasa",
+   "country_id": "country:CO",
+   "region_in_country": "Cauca (Páez)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arhuaco",
+   "country_id": "country:CO",
+   "region_in_country": "Sierra Nevada de Santa Marta",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kogi",
+   "country_id": "country:CO",
+   "region_in_country": "Sierra Nevada de Santa Marta",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:misak",
+   "country_id": "country:CO",
+   "region_in_country": "Cauca (Guambianos)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:roma-kalderash",
+   "country_id": "country:CO",
+   "region_in_country": "Bogotá, Cúcuta, Barranquilla; 2,649 Roma (2018)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:CO",
+   "region_in_country": "Caribbean coast (Barranquilla, Cartagena, Maicao)",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:paisas",
+   "reason": "majority people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:cundiboyacenses",
+   "reason": "majority people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:costenos",
+   "reason": "majority people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:vallunos",
+   "reason": "majority people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:santandereanos",
+   "reason": "majority people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:llaneros",
+   "reason": "minority people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-colombians",
+   "reason": "minority people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:raizales",
+   "reason": "indigenous people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:palenqueros",
+   "reason": "minority people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:wayuu",
+   "reason": "indigenous people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:zenu",
+   "reason": "indigenous people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pastos",
+   "reason": "indigenous people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:embera",
+   "reason": "indigenous people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nasa",
+   "reason": "indigenous people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:arhuaco",
+   "reason": "indigenous people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kogi",
+   "reason": "indigenous people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:misak",
+   "reason": "indigenous people in Colombia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:roma-kalderash",
+   "reason": "minority people in Colombia"
+  }
+ ]
+}

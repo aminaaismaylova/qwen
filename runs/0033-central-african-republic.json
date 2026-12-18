@@ -1,0 +1,148 @@
+{
+ "countries": [
+  {
+   "id": "country:CF",
+   "name": "Central African Republic",
+   "region": "Central Africa",
+   "staples": [
+    "cassava (gozo)",
+    "sorghum",
+    "plantain",
+    "groundnuts",
+    "okra and leafy greens (koko / gnetum)",
+    "bushmeat and fish",
+    "palm oil"
+   ],
+   "key_flavours": [
+    "palm oil",
+    "groundnut",
+    "chili",
+    "koko leaves"
+   ],
+   "food_customs": "Cassava is the foundation of the diet: gozo, a dough of processed and dried cassava (sometimes sorghum), is eaten with sauces of vegetables, poultry, meat or fish. Gbaya cooks make kam, a cassava porridge. Forest peoples such as the Aka rely on hunting and gathering (koko leaves, honey, caterpillars).",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/about/archives/2022/countries/central-african-republic",
+    "https://www.worldatlas.com/articles/what-is-the-ethnic-composition-of-the-population-of-central-african-republic.html",
+    "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "https://en.wikipedia.org/wiki/Gbaya_people"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:gbaya",
+   "country_id": "country:CF",
+   "region_in_country": "west; c. 29%",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:banda",
+   "country_id": "country:CF",
+   "region_in_country": "centre and east; c. 23-27%",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mandja",
+   "country_id": "country:CF",
+   "region_in_country": "centre (Kémo, Ombella-M'Poko)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sara",
+   "country_id": "country:CF",
+   "region_in_country": "north",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mbum",
+   "country_id": "country:CF",
+   "region_in_country": "north-west",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ngbaka",
+   "country_id": "country:CF",
+   "region_in_country": "south-west (M'Baka)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yakoma",
+   "country_id": "country:CF",
+   "region_in_country": "Ubangi river (south)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:CF",
+   "region_in_country": "north and west (Arab-Fulani, Peul)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:aka",
+   "country_id": "country:CF",
+   "region_in_country": "south-west forests (Lobaye, Sangha-Mbaéré)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:zande",
+   "country_id": "country:CF",
+   "region_in_country": "south-east",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:banda",
+   "reason": "majority people in Central African Republic"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mandja",
+   "reason": "minority people in Central African Republic"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sara",
+   "reason": "minority people in Central African Republic"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mbum",
+   "reason": "minority people in Central African Republic"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ngbaka",
+   "reason": "minority people in Central African Republic"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yakoma",
+   "reason": "minority people in Central African Republic"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:aka",
+   "reason": "indigenous people in Central African Republic"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:zande",
+   "reason": "minority people in Central African Republic"
+  }
+ ]
+}

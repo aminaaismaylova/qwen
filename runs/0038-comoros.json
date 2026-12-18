@@ -1,0 +1,65 @@
+{
+ "countries": [
+  {
+   "id": "country:KM",
+   "name": "Comoros",
+   "region": "East Africa (Indian Ocean islands)",
+   "staples": [
+    "rice (often cooked in coconut milk)",
+    "cassava and cassava leaves (mataba)",
+    "plantain and breadfruit",
+    "coconut",
+    "fish, octopus, lobster",
+    "goat and chicken"
+   ],
+   "key_flavours": [
+    "coconut milk",
+    "vanilla",
+    "cloves",
+    "ylang-ylang (aroma, not food)",
+    "garlic",
+    "chili",
+    "cardamom"
+   ],
+   "food_customs": "Rice, cassava, plantain, coconut and seafood form the base; rice is eaten at nearly every meal, often as riz coco. Mataba (pounded cassava leaves in coconut milk) and pilaou (spiced rice and meat) are everyday and festive dishes; lobster in vanilla sauce is a celebrated speciality. Cooking blends African, Arab, Malagasy, South-East Asian and French influences. Almost all Comorians are Sunni Muslim; food is halal.",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/countries/comoros/summaries",
+    "https://www.ebsco.com/research-starters/geography-and-cartography/comoros",
+    "https://en.wikipedia.org/wiki/Comorian_cuisine",
+    "https://www.intrepidtravel.com/au/comoros-islands/what-to-eat-on-the-comoros-islands"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:comorians",
+   "country_id": "country:KM",
+   "region_in_country": "Ngazidja, Ndzuani, Mwali",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:malagasy",
+   "country_id": "country:KM",
+   "region_in_country": "small communities",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:comorians",
+   "reason": "majority people in Comoros",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:malagasy",
+   "reason": "minority people in Comoros"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "countries": [
+  {
+   "id": "country:CG",
+   "name": "Congo (Republic of the Congo)",
+   "region": "Central Africa",
+   "staples": [
+    "cassava (chikwangue / kwanga, foufou)",
+    "cassava leaves (saka-saka)",
+    "plantain",
+    "palm nuts and palm oil",
+    "river and sea fish (fresh, smoked, salted)",
+    "groundnuts",
+    "bushmeat",
+    "yams"
+   ],
+   "key_flavours": [
+    "palm oil and palm-nut cream",
+    "chili (pili-pili)",
+    "smoked fish",
+    "groundnut",
+    "leaf wrapping (maboke)"
+   ],
+   "food_customs": "Saka-saka (pounded cassava leaves with palm oil and fish), moambe (chicken in palm-nut sauce, shared with the DRC) and maboke (fish steamed in leaves) are national dishes; chikwangue (fermented cassava bread in leaves) accompanies most meals. Forest peoples (Aka, Baka) hunt and gather.",
+   "sources": [
+    "https://www.worldatlas.com/articles/largest-ethnic-groups-in-the-republic-of-the-congo-brazzaville.html",
+    "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/republic-congo",
+    "https://en.wikipedia.org/wiki/Congolese_cuisine",
+    "https://www.internationalcuisine.com/about-food-and-culture-of-congo/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:bakongo",
+   "country_id": "country:CG",
+   "region_in_country": "south (Pool, Bouenza, Kouilou, Brazzaville); c. 40%",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:teke",
+   "country_id": "country:CG",
+   "region_in_country": "Plateaux, Brazzaville area; c. 17%",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mbochi",
+   "country_id": "country:CG",
+   "region_in_country": "Cuvette, Plateaux; c. 13%",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sangha",
+   "country_id": "country:CG",
+   "region_in_country": "north (Sangha, Likouala)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:aka",
+   "country_id": "country:CG",
+   "region_in_country": "northern rainforests",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:baka",
+   "country_id": "country:CG",
+   "region_in_country": "northern rainforests",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:vili",
+   "country_id": "country:CG",
+   "region_in_country": "Kouilou, Pointe-Noire",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:teke",
+   "reason": "minority people in Congo (Republic of the Congo)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mbochi",
+   "reason": "minority people in Congo (Republic of the Congo)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sangha",
+   "reason": "minority people in Congo (Republic of the Congo)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:aka",
+   "reason": "indigenous people in Congo (Republic of the Congo)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:baka",
+   "reason": "indigenous people in Congo (Republic of the Congo)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:vili",
+   "reason": "minority people in Congo (Republic of the Congo)"
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "countries": [
+  {
+   "id": "country:CL",
+   "name": "Chile",
+   "region": "South America (Southern Cone)",
+   "staples": [
+    "wheat bread",
+    "maize (choclo)",
+    "potatoes (esp. Chiloé)",
+    "beef and pork",
+    "seafood and shellfish",
+    "beans",
+    "avocado",
+    "merkén chili"
+   ],
+   "key_flavours": [
+    "merkén (smoked chili, Mapuche)",
+    "pebre (coriander, onion, chili)",
+    "cumin",
+    "oregano",
+    "paprika"
+   ],
+   "food_customs": "Baked empanadas de pino, pastel de choclo (corn pie) and cazuela are central dishes; curanto, cooked in an earth pit with hot stones on the Chiloé archipelago, likely predates the Spanish. German settlers in the south from the 1850s-60s brought kuchen, sausages and pork dishes. Mapuche foodways (merkén, muday, piñones) are part of national cooking; seafood is eaten along the long coast.",
+   "sources": [
+    "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2020/10/12/d%C3%ADa-del-encuentro-entre-dos-mundos-los-pueblos-originarios-en-chile-seg%C3%BAn-el-censo-2017",
+    "https://webarchive.archive.unhcr.org/20230518090241mp_/https:/www.refworld.org/docid/4954ce4dc.html",
+    "https://en.wikipedia.org/wiki/Indigenous_peoples_in_Chile",
+    "https://en.wikipedia.org/wiki/Chilean_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-chile"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:chileans",
+   "country_id": "country:CL",
+   "region_in_country": "nationwide; mestizo and European-descended majority",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chilotes",
+   "country_id": "country:CL",
+   "region_in_country": "Chiloé archipelago",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:mapuche",
+   "country_id": "country:CL",
+   "region_in_country": "Araucanía, Biobío, Los Lagos, Santiago; c. 80% of Indigenous population",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:aymara",
+   "country_id": "country:CL",
+   "region_in_country": "Arica y Parinacota, Tarapacá",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rapa-nui",
+   "country_id": "country:CL",
+   "region_in_country": "Easter Island",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kawesqar",
+   "country_id": "country:CL",
+   "region_in_country": "Magallanes",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yagan",
+   "country_id": "country:CL",
+   "region_in_country": "Navarino Island (Magallanes)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:diaguita",
+   "country_id": "country:CL",
+   "region_in_country": "Atacama, Coquimbo",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:atacameno",
+   "country_id": "country:CL",
+   "region_in_country": "Antofagasta (San Pedro de Atacama)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:quechua",
+   "country_id": "country:CL",
+   "region_in_country": "Antofagasta, Tarapacá",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kolla",
+   "country_id": "country:CL",
+   "region_in_country": "Atacama",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:germans",
+   "country_id": "country:CL",
+   "region_in_country": "south (Valdivia, Osorno, Llanquihue); since 1850s",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:palestinians",
+   "country_id": "country:CL",
+   "region_in_country": "Santiago and nationwide; very large community since c. 1900",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:croats",
+   "country_id": "country:CL",
+   "region_in_country": "Magallanes (Punta Arenas), Antofagasta",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:CL",
+   "region_in_country": "Santiago, Valparaíso",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:basques",
+   "country_id": "country:CL",
+   "region_in_country": "nationwide",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:peruvians",
+   "country_id": "country:CL",
+   "region_in_country": "Santiago; since 1990s",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:chileans",
+   "reason": "majority people in Chile",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chilotes",
+   "reason": "minority people in Chile"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:aymara",
+   "reason": "indigenous people in Chile"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rapa-nui",
+   "reason": "indigenous people in Chile"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kawesqar",
+   "reason": "indigenous people in Chile"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yagan",
+   "reason": "indigenous people in Chile"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:atacameno",
+   "reason": "indigenous people in Chile"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:palestinians",
+   "reason": "diaspora people in Chile"
+  }
+ ]
+}

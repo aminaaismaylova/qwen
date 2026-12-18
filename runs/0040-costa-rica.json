@@ -1,0 +1,180 @@
+{
+ "countries": [
+  {
+   "id": "country:CR",
+   "name": "Costa Rica",
+   "region": "Central America",
+   "staples": [
+    "rice and black beans",
+    "maize (tortillas, tamales)",
+    "plantain",
+    "coffee",
+    "beef and chicken",
+    "tropical fruit",
+    "coconut (Caribbean coast)",
+    "yuca"
+   ],
+   "key_flavours": [
+    "Salsa Lizano",
+    "culantro and coriander",
+    "sweet pepper",
+    "coconut milk (Limón)",
+    "scotch bonnet (Limón)"
+   ],
+   "food_customs": "Gallo pinto (rice and beans) is the national dish, seasoned with Salsa Lizano; the casado (rice, beans, plantain, salad, picadillo and meat) is the everyday lunch. On the Caribbean coast (Limón), Afro-Costa Rican cooking of Jamaican origin cooks rice and beans in coconut milk and makes rondón (coconut seafood stew). Guanacaste keeps maize-based Chorotega traditions; tamales are a Christmas custom.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20240419035745mp_/https://www.refworld.org/docid/4954ce31c.html",
+    "https://minorityrights.org/communities/afro-costa-ricans/",
+    "https://en.wikipedia.org/wiki/Costa_Ricans",
+    "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "https://ticotimes.net/2022/02/20/caribbean-cuisine-a-fusion-of-flavors-cultures"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:costa-ricans",
+   "country_id": "country:CR",
+   "region_in_country": "nationwide (Central Valley, Guanacaste)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-costa-ricans",
+   "country_id": "country:CR",
+   "region_in_country": "Limón province (Caribbean coast)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bribri",
+   "country_id": "country:CR",
+   "region_in_country": "Talamanca",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cabecar",
+   "country_id": "country:CR",
+   "region_in_country": "Talamanca, Turrialba",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ngabe",
+   "country_id": "country:CR",
+   "region_in_country": "southern border (Coto Brus, Golfito)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:boruca",
+   "country_id": "country:CR",
+   "region_in_country": "Puntarenas (Brunca)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:huetar",
+   "country_id": "country:CR",
+   "region_in_country": "Quitirrisí, Zapatón",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chorotega",
+   "country_id": "country:CR",
+   "region_in_country": "Guanacaste (Matambú)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maleku",
+   "country_id": "country:CR",
+   "region_in_country": "Guatuso (Alajuela)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:teribe",
+   "country_id": "country:CR",
+   "region_in_country": "Térraba (Puntarenas; Naso / Broran)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-cantonese",
+   "country_id": "country:CR",
+   "region_in_country": "Puntarenas, Limón, San José; Chinese-Costa Ricans since 19th century",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:nicaraguans",
+   "country_id": "country:CR",
+   "region_in_country": "nationwide; c. 10% (2014), large since 1980s-90s",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:costa-ricans",
+   "reason": "majority people in Costa Rica"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-costa-ricans",
+   "reason": "minority people in Costa Rica"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bribri",
+   "reason": "indigenous people in Costa Rica"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:cabecar",
+   "reason": "indigenous people in Costa Rica"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ngabe",
+   "reason": "indigenous people in Costa Rica"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:boruca",
+   "reason": "indigenous people in Costa Rica"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:huetar",
+   "reason": "indigenous people in Costa Rica"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chorotega",
+   "reason": "indigenous people in Costa Rica"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maleku",
+   "reason": "indigenous people in Costa Rica"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:teribe",
+   "reason": "indigenous people in Costa Rica"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nicaraguans",
+   "reason": "diaspora people in Costa Rica"
+  }
+ ]
+}

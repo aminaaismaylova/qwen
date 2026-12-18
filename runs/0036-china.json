@@ -1,0 +1,783 @@
+{
+ "countries": [
+  {
+   "id": "country:CN",
+   "name": "China",
+   "region": "East Asia",
+   "staples": [
+    "rice (south)",
+    "wheat noodles, buns and dumplings (north)",
+    "pork",
+    "soybeans and tofu",
+    "vegetables (cabbage, greens)",
+    "tea",
+    "poultry and fish",
+    "millet and sorghum (north)"
+   ],
+   "key_flavours": [
+    "soy sauce",
+    "ginger, garlic, spring onion",
+    "Sichuan pepper and chili (west)",
+    "vinegar (Shanxi, Zhenjiang)",
+    "fermented bean pastes",
+    "star anise and five-spice"
+   ],
+   "food_customs": "China recognises 56 ethnic groups: the Han majority and 55 minorities, from Zhuang and Hui (the largest) to small peoples of Yunnan, Tibet and the north-east. Han cooking is usually described as the Eight Great Cuisines (Shandong, Sichuan, Cantonese, Jiangsu/Huaiyang, Zhejiang, Fujian, Hunan, Anhui), grown from the older Four Great Traditions, though the label itself is fairly recent; north China eats wheat, the south rice. Minority foodways (Uyghur naan and polu, Tibetan tsampa and butter tea, Dai and Miao sour and fermented foods, Hui halal cooking) are distinct traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_ethnic_groups_in_China",
+    "https://en.wikipedia.org/wiki/Ethnic_minorities_in_China",
+    "https://www.travelchinaguide.com/intro/nationality/index.htm",
+    "https://en.wikipedia.org/wiki/Chinese_regional_cuisine",
+    "https://www.sbs.com.au/food/article/a-guide-to-the-8-great-styles-of-chinese-food-you-need-to-try/jwu5gsi33",
+    "https://www.vice.com/en/article/dividing-and-conquering-the-cuisines-of-china"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:han-northern",
+   "country_id": "country:CN",
+   "region_in_country": "north China (wheat, noodles, dumplings; Beijing, Shanxi, north-east, north-west)",
+   "type": "majority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:han-shandong",
+   "country_id": "country:CN",
+   "region_in_country": "Shandong (Lu cuisine)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-sichuanese",
+   "country_id": "country:CN",
+   "region_in_country": "Sichuan, Chongqing (Chuan cuisine)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-hunanese",
+   "country_id": "country:CN",
+   "region_in_country": "Hunan (Xiang cuisine)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-cantonese",
+   "country_id": "country:CN",
+   "region_in_country": "Guangdong, Guangxi, Hong Kong, Macau (Yue cuisine)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-wu",
+   "country_id": "country:CN",
+   "region_in_country": "Jiangsu, Zhejiang, Shanghai (Huaiyang, Su, Zhe cuisines)",
+   "type": "majority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:han-huizhou",
+   "country_id": "country:CN",
+   "region_in_country": "southern Anhui (Hui cuisine)",
+   "type": "majority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:han-hokkien",
+   "country_id": "country:CN",
+   "region_in_country": "southern Fujian (Min Nan; Min cuisine)",
+   "type": "majority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:han-teochew",
+   "country_id": "country:CN",
+   "region_in_country": "Chaoshan, eastern Guangdong",
+   "type": "majority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:han-hakka",
+   "country_id": "country:CN",
+   "region_in_country": "Meizhou, western Fujian, southern Jiangxi",
+   "type": "majority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:zhuang",
+   "country_id": "country:CN",
+   "region_in_country": "Guangxi, Yunnan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hui",
+   "country_id": "country:CN",
+   "region_in_country": "Ningxia, Gansu, Qinghai, Henan, nationwide",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:manchus",
+   "country_id": "country:CN",
+   "region_in_country": "Liaoning, Hebei, Jilin, Heilongjiang",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:uyghurs",
+   "country_id": "country:CN",
+   "region_in_country": "Xinjiang",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:miao",
+   "country_id": "country:CN",
+   "region_in_country": "Guizhou, Hunan, Yunnan (Hmong-related)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yi",
+   "country_id": "country:CN",
+   "region_in_country": "Sichuan (Liangshan), Yunnan, Guizhou",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tujia",
+   "country_id": "country:CN",
+   "region_in_country": "Hunan, Hubei, Chongqing, Guizhou",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tibetans",
+   "country_id": "country:CN",
+   "region_in_country": "Tibet, Qinghai, Sichuan, Gansu, Yunnan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mongols",
+   "country_id": "country:CN",
+   "region_in_country": "Inner Mongolia, Xinjiang, Liaoning",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dong",
+   "country_id": "country:CN",
+   "region_in_country": "Guizhou, Hunan, Guangxi (Kam)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bouyei",
+   "country_id": "country:CN",
+   "region_in_country": "Guizhou",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yao",
+   "country_id": "country:CN",
+   "region_in_country": "Guangxi, Hunan, Yunnan, Guangdong",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bai",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan (Dali)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:koreans",
+   "country_id": "country:CN",
+   "region_in_country": "Jilin (Yanbian), Heilongjiang, Liaoning (Chaoxianzu)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hani",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:li",
+   "country_id": "country:CN",
+   "region_in_country": "Hainan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kazakhs",
+   "country_id": "country:CN",
+   "region_in_country": "Xinjiang (Ili, Altay)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dai",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan (Xishuangbanna, Dehong)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:she",
+   "country_id": "country:CN",
+   "region_in_country": "Fujian, Zhejiang",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lisu",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dongxiang",
+   "country_id": "country:CN",
+   "region_in_country": "Gansu (Linxia)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gelao",
+   "country_id": "country:CN",
+   "region_in_country": "Guizhou",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lahu",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wa",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sui",
+   "country_id": "country:CN",
+   "region_in_country": "Guizhou",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:naxi",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan (Lijiang)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:qiang",
+   "country_id": "country:CN",
+   "region_in_country": "Sichuan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tu",
+   "country_id": "country:CN",
+   "region_in_country": "Qinghai (Monguor)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mulao",
+   "country_id": "country:CN",
+   "region_in_country": "Guangxi",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:xibe",
+   "country_id": "country:CN",
+   "region_in_country": "Xinjiang (Qapqal), Liaoning",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kyrgyz",
+   "country_id": "country:CN",
+   "region_in_country": "Xinjiang (Kizilsu)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jingpo",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan (Dehong; Kachin)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:daur",
+   "country_id": "country:CN",
+   "region_in_country": "Inner Mongolia, Heilongjiang",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:salar",
+   "country_id": "country:CN",
+   "region_in_country": "Qinghai (Xunhua)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:blang",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maonan",
+   "country_id": "country:CN",
+   "region_in_country": "Guangxi",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pamiris",
+   "country_id": "country:CN",
+   "region_in_country": "Xinjiang (Tashkurgan; officially 'Tajik')",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pumi",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:achang",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nu",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ewenki",
+   "country_id": "country:CN",
+   "region_in_country": "Inner Mongolia, Heilongjiang",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kinh",
+   "country_id": "country:CN",
+   "region_in_country": "Guangxi (Dongxing; officially 'Jing')",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jino",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:deang",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan (Palaung)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bonan",
+   "country_id": "country:CN",
+   "region_in_country": "Gansu",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:CN",
+   "region_in_country": "Xinjiang, Inner Mongolia, Heilongjiang",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yugur",
+   "country_id": "country:CN",
+   "region_in_country": "Gansu",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:uzbeks",
+   "country_id": "country:CN",
+   "region_in_country": "Xinjiang",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:monpa",
+   "country_id": "country:CN",
+   "region_in_country": "Tibet (Cona)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:oroqen",
+   "country_id": "country:CN",
+   "region_in_country": "Inner Mongolia, Heilongjiang",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:derung",
+   "country_id": "country:CN",
+   "region_in_country": "Yunnan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hezhen",
+   "country_id": "country:CN",
+   "region_in_country": "Heilongjiang (Nanai)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lhoba",
+   "country_id": "country:CN",
+   "region_in_country": "Tibet",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tatars-volga",
+   "country_id": "country:CN",
+   "region_in_country": "Xinjiang",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-northern",
+   "reason": "majority people in China",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-shandong",
+   "reason": "majority people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-sichuanese",
+   "reason": "majority people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-hunanese",
+   "reason": "majority people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-wu",
+   "reason": "majority people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-huizhou",
+   "reason": "majority people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-hokkien",
+   "reason": "majority people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-teochew",
+   "reason": "majority people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-hakka",
+   "reason": "majority people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:zhuang",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hui",
+   "reason": "minority people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:manchus",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:uyghurs",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:miao",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yi",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tujia",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tibetans",
+   "reason": "indigenous people in China",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mongols",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dong",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bouyei",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yao",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bai",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hani",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:li",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kazakhs",
+   "reason": "minority people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dai",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:she",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lisu",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dongxiang",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gelao",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lahu",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:wa",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sui",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:naxi",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:qiang",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tu",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mulao",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:xibe",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kyrgyz",
+   "reason": "minority people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jingpo",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:daur",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:salar",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:blang",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maonan",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pumi",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:achang",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nu",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ewenki",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jino",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:deang",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bonan",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yugur",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:monpa",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:oroqen",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:derung",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hezhen",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lhoba",
+   "reason": "indigenous people in China"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tatars-volga",
+   "reason": "minority people in China"
+  }
+ ]
+}

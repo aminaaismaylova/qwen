@@ -1,0 +1,264 @@
+{
+ "countries": [
+  {
+   "id": "country:CM",
+   "name": "Cameroon",
+   "region": "Central Africa",
+   "staples": [
+    "cassava (fufu, bobolo / miondo)",
+    "plantain",
+    "cocoyam and taro (achu)",
+    "maize",
+    "groundnuts",
+    "bitter leaf (ndolé)",
+    "fish and crayfish",
+    "millet and sorghum (north)",
+    "palm oil"
+   ],
+   "key_flavours": [
+    "palm oil",
+    "bitter leaf",
+    "dried crayfish",
+    "njansang",
+    "pebe and country onion",
+    "pepper sauce"
+   ],
+   "food_customs": "Cameroon has over 200 peoples, each with its own dishes. Ndolé (bitter leaf with groundnuts and crayfish), a Duala dish, is widely held as the national dish. Okok (Bassa, Eton) and eru with water fufu (Manyu) come from the forest south; achu with yellow soup from the north-west Grassfields; the north relies on millet, sorghum and dairy among Fulani and other peoples. Chiefdoms of the Grassfields (e.g. Bamileke) keep strong ceremonial food traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cameroonian_cuisine",
+    "https://en.wikipedia.org/wiki/Ndol%C3%A9",
+    "https://legacy.pulitzercenter.org/reporting/cameroon-la-saveur"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:bamileke",
+   "country_id": "country:CM",
+   "region_in_country": "West region (Grassfields)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:beti-pahuin",
+   "country_id": "country:CM",
+   "region_in_country": "Centre and South (Ewondo, Eton, Bulu, Fang)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:duala",
+   "country_id": "country:CM",
+   "region_in_country": "Littoral (Douala)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bassa",
+   "country_id": "country:CM",
+   "region_in_country": "Littoral and Centre",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:manyu",
+   "country_id": "country:CM",
+   "region_in_country": "South-West (Mamfe)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:CM",
+   "region_in_country": "Adamawa, North, Far North",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ngemba",
+   "country_id": "country:CM",
+   "region_in_country": "North-West (Bamenda, Bafut, Mankon)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:bamum",
+   "country_id": "country:CM",
+   "region_in_country": "West (Foumban)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tikar",
+   "country_id": "country:CM",
+   "region_in_country": "Adamawa and Centre",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:gbaya",
+   "country_id": "country:CM",
+   "region_in_country": "East region",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:baka",
+   "country_id": "country:CM",
+   "region_in_country": "East and South forests",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:bakweri",
+   "country_id": "country:CM",
+   "region_in_country": "South-West (Mount Cameroon)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:mafa",
+   "country_id": "country:CM",
+   "region_in_country": "Far North (Mandara mountains)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tupuri",
+   "country_id": "country:CM",
+   "region_in_country": "Far North (Mayo-Danay)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:massa",
+   "country_id": "country:CM",
+   "region_in_country": "Far North (Logone)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kotoko",
+   "country_id": "country:CM",
+   "region_in_country": "Far North (Logone-Chari)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:arabs-shuwa",
+   "country_id": "country:CM",
+   "region_in_country": "Far North (Logone-Chari)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kanuri",
+   "country_id": "country:CM",
+   "region_in_country": "Far North",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:hausa",
+   "country_id": "country:CM",
+   "region_in_country": "North, trading towns",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:bamileke",
+   "reason": "majority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:beti-pahuin",
+   "reason": "majority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:duala",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bassa",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:manyu",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ngemba",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bamum",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tikar",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gbaya",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:baka",
+   "reason": "indigenous people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bakweri",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mafa",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tupuri",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:massa",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kotoko",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-shuwa",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kanuri",
+   "reason": "minority people in Cameroon"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hausa",
+   "reason": "minority people in Cameroon"
+  }
+ ]
+}

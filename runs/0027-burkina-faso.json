@@ -1,0 +1,174 @@
+{
+ "countries": [
+  {
+   "id": "country:BF",
+   "name": "Burkina Faso",
+   "region": "West Africa (Sahel)",
+   "staples": [
+    "millet, sorghum, maize (tô)",
+    "rice (riz gras)",
+    "groundnuts",
+    "beans (niébé)",
+    "okra, baobab leaves, sorrel",
+    "sheanut butter",
+    "goat, mutton, chicken, guinea fowl"
+   ],
+   "key_flavours": [
+    "soumbala (fermented néré seeds)",
+    "baobab leaf",
+    "chili",
+    "sheabutter",
+    "groundnut"
+   ],
+   "food_customs": "Tô, a stiff porridge of millet, sorghum or maize, is the daily staple, eaten with sauces of okra, baobab leaf, tomato or groundnut flavoured with soumbala. Riz gras (rice cooked with meat and tomato) marks special occasions. Dolo (sorghum beer) is brewed by women in many non-Muslim communities. Each people has its own recipes and festival foods.",
+   "sources": [
+    "https://www.worldatlas.com/articles/largest-ethnic-groups-in-burkina-faso.html",
+    "https://www.worldatlas.com/articles/the-culture-of-burkina-faso.html",
+    "https://en.wikipedia.org/wiki/Mossi_people",
+    "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+    "https://togetherwomenrise.org/customsandcuisine/customs-cuisine-of-burkina-faso/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:mossi",
+   "country_id": "country:BF",
+   "region_in_country": "centre (Ouagadougou, Mossi Plateau); c. 50%",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:BF",
+   "region_in_country": "north (Sahel region)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gourmantche",
+   "country_id": "country:BF",
+   "region_in_country": "east (Fada N'Gourma)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bobo",
+   "country_id": "country:BF",
+   "region_in_country": "west (Bobo-Dioulasso)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gurunsi",
+   "country_id": "country:BF",
+   "region_in_country": "south-centre (Léo, Koudougou)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:senufo",
+   "country_id": "country:BF",
+   "region_in_country": "south-west (Orodara, Banfora)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lobi",
+   "country_id": "country:BF",
+   "region_in_country": "south-west (Gaoua)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dagara",
+   "country_id": "country:BF",
+   "region_in_country": "south-west (Diébougou, Dano)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tuareg",
+   "country_id": "country:BF",
+   "region_in_country": "far north (Oudalan)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bissa",
+   "country_id": "country:BF",
+   "region_in_country": "south-east (Garango, Tenkodogo)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:samo",
+   "country_id": "country:BF",
+   "region_in_country": "north-west (Tougan)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:dyula",
+   "country_id": "country:BF",
+   "region_in_country": "Bobo-Dioulasso, trading towns",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:mossi",
+   "reason": "majority people in Burkina Faso"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gourmantche",
+   "reason": "minority people in Burkina Faso"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bobo",
+   "reason": "minority people in Burkina Faso"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gurunsi",
+   "reason": "minority people in Burkina Faso"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:senufo",
+   "reason": "minority people in Burkina Faso"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lobi",
+   "reason": "minority people in Burkina Faso"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dagara",
+   "reason": "minority people in Burkina Faso"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bissa",
+   "reason": "minority people in Burkina Faso"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:samo",
+   "reason": "minority people in Burkina Faso"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dyula",
+   "reason": "minority people in Burkina Faso"
+  }
+ ]
+}

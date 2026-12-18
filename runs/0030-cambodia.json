@@ -1,0 +1,170 @@
+{
+ "countries": [
+  {
+   "id": "country:KH",
+   "name": "Cambodia",
+   "region": "South-East Asia",
+   "staples": [
+    "rice",
+    "freshwater fish (Tonlé Sap, Mekong)",
+    "prahok (fermented fish paste)",
+    "pork and chicken",
+    "palm sugar",
+    "vegetables and herbs",
+    "noodles (kuy teav, num banh chok)"
+   ],
+   "key_flavours": [
+    "kroeung (lemongrass, galangal, turmeric, kaffir lime paste)",
+    "prahok",
+    "fish sauce",
+    "Kampot pepper",
+    "palm sugar",
+    "tamarind"
+   ],
+   "food_customs": "Rice and fish are the twin pillars; fish supplies a large share of the diet, and prahok seasons soups or is eaten as a dip. Fish amok (steamed in banana leaf with kroeung and coconut) is held as the national dish. Food is milder than Thai cooking, balancing sour, salty, sweet and bitter. Dishes are shared from communal plates with individual bowls of rice. Cham, Chinese, Vietnamese and highland peoples add their own traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Cambodia",
+    "https://en.wikipedia.org/wiki/Khmer_Loeu",
+    "https://webarchive.archive.unhcr.org/20191103220656oe_/https://www.refworld.org/docid/4954ce1e23.html",
+    "https://en.wikipedia.org/wiki/Cambodian_cuisine",
+    "https://ed.mfaic.gov.kh/news/2"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:khmer",
+   "country_id": "country:KH",
+   "region_in_country": "nationwide; c. 90-96%",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cham",
+   "country_id": "country:KH",
+   "region_in_country": "Kampong Cham, Tbong Khmum, Kampot, Phnom Penh; mostly Muslim",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kinh",
+   "country_id": "country:KH",
+   "region_in_country": "Phnom Penh, Mekong and Tonlé Sap areas (Vietnamese)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-teochew",
+   "country_id": "country:KH",
+   "region_in_country": "Phnom Penh and towns (most Chinese-Cambodians are Teochew)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kuy",
+   "country_id": "country:KH",
+   "region_in_country": "Preah Vihear, Kampong Thom, Stung Treng",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tampuan",
+   "country_id": "country:KH",
+   "region_in_country": "Ratanakiri",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jarai",
+   "country_id": "country:KH",
+   "region_in_country": "Ratanakiri",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rade",
+   "country_id": "country:KH",
+   "region_in_country": "Mondulkiri",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bunong",
+   "country_id": "country:KH",
+   "region_in_country": "Mondulkiri",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:brao",
+   "country_id": "country:KH",
+   "region_in_country": "Ratanakiri, Stung Treng",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kreung",
+   "country_id": "country:KH",
+   "region_in_country": "Ratanakiri",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:lao",
+   "country_id": "country:KH",
+   "region_in_country": "Stung Treng, Ratanakiri",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:cham",
+   "reason": "minority people in Cambodia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-teochew",
+   "reason": "minority people in Cambodia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kuy",
+   "reason": "indigenous people in Cambodia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tampuan",
+   "reason": "indigenous people in Cambodia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jarai",
+   "reason": "indigenous people in Cambodia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rade",
+   "reason": "indigenous people in Cambodia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bunong",
+   "reason": "indigenous people in Cambodia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:brao",
+   "reason": "indigenous people in Cambodia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kreung",
+   "reason": "indigenous people in Cambodia"
+  }
+ ]
+}

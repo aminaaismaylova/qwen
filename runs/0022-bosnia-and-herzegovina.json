@@ -1,0 +1,86 @@
+{
+ "countries": [
+  {
+   "id": "country:BA",
+   "name": "Bosnia and Herzegovina",
+   "region": "Southern Europe (Balkans)",
+   "staples": [
+    "wheat bread (somun) and pastry (pita / burek)",
+    "beef, lamb, veal",
+    "kajmak and cheese",
+    "beans",
+    "cabbage, peppers, onions",
+    "plums and other fruit"
+   ],
+   "key_flavours": [
+    "paprika",
+    "black pepper",
+    "garlic",
+    "kajmak",
+    "ajvar"
+   ],
+   "food_customs": "Cooking blends Ottoman, Austro-Hungarian and Balkan traditions. Ćevapi with somun, onion and kajmak, pita (burek, zeljanica, krompiruša), sarma, dolma and begova čorba are classics. Bosnian coffee culture, with sweets such as kadaif and baklava, is central to hospitality. During Ramadan, iftar is broken with dates and somun; topa (cheese and butter) is a Ramadan staple. The three constituent peoples share much of the cuisine.",
+   "sources": [
+    "https://minorityrights.org/countries/bosnia-and-herzegovina/",
+    "https://en.wikipedia.org/wiki/National_minorities_in_Bosnia_and_Herzegovina",
+    "https://en.wikipedia.org/wiki/2013_population_census_in_Bosnia_and_Herzegovina",
+    "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina_cuisine",
+    "https://interreg-danube.eu/projects/srest/news/ramadan-traditions-and-dishes-in-bosnia-and-herzegovina-preserving-culinary-heritage"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:bosniaks",
+   "country_id": "country:BA",
+   "region_in_country": "nationwide, esp. Federation; 50.1% (2013)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:serbs",
+   "country_id": "country:BA",
+   "region_in_country": "Republika Srpska; 30.8% (2013)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:croats",
+   "country_id": "country:BA",
+   "region_in_country": "Herzegovina, central Bosnia, Posavina; 15.4% (2013)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma-balkan",
+   "country_id": "country:BA",
+   "region_in_country": "nationwide; 30,000-50,000 est.",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:montenegrins",
+   "country_id": "country:BA",
+   "region_in_country": "c. 7,150 (2013)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-sephardic",
+   "country_id": "country:BA",
+   "region_in_country": "Sarajevo; Sephardic community since 1565",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-sephardic",
+   "reason": "minority people in Bosnia and Herzegovina"
+  }
+ ]
+}

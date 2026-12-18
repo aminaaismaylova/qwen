@@ -1,0 +1,63 @@
+{
+ "countries": [
+  {
+   "id": "country:CV",
+   "name": "Cabo Verde",
+   "region": "West Africa (Atlantic islands)",
+   "staples": [
+    "maize (cachupa, cuscus)",
+    "beans",
+    "fish (tuna, wahoo) and seafood",
+    "sweet potato, cassava",
+    "pork and goat",
+    "bananas, papaya",
+    "sugar cane (grogue)"
+   ],
+   "key_flavours": [
+    "garlic",
+    "bay leaf",
+    "chili (malagueta)",
+    "olive oil",
+    "onion"
+   ],
+   "food_customs": "Cachupa, a slow-cooked stew of hominy, beans, vegetables and fish or meat (cachupa rica), is the national dish; leftover cachupa is fried for breakfast. Steamed cornbread (cuscus) with honey or milk and fresh fish are daily foods. The creole culture mixes West African (Badiu) and Portuguese roots, and food has travelled with the large emigrant diaspora.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cape_Verdeans",
+    "https://www.cia.gov/the-world-factbook/countries/cabo-verde/",
+    "https://www.internationalcuisine.com/about-food-and-culture-of-cape-verde/",
+    "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:cape-verdeans",
+   "country_id": "country:CV",
+   "region_in_country": "all islands; Creole majority",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:badiu",
+   "country_id": "country:CV",
+   "region_in_country": "interior of Santiago island",
+   "type": "majority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:cape-verdeans",
+   "reason": "majority people in Cabo Verde"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:badiu",
+   "reason": "majority people in Cabo Verde"
+  }
+ ]
+}

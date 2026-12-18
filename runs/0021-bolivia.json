@@ -1,0 +1,182 @@
+{
+ "countries": [
+  {
+   "id": "country:BO",
+   "name": "Bolivia",
+   "region": "South America (Andes and lowlands)",
+   "staples": [
+    "potatoes incl. chuño (freeze-dried)",
+    "maize",
+    "quinoa",
+    "beef, llama, chicken",
+    "rice, cassava, plantain (east)",
+    "fresh cheese",
+    "chili (ají, locoto)"
+   ],
+   "key_flavours": [
+    "ají and locoto chili",
+    "huacatay and quilquiña herbs",
+    "cumin",
+    "oregano"
+   ],
+   "food_customs": "Highland cooking (Aymara and Quechua heritage) rests on potatoes incl. chuño, maize, quinoa and meat, in soups such as chairo; the eastern lowlands (Santa Cruz, Beni) cook with rice, cassava, plantain and beef, with cuñapé cheese bread. Salteñas (juicy baked pastries) are a mid-morning ritual. Markets and street food are central to daily eating.",
+   "sources": [
+    "https://www.refworld.org/reference/countryrep/mrgi/2018/64538",
+    "https://en.wikipedia.org/wiki/Demographics_of_Bolivia",
+    "https://en.wikipedia.org/wiki/Indigenous_peoples_in_Bolivia",
+    "https://en.wikipedia.org/wiki/Bolivian_cuisine",
+    "https://www.roughguides.com/destinations/south-america/bolivia/food-and-drink"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:bolivians",
+   "country_id": "country:BO",
+   "region_in_country": "nationwide; mestizo majority (highland 'colla' and lowland 'camba' cultures)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:quechua",
+   "country_id": "country:BO",
+   "region_in_country": "Cochabamba, Potosí, Chuquisaca, Oruro; 1,837,105 (2012)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:aymara",
+   "country_id": "country:BO",
+   "region_in_country": "La Paz, Oruro altiplano; 1,598,807 (2012)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chiquitano",
+   "country_id": "country:BO",
+   "region_in_country": "Santa Cruz (Chiquitania); 145,653 (2012)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:guarani",
+   "country_id": "country:BO",
+   "region_in_country": "Chaco (Santa Cruz, Chuquisaca, Tarija); 96,842 (2012)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mojeno",
+   "country_id": "country:BO",
+   "region_in_country": "Beni; 42,093 (2012)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:uru",
+   "country_id": "country:BO",
+   "region_in_country": "Lake Titicaca and Lake Poopó shores",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tsimane",
+   "country_id": "country:BO",
+   "region_in_country": "Beni",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:ayoreo",
+   "country_id": "country:BO",
+   "region_in_country": "Santa Cruz (Chaco)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:guarayo",
+   "country_id": "country:BO",
+   "region_in_country": "Santa Cruz (Guarayos)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tacana",
+   "country_id": "country:BO",
+   "region_in_country": "La Paz (north), Beni",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:afro-bolivians",
+   "country_id": "country:BO",
+   "region_in_country": "Yungas (La Paz)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:mennonites-low-german",
+   "country_id": "country:BO",
+   "region_in_country": "Santa Cruz colonies; since 1950s",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:okinawans",
+   "country_id": "country:BO",
+   "region_in_country": "Santa Cruz (Colonia Okinawa; since 1954)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:aymara",
+   "reason": "indigenous people in Bolivia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chiquitano",
+   "reason": "indigenous people in Bolivia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mojeno",
+   "reason": "indigenous people in Bolivia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:uru",
+   "reason": "indigenous people in Bolivia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tsimane",
+   "reason": "indigenous people in Bolivia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ayoreo",
+   "reason": "indigenous people in Bolivia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:guarayo",
+   "reason": "indigenous people in Bolivia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tacana",
+   "reason": "indigenous people in Bolivia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-bolivians",
+   "reason": "minority people in Bolivia"
+  }
+ ]
+}

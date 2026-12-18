@@ -1,0 +1,170 @@
+{
+ "countries": [
+  {
+   "id": "country:BN",
+   "name": "Brunei",
+   "region": "South-East Asia (Borneo)",
+   "staples": [
+    "rice",
+    "sago (ambuyat)",
+    "fish and seafood",
+    "chicken and beef",
+    "tropical fruit (durian, tarap)",
+    "coconut"
+   ],
+   "key_flavours": [
+    "chili (sambal, cacah)",
+    "belacan (shrimp paste)",
+    "coconut",
+    "tempoyak (fermented durian)",
+    "lemongrass"
+   ],
+   "food_customs": "Ambuyat (sago starch eaten with bamboo forks, dipped in sour cacah sauces) is the national dish. Cooking is Malay-based and often spicy, with rice at every meal; food is halal. Kampong Ayer water-village traditions and Borneo forest foods shape the cuisine, along with Chinese and Indian influences.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bruneian_Malays",
+    "https://www.refworld.org/docid/49749d48c.html",
+    "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2024-49-minorities-in-brunei-darussalam-intersecting-religion-and-ethnicity-by-chang-yau-hoon-and-asiyah-kumpoh/",
+    "https://en.wikipedia.org/wiki/Bruneian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:malays-bruneian",
+   "country_id": "country:BN",
+   "region_in_country": "nationwide, Kampong Ayer",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kedayan",
+   "country_id": "country:BN",
+   "region_in_country": "Brunei-Muara, Temburong, Tutong",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tutong",
+   "country_id": "country:BN",
+   "region_in_country": "Tutong district",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:belait",
+   "country_id": "country:BN",
+   "region_in_country": "Belait district",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dusun",
+   "country_id": "country:BN",
+   "region_in_country": "Tutong, Belait",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bisaya",
+   "country_id": "country:BN",
+   "region_in_country": "Belait, Tutong",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:murut",
+   "country_id": "country:BN",
+   "region_in_country": "Temburong (Lun Bawang)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:iban",
+   "country_id": "country:BN",
+   "region_in_country": "Belait, Temburong",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:penan",
+   "country_id": "country:BN",
+   "region_in_country": "Belait interior",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-hokkien",
+   "country_id": "country:BN",
+   "region_in_country": "Bandar Seri Begawan, Kuala Belait; Chinese c. 10%",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:han-hakka",
+   "country_id": "country:BN",
+   "region_in_country": "Bandar Seri Begawan, Belait",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:malays-bruneian",
+   "reason": "majority people in Brunei"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kedayan",
+   "reason": "indigenous people in Brunei"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tutong",
+   "reason": "indigenous people in Brunei"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:belait",
+   "reason": "indigenous people in Brunei"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dusun",
+   "reason": "indigenous people in Brunei"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bisaya",
+   "reason": "indigenous people in Brunei"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:murut",
+   "reason": "indigenous people in Brunei"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:iban",
+   "reason": "indigenous people in Brunei"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:penan",
+   "reason": "indigenous people in Brunei"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-hokkien",
+   "reason": "diaspora people in Brunei"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:han-hakka",
+   "reason": "diaspora people in Brunei"
+  }
+ ]
+}

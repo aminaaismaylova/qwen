@@ -1,0 +1,152 @@
+{
+ "countries": [
+  {
+   "id": "country:BG",
+   "name": "Bulgaria",
+   "region": "Southern Europe (Balkans)",
+   "staples": [
+    "wheat bread and filo pastry",
+    "yogurt (kiselo mlyako)",
+    "white brine cheese (sirene) and kashkaval",
+    "pork, lamb, chicken",
+    "peppers, tomatoes, cucumbers, aubergine",
+    "beans and lentils",
+    "rose and fruit preserves"
+   ],
+   "key_flavours": [
+    "chubritsa (summer savory)",
+    "paprika",
+    "dill",
+    "mint",
+    "sharena sol (coloured salt)",
+    "yogurt"
+   ],
+   "food_customs": "Banitsa (filo with eggs, sirene and yogurt) is a breakfast classic with ayran or boza. Shopska salad is the usual starter (its origin is claimed by several Balkan neighbours). Ottoman-shared dishes include gyuvech, kyufte, moussaka and baklava. Yogurt is a point of national pride. Turkish, Pomak and Roma communities keep their own festive dishes.",
+   "sources": [
+    "https://www.nsi.bg/en/file/24020/Census2021-ethnos_en.pdf",
+    "https://en.wikipedia.org/wiki/Bulgarian_Turks",
+    "https://webarchive.archive.unhcr.org/20240423235713mp_/https://www.refworld.org/docid/4954ce1523.html",
+    "https://en.wikipedia.org/wiki/Bulgarian_cuisine",
+    "https://en.wikipedia.org/wiki/Shopska_salad"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:bulgarians",
+   "country_id": "country:BG",
+   "region_in_country": "nationwide; 84.6% of respondents (2021)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turks",
+   "country_id": "country:BG",
+   "region_in_country": "Kardzhali, Razgrad, Shumen, Targovishte, Silistra; 8.4% (2021)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma-balkan",
+   "country_id": "country:BG",
+   "region_in_country": "nationwide; 4.4% (2021)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pomaks",
+   "country_id": "country:BG",
+   "region_in_country": "Rhodopes (Smolyan, Blagoevgrad, Pazardzhik)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:BG",
+   "region_in_country": "Plovdiv, Sofia, Varna, Burgas",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:karakachans",
+   "country_id": "country:BG",
+   "region_in_country": "Sliven, Kotel, Stara Zagora",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:aromanians",
+   "country_id": "country:BG",
+   "region_in_country": "Pirin, Rhodopes (Peshtera, Velingrad)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:BG",
+   "region_in_country": "cities",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:macedonians",
+   "country_id": "country:BG",
+   "region_in_country": "Pirin region",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks",
+   "country_id": "country:BG",
+   "region_in_country": "Plovdiv, Sofia, Black Sea coast",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:BG",
+   "region_in_country": "cities",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tatars-crimean",
+   "country_id": "country:BG",
+   "region_in_country": "Dobruja (Dobrich, Shumen)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-sephardic",
+   "country_id": "country:BG",
+   "region_in_country": "Sofia, Plovdiv",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:pomaks",
+   "reason": "minority people in Bulgaria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:karakachans",
+   "reason": "minority people in Bulgaria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tatars-crimean",
+   "reason": "minority people in Bulgaria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-sephardic",
+   "reason": "minority people in Bulgaria"
+  }
+ ]
+}

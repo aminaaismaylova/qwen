@@ -19,26 +19,26 @@ id,mode,item,reason,status,added_at,needs_split
 18,COUNTRY,Belize,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
 19,COUNTRY,Benin,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
 20,COUNTRY,Bhutan,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
-21,COUNTRY,Bolivia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-22,COUNTRY,Bosnia and Herzegovina,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-23,COUNTRY,Botswana,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-24,COUNTRY,Brazil,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-25,COUNTRY,Brunei,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-26,COUNTRY,Bulgaria,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-27,COUNTRY,Burkina Faso,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-28,COUNTRY,Burundi,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-29,COUNTRY,Cabo Verde,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-30,COUNTRY,Cambodia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-31,COUNTRY,Cameroon,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-32,COUNTRY,Canada,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-33,COUNTRY,Central African Republic,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-34,COUNTRY,Chad,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-35,COUNTRY,Chile,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-36,COUNTRY,China,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-37,COUNTRY,Colombia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-38,COUNTRY,Comoros,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-39,COUNTRY,Congo (Republic of the Congo),seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-40,COUNTRY,Costa Rica,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+21,COUNTRY,Bolivia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+22,COUNTRY,Bosnia and Herzegovina,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+23,COUNTRY,Botswana,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+24,COUNTRY,Brazil,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+25,COUNTRY,Brunei,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+26,COUNTRY,Bulgaria,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+27,COUNTRY,Burkina Faso,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+28,COUNTRY,Burundi,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+29,COUNTRY,Cabo Verde,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+30,COUNTRY,Cambodia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+31,COUNTRY,Cameroon,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+32,COUNTRY,Canada,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+33,COUNTRY,Central African Republic,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+34,COUNTRY,Chad,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+35,COUNTRY,Chile,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+36,COUNTRY,China,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+37,COUNTRY,Colombia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+38,COUNTRY,Comoros,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+39,COUNTRY,Congo (Republic of the Congo),seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+40,COUNTRY,Costa Rica,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
 41,COUNTRY,Cote d'Ivoire,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
 42,COUNTRY,Croatia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
 43,COUNTRY,Cuba,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
@@ -387,3 +387,224 @@ id,mode,item,reason,status,added_at,needs_split
 782,PEOPLE,people:brokpa,semi-nomadic herders of eastern Bhutan,pending,2026-12-18T09:23:29+00:00,0
 783,PEOPLE,people:lepcha,Lepcha people,pending,2026-12-18T09:23:29+00:00,0
 784,PEOPLE,people:lhop,Lhop (Doya) people,pending,2026-12-18T09:23:29+00:00,0
+981,PEOPLE,people:aymara,indigenous people in Bolivia,pending,2026-12-18T09:30:46+00:00,0
+982,PEOPLE,people:chiquitano,indigenous people in Bolivia,pending,2026-12-18T09:30:46+00:00,0
+983,PEOPLE,people:mojeno,indigenous people in Bolivia,pending,2026-12-18T09:30:46+00:00,0
+984,PEOPLE,people:uru,indigenous people in Bolivia,pending,2026-12-18T09:30:46+00:00,0
+985,PEOPLE,people:tsimane,indigenous people in Bolivia,pending,2026-12-18T09:30:46+00:00,0
+986,PEOPLE,people:ayoreo,indigenous people in Bolivia,pending,2026-12-18T09:30:46+00:00,0
+987,PEOPLE,people:guarayo,indigenous people in Bolivia,pending,2026-12-18T09:30:46+00:00,0
+988,PEOPLE,people:tacana,indigenous people in Bolivia,pending,2026-12-18T09:30:46+00:00,0
+989,PEOPLE,people:afro-bolivians,minority people in Bolivia,pending,2026-12-18T09:30:46+00:00,0
+990,PEOPLE,people:jews-sephardic,minority people in Bosnia and Herzegovina,pending,2026-12-18T09:30:46+00:00,0
+991,PEOPLE,people:tswana,majority people in Botswana,pending,2026-12-18T09:30:46+00:00,0
+992,PEOPLE,people:kalanga,minority people in Botswana,pending,2026-12-18T09:30:46+00:00,0
+993,PEOPLE,people:wayei,minority people in Botswana,pending,2026-12-18T09:30:46+00:00,0
+994,PEOPLE,people:hambukushu,minority people in Botswana,pending,2026-12-18T09:30:46+00:00,0
+995,PEOPLE,people:basubiya,minority people in Botswana,pending,2026-12-18T09:30:46+00:00,0
+996,PEOPLE,people:kgalagadi,minority people in Botswana,pending,2026-12-18T09:30:46+00:00,0
+997,PEOPLE,people:batswapong,minority people in Botswana,pending,2026-12-18T09:30:46+00:00,0
+998,PEOPLE,people:brazilians,majority people in Brazil,pending,2026-12-18T09:30:46+00:00,1
+999,PEOPLE,people:afro-brazilians,majority people in Brazil,pending,2026-12-18T09:30:46+00:00,0
+1000,PEOPLE,people:quilombolas,minority people in Brazil,pending,2026-12-18T09:30:46+00:00,0
+1001,PEOPLE,people:tikuna,indigenous people in Brazil,pending,2026-12-18T09:30:46+00:00,0
+1002,PEOPLE,people:kaingang,indigenous people in Brazil,pending,2026-12-18T09:30:46+00:00,0
+1003,PEOPLE,people:terena,indigenous people in Brazil,pending,2026-12-18T09:30:46+00:00,0
+1004,PEOPLE,people:guajajara,indigenous people in Brazil,pending,2026-12-18T09:30:46+00:00,0
+1005,PEOPLE,people:yanomami,indigenous people in Brazil,pending,2026-12-18T09:30:46+00:00,0
+1006,PEOPLE,people:kayapo,indigenous people in Brazil,pending,2026-12-18T09:30:46+00:00,0
+1007,PEOPLE,people:xavante,indigenous people in Brazil,pending,2026-12-18T09:30:46+00:00,0
+1008,PEOPLE,people:macuxi,indigenous people in Brazil,pending,2026-12-18T09:30:46+00:00,0
+1009,PEOPLE,people:potiguara,indigenous people in Brazil,pending,2026-12-18T09:30:46+00:00,0
+1010,PEOPLE,people:pataxo,indigenous people in Brazil,pending,2026-12-18T09:30:46+00:00,0
+1011,PEOPLE,people:pomeranians,diaspora people in Brazil,pending,2026-12-18T09:30:46+00:00,0
+1012,PEOPLE,people:malays-bruneian,majority people in Brunei,pending,2026-12-18T09:30:46+00:00,0
+1013,PEOPLE,people:kedayan,indigenous people in Brunei,pending,2026-12-18T09:30:46+00:00,0
+1014,PEOPLE,people:tutong,indigenous people in Brunei,pending,2026-12-18T09:30:46+00:00,0
+1015,PEOPLE,people:belait,indigenous people in Brunei,pending,2026-12-18T09:30:46+00:00,0
+1016,PEOPLE,people:dusun,indigenous people in Brunei,pending,2026-12-18T09:30:46+00:00,0
+1017,PEOPLE,people:bisaya,indigenous people in Brunei,pending,2026-12-18T09:30:46+00:00,0
+1018,PEOPLE,people:murut,indigenous people in Brunei,pending,2026-12-18T09:30:46+00:00,0
+1019,PEOPLE,people:iban,indigenous people in Brunei,pending,2026-12-18T09:30:46+00:00,0
+1020,PEOPLE,people:penan,indigenous people in Brunei,pending,2026-12-18T09:30:46+00:00,0
+1021,PEOPLE,people:han-hokkien,diaspora people in Brunei,pending,2026-12-18T09:30:46+00:00,0
+1022,PEOPLE,people:han-hakka,diaspora people in Brunei,pending,2026-12-18T09:30:46+00:00,0
+1023,PEOPLE,people:pomaks,minority people in Bulgaria,pending,2026-12-18T09:30:47+00:00,0
+1024,PEOPLE,people:karakachans,minority people in Bulgaria,pending,2026-12-18T09:30:47+00:00,0
+1025,PEOPLE,people:tatars-crimean,minority people in Bulgaria,pending,2026-12-18T09:30:47+00:00,0
+1027,PEOPLE,people:mossi,majority people in Burkina Faso,pending,2026-12-18T09:30:47+00:00,0
+1028,PEOPLE,people:gourmantche,minority people in Burkina Faso,pending,2026-12-18T09:30:47+00:00,0
+1029,PEOPLE,people:bobo,minority people in Burkina Faso,pending,2026-12-18T09:30:47+00:00,0
+1030,PEOPLE,people:gurunsi,minority people in Burkina Faso,pending,2026-12-18T09:30:47+00:00,0
+1031,PEOPLE,people:senufo,minority people in Burkina Faso,pending,2026-12-18T09:30:47+00:00,0
+1032,PEOPLE,people:lobi,minority people in Burkina Faso,pending,2026-12-18T09:30:47+00:00,0
+1033,PEOPLE,people:dagara,minority people in Burkina Faso,pending,2026-12-18T09:30:47+00:00,0
+1034,PEOPLE,people:bissa,minority people in Burkina Faso,pending,2026-12-18T09:30:47+00:00,0
+1035,PEOPLE,people:samo,minority people in Burkina Faso,pending,2026-12-18T09:30:47+00:00,0
+1036,PEOPLE,people:dyula,minority people in Burkina Faso,pending,2026-12-18T09:30:47+00:00,0
+1037,PEOPLE,people:hutu,majority people in Burundi,pending,2026-12-18T09:30:47+00:00,0
+1038,PEOPLE,people:tutsi,minority people in Burundi,pending,2026-12-18T09:30:47+00:00,0
+1039,PEOPLE,people:twa,indigenous people in Burundi,pending,2026-12-18T09:30:47+00:00,0
+1040,PEOPLE,people:cape-verdeans,majority people in Cabo Verde,pending,2026-12-18T09:30:47+00:00,0
+1041,PEOPLE,people:badiu,majority people in Cabo Verde,pending,2026-12-18T09:30:47+00:00,0
+1042,PEOPLE,people:cham,minority people in Cambodia,pending,2026-12-18T09:30:47+00:00,0
+1043,PEOPLE,people:han-teochew,minority people in Cambodia,pending,2026-12-18T09:30:47+00:00,0
+1044,PEOPLE,people:kuy,indigenous people in Cambodia,pending,2026-12-18T09:30:47+00:00,0
+1045,PEOPLE,people:tampuan,indigenous people in Cambodia,pending,2026-12-18T09:30:47+00:00,0
+1046,PEOPLE,people:jarai,indigenous people in Cambodia,pending,2026-12-18T09:30:47+00:00,0
+1047,PEOPLE,people:rade,indigenous people in Cambodia,pending,2026-12-18T09:30:47+00:00,0
+1048,PEOPLE,people:bunong,indigenous people in Cambodia,pending,2026-12-18T09:30:47+00:00,0
+1049,PEOPLE,people:brao,indigenous people in Cambodia,pending,2026-12-18T09:30:47+00:00,0
+1050,PEOPLE,people:kreung,indigenous people in Cambodia,pending,2026-12-18T09:30:47+00:00,0
+1051,PEOPLE,people:bamileke,majority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1052,PEOPLE,people:beti-pahuin,majority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1053,PEOPLE,people:duala,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1054,PEOPLE,people:bassa,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1055,PEOPLE,people:manyu,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1056,PEOPLE,people:ngemba,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1057,PEOPLE,people:bamum,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1058,PEOPLE,people:tikar,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1059,PEOPLE,people:gbaya,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1060,PEOPLE,people:baka,indigenous people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1061,PEOPLE,people:bakweri,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1062,PEOPLE,people:mafa,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1063,PEOPLE,people:tupuri,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1064,PEOPLE,people:massa,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1065,PEOPLE,people:kotoko,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1066,PEOPLE,people:arabs-shuwa,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1067,PEOPLE,people:kanuri,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1068,PEOPLE,people:hausa,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0
+1069,PEOPLE,people:anglo-canadians,majority people in Canada,pending,2026-12-18T09:30:47+00:00,1
+1070,PEOPLE,people:quebecois,majority people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1071,PEOPLE,people:acadians,minority people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1072,PEOPLE,people:newfoundlanders,minority people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1073,PEOPLE,people:metis,indigenous people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1074,PEOPLE,people:inuit,indigenous people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1075,PEOPLE,people:cree,indigenous people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1076,PEOPLE,people:anishinaabe,indigenous people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1077,PEOPLE,people:haudenosaunee,indigenous people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1078,PEOPLE,people:mikmaq,indigenous people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1079,PEOPLE,people:dene,indigenous people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1080,PEOPLE,people:blackfoot,indigenous people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1081,PEOPLE,people:coast-salish,indigenous people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1082,PEOPLE,people:haida,indigenous people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1083,PEOPLE,people:jamaicans,diaspora people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1084,PEOPLE,people:trinidadians,diaspora people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1085,PEOPLE,people:icelanders,diaspora people in Canada,pending,2026-12-18T09:30:47+00:00,0
+1086,PEOPLE,people:banda,majority people in Central African Republic,pending,2026-12-18T09:30:47+00:00,0
+1087,PEOPLE,people:mandja,minority people in Central African Republic,pending,2026-12-18T09:30:47+00:00,0
+1088,PEOPLE,people:sara,minority people in Central African Republic,pending,2026-12-18T09:30:47+00:00,0
+1089,PEOPLE,people:mbum,minority people in Central African Republic,pending,2026-12-18T09:30:47+00:00,0
+1090,PEOPLE,people:ngbaka,minority people in Central African Republic,pending,2026-12-18T09:30:47+00:00,0
+1091,PEOPLE,people:yakoma,minority people in Central African Republic,pending,2026-12-18T09:30:47+00:00,0
+1092,PEOPLE,people:aka,indigenous people in Central African Republic,pending,2026-12-18T09:30:47+00:00,0
+1093,PEOPLE,people:zande,minority people in Central African Republic,pending,2026-12-18T09:30:47+00:00,0
+1094,PEOPLE,people:kanembu,minority people in Chad,pending,2026-12-18T09:30:47+00:00,0
+1095,PEOPLE,people:buduma,indigenous people in Chad,pending,2026-12-18T09:30:47+00:00,0
+1096,PEOPLE,people:maba,minority people in Chad,pending,2026-12-18T09:30:47+00:00,0
+1097,PEOPLE,people:masalit,minority people in Chad,pending,2026-12-18T09:30:47+00:00,0
+1098,PEOPLE,people:gorane,minority people in Chad,pending,2026-12-18T09:30:47+00:00,0
+1099,PEOPLE,people:toubou,indigenous people in Chad,pending,2026-12-18T09:30:47+00:00,0
+1100,PEOPLE,people:zaghawa,minority people in Chad,pending,2026-12-18T09:30:47+00:00,0
+1101,PEOPLE,people:masa,minority people in Chad,pending,2026-12-18T09:30:47+00:00,0
+1102,PEOPLE,people:musgum,minority people in Chad,pending,2026-12-18T09:30:47+00:00,0
+1103,PEOPLE,people:hadjerai,minority people in Chad,pending,2026-12-18T09:30:47+00:00,0
+1104,PEOPLE,people:baguirmi,minority people in Chad,pending,2026-12-18T09:30:47+00:00,0
+1105,PEOPLE,people:boulala,minority people in Chad,pending,2026-12-18T09:30:47+00:00,0
+1106,PEOPLE,people:chileans,majority people in Chile,pending,2026-12-18T09:30:47+00:00,1
+1107,PEOPLE,people:chilotes,minority people in Chile,pending,2026-12-18T09:30:47+00:00,0
+1109,PEOPLE,people:rapa-nui,indigenous people in Chile,pending,2026-12-18T09:30:47+00:00,0
+1110,PEOPLE,people:kawesqar,indigenous people in Chile,pending,2026-12-18T09:30:47+00:00,0
+1111,PEOPLE,people:yagan,indigenous people in Chile,pending,2026-12-18T09:30:47+00:00,0
+1112,PEOPLE,people:atacameno,indigenous people in Chile,pending,2026-12-18T09:30:47+00:00,0
+1113,PEOPLE,people:palestinians,diaspora people in Chile,pending,2026-12-18T09:30:47+00:00,0
+1114,PEOPLE,people:han-northern,majority people in China,pending,2026-12-18T09:30:47+00:00,1
+1115,PEOPLE,people:han-shandong,majority people in China,pending,2026-12-18T09:30:47+00:00,0
+1116,PEOPLE,people:han-sichuanese,majority people in China,pending,2026-12-18T09:30:47+00:00,0
+1117,PEOPLE,people:han-hunanese,majority people in China,pending,2026-12-18T09:30:47+00:00,0
+1118,PEOPLE,people:han-wu,majority people in China,pending,2026-12-18T09:30:47+00:00,0
+1119,PEOPLE,people:han-huizhou,majority people in China,pending,2026-12-18T09:30:47+00:00,0
+1123,PEOPLE,people:zhuang,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1124,PEOPLE,people:hui,minority people in China,pending,2026-12-18T09:30:47+00:00,0
+1125,PEOPLE,people:manchus,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1126,PEOPLE,people:uyghurs,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1127,PEOPLE,people:miao,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1128,PEOPLE,people:yi,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1129,PEOPLE,people:tujia,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1130,PEOPLE,people:tibetans,indigenous people in China,pending,2026-12-18T09:30:47+00:00,1
+1131,PEOPLE,people:mongols,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1132,PEOPLE,people:dong,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1133,PEOPLE,people:bouyei,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1134,PEOPLE,people:yao,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1135,PEOPLE,people:bai,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1136,PEOPLE,people:hani,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1137,PEOPLE,people:li,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1138,PEOPLE,people:kazakhs,minority people in China,pending,2026-12-18T09:30:47+00:00,0
+1139,PEOPLE,people:dai,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1140,PEOPLE,people:she,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1141,PEOPLE,people:lisu,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1142,PEOPLE,people:dongxiang,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1143,PEOPLE,people:gelao,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1144,PEOPLE,people:lahu,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1145,PEOPLE,people:wa,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1146,PEOPLE,people:sui,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1147,PEOPLE,people:naxi,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1148,PEOPLE,people:qiang,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1149,PEOPLE,people:tu,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1150,PEOPLE,people:mulao,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1151,PEOPLE,people:xibe,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1152,PEOPLE,people:kyrgyz,minority people in China,pending,2026-12-18T09:30:47+00:00,0
+1153,PEOPLE,people:jingpo,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1154,PEOPLE,people:daur,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1155,PEOPLE,people:salar,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1156,PEOPLE,people:blang,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1157,PEOPLE,people:maonan,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1158,PEOPLE,people:pumi,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1159,PEOPLE,people:achang,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1160,PEOPLE,people:nu,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1161,PEOPLE,people:ewenki,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1162,PEOPLE,people:jino,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1163,PEOPLE,people:deang,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1164,PEOPLE,people:bonan,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1165,PEOPLE,people:yugur,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1166,PEOPLE,people:monpa,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1167,PEOPLE,people:oroqen,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1168,PEOPLE,people:derung,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1169,PEOPLE,people:hezhen,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1170,PEOPLE,people:lhoba,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0
+1171,PEOPLE,people:tatars-volga,minority people in China,pending,2026-12-18T09:30:47+00:00,0
+1172,PEOPLE,people:paisas,majority people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1173,PEOPLE,people:cundiboyacenses,majority people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1174,PEOPLE,people:costenos,majority people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1175,PEOPLE,people:vallunos,majority people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1176,PEOPLE,people:santandereanos,majority people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1177,PEOPLE,people:llaneros,minority people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1178,PEOPLE,people:afro-colombians,minority people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1179,PEOPLE,people:raizales,indigenous people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1180,PEOPLE,people:palenqueros,minority people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1181,PEOPLE,people:wayuu,indigenous people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1182,PEOPLE,people:zenu,indigenous people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1183,PEOPLE,people:pastos,indigenous people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1184,PEOPLE,people:embera,indigenous people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1185,PEOPLE,people:nasa,indigenous people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1186,PEOPLE,people:arhuaco,indigenous people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1187,PEOPLE,people:kogi,indigenous people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1188,PEOPLE,people:misak,indigenous people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1189,PEOPLE,people:roma-kalderash,minority people in Colombia,pending,2026-12-18T09:30:47+00:00,0
+1190,PEOPLE,people:comorians,majority people in Comoros,pending,2026-12-18T09:30:47+00:00,1
+1191,PEOPLE,people:malagasy,minority people in Comoros,pending,2026-12-18T09:30:47+00:00,0
+1192,PEOPLE,people:teke,minority people in Congo (Republic of the Congo),pending,2026-12-18T09:30:47+00:00,0
+1193,PEOPLE,people:mbochi,minority people in Congo (Republic of the Congo),pending,2026-12-18T09:30:47+00:00,0
+1194,PEOPLE,people:sangha,minority people in Congo (Republic of the Congo),pending,2026-12-18T09:30:47+00:00,0
+1197,PEOPLE,people:vili,minority people in Congo (Republic of the Congo),pending,2026-12-18T09:30:47+00:00,0
+1198,PEOPLE,people:costa-ricans,majority people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0
+1199,PEOPLE,people:afro-costa-ricans,minority people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0
+1200,PEOPLE,people:bribri,indigenous people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0
+1201,PEOPLE,people:cabecar,indigenous people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0
+1202,PEOPLE,people:ngabe,indigenous people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0
+1203,PEOPLE,people:boruca,indigenous people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0
+1204,PEOPLE,people:huetar,indigenous people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0
+1205,PEOPLE,people:chorotega,indigenous people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0
+1206,PEOPLE,people:maleku,indigenous people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0
+1207,PEOPLE,people:teribe,indigenous people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0
+1208,PEOPLE,people:nicaraguans,diaspora people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0
