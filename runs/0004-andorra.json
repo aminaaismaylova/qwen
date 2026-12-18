@@ -1,0 +1,23 @@
+{
+ "countries": [{
+  "id": "country:AD", "name": "Andorra", "region": "Southern Europe (Pyrenees)",
+  "staples": ["pork and cured pork (tocino, sausages, botifarra)", "potatoes", "winter cabbage", "beans and chickpeas", "wild mushrooms", "mountain game (wild boar, hare)", "river trout", "bread"],
+  "key_flavours": ["garlic", "olive oil", "pork fat", "wild mushrooms", "herbs of the mountains"],
+  "food_customs": "Mountain cooking of Catalan tradition. Escudella (meat and vegetable stew, with galets pasta at Christmas) is widely called the national dish and eaten in winter and on holy days; trinxat (cabbage, potato and pork) is the emblematic Pyrenean dish, served especially in bordes (old stone farm buildings turned restaurants). Game, snails and mushrooms are seasonal favourites. Residents of Spanish, Portuguese and French origin form most of the population."
+ }],
+ "peoples": [],
+ "people_country": [
+  {"people_id": "people:andorrans", "country_id": "country:AD", "region_in_country": "all seven parishes; Andorran citizens c. 48% of residents", "type": "majority"},
+  {"people_id": "people:catalans", "country_id": "country:AD", "region_in_country": "nationwide; residents from Catalonia among Spanish nationals (c. 25%)", "type": "minority"},
+  {"people_id": "people:portuguese", "country_id": "country:AD", "region_in_country": "nationwide, c. 11% of residents", "type": "diaspora"},
+  {"people_id": "people:french", "country_id": "country:AD", "region_in_country": "nationwide, esp. Pas de la Casa, c. 4-5%", "type": "minority"}
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {"mode": "PEOPLE", "item": "people:andorrans", "reason": "citizens of Andorra, Catalan-speaking mountain culture"},
+  {"mode": "PEOPLE", "item": "people:catalans", "reason": "large resident community in Andorra"},
+  {"mode": "PEOPLE", "item": "people:portuguese", "reason": "long-standing community in Andorra"},
+  {"mode": "PEOPLE", "item": "people:french", "reason": "resident community in Andorra"}
+ ]
+}

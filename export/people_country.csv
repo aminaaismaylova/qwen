@@ -1,0 +1,51 @@
+people_id,country_id,region_in_country,type
+people:pashtuns,country:AF,"south and east, plus pockets nationwide",majority
+people:tajiks,country:AF,"north-east, west (Herat), Kabul, Panjshir, Badakhshan",minority
+people:hazaras,country:AF,"central highlands (Hazarajat), Kabul",minority
+people:uzbeks,country:AF,north,minority
+people:aimaq,country:AF,"west (Ghor, Badghis, Herat)",minority
+people:turkmens,country:AF,"north, along the Turkmenistan border",minority
+people:baloch,country:AF,"south-west (Nimruz, Helmand)",minority
+people:nuristanis,country:AF,north-east (Nuristan),indigenous
+people:pashayi,country:AF,"east (Laghman, Kapisa, Kunar, Nangarhar)",indigenous
+people:kyrgyz-pamir,country:AF,Wakhan Corridor (Little and Great Pamir),minority
+people:pamiris,country:AF,"Badakhshan, Wakhan",indigenous
+people:qizilbash,country:AF,"Kabul, Herat",minority
+people:arabs-afghan,country:AF,"north (Balkh, Jowzjan, Kunduz)",minority
+people:brahuis,country:AF,"south (Kandahar, Helmand, Nimruz)",minority
+people:gujjars,country:AF,"east and north-east, pastoral",minority
+people:albanians,country:AL,"nationwide (Gheg north, Tosk south)",majority
+people:greeks,country:AL,"south (Gjirokastër, Sarandë, Delvinë, Himarë area)",minority
+people:aromanians,country:AL,"south and centre (Korçë, Fier, Vlorë, Voskopojë)",minority
+people:roma-balkan,country:AL,"nationwide, urban peripheries",minority
+people:balkan-egyptians,country:AL,"towns nationwide (Korçë, Elbasan, Tirana, Durrës)",minority
+people:macedonians,country:AL,"Prespa (east), Golloborda",minority
+people:montenegrins,country:AL,north (Vraka near Shkodër),minority
+people:serbs,country:AL,north (Shkodër area),minority
+people:bosniaks,country:AL,Shijak and Durrës area,minority
+people:bulgarians,country:AL,"east (Golloborda, Gora, Prespa)",minority
+people:gorani,country:AL,"north-east (Gora, Kukës county)",minority
+people:arabs-algerian,country:DZ,nationwide,majority
+people:amazigh-kabyle,country:DZ,"Kabylia (Tizi Ouzou, Béjaïa, Bouira), Algiers",indigenous
+people:amazigh-chaoui,country:DZ,"Aurès mountains (Batna, Khenchela, Oum El Bouaghi)",indigenous
+people:amazigh-mozabite,country:DZ,M'zab valley (Ghardaïa),indigenous
+people:tuareg,country:DZ,"far south (Ahaggar, Tassili n'Ajjer)",indigenous
+people:amazigh-chenoua,country:DZ,"Mount Chenoua, Tipaza and Cherchell coast",indigenous
+people:amazigh-zenati-gourara,country:DZ,Gourara oases (Timimoun),indigenous
+people:sahrawis,country:DZ,refugee camps near Tindouf (since 1975),diaspora
+people:andorrans,country:AD,all seven parishes; Andorran citizens c. 48% of residents,majority
+people:catalans,country:AD,nationwide; residents from Catalonia among Spanish nationals (c. 25%),minority
+people:portuguese,country:AD,"nationwide, c. 11% of residents",diaspora
+people:french,country:AD,"nationwide, esp. Pas de la Casa, c. 4-5%",minority
+people:ovimbundu,country:AO,"central highlands (Huambo, Bié, Benguela)",majority
+people:ambundu,country:AO,"north-centre (Luanda, Bengo, Malanje, Cuanza Norte)",minority
+people:bakongo,country:AO,"north-west (Zaire, Uíge, Cabinda)",minority
+people:lunda,country:AO,"north-east (Lunda Norte, Lunda Sul)",minority
+people:chokwe,country:AO,"north-east and east (Lunda, Moxico)",minority
+people:nganguela,country:AO,"east and south-east (Moxico, Cuando Cubango)",minority
+people:nyaneka-nkhumbi,country:AO,south-west (Huíla),minority
+people:ovambo,country:AO,south (Cunene),minority
+people:herero,country:AO,"south-west (Namibe, Cunene)",minority
+people:san,country:AO,"south (Cuando Cubango, Cunene, Huíla)",indigenous
+people:mesticos-angolan,country:AO,"cities, esp. Luanda and Benguela",minority
+people:portuguese,country:AO,Luanda and other cities,diaspora

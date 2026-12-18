@@ -1,0 +1,37 @@
+{
+ "countries": [{
+  "id": "country:AL", "name": "Albania", "region": "Southern Europe (Balkans)",
+  "staples": ["wheat bread and corn bread", "olive oil", "lamb", "yogurt and white cheese", "rice", "vegetables (peppers, tomatoes, aubergine, leeks, greens)", "beans", "fish and seafood on the coast"],
+  "key_flavours": ["olive oil", "yogurt", "garlic", "mint", "oregano", "dill", "red pepper"],
+  "food_customs": "Byrek/pite (layered pastry pies) are everyday food. Lamb dishes such as tavë kosi (baked lamb and rice with yogurt) are held as the national dish. Regional cooking is often described along the Gheg (northern, highland: more dairy and meat) and Tosk (southern, coastal: more olive oil, vegetables and seafood) axis, or as north / centre / south. Hospitality to guests is a strong value."
+ }],
+ "peoples": [],
+ "people_country": [
+  {"people_id": "people:albanians", "country_id": "country:AL", "region_in_country": "nationwide (Gheg north, Tosk south)", "type": "majority"},
+  {"people_id": "people:greeks", "country_id": "country:AL", "region_in_country": "south (Gjirokastër, Sarandë, Delvinë, Himarë area)", "type": "minority"},
+  {"people_id": "people:aromanians", "country_id": "country:AL", "region_in_country": "south and centre (Korçë, Fier, Vlorë, Voskopojë)", "type": "minority"},
+  {"people_id": "people:roma-balkan", "country_id": "country:AL", "region_in_country": "nationwide, urban peripheries", "type": "minority"},
+  {"people_id": "people:balkan-egyptians", "country_id": "country:AL", "region_in_country": "towns nationwide (Korçë, Elbasan, Tirana, Durrës)", "type": "minority"},
+  {"people_id": "people:macedonians", "country_id": "country:AL", "region_in_country": "Prespa (east), Golloborda", "type": "minority"},
+  {"people_id": "people:montenegrins", "country_id": "country:AL", "region_in_country": "north (Vraka near Shkodër)", "type": "minority"},
+  {"people_id": "people:serbs", "country_id": "country:AL", "region_in_country": "north (Shkodër area)", "type": "minority"},
+  {"people_id": "people:bosniaks", "country_id": "country:AL", "region_in_country": "Shijak and Durrës area", "type": "minority"},
+  {"people_id": "people:bulgarians", "country_id": "country:AL", "region_in_country": "east (Golloborda, Gora, Prespa)", "type": "minority"},
+  {"people_id": "people:gorani", "country_id": "country:AL", "region_in_country": "north-east (Gora, Kukës county)", "type": "minority"}
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {"mode": "PEOPLE", "item": "people:albanians", "reason": "majority people of Albania"},
+  {"mode": "PEOPLE", "item": "people:greeks", "reason": "largest minority of Albania"},
+  {"mode": "PEOPLE", "item": "people:aromanians", "reason": "recognised minority of Albania"},
+  {"mode": "PEOPLE", "item": "people:roma-balkan", "reason": "recognised minority of Albania"},
+  {"mode": "PEOPLE", "item": "people:balkan-egyptians", "reason": "recognised minority of Albania"},
+  {"mode": "PEOPLE", "item": "people:macedonians", "reason": "recognised minority of Albania"},
+  {"mode": "PEOPLE", "item": "people:montenegrins", "reason": "recognised minority of Albania"},
+  {"mode": "PEOPLE", "item": "people:serbs", "reason": "recognised minority of Albania"},
+  {"mode": "PEOPLE", "item": "people:bosniaks", "reason": "recognised minority of Albania"},
+  {"mode": "PEOPLE", "item": "people:bulgarians", "reason": "recognised minority of Albania"},
+  {"mode": "PEOPLE", "item": "people:gorani", "reason": "Gorani community of north-east Albania"}
+ ]
+}

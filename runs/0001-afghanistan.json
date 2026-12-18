@@ -1,0 +1,45 @@
+{
+ "countries": [{
+  "id": "country:AF", "name": "Afghanistan", "region": "South-Central Asia",
+  "staples": ["rice", "naan (tandoor flatbread)", "lamb and mutton", "beef", "chicken", "lentils and pulses", "yogurt and qurut (dried yogurt)", "onions", "fresh herbs", "dried fruit and nuts"],
+  "key_flavours": ["cardamom", "cumin", "coriander", "dried mint", "dill", "saffron", "black pepper", "sweet-sour (raisins, apricots)"],
+  "food_customs": "Food is shared communally on a dastarkhan (cloth spread on the floor); several people share one large platter of rice with side dishes of qorma (stew) or vegetables. Rice (palaw/chalaw) is the centrepiece of the meal; kebabs are usually eaten with naan. Hospitality is central: the best dishes are placed next to the guest, one does not step over the dastarkhan, and tea is served throughout the day. Food is halal; customs vary by tribe and region."
+ }],
+ "peoples": [],
+ "people_country": [
+  {"people_id": "people:pashtuns", "country_id": "country:AF", "region_in_country": "south and east, plus pockets nationwide", "type": "majority"},
+  {"people_id": "people:tajiks", "country_id": "country:AF", "region_in_country": "north-east, west (Herat), Kabul, Panjshir, Badakhshan", "type": "minority"},
+  {"people_id": "people:hazaras", "country_id": "country:AF", "region_in_country": "central highlands (Hazarajat), Kabul", "type": "minority"},
+  {"people_id": "people:uzbeks", "country_id": "country:AF", "region_in_country": "north", "type": "minority"},
+  {"people_id": "people:aimaq", "country_id": "country:AF", "region_in_country": "west (Ghor, Badghis, Herat)", "type": "minority"},
+  {"people_id": "people:turkmens", "country_id": "country:AF", "region_in_country": "north, along the Turkmenistan border", "type": "minority"},
+  {"people_id": "people:baloch", "country_id": "country:AF", "region_in_country": "south-west (Nimruz, Helmand)", "type": "minority"},
+  {"people_id": "people:nuristanis", "country_id": "country:AF", "region_in_country": "north-east (Nuristan)", "type": "indigenous"},
+  {"people_id": "people:pashayi", "country_id": "country:AF", "region_in_country": "east (Laghman, Kapisa, Kunar, Nangarhar)", "type": "indigenous"},
+  {"people_id": "people:kyrgyz-pamir", "country_id": "country:AF", "region_in_country": "Wakhan Corridor (Little and Great Pamir)", "type": "minority"},
+  {"people_id": "people:pamiris", "country_id": "country:AF", "region_in_country": "Badakhshan, Wakhan", "type": "indigenous"},
+  {"people_id": "people:qizilbash", "country_id": "country:AF", "region_in_country": "Kabul, Herat", "type": "minority"},
+  {"people_id": "people:arabs-afghan", "country_id": "country:AF", "region_in_country": "north (Balkh, Jowzjan, Kunduz)", "type": "minority"},
+  {"people_id": "people:brahuis", "country_id": "country:AF", "region_in_country": "south (Kandahar, Helmand, Nimruz)", "type": "minority"},
+  {"people_id": "people:gujjars", "country_id": "country:AF", "region_in_country": "east and north-east, pastoral", "type": "minority"}
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {"mode": "PEOPLE", "item": "people:pashtuns", "reason": "majority people of Afghanistan"},
+  {"mode": "PEOPLE", "item": "people:tajiks", "reason": "major people of Afghanistan"},
+  {"mode": "PEOPLE", "item": "people:hazaras", "reason": "major people of Afghanistan"},
+  {"mode": "PEOPLE", "item": "people:uzbeks", "reason": "major people of Afghanistan"},
+  {"mode": "PEOPLE", "item": "people:aimaq", "reason": "people of western Afghanistan"},
+  {"mode": "PEOPLE", "item": "people:turkmens", "reason": "people of northern Afghanistan"},
+  {"mode": "PEOPLE", "item": "people:baloch", "reason": "people of south-western Afghanistan"},
+  {"mode": "PEOPLE", "item": "people:nuristanis", "reason": "Indigenous people of Nuristan"},
+  {"mode": "PEOPLE", "item": "people:pashayi", "reason": "Indigenous people of eastern Afghanistan"},
+  {"mode": "PEOPLE", "item": "people:kyrgyz-pamir", "reason": "Kyrgyz herders of the Wakhan"},
+  {"mode": "PEOPLE", "item": "people:pamiris", "reason": "Pamiri peoples of Badakhshan"},
+  {"mode": "PEOPLE", "item": "people:qizilbash", "reason": "minority of Kabul and Herat"},
+  {"mode": "PEOPLE", "item": "people:arabs-afghan", "reason": "Arab communities of northern Afghanistan"},
+  {"mode": "PEOPLE", "item": "people:brahuis", "reason": "Brahui minority in the south"},
+  {"mode": "PEOPLE", "item": "people:gujjars", "reason": "pastoral Gujjar communities"}
+ ]
+}

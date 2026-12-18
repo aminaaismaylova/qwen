@@ -1,0 +1,31 @@
+{
+ "countries": [{
+  "id": "country:DZ", "name": "Algeria", "region": "North Africa (Maghreb)",
+  "staples": ["durum wheat semolina (couscous, bread, pasta)", "barley", "frik (roasted green wheat)", "chickpeas and lentils", "lamb and mutton", "chicken", "olive oil", "dates", "vegetables (tomato, pepper, courgette, carrot, turnip)"],
+  "key_flavours": ["ras el hanout", "cumin", "coriander (fresh and seed)", "mint", "cinnamon", "harissa / red pepper", "caraway", "smen (aged butter)"],
+  "food_customs": "Couscous (seksu / kesksu) is the centre of the diet and a national dish, steamed in a couscoussier and shared from a common platter, often on Fridays and at family gatherings. During Ramadan the fast is broken with dates, milk and chorba frik, cooked fresh daily; in Algiers chorba beïda is also made. Food is halal. Cooking draws on Amazigh, Arab, Ottoman and French layers, with strong regional differences between coast, mountains, high plateaux and Sahara."
+ }],
+ "peoples": [],
+ "people_country": [
+  {"people_id": "people:arabs-algerian", "country_id": "country:DZ", "region_in_country": "nationwide", "type": "majority"},
+  {"people_id": "people:amazigh-kabyle", "country_id": "country:DZ", "region_in_country": "Kabylia (Tizi Ouzou, Béjaïa, Bouira), Algiers", "type": "indigenous"},
+  {"people_id": "people:amazigh-chaoui", "country_id": "country:DZ", "region_in_country": "Aurès mountains (Batna, Khenchela, Oum El Bouaghi)", "type": "indigenous"},
+  {"people_id": "people:amazigh-mozabite", "country_id": "country:DZ", "region_in_country": "M'zab valley (Ghardaïa)", "type": "indigenous"},
+  {"people_id": "people:tuareg", "country_id": "country:DZ", "region_in_country": "far south (Ahaggar, Tassili n'Ajjer)", "type": "indigenous"},
+  {"people_id": "people:amazigh-chenoua", "country_id": "country:DZ", "region_in_country": "Mount Chenoua, Tipaza and Cherchell coast", "type": "indigenous"},
+  {"people_id": "people:amazigh-zenati-gourara", "country_id": "country:DZ", "region_in_country": "Gourara oases (Timimoun)", "type": "indigenous"},
+  {"people_id": "people:sahrawis", "country_id": "country:DZ", "region_in_country": "refugee camps near Tindouf (since 1975)", "type": "diaspora"}
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {"mode": "PEOPLE", "item": "people:arabs-algerian", "reason": "majority people of Algeria"},
+  {"mode": "PEOPLE", "item": "people:amazigh-kabyle", "reason": "largest Amazigh people of Algeria"},
+  {"mode": "PEOPLE", "item": "people:amazigh-chaoui", "reason": "Amazigh people of the Aurès"},
+  {"mode": "PEOPLE", "item": "people:amazigh-mozabite", "reason": "Amazigh people of the M'zab"},
+  {"mode": "PEOPLE", "item": "people:tuareg", "reason": "Amazigh people of the Sahara"},
+  {"mode": "PEOPLE", "item": "people:amazigh-chenoua", "reason": "small Amazigh people west of Algiers"},
+  {"mode": "PEOPLE", "item": "people:amazigh-zenati-gourara", "reason": "Zenati Amazigh of the Gourara oases"},
+  {"mode": "PEOPLE", "item": "people:sahrawis", "reason": "Sahrawi refugee community in Tindouf"}
+ ]
+}

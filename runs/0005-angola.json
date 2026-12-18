@@ -1,0 +1,38 @@
+{
+ "countries": [{
+  "id": "country:AO", "name": "Angola", "region": "Southern / Central Africa",
+  "staples": ["cassava (funge, pirão, leaves as kizaca)", "maize (funge de milho)", "beans", "palm oil", "fish (fresh and dried)", "chicken", "goat", "okra", "sweet potato", "groundnuts"],
+  "key_flavours": ["palm oil (óleo de palma / dendém)", "jindungo (hot chili)", "garlic", "onion", "tomato", "lemon"],
+  "food_customs": "Funge (cassava or maize flour porridge) or pirão is eaten with almost every meal, especially in modest households, and is served with stews (muamba de galinha, calulu, cabidela) of chicken, fish, beans or meat. Cooking combines the traditions of Angola's many peoples (Bantu farming and herding peoples, Khoisan in the south) with Portuguese influences. Meals are shared, with family and guests eating together."
+ }],
+ "peoples": [],
+ "people_country": [
+  {"people_id": "people:ovimbundu", "country_id": "country:AO", "region_in_country": "central highlands (Huambo, Bié, Benguela)", "type": "majority"},
+  {"people_id": "people:ambundu", "country_id": "country:AO", "region_in_country": "north-centre (Luanda, Bengo, Malanje, Cuanza Norte)", "type": "minority"},
+  {"people_id": "people:bakongo", "country_id": "country:AO", "region_in_country": "north-west (Zaire, Uíge, Cabinda)", "type": "minority"},
+  {"people_id": "people:lunda", "country_id": "country:AO", "region_in_country": "north-east (Lunda Norte, Lunda Sul)", "type": "minority"},
+  {"people_id": "people:chokwe", "country_id": "country:AO", "region_in_country": "north-east and east (Lunda, Moxico)", "type": "minority"},
+  {"people_id": "people:nganguela", "country_id": "country:AO", "region_in_country": "east and south-east (Moxico, Cuando Cubango)", "type": "minority"},
+  {"people_id": "people:nyaneka-nkhumbi", "country_id": "country:AO", "region_in_country": "south-west (Huíla)", "type": "minority"},
+  {"people_id": "people:ovambo", "country_id": "country:AO", "region_in_country": "south (Cunene)", "type": "minority"},
+  {"people_id": "people:herero", "country_id": "country:AO", "region_in_country": "south-west (Namibe, Cunene)", "type": "minority"},
+  {"people_id": "people:san", "country_id": "country:AO", "region_in_country": "south (Cuando Cubango, Cunene, Huíla)", "type": "indigenous"},
+  {"people_id": "people:mesticos-angolan", "country_id": "country:AO", "region_in_country": "cities, esp. Luanda and Benguela", "type": "minority"},
+  {"people_id": "people:portuguese", "country_id": "country:AO", "region_in_country": "Luanda and other cities", "type": "diaspora"}
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {"mode": "PEOPLE", "item": "people:ovimbundu", "reason": "largest people of Angola"},
+  {"mode": "PEOPLE", "item": "people:ambundu", "reason": "major people of Angola"},
+  {"mode": "PEOPLE", "item": "people:bakongo", "reason": "major people of Angola"},
+  {"mode": "PEOPLE", "item": "people:lunda", "reason": "people of north-east Angola"},
+  {"mode": "PEOPLE", "item": "people:chokwe", "reason": "people of north-east Angola"},
+  {"mode": "PEOPLE", "item": "people:nganguela", "reason": "people of eastern Angola"},
+  {"mode": "PEOPLE", "item": "people:nyaneka-nkhumbi", "reason": "cattle-herding people of Huíla"},
+  {"mode": "PEOPLE", "item": "people:ovambo", "reason": "people of southern Angola"},
+  {"mode": "PEOPLE", "item": "people:herero", "reason": "pastoral people of south-west Angola"},
+  {"mode": "PEOPLE", "item": "people:san", "reason": "Indigenous Khoisan people of southern Angola"},
+  {"mode": "PEOPLE", "item": "people:mesticos-angolan", "reason": "Creole urban community of Angola"}
+ ]
+}
