@@ -93,7 +93,6 @@ people:punjabis,country:AU,"Melbourne, Sydney, Woolgoolga; Indian ancestry 2.6%"
 people:kinh,country:AU,"Sydney (Cabramatta), Melbourne (Footscray, Richmond)",diaspora
 people:lebanese,country:AU,"Sydney (south-west), Melbourne",diaspora
 people:maltese,country:AU,"Melbourne, Sydney",diaspora
-people:filipinos-tagalog,country:AU,"Sydney, Melbourne",diaspora
 people:austrians,country:AT,nationwide,majority
 people:croats-burgenland,country:AT,"Burgenland, Vienna (recognised ethnic group)",minority
 people:slovenes,country:AT,"southern Carinthia, Styria (recognised ethnic group)",minority
@@ -107,5 +106,33 @@ people:turks,country:AT,"Vienna, Vorarlberg, Upper Austria; guest-worker migrati
 people:serbs,country:AT,Vienna and cities; guest-worker migration since 1960s,diaspora
 people:bosniaks,country:AT,"Vienna, Upper Austria, Salzburg",diaspora
 people:croats,country:AT,"Vienna and cities (migrants, separate from Burgenland Croats)",diaspora
-people:romanians,country:AT,"Vienna and cities; c. 156,000 citizens (2025)",diaspora
 people:jews-ashkenazi,country:AT,Vienna,minority
+people:han-mandarin,country:AU,"Sydney, Melbourne; Mandarin most spoken non-English language (685,274, 2021); large wave since 1989",diaspora
+people:tamils,country:AU,"Sydney (Homebush, Pendle Hill), Melbourne; Sri Lankan Tamils since 1983 and Indian Tamils",diaspora
+people:gujaratis,country:AU,"Sydney (Harris Park), Melbourne; incl. East African Gujaratis since 1970s",diaspora
+people:germans,country:AU,"Barossa Valley and Adelaide Hills (Lutheran settlers since 1839), plus post-war migrants",diaspora
+people:lao,country:AU,"Sydney (Cabramatta, Bankstown), Melbourne (Springvale, St Albans); since late 1970s",diaspora
+people:khmer,country:AU,"Sydney (Cabramatta), Melbourne (Springvale); since early 1980s",diaspora
+people:turks,country:AU,"Melbourne (Brunswick, Coburg), Sydney (Auburn); since 1968 migration agreement",diaspora
+people:macedonians,country:AU,"Melbourne, Sydney, Wollongong, Perth; since 1960s",diaspora
+people:croats,country:AU,"Sydney, Melbourne, Perth; since 1960s",diaspora
+people:serbs,country:AU,"Sydney, Melbourne; since 1950s-60s",diaspora
+people:assyrians,country:AU,"Sydney (Fairfield, Liverpool), Melbourne",diaspora
+people:koreans,country:AU,"Sydney (Strathfield, Eastwood, Campsie), Melbourne; since 1970s",diaspora
+people:thais,country:AU,"Sydney (Haymarket 'Thai Town'), Melbourne; restaurants widespread since 1980s-90s",diaspora
+people:japanese,country:AU,"Sydney, Melbourne, Broome (pearling history since 1880s)",diaspora
+people:sinhalese,country:AU,"Melbourne (Dandenong), Sydney; since 1960s-80s",diaspora
+people:jews-ashkenazi,country:AU,"Melbourne (Caulfield, St Kilda), Sydney (Bondi)",diaspora
+people:maori,country:AU,"Queensland, NSW, WA; large trans-Tasman community",diaspora
+people:samoans,country:AU,"Sydney (west), Brisbane, Melbourne; since 1970s",diaspora
+people:tongans,country:AU,"Sydney, Brisbane, Melbourne; since 1970s",diaspora
+people:indo-fijians,country:AU,"Sydney (Liverpool, Blacktown), Brisbane; since 1987",diaspora
+people:filipinos,country:AU,"Sydney (Blacktown), Melbourne; since 1970s-80s",diaspora
+people:bolivians,country:AR,"Greater Buenos Aires (Liniers market, Charrúa), Jujuy, Salta, Mendoza; largest Bolivian community outside Bolivia",diaspora
+people:peruvians,country:AR,"Buenos Aires (Abasto, Once); growing since the 1980s-90s",diaspora
+people:han-taiwanese,country:AR,"Buenos Aires (Barrio Chino, Belgrano; since 1980s)",diaspora
+people:koreans,country:AR,"Buenos Aires (Barrio Coreano, Flores, Av. Carabobo; since 1960s-70s)",diaspora
+people:okinawans,country:AR,Buenos Aires and province; most Japanese-Argentines trace roots to Okinawa (early 20th c.),diaspora
+people:basques,country:AR,"Buenos Aires province, nationwide (Basque centres)",diaspora
+people:germans,country:AR,"Córdoba (Villa General Belgrano), Misiones, Buenos Aires, Patagonia",diaspora
+people:ukrainians,country:AR,"Misiones (Apóstoles, since 1897), Buenos Aires",diaspora

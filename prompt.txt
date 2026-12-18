@@ -46,7 +46,8 @@ OUTPUT: ONLY valid JSON
    "id", "name_english", "name_own_language",
    "also_known_as", "language", "religion_main",
    "history_short", "food_philosophy", "meal_customs",
-   "festival_foods", "confidence", "sources"
+   "festival_foods", "confidence", "sources",
+   "needs_split": true|false
  }],
  "people_country": [{
    "people_id", "country_id", "region_in_country",
@@ -65,7 +66,7 @@ OUTPUT: ONLY valid JSON
    "steps": [{"n","move","text","timer_sec"}],
    "time_min", "difficulty_1to3", "diet_tags"
  }],
- "new_queue": [{"mode","item","reason"}]
+ "new_queue": [{"mode","item","reason","needs_split"}]
 }
 
 MOVES (each step uses exactly ONE)
@@ -86,3 +87,25 @@ RULES
 - Quantities for 2 people, metric units.
 - If ITEM is already fully covered, return empty
   arrays and new_queue only.
+
+UMBRELLA ENTRIES
+- An umbrella entry groups several peoples with
+  different food traditions under one ID (e.g.
+  people:aboriginal-australians, people:argentines).
+- Avoid them where sources allow a finer split.
+  When one is unavoidable, set "needs_split": true
+  on its new_queue item and on its peoples row.
+  They will be split in a later pass.
+
+DIASPORAS
+- Do not pick one representative group for a
+  diverse diaspora. Link every diaspora that has a
+  real food footprint in the country (restaurants,
+  markets, food shops, festivals), each under its
+  own people ID (e.g. Cantonese, Mandarin-speaking
+  Chinese, Tamils, Gujaratis, not one "Asian" group).
+
+RECENT ARRIVALS
+- Count a diaspora as long-standing only if it has
+  been established for about 30+ years or 2+
+  generations. Leave out newer ones for now.

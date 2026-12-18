@@ -1,296 +1,313 @@
-id,mode,item,reason,status,added_at
-1,COUNTRY,Afghanistan,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
-2,COUNTRY,Albania,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
-3,COUNTRY,Algeria,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
-4,COUNTRY,Andorra,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
-5,COUNTRY,Angola,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
-6,COUNTRY,Antigua and Barbuda,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
-7,COUNTRY,Argentina,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
-8,COUNTRY,Armenia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
-9,COUNTRY,Australia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
-10,COUNTRY,Austria,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
-11,COUNTRY,Azerbaijan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-12,COUNTRY,Bahamas,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-13,COUNTRY,Bahrain,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-14,COUNTRY,Bangladesh,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-15,COUNTRY,Barbados,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-16,COUNTRY,Belarus,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-17,COUNTRY,Belgium,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-18,COUNTRY,Belize,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-19,COUNTRY,Benin,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-20,COUNTRY,Bhutan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-21,COUNTRY,Bolivia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-22,COUNTRY,Bosnia and Herzegovina,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-23,COUNTRY,Botswana,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-24,COUNTRY,Brazil,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-25,COUNTRY,Brunei,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-26,COUNTRY,Bulgaria,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-27,COUNTRY,Burkina Faso,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-28,COUNTRY,Burundi,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-29,COUNTRY,Cabo Verde,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-30,COUNTRY,Cambodia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-31,COUNTRY,Cameroon,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-32,COUNTRY,Canada,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-33,COUNTRY,Central African Republic,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-34,COUNTRY,Chad,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-35,COUNTRY,Chile,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-36,COUNTRY,China,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-37,COUNTRY,Colombia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-38,COUNTRY,Comoros,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-39,COUNTRY,Congo (Republic of the Congo),seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-40,COUNTRY,Costa Rica,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-41,COUNTRY,Cote d'Ivoire,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-42,COUNTRY,Croatia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-43,COUNTRY,Cuba,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-44,COUNTRY,Cyprus,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-45,COUNTRY,Czechia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-46,COUNTRY,Democratic Republic of the Congo,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-47,COUNTRY,Denmark,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-48,COUNTRY,Djibouti,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-49,COUNTRY,Dominica,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-50,COUNTRY,Dominican Republic,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-51,COUNTRY,Ecuador,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-52,COUNTRY,Egypt,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-53,COUNTRY,El Salvador,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-54,COUNTRY,Equatorial Guinea,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-55,COUNTRY,Eritrea,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-56,COUNTRY,Estonia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-57,COUNTRY,Eswatini,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-58,COUNTRY,Ethiopia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-59,COUNTRY,Fiji,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-60,COUNTRY,Finland,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-61,COUNTRY,France,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-62,COUNTRY,Gabon,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-63,COUNTRY,Gambia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-64,COUNTRY,Georgia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-65,COUNTRY,Germany,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-66,COUNTRY,Ghana,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-67,COUNTRY,Greece,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-68,COUNTRY,Grenada,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-69,COUNTRY,Guatemala,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-70,COUNTRY,Guinea,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-71,COUNTRY,Guinea-Bissau,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-72,COUNTRY,Guyana,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-73,COUNTRY,Haiti,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-74,COUNTRY,Honduras,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-75,COUNTRY,Hungary,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-76,COUNTRY,Iceland,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-77,COUNTRY,India,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-78,COUNTRY,Indonesia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-79,COUNTRY,Iran,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-80,COUNTRY,Iraq,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-81,COUNTRY,Ireland,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-82,COUNTRY,Israel,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-83,COUNTRY,Italy,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-84,COUNTRY,Jamaica,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-85,COUNTRY,Japan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-86,COUNTRY,Jordan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-87,COUNTRY,Kazakhstan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-88,COUNTRY,Kenya,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-89,COUNTRY,Kiribati,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-90,COUNTRY,Kuwait,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-91,COUNTRY,Kyrgyzstan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-92,COUNTRY,Laos,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-93,COUNTRY,Latvia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-94,COUNTRY,Lebanon,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-95,COUNTRY,Lesotho,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-96,COUNTRY,Liberia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-97,COUNTRY,Libya,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-98,COUNTRY,Liechtenstein,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-99,COUNTRY,Lithuania,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-100,COUNTRY,Luxembourg,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-101,COUNTRY,Madagascar,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-102,COUNTRY,Malawi,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-103,COUNTRY,Malaysia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-104,COUNTRY,Maldives,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-105,COUNTRY,Mali,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-106,COUNTRY,Malta,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-107,COUNTRY,Marshall Islands,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-108,COUNTRY,Mauritania,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-109,COUNTRY,Mauritius,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-110,COUNTRY,Mexico,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-111,COUNTRY,Micronesia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-112,COUNTRY,Moldova,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-113,COUNTRY,Monaco,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-114,COUNTRY,Mongolia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-115,COUNTRY,Montenegro,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-116,COUNTRY,Morocco,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-117,COUNTRY,Mozambique,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-118,COUNTRY,Myanmar,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-119,COUNTRY,Namibia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-120,COUNTRY,Nauru,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-121,COUNTRY,Nepal,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-122,COUNTRY,Netherlands,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-123,COUNTRY,New Zealand,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-124,COUNTRY,Nicaragua,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-125,COUNTRY,Niger,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-126,COUNTRY,Nigeria,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-127,COUNTRY,North Korea,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-128,COUNTRY,North Macedonia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-129,COUNTRY,Norway,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-130,COUNTRY,Oman,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-131,COUNTRY,Pakistan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-132,COUNTRY,Palau,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-133,COUNTRY,Panama,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-134,COUNTRY,Papua New Guinea,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-135,COUNTRY,Paraguay,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-136,COUNTRY,Peru,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-137,COUNTRY,Philippines,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-138,COUNTRY,Poland,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-139,COUNTRY,Portugal,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-140,COUNTRY,Qatar,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-141,COUNTRY,Romania,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-142,COUNTRY,Russia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-143,COUNTRY,Rwanda,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-144,COUNTRY,Saint Kitts and Nevis,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-145,COUNTRY,Saint Lucia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-146,COUNTRY,Saint Vincent and the Grenadines,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-147,COUNTRY,Samoa,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-148,COUNTRY,San Marino,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-149,COUNTRY,Sao Tome and Principe,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-150,COUNTRY,Saudi Arabia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-151,COUNTRY,Senegal,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-152,COUNTRY,Serbia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-153,COUNTRY,Seychelles,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-154,COUNTRY,Sierra Leone,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-155,COUNTRY,Singapore,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-156,COUNTRY,Slovakia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-157,COUNTRY,Slovenia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-158,COUNTRY,Solomon Islands,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-159,COUNTRY,Somalia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-160,COUNTRY,South Africa,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-161,COUNTRY,South Korea,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-162,COUNTRY,South Sudan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-163,COUNTRY,Spain,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-164,COUNTRY,Sri Lanka,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-165,COUNTRY,Sudan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-166,COUNTRY,Suriname,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-167,COUNTRY,Sweden,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-168,COUNTRY,Switzerland,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-169,COUNTRY,Syria,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-170,COUNTRY,Tajikistan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-171,COUNTRY,Tanzania,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-172,COUNTRY,Thailand,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-173,COUNTRY,Timor-Leste,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-174,COUNTRY,Togo,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-175,COUNTRY,Tonga,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-176,COUNTRY,Trinidad and Tobago,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-177,COUNTRY,Tunisia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-178,COUNTRY,Turkey,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-179,COUNTRY,Turkmenistan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-180,COUNTRY,Tuvalu,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-181,COUNTRY,Uganda,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-182,COUNTRY,Ukraine,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-183,COUNTRY,United Arab Emirates,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-184,COUNTRY,United Kingdom,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-185,COUNTRY,United States,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-186,COUNTRY,Uruguay,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-187,COUNTRY,Uzbekistan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-188,COUNTRY,Vanuatu,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-189,COUNTRY,Venezuela,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-190,COUNTRY,Vietnam,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-191,COUNTRY,Yemen,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-192,COUNTRY,Zambia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-193,COUNTRY,Zimbabwe,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-194,COUNTRY,Palestine,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-195,COUNTRY,Taiwan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-196,COUNTRY,Kosovo,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-197,PEOPLE,people:pashtuns,majority people of Afghanistan,pending,2026-12-18T09:07:26+00:00
-198,PEOPLE,people:tajiks,major people of Afghanistan,pending,2026-12-18T09:07:26+00:00
-199,PEOPLE,people:hazaras,major people of Afghanistan,pending,2026-12-18T09:07:26+00:00
-200,PEOPLE,people:uzbeks,major people of Afghanistan,pending,2026-12-18T09:07:26+00:00
-201,PEOPLE,people:aimaq,people of western Afghanistan,pending,2026-12-18T09:07:26+00:00
-202,PEOPLE,people:turkmens,people of northern Afghanistan,pending,2026-12-18T09:07:26+00:00
-203,PEOPLE,people:baloch,people of south-western Afghanistan,pending,2026-12-18T09:07:26+00:00
-204,PEOPLE,people:nuristanis,Indigenous people of Nuristan,pending,2026-12-18T09:07:26+00:00
-205,PEOPLE,people:pashayi,Indigenous people of eastern Afghanistan,pending,2026-12-18T09:07:26+00:00
-206,PEOPLE,people:kyrgyz-pamir,Kyrgyz herders of the Wakhan,pending,2026-12-18T09:07:26+00:00
-207,PEOPLE,people:pamiris,Pamiri peoples of Badakhshan,pending,2026-12-18T09:07:26+00:00
-208,PEOPLE,people:qizilbash,minority of Kabul and Herat,pending,2026-12-18T09:07:26+00:00
-209,PEOPLE,people:arabs-afghan,Arab communities of northern Afghanistan,pending,2026-12-18T09:07:26+00:00
-210,PEOPLE,people:brahuis,Brahui minority in the south,pending,2026-12-18T09:07:26+00:00
-211,PEOPLE,people:gujjars,pastoral Gujjar communities,pending,2026-12-18T09:07:26+00:00
-212,PEOPLE,people:albanians,majority people of Albania,pending,2026-12-18T09:07:52+00:00
-213,PEOPLE,people:greeks,largest minority of Albania,pending,2026-12-18T09:07:52+00:00
-214,PEOPLE,people:aromanians,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00
-215,PEOPLE,people:roma-balkan,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00
-216,PEOPLE,people:balkan-egyptians,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00
-217,PEOPLE,people:macedonians,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00
-218,PEOPLE,people:montenegrins,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00
-219,PEOPLE,people:serbs,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00
-220,PEOPLE,people:bosniaks,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00
-221,PEOPLE,people:bulgarians,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00
-222,PEOPLE,people:gorani,Gorani community of north-east Albania,pending,2026-12-18T09:07:52+00:00
-223,PEOPLE,people:arabs-algerian,majority people of Algeria,pending,2026-12-18T09:08:15+00:00
-224,PEOPLE,people:amazigh-kabyle,largest Amazigh people of Algeria,pending,2026-12-18T09:08:15+00:00
-225,PEOPLE,people:amazigh-chaoui,Amazigh people of the Aurès,pending,2026-12-18T09:08:15+00:00
-226,PEOPLE,people:amazigh-mozabite,Amazigh people of the M'zab,pending,2026-12-18T09:08:15+00:00
-227,PEOPLE,people:tuareg,Amazigh people of the Sahara,pending,2026-12-18T09:08:15+00:00
-228,PEOPLE,people:amazigh-chenoua,small Amazigh people west of Algiers,pending,2026-12-18T09:08:15+00:00
-229,PEOPLE,people:amazigh-zenati-gourara,Zenati Amazigh of the Gourara oases,pending,2026-12-18T09:08:15+00:00
-230,PEOPLE,people:sahrawis,Sahrawi refugee community in Tindouf,pending,2026-12-18T09:08:15+00:00
-231,PEOPLE,people:andorrans,"citizens of Andorra, Catalan-speaking mountain culture",pending,2026-12-18T09:09:01+00:00
-232,PEOPLE,people:catalans,large resident community in Andorra,pending,2026-12-18T09:09:01+00:00
-233,PEOPLE,people:portuguese,long-standing community in Andorra,pending,2026-12-18T09:09:01+00:00
-234,PEOPLE,people:french,resident community in Andorra,pending,2026-12-18T09:09:01+00:00
-235,PEOPLE,people:ovimbundu,largest people of Angola,pending,2026-12-18T09:09:01+00:00
-236,PEOPLE,people:ambundu,major people of Angola,pending,2026-12-18T09:09:01+00:00
-237,PEOPLE,people:bakongo,major people of Angola,pending,2026-12-18T09:09:01+00:00
-238,PEOPLE,people:lunda,people of north-east Angola,pending,2026-12-18T09:09:01+00:00
-239,PEOPLE,people:chokwe,people of north-east Angola,pending,2026-12-18T09:09:01+00:00
-240,PEOPLE,people:nganguela,people of eastern Angola,pending,2026-12-18T09:09:01+00:00
-241,PEOPLE,people:nyaneka-nkhumbi,cattle-herding people of Huíla,pending,2026-12-18T09:09:01+00:00
-242,PEOPLE,people:ovambo,people of southern Angola,pending,2026-12-18T09:09:01+00:00
-243,PEOPLE,people:herero,pastoral people of south-west Angola,pending,2026-12-18T09:09:01+00:00
-244,PEOPLE,people:san,Indigenous Khoisan people of southern Angola,pending,2026-12-18T09:09:01+00:00
-245,PEOPLE,people:mesticos-angolan,Creole urban community of Angola,pending,2026-12-18T09:09:01+00:00
-442,PEOPLE,people:afro-antiguans-barbudans,majority people of Antigua and Barbuda,pending,2026-12-18T09:15:23+00:00
-443,PEOPLE,people:lebanese,Lebanese diaspora (Antigua),pending,2026-12-18T09:15:23+00:00
-444,PEOPLE,people:syrians,Syrian diaspora (Antigua),pending,2026-12-18T09:15:23+00:00
-445,PEOPLE,people:dominicans-dr,Dominican (Dominican Republic) community in Antigua,pending,2026-12-18T09:15:23+00:00
-446,PEOPLE,people:guyanese,Guyanese community in Antigua,pending,2026-12-18T09:15:23+00:00
-447,PEOPLE,people:argentines,majority people of Argentina,pending,2026-12-18T09:15:23+00:00
-448,PEOPLE,people:mapuche,largest Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
-449,PEOPLE,people:guarani,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
-450,PEOPLE,people:diaguita,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
-451,PEOPLE,people:qom,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
-452,PEOPLE,people:kolla,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
-453,PEOPLE,people:wichi,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
-454,PEOPLE,people:quechua,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
-455,PEOPLE,people:mocovi,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
-456,PEOPLE,people:huarpe,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
-457,PEOPLE,people:tehuelche,Indigenous people of Patagonia,pending,2026-12-18T09:15:23+00:00
-458,PEOPLE,people:italians,major diaspora in Argentina,pending,2026-12-18T09:15:23+00:00
-459,PEOPLE,people:galicians,major Spanish-origin diaspora in Argentina,pending,2026-12-18T09:15:23+00:00
-460,PEOPLE,people:germans-volga,Volga German colonies in Argentina,pending,2026-12-18T09:15:23+00:00
-461,PEOPLE,people:welsh-patagonian,Welsh settlement in Chubut,pending,2026-12-18T09:15:23+00:00
-462,PEOPLE,people:jews-ashkenazi,largest Jewish community in Latin America,pending,2026-12-18T09:15:23+00:00
-463,PEOPLE,people:armenians,Armenian community in Argentina,pending,2026-12-18T09:15:23+00:00
-464,PEOPLE,people:paraguayans,large Paraguayan community in Argentina,pending,2026-12-18T09:15:23+00:00
-465,PEOPLE,people:yazidis,largest minority of Armenia,pending,2026-12-18T09:15:23+00:00
-466,PEOPLE,people:russians,minority in Armenia,pending,2026-12-18T09:15:23+00:00
-467,PEOPLE,people:molokans,Russian Spiritual Christian villages in Armenia,pending,2026-12-18T09:15:23+00:00
-468,PEOPLE,people:assyrians,Assyrian villages in Armenia,pending,2026-12-18T09:15:23+00:00
-469,PEOPLE,people:kurds-kurmanji,Kurdish minority in Armenia,pending,2026-12-18T09:15:23+00:00
-470,PEOPLE,people:ukrainians,minority in Armenia,pending,2026-12-18T09:15:23+00:00
-471,PEOPLE,people:greeks-pontic,Pontic Greek community in Armenia,pending,2026-12-18T09:15:23+00:00
-472,PEOPLE,people:aboriginal-australians,Indigenous peoples of Australia (umbrella; split into nations later if sources allow),pending,2026-12-18T09:15:23+00:00
-473,PEOPLE,people:torres-strait-islanders,Indigenous people of the Torres Strait,pending,2026-12-18T09:15:23+00:00
-474,PEOPLE,people:anglo-australians,majority population of Australia,pending,2026-12-18T09:15:23+00:00
-475,PEOPLE,people:han-cantonese,Chinese diaspora in Australia,pending,2026-12-18T09:15:23+00:00
-476,PEOPLE,people:punjabis,Punjabi community in Australia,pending,2026-12-18T09:15:23+00:00
-477,PEOPLE,people:kinh,Vietnamese community in Australia,pending,2026-12-18T09:15:23+00:00
-478,PEOPLE,people:maltese,Maltese community in Australia,pending,2026-12-18T09:15:23+00:00
-479,PEOPLE,people:filipinos-tagalog,Filipino community in Australia,pending,2026-12-18T09:15:23+00:00
-480,PEOPLE,people:austrians,majority people of Austria,pending,2026-12-18T09:15:23+00:00
-481,PEOPLE,people:croats-burgenland,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00
-482,PEOPLE,people:slovenes,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00
-483,PEOPLE,people:hungarians,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00
-484,PEOPLE,people:czechs,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00
-485,PEOPLE,people:slovaks,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00
-486,PEOPLE,people:roma-burgenland,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00
-487,PEOPLE,people:yenish,"Yenish community (Tyrol, Vorarlberg)",pending,2026-12-18T09:15:23+00:00
-488,PEOPLE,people:germans,largest foreign group in Austria,pending,2026-12-18T09:15:23+00:00
-489,PEOPLE,people:turks,long-standing diaspora in Austria,pending,2026-12-18T09:15:23+00:00
-490,PEOPLE,people:croats,Croat community in Austria,pending,2026-12-18T09:15:23+00:00
-491,PEOPLE,people:romanians,large community in Austria,pending,2026-12-18T09:15:23+00:00
+id,mode,item,reason,status,added_at,needs_split
+1,COUNTRY,Afghanistan,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+2,COUNTRY,Albania,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+3,COUNTRY,Algeria,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+4,COUNTRY,Andorra,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+5,COUNTRY,Angola,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+6,COUNTRY,Antigua and Barbuda,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+7,COUNTRY,Argentina,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+8,COUNTRY,Armenia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+9,COUNTRY,Australia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+10,COUNTRY,Austria,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+11,COUNTRY,Azerbaijan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+12,COUNTRY,Bahamas,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+13,COUNTRY,Bahrain,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+14,COUNTRY,Bangladesh,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+15,COUNTRY,Barbados,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+16,COUNTRY,Belarus,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+17,COUNTRY,Belgium,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+18,COUNTRY,Belize,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+19,COUNTRY,Benin,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+20,COUNTRY,Bhutan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+21,COUNTRY,Bolivia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+22,COUNTRY,Bosnia and Herzegovina,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+23,COUNTRY,Botswana,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+24,COUNTRY,Brazil,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+25,COUNTRY,Brunei,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+26,COUNTRY,Bulgaria,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+27,COUNTRY,Burkina Faso,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+28,COUNTRY,Burundi,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+29,COUNTRY,Cabo Verde,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+30,COUNTRY,Cambodia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+31,COUNTRY,Cameroon,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+32,COUNTRY,Canada,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+33,COUNTRY,Central African Republic,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+34,COUNTRY,Chad,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+35,COUNTRY,Chile,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+36,COUNTRY,China,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+37,COUNTRY,Colombia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+38,COUNTRY,Comoros,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+39,COUNTRY,Congo (Republic of the Congo),seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+40,COUNTRY,Costa Rica,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+41,COUNTRY,Cote d'Ivoire,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+42,COUNTRY,Croatia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+43,COUNTRY,Cuba,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+44,COUNTRY,Cyprus,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+45,COUNTRY,Czechia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+46,COUNTRY,Democratic Republic of the Congo,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+47,COUNTRY,Denmark,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+48,COUNTRY,Djibouti,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+49,COUNTRY,Dominica,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+50,COUNTRY,Dominican Republic,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+51,COUNTRY,Ecuador,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+52,COUNTRY,Egypt,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+53,COUNTRY,El Salvador,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+54,COUNTRY,Equatorial Guinea,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+55,COUNTRY,Eritrea,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+56,COUNTRY,Estonia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+57,COUNTRY,Eswatini,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+58,COUNTRY,Ethiopia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+59,COUNTRY,Fiji,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+60,COUNTRY,Finland,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+61,COUNTRY,France,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+62,COUNTRY,Gabon,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+63,COUNTRY,Gambia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+64,COUNTRY,Georgia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+65,COUNTRY,Germany,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+66,COUNTRY,Ghana,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+67,COUNTRY,Greece,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+68,COUNTRY,Grenada,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+69,COUNTRY,Guatemala,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+70,COUNTRY,Guinea,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+71,COUNTRY,Guinea-Bissau,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+72,COUNTRY,Guyana,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+73,COUNTRY,Haiti,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+74,COUNTRY,Honduras,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+75,COUNTRY,Hungary,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+76,COUNTRY,Iceland,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+77,COUNTRY,India,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+78,COUNTRY,Indonesia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+79,COUNTRY,Iran,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+80,COUNTRY,Iraq,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+81,COUNTRY,Ireland,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+82,COUNTRY,Israel,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+83,COUNTRY,Italy,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+84,COUNTRY,Jamaica,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+85,COUNTRY,Japan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+86,COUNTRY,Jordan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+87,COUNTRY,Kazakhstan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+88,COUNTRY,Kenya,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+89,COUNTRY,Kiribati,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+90,COUNTRY,Kuwait,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+91,COUNTRY,Kyrgyzstan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+92,COUNTRY,Laos,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+93,COUNTRY,Latvia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+94,COUNTRY,Lebanon,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+95,COUNTRY,Lesotho,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+96,COUNTRY,Liberia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+97,COUNTRY,Libya,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+98,COUNTRY,Liechtenstein,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+99,COUNTRY,Lithuania,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+100,COUNTRY,Luxembourg,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+101,COUNTRY,Madagascar,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+102,COUNTRY,Malawi,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+103,COUNTRY,Malaysia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+104,COUNTRY,Maldives,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+105,COUNTRY,Mali,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+106,COUNTRY,Malta,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+107,COUNTRY,Marshall Islands,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+108,COUNTRY,Mauritania,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+109,COUNTRY,Mauritius,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+110,COUNTRY,Mexico,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+111,COUNTRY,Micronesia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+112,COUNTRY,Moldova,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+113,COUNTRY,Monaco,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+114,COUNTRY,Mongolia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+115,COUNTRY,Montenegro,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+116,COUNTRY,Morocco,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+117,COUNTRY,Mozambique,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+118,COUNTRY,Myanmar,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+119,COUNTRY,Namibia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+120,COUNTRY,Nauru,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+121,COUNTRY,Nepal,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+122,COUNTRY,Netherlands,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+123,COUNTRY,New Zealand,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+124,COUNTRY,Nicaragua,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+125,COUNTRY,Niger,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+126,COUNTRY,Nigeria,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+127,COUNTRY,North Korea,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+128,COUNTRY,North Macedonia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+129,COUNTRY,Norway,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+130,COUNTRY,Oman,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+131,COUNTRY,Pakistan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+132,COUNTRY,Palau,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+133,COUNTRY,Panama,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+134,COUNTRY,Papua New Guinea,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+135,COUNTRY,Paraguay,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+136,COUNTRY,Peru,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+137,COUNTRY,Philippines,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+138,COUNTRY,Poland,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+139,COUNTRY,Portugal,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+140,COUNTRY,Qatar,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+141,COUNTRY,Romania,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+142,COUNTRY,Russia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+143,COUNTRY,Rwanda,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+144,COUNTRY,Saint Kitts and Nevis,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+145,COUNTRY,Saint Lucia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+146,COUNTRY,Saint Vincent and the Grenadines,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+147,COUNTRY,Samoa,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+148,COUNTRY,San Marino,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+149,COUNTRY,Sao Tome and Principe,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+150,COUNTRY,Saudi Arabia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+151,COUNTRY,Senegal,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+152,COUNTRY,Serbia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+153,COUNTRY,Seychelles,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+154,COUNTRY,Sierra Leone,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+155,COUNTRY,Singapore,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+156,COUNTRY,Slovakia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+157,COUNTRY,Slovenia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+158,COUNTRY,Solomon Islands,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+159,COUNTRY,Somalia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+160,COUNTRY,South Africa,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+161,COUNTRY,South Korea,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+162,COUNTRY,South Sudan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+163,COUNTRY,Spain,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+164,COUNTRY,Sri Lanka,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+165,COUNTRY,Sudan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+166,COUNTRY,Suriname,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+167,COUNTRY,Sweden,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+168,COUNTRY,Switzerland,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+169,COUNTRY,Syria,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+170,COUNTRY,Tajikistan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+171,COUNTRY,Tanzania,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+172,COUNTRY,Thailand,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+173,COUNTRY,Timor-Leste,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+174,COUNTRY,Togo,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+175,COUNTRY,Tonga,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+176,COUNTRY,Trinidad and Tobago,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+177,COUNTRY,Tunisia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+178,COUNTRY,Turkey,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+179,COUNTRY,Turkmenistan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+180,COUNTRY,Tuvalu,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+181,COUNTRY,Uganda,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+182,COUNTRY,Ukraine,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+183,COUNTRY,United Arab Emirates,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+184,COUNTRY,United Kingdom,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+185,COUNTRY,United States,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+186,COUNTRY,Uruguay,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+187,COUNTRY,Uzbekistan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+188,COUNTRY,Vanuatu,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+189,COUNTRY,Venezuela,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+190,COUNTRY,Vietnam,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+191,COUNTRY,Yemen,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+192,COUNTRY,Zambia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+193,COUNTRY,Zimbabwe,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+194,COUNTRY,Palestine,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+195,COUNTRY,Taiwan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+196,COUNTRY,Kosovo,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+197,PEOPLE,people:pashtuns,majority people of Afghanistan,pending,2026-12-18T09:07:26+00:00,0
+198,PEOPLE,people:tajiks,major people of Afghanistan,pending,2026-12-18T09:07:26+00:00,0
+199,PEOPLE,people:hazaras,major people of Afghanistan,pending,2026-12-18T09:07:26+00:00,0
+200,PEOPLE,people:uzbeks,major people of Afghanistan,pending,2026-12-18T09:07:26+00:00,0
+201,PEOPLE,people:aimaq,people of western Afghanistan,pending,2026-12-18T09:07:26+00:00,0
+202,PEOPLE,people:turkmens,people of northern Afghanistan,pending,2026-12-18T09:07:26+00:00,0
+203,PEOPLE,people:baloch,people of south-western Afghanistan,pending,2026-12-18T09:07:26+00:00,0
+204,PEOPLE,people:nuristanis,Indigenous people of Nuristan,pending,2026-12-18T09:07:26+00:00,0
+205,PEOPLE,people:pashayi,Indigenous people of eastern Afghanistan,pending,2026-12-18T09:07:26+00:00,0
+206,PEOPLE,people:kyrgyz-pamir,Kyrgyz herders of the Wakhan,pending,2026-12-18T09:07:26+00:00,0
+207,PEOPLE,people:pamiris,Pamiri peoples of Badakhshan,pending,2026-12-18T09:07:26+00:00,0
+208,PEOPLE,people:qizilbash,minority of Kabul and Herat,pending,2026-12-18T09:07:26+00:00,0
+209,PEOPLE,people:arabs-afghan,Arab communities of northern Afghanistan,pending,2026-12-18T09:07:26+00:00,0
+210,PEOPLE,people:brahuis,Brahui minority in the south,pending,2026-12-18T09:07:26+00:00,0
+211,PEOPLE,people:gujjars,pastoral Gujjar communities,pending,2026-12-18T09:07:26+00:00,0
+212,PEOPLE,people:albanians,majority people of Albania,pending,2026-12-18T09:07:52+00:00,0
+213,PEOPLE,people:greeks,largest minority of Albania,pending,2026-12-18T09:07:52+00:00,0
+214,PEOPLE,people:aromanians,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00,0
+215,PEOPLE,people:roma-balkan,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00,0
+216,PEOPLE,people:balkan-egyptians,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00,0
+217,PEOPLE,people:macedonians,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00,0
+218,PEOPLE,people:montenegrins,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00,0
+219,PEOPLE,people:serbs,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00,0
+220,PEOPLE,people:bosniaks,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00,0
+221,PEOPLE,people:bulgarians,recognised minority of Albania,pending,2026-12-18T09:07:52+00:00,0
+222,PEOPLE,people:gorani,Gorani community of north-east Albania,pending,2026-12-18T09:07:52+00:00,0
+223,PEOPLE,people:arabs-algerian,majority people of Algeria,pending,2026-12-18T09:08:15+00:00,0
+224,PEOPLE,people:amazigh-kabyle,largest Amazigh people of Algeria,pending,2026-12-18T09:08:15+00:00,0
+225,PEOPLE,people:amazigh-chaoui,Amazigh people of the Aurès,pending,2026-12-18T09:08:15+00:00,0
+226,PEOPLE,people:amazigh-mozabite,Amazigh people of the M'zab,pending,2026-12-18T09:08:15+00:00,0
+227,PEOPLE,people:tuareg,Amazigh people of the Sahara,pending,2026-12-18T09:08:15+00:00,0
+228,PEOPLE,people:amazigh-chenoua,small Amazigh people west of Algiers,pending,2026-12-18T09:08:15+00:00,0
+229,PEOPLE,people:amazigh-zenati-gourara,Zenati Amazigh of the Gourara oases,pending,2026-12-18T09:08:15+00:00,0
+230,PEOPLE,people:sahrawis,Sahrawi refugee community in Tindouf,pending,2026-12-18T09:08:15+00:00,0
+231,PEOPLE,people:andorrans,"citizens of Andorra, Catalan-speaking mountain culture",pending,2026-12-18T09:09:01+00:00,0
+232,PEOPLE,people:catalans,large resident community in Andorra,pending,2026-12-18T09:09:01+00:00,0
+233,PEOPLE,people:portuguese,long-standing community in Andorra,pending,2026-12-18T09:09:01+00:00,0
+234,PEOPLE,people:french,resident community in Andorra,pending,2026-12-18T09:09:01+00:00,0
+235,PEOPLE,people:ovimbundu,largest people of Angola,pending,2026-12-18T09:09:01+00:00,0
+236,PEOPLE,people:ambundu,major people of Angola,pending,2026-12-18T09:09:01+00:00,0
+237,PEOPLE,people:bakongo,major people of Angola,pending,2026-12-18T09:09:01+00:00,0
+238,PEOPLE,people:lunda,people of north-east Angola,pending,2026-12-18T09:09:01+00:00,0
+239,PEOPLE,people:chokwe,people of north-east Angola,pending,2026-12-18T09:09:01+00:00,0
+240,PEOPLE,people:nganguela,people of eastern Angola,pending,2026-12-18T09:09:01+00:00,0
+241,PEOPLE,people:nyaneka-nkhumbi,cattle-herding people of Huíla,pending,2026-12-18T09:09:01+00:00,0
+242,PEOPLE,people:ovambo,people of southern Angola,pending,2026-12-18T09:09:01+00:00,0
+243,PEOPLE,people:herero,pastoral people of south-west Angola,pending,2026-12-18T09:09:01+00:00,0
+244,PEOPLE,people:san,Indigenous Khoisan people of southern Angola,pending,2026-12-18T09:09:01+00:00,0
+245,PEOPLE,people:mesticos-angolan,Creole urban community of Angola,pending,2026-12-18T09:09:01+00:00,0
+442,PEOPLE,people:afro-antiguans-barbudans,majority people of Antigua and Barbuda,pending,2026-12-18T09:15:23+00:00,0
+443,PEOPLE,people:lebanese,Lebanese diaspora (Antigua),pending,2026-12-18T09:15:23+00:00,0
+444,PEOPLE,people:syrians,Syrian diaspora (Antigua),pending,2026-12-18T09:15:23+00:00,0
+445,PEOPLE,people:dominicans-dr,Dominican (Dominican Republic) community in Antigua,pending,2026-12-18T09:15:23+00:00,0
+446,PEOPLE,people:guyanese,Guyanese community in Antigua,pending,2026-12-18T09:15:23+00:00,1
+447,PEOPLE,people:argentines,majority people of Argentina,pending,2026-12-18T09:15:23+00:00,1
+448,PEOPLE,people:mapuche,largest Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0
+449,PEOPLE,people:guarani,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0
+450,PEOPLE,people:diaguita,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0
+451,PEOPLE,people:qom,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0
+452,PEOPLE,people:kolla,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0
+453,PEOPLE,people:wichi,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0
+454,PEOPLE,people:quechua,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0
+455,PEOPLE,people:mocovi,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0
+456,PEOPLE,people:huarpe,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0
+457,PEOPLE,people:tehuelche,Indigenous people of Patagonia,pending,2026-12-18T09:15:23+00:00,0
+458,PEOPLE,people:italians,major diaspora in Argentina,pending,2026-12-18T09:15:23+00:00,1
+459,PEOPLE,people:galicians,major Spanish-origin diaspora in Argentina,pending,2026-12-18T09:15:23+00:00,0
+460,PEOPLE,people:germans-volga,Volga German colonies in Argentina,pending,2026-12-18T09:15:23+00:00,0
+461,PEOPLE,people:welsh-patagonian,Welsh settlement in Chubut,pending,2026-12-18T09:15:23+00:00,0
+462,PEOPLE,people:jews-ashkenazi,largest Jewish community in Latin America,pending,2026-12-18T09:15:23+00:00,0
+463,PEOPLE,people:armenians,Armenian community in Argentina,pending,2026-12-18T09:15:23+00:00,0
+464,PEOPLE,people:paraguayans,large Paraguayan community in Argentina,pending,2026-12-18T09:15:23+00:00,0
+465,PEOPLE,people:yazidis,largest minority of Armenia,pending,2026-12-18T09:15:23+00:00,0
+466,PEOPLE,people:russians,minority in Armenia,pending,2026-12-18T09:15:23+00:00,0
+467,PEOPLE,people:molokans,Russian Spiritual Christian villages in Armenia,pending,2026-12-18T09:15:23+00:00,0
+468,PEOPLE,people:assyrians,Assyrian villages in Armenia,pending,2026-12-18T09:15:23+00:00,0
+469,PEOPLE,people:kurds-kurmanji,Kurdish minority in Armenia,pending,2026-12-18T09:15:23+00:00,0
+470,PEOPLE,people:ukrainians,minority in Armenia,pending,2026-12-18T09:15:23+00:00,0
+471,PEOPLE,people:greeks-pontic,Pontic Greek community in Armenia,pending,2026-12-18T09:15:23+00:00,0
+472,PEOPLE,people:aboriginal-australians,Indigenous peoples of Australia (umbrella; split into nations later if sources allow),pending,2026-12-18T09:15:23+00:00,1
+473,PEOPLE,people:torres-strait-islanders,Indigenous people of the Torres Strait,pending,2026-12-18T09:15:23+00:00,0
+474,PEOPLE,people:anglo-australians,majority population of Australia,pending,2026-12-18T09:15:23+00:00,1
+475,PEOPLE,people:han-cantonese,Chinese diaspora in Australia,pending,2026-12-18T09:15:23+00:00,0
+476,PEOPLE,people:punjabis,Punjabi community in Australia,pending,2026-12-18T09:15:23+00:00,0
+477,PEOPLE,people:kinh,Vietnamese community in Australia,pending,2026-12-18T09:15:23+00:00,0
+478,PEOPLE,people:maltese,Maltese community in Australia,pending,2026-12-18T09:15:23+00:00,0
+480,PEOPLE,people:austrians,majority people of Austria,pending,2026-12-18T09:15:23+00:00,0
+481,PEOPLE,people:croats-burgenland,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00,0
+482,PEOPLE,people:slovenes,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00,0
+483,PEOPLE,people:hungarians,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00,0
+484,PEOPLE,people:czechs,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00,0
+485,PEOPLE,people:slovaks,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00,0
+486,PEOPLE,people:roma-burgenland,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00,0
+487,PEOPLE,people:yenish,"Yenish community (Tyrol, Vorarlberg)",pending,2026-12-18T09:15:23+00:00,0
+488,PEOPLE,people:germans,largest foreign group in Austria,pending,2026-12-18T09:15:23+00:00,0
+489,PEOPLE,people:turks,long-standing diaspora in Austria,pending,2026-12-18T09:15:23+00:00,0
+490,PEOPLE,people:croats,Croat community in Austria,pending,2026-12-18T09:15:23+00:00,0
+688,PEOPLE,people:han-mandarin,Mandarin-speaking Chinese diaspora (Australia),pending,2026-12-18T09:20:44+00:00,1
+689,PEOPLE,people:tamils,Tamil diaspora (Australia): Sri Lankan and Indian Tamils,pending,2026-12-18T09:20:44+00:00,1
+690,PEOPLE,people:gujaratis,Gujarati diaspora (Australia),pending,2026-12-18T09:20:44+00:00,0
+691,PEOPLE,people:lao,Lao diaspora (Australia),pending,2026-12-18T09:20:44+00:00,0
+692,PEOPLE,people:khmer,Khmer diaspora (Australia),pending,2026-12-18T09:20:44+00:00,0
+694,PEOPLE,people:koreans,"Korean diaspora (Australia, Argentina)",pending,2026-12-18T09:20:44+00:00,0
+695,PEOPLE,people:thais,Thai diaspora (Australia),pending,2026-12-18T09:20:44+00:00,0
+696,PEOPLE,people:japanese,Japanese diaspora (Australia),pending,2026-12-18T09:20:44+00:00,0
+697,PEOPLE,people:sinhalese,Sinhalese diaspora (Australia),pending,2026-12-18T09:20:44+00:00,0
+698,PEOPLE,people:maori,Maori diaspora (Australia),pending,2026-12-18T09:20:44+00:00,0
+699,PEOPLE,people:samoans,Samoan diaspora (Australia),pending,2026-12-18T09:20:44+00:00,0
+700,PEOPLE,people:tongans,Tongan diaspora (Australia),pending,2026-12-18T09:20:44+00:00,0
+701,PEOPLE,people:indo-fijians,Indo-Fijian diaspora (Australia),pending,2026-12-18T09:20:44+00:00,0
+702,PEOPLE,people:filipinos,Filipino diaspora (Australia); many regional cuisines,pending,2026-12-18T09:20:44+00:00,1
+703,PEOPLE,people:bolivians,"Bolivian diaspora (Argentina): Quechua, Aymara and mestizo origins",pending,2026-12-18T09:20:44+00:00,1
+704,PEOPLE,people:peruvians,Peruvian diaspora (Argentina),pending,2026-12-18T09:20:44+00:00,1
+705,PEOPLE,people:han-taiwanese,Taiwanese diaspora (Argentina),pending,2026-12-18T09:20:44+00:00,0
+706,PEOPLE,people:okinawans,Okinawan-origin Japanese-Argentines,pending,2026-12-18T09:20:44+00:00,0
+707,PEOPLE,people:basques,Basque diaspora (Argentina),pending,2026-12-18T09:20:44+00:00,0

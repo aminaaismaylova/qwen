@@ -5,6 +5,9 @@ Commands:
   init               create tables and seed the queue (safe to re-run)
   next               show the next pending queue item + known IDs
   save <file.json>   validate and save a run's JSON, mark item done
+  patch <file.json>  apply a correction file (same keys as save, plus
+                     remove_people_country, remove_queue, set_needs_split)
+                     without touching the current queue item
   export             export every table to CSV in ./export
   status             show done / pending counts
 """
@@ -34,7 +37,7 @@ TABLES = {
     "peoples": (["id", "name_english", "name_own_language", "also_known_as",
                  "language", "religion_main", "history_short",
                  "food_philosophy", "meal_customs", "festival_foods",
-                 "confidence", "sources"], ["id"]),
+                 "confidence", "sources", "needs_split"], ["id"]),
     "people_country": (["people_id", "country_id", "region_in_country",
                         "type"], ["people_id", "country_id"]),
     "dishes": (["id", "name_english", "name_local", "name_local_script",
@@ -79,6 +82,9 @@ def init():
         status TEXT NOT NULL DEFAULT 'pending',
         added_at TEXT NOT NULL,
         UNIQUE (mode, item))""")
+    qcols = {r[1] for r in con.execute("PRAGMA table_info(queue)")}
+    if "needs_split" not in qcols:
+        con.execute("ALTER TABLE queue ADD COLUMN needs_split INTEGER NOT NULL DEFAULT 0")
     added = 0
     with open(SEED, encoding="utf-8") as f:
         for line in f:
@@ -105,26 +111,31 @@ def known(con, table):
 
 def cmd_next():
     con = connect()
-    row = con.execute("SELECT id, mode, item, reason FROM queue "
+    row = con.execute("SELECT id, mode, item, reason, needs_split FROM queue "
                       "WHERE status='pending' ORDER BY id LIMIT 1").fetchone()
     if not row:
         print("Queue empty: nothing pending.")
         return
-    qid, mode, item, reason = row
+    qid, mode, item, reason, split = row
     print(f"QUEUE_ID: {qid}")
     print(f"MODE: {mode}")
     print(f"ITEM: {item}")
     if reason:
         print(f"REASON: {reason}")
+    if mode == "PEOPLE":
+        print(f"NEEDS_SPLIT: {'true' if split else 'false'}")
     print("KNOWN_PEOPLES: " + json.dumps(known(con, "peoples")))
     print("KNOWN_DISHES: " + json.dumps(known(con, "dishes")))
 
 
-def validate(data, known_dishes):
+PATCH_KEYS = ("remove_people_country", "remove_queue", "set_needs_split")
+
+
+def validate(data, known_dishes, extra_keys=()):
     errors, warnings = [], []
     if not isinstance(data, dict):
         return ["top level must be a JSON object"], warnings
-    allowed = set(TABLES) | {"new_queue"}
+    allowed = set(TABLES) | {"new_queue"} | set(extra_keys)
     for k in data:
         if k not in allowed:
             errors.append(f"unknown top-level key: {k}")
@@ -160,6 +171,8 @@ def validate(data, known_dishes):
         check_id("country", r.get("id"), f"countries[{i}]")
     for i, r in enumerate(data.get("peoples", [])):
         check_id("people", r.get("id"), f"peoples[{i}]")
+        if r.get("needs_split") not in (None, True, False):
+            errors.append(f"peoples[{i}]: needs_split must be true or false")
     for i, r in enumerate(data.get("people_country", [])):
         check_id("people", r.get("people_id"), f"people_country[{i}]")
         check_id("country", r.get("country_id"), f"people_country[{i}]")
@@ -202,6 +215,8 @@ def validate(data, known_dishes):
             errors.append(f"new_queue[{i}]: needs mode COUNTRY|PEOPLE and item")
         elif q["mode"] == "PEOPLE":
             check_id("people", q["item"], f"new_queue[{i}]")
+        if isinstance(q, dict) and q.get("needs_split") not in (None, True, False):
+            errors.append(f"new_queue[{i}]: needs_split must be true or false")
     return errors, warnings
 
 
@@ -213,18 +228,16 @@ def to_cell(v):
     return str(v)
 
 
-def cmd_save(path):
+def load_json(path):
     with open(path, encoding="utf-8") as f:
         try:
-            data = json.load(f)
+            return json.load(f)
         except json.JSONDecodeError as e:
             sys.exit(f"INVALID JSON: {e}")
-    con = connect()
-    current = con.execute("SELECT id, mode, item FROM queue WHERE status='pending' "
-                          "ORDER BY id LIMIT 1").fetchone()
-    if not current:
-        sys.exit("No pending queue item to mark done.")
-    errors, warnings = validate(data, set(known(con, "dishes")))
+
+
+def check_or_exit(con, data, extra_keys=()):
+    errors, warnings = validate(data, set(known(con, "dishes")), extra_keys)
     for w in warnings:
         print("WARN:", w)
     if errors:
@@ -233,37 +246,94 @@ def cmd_save(path):
             print("  -", e)
         sys.exit(1)
 
-    report = {}
-    with con:
-        for table, (cols, _pk) in TABLES.items():
-            ins = skip = 0
-            for row in data.get(table, []):
-                vals = [to_cell(row.get(c)) for c in cols]
-                cur = con.execute(
-                    f"INSERT OR IGNORE INTO {table} ({', '.join(cols)}) "
-                    f"VALUES ({', '.join('?' * len(cols))})", vals)
-                if cur.rowcount:
-                    ins += 1
-                else:
-                    skip += 1
-            report[table] = (ins, skip)
-        qi = qs = 0
-        for q in data.get("new_queue", []):
-            cur = con.execute(
-                "INSERT OR IGNORE INTO queue (mode, item, reason, status, added_at) "
-                "VALUES (?, ?, ?, 'pending', ?)",
-                (q["mode"], q["item"], q.get("reason"), now()))
-            if cur.rowcount:
-                qi += 1
-            else:
-                qs += 1
-        report["new_queue"] = (qi, qs)
-        con.execute("UPDATE queue SET status='done' WHERE id=?", (current[0],))
 
-    print(f"Saved for queue #{current[0]} {current[1]} {current[2]}:")
+def write_rows(con, data):
+    """Insert table rows and queue items (inside caller's transaction)."""
+    report = {}
+    for table, (cols, _pk) in TABLES.items():
+        ins = skip = 0
+        for row in data.get(table, []):
+            row = dict(row)
+            if table == "peoples" and row.get("needs_split") is None:
+                q = con.execute("SELECT needs_split FROM queue WHERE mode='PEOPLE' "
+                                "AND item=?", (row["id"],)).fetchone()
+                row["needs_split"] = bool(q and q[0])
+            if isinstance(row.get("needs_split"), bool):
+                row["needs_split"] = "true" if row["needs_split"] else "false"
+            vals = [to_cell(row.get(c)) for c in cols]
+            cur = con.execute(
+                f"INSERT OR IGNORE INTO {table} ({', '.join(cols)}) "
+                f"VALUES ({', '.join('?' * len(cols))})", vals)
+            if cur.rowcount:
+                ins += 1
+            else:
+                skip += 1
+        report[table] = (ins, skip)
+    qi = qs = 0
+    for q in data.get("new_queue", []):
+        split = 1 if q.get("needs_split") else 0
+        cur = con.execute(
+            "INSERT OR IGNORE INTO queue (mode, item, reason, status, added_at, "
+            "needs_split) VALUES (?, ?, ?, 'pending', ?, ?)",
+            (q["mode"], q["item"], q.get("reason"), now(), split))
+        if cur.rowcount:
+            qi += 1
+        else:
+            qs += 1
+            if split:
+                set_split(con, q["item"])
+    report["new_queue"] = (qi, qs)
+    return report
+
+
+def set_split(con, people_id):
+    con.execute("UPDATE queue SET needs_split=1 WHERE mode='PEOPLE' AND item=?",
+                (people_id,))
+    con.execute("UPDATE peoples SET needs_split='true' WHERE id=?", (people_id,))
+
+
+def print_report(report):
     for k, (i, s) in report.items():
         print(f"  {k:15s} added {i:3d}  skipped (duplicate) {s:3d}")
+
+
+def cmd_save(path):
+    data = load_json(path)
+    con = connect()
+    current = con.execute("SELECT id, mode, item FROM queue WHERE status='pending' "
+                          "ORDER BY id LIMIT 1").fetchone()
+    if not current:
+        sys.exit("No pending queue item to mark done.")
+    check_or_exit(con, data)
+    with con:
+        report = write_rows(con, data)
+        con.execute("UPDATE queue SET status='done' WHERE id=?", (current[0],))
+    print(f"Saved for queue #{current[0]} {current[1]} {current[2]}:")
+    print_report(report)
     print("Item marked done.")
+
+
+def cmd_patch(path):
+    data = load_json(path)
+    con = connect()
+    check_or_exit(con, data, PATCH_KEYS)
+    with con:
+        report = write_rows(con, data)
+        removed_pc = removed_q = flagged = 0
+        for r in data.get("remove_people_country", []):
+            removed_pc += con.execute(
+                "DELETE FROM people_country WHERE people_id=? AND country_id=?",
+                (r["people_id"], r["country_id"])).rowcount
+        for item in data.get("remove_queue", []):
+            removed_q += con.execute(
+                "DELETE FROM queue WHERE item=? AND status='pending'", (item,)).rowcount
+        for pid in data.get("set_needs_split", []):
+            set_split(con, pid)
+            flagged += 1
+    print(f"Patch {path} applied:")
+    print_report(report)
+    print(f"  removed people_country {removed_pc}, removed pending queue items "
+          f"{removed_q}, flagged needs_split {flagged}")
 
 
 def cmd_export():
@@ -310,6 +380,8 @@ def main():
         cmd_next()
     elif cmd == "save" and len(args) == 2:
         cmd_save(args[1])
+    elif cmd == "patch" and len(args) == 2:
+        cmd_patch(args[1])
     elif cmd == "export":
         cmd_export()
     elif cmd == "status":
