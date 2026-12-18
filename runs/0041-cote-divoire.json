@@ -1,0 +1,196 @@
+{
+ "countries": [
+  {
+   "id": "country:CI",
+   "name": "Cote d'Ivoire",
+   "region": "West Africa",
+   "staples": [
+    "cassava (attieke, placali)",
+    "plantain (foutou, alloco)",
+    "yam",
+    "rice",
+    "palm oil",
+    "fish"
+   ],
+   "key_flavours": [
+    "fermented cassava sourness",
+    "chili",
+    "tomato-onion",
+    "smoked fish",
+    "palm nut"
+   ],
+   "food_customs": "The maquis, a small open-air eatery serving braised chicken or fish with attieke, is a national institution. Garba (attieke with fried tuna) is the street meal of Abidjan. Pounded foutou with sauce graine or sauce claire is the home staple in the south; northern Mande and Senufo cooking leans on rice, millet and peanut sauces.",
+   "sources": [
+    "https://minorityrights.org/country/Cote-dIvoire",
+    "https://www.ebsco.com/research-starters/geography-and-cartography/cote-divoire",
+    "https://minorityrights.org/communities/voltaic-peoples-senoufo-lobi/",
+    "https://en.wikipedia.org/wiki/Lebanese_people_in_Ivory_Coast",
+    "https://en.wikipedia.org/wiki/Burkinabes_in_Ivory_Coast",
+    "https://en.wikipedia.org/wiki/Ivorian_cuisine",
+    "https://www.koaci.com/article/2022/07/06/cote-divoire/societe/cote-divoire-recensement-2021-sur-une-population-de-29-millions-dhabitants-le-pays-compte-56-millions-d-etrangers-soit-un-taux-de-22-avec-plus-dhommes-que-de-femmes_161404.html"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:akan-baoule",
+   "country_id": "country:CI",
+   "region_in_country": "centre (Bouake, Yamoussoukro)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:akan-agni",
+   "country_id": "country:CI",
+   "region_in_country": "east and south-east",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:akan-abron",
+   "country_id": "country:CI",
+   "region_in_country": "north-east (Bondoukou)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lagoon-peoples",
+   "country_id": "country:CI",
+   "region_in_country": "southern lagoons (Ebrie, Attie, Adjoukrou...)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bete",
+   "country_id": "country:CI",
+   "region_in_country": "centre-west (Gagnoa, Daloa)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dan",
+   "country_id": "country:CI",
+   "region_in_country": "west (Man)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gouro",
+   "country_id": "country:CI",
+   "region_in_country": "centre-west",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:malinke",
+   "country_id": "country:CI",
+   "region_in_country": "north-west (Odienne)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dyula",
+   "country_id": "country:CI",
+   "region_in_country": "north and cities",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:senufo",
+   "country_id": "country:CI",
+   "region_in_country": "north (Korhogo)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lobi",
+   "country_id": "country:CI",
+   "region_in_country": "north-east (Bouna)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kulango",
+   "country_id": "country:CI",
+   "region_in_country": "north-east (Bouna)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mossi",
+   "country_id": "country:CI",
+   "region_in_country": "nationwide, plantation zones",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:CI",
+   "region_in_country": "Abidjan",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:CI",
+   "region_in_country": "north",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:akan-baoule",
+   "reason": "majority people in Cote d'Ivoire",
+   "parent_id": "people:akan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:akan-agni",
+   "reason": "minority people in Cote d'Ivoire",
+   "parent_id": "people:akan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:akan-abron",
+   "reason": "minority people in Cote d'Ivoire",
+   "parent_id": "people:akan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lagoon-peoples",
+   "reason": "minority people in Cote d'Ivoire",
+   "needs_split": true,
+   "parent_id": "people:akan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bete",
+   "reason": "minority people in Cote d'Ivoire"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dan",
+   "reason": "minority people in Cote d'Ivoire"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gouro",
+   "reason": "minority people in Cote d'Ivoire"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:malinke",
+   "reason": "minority people in Cote d'Ivoire"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kulango",
+   "reason": "minority people in Cote d'Ivoire"
+  }
+ ]
+}

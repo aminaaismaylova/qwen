@@ -1,0 +1,116 @@
+{
+ "countries": [
+  {
+   "id": "country:CZ",
+   "name": "Czechia",
+   "region": "Central Europe",
+   "staples": [
+    "bread and bread dumplings (knedliky)",
+    "potatoes",
+    "pork",
+    "cabbage",
+    "wheat flour pastries",
+    "beer"
+   ],
+   "key_flavours": [
+    "caraway",
+    "marjoram",
+    "cream sauces",
+    "sour cabbage",
+    "poppy seed and plum (sweets)"
+   ],
+   "food_customs": "Bohemian cooking centres on roast pork, sauerkraut and dumplings and sauce dishes such as svickova. Moravian cooking leans on pork, goose, duck and game, with plum dumplings and wine. Moravian Wallachia is known for frgal, a large round cake. Kolace (filled pastries) mark celebrations nationwide.",
+   "sources": [
+    "https://scitani.gov.cz/ethnicity",
+    "https://csu.gov.cz/produkty/voice-of-national-minorities-can-be-heard-more-clearly-thanks-to-2021-census",
+    "https://rm.coe.int/6th-opinion-czechia-en/4880294c4c",
+    "https://en.wikipedia.org/wiki/Vietnamese_people_in_the_Czech_Republic",
+    "https://en.wikipedia.org/wiki/Polish_minority_in_the_Czech_Republic",
+    "https://en.wikipedia.org/wiki/Moravian_cuisine",
+    "https://www.visitczechia.com/en-us/news/2022/05/n-czech-regional-specialities",
+    "https://mzv.gov.cz/telaviv/en/culture/useful_links/czech_cuisine/index.html"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:czechs",
+   "country_id": "country:CZ",
+   "region_in_country": "Bohemia and nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:moravians",
+   "country_id": "country:CZ",
+   "region_in_country": "Moravia",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:slovaks",
+   "country_id": "country:CZ",
+   "region_in_country": "nationwide",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:CZ",
+   "region_in_country": "nationwide, esp. northern Bohemia and Ostrava",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:poles-zaolzie",
+   "country_id": "country:CZ",
+   "region_in_country": "Zaolzie (Karvina, Frydek-Mistek)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kinh",
+   "country_id": "country:CZ",
+   "region_in_country": "Prague, Cheb, border markets",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:CZ",
+   "region_in_country": "Prague, Brno",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans",
+   "country_id": "country:CZ",
+   "region_in_country": "Sudeten border regions",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks",
+   "country_id": "country:CZ",
+   "region_in_country": "Krnov, Ostrava",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:moravians",
+   "reason": "majority people in Czechia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:poles-zaolzie",
+   "reason": "minority people in Czechia",
+   "parent_id": "people:poles"
+  }
+ ]
+}

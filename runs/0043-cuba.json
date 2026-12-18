@@ -1,0 +1,116 @@
+{
+ "countries": [
+  {
+   "id": "country:CU",
+   "name": "Cuba",
+   "region": "Caribbean",
+   "staples": [
+    "rice",
+    "black and red beans",
+    "pork",
+    "root vegetables (yuca, malanga, boniato)",
+    "plantain",
+    "sugar",
+    "coffee"
+   ],
+   "key_flavours": [
+    "sofrito (garlic, onion, pepper)",
+    "sour orange (mojo)",
+    "cumin and oregano",
+    "sweet-savoury"
+   ],
+   "food_customs": "Rice and beans (moros y cristianos, congri) with roast pork, yuca con mojo and fried plantain form the core meal. Cuban cooking is largely Spanish-based (especially Canarian, Galician and Asturian immigration) with Taino, African and French-Haitian layers, and a Chinese-Cuban tradition in Havana's Barrio Chino.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cubans",
+    "https://minorityrights.org/communities/afro-cubans/",
+    "https://en.wikipedia.org/wiki/Chinese_Cubans",
+    "https://en.wikipedia.org/wiki/Spanish_immigration_to_Cuba",
+    "https://en.wikipedia.org/wiki/Cuban_cuisine",
+    "https://revista.drclas.harvard.edu/?p=18670",
+    "https://archivo.revistasexcelencias.com/excelencias-turisticas/fitcuba-2019/gastronomy/nuances-came-here-stay"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:cubans",
+   "country_id": "country:CU",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-cubans",
+   "country_id": "country:CU",
+   "region_in_country": "nationwide, esp. Havana and Oriente",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:han-cantonese",
+   "country_id": "country:CU",
+   "region_in_country": "Havana (Barrio Chino)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:canarians",
+   "country_id": "country:CU",
+   "region_in_country": "tobacco regions (Pinar del Rio), nationwide",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:galicians",
+   "country_id": "country:CU",
+   "region_in_country": "Havana",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:asturians",
+   "country_id": "country:CU",
+   "region_in_country": "Havana",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-haitians-cuban",
+   "country_id": "country:CU",
+   "region_in_country": "Guantanamo, Camaguey, Oriente",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:cubans",
+   "reason": "majority people in Cuba",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-cubans",
+   "reason": "minority people in Cuba"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:canarians",
+   "reason": "diaspora people in Cuba"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:asturians",
+   "reason": "diaspora people in Cuba"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-haitians-cuban",
+   "reason": "minority people in Cuba"
+  }
+ ]
+}

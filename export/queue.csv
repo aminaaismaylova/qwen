@@ -39,11 +39,11 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 38,COUNTRY,Comoros,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 39,COUNTRY,Congo (Republic of the Congo),seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 40,COUNTRY,Costa Rica,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
-41,COUNTRY,Cote d'Ivoire,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-42,COUNTRY,Croatia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-43,COUNTRY,Cuba,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-44,COUNTRY,Cyprus,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
-45,COUNTRY,Czechia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
+41,COUNTRY,Cote d'Ivoire,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+42,COUNTRY,Croatia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+43,COUNTRY,Cuba,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+44,COUNTRY,Cyprus,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
+45,COUNTRY,Czechia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 46,COUNTRY,Democratic Republic of the Congo,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
 47,COUNTRY,Denmark,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
 48,COUNTRY,Djibouti,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
@@ -620,3 +620,30 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1448,PEOPLE,people:georgians,parent entry (shared culture of its children),pending,2026-12-18T09:38:14+00:00,0,
 1450,PEOPLE,people:malays,parent entry (shared culture of its children),pending,2026-12-18T09:38:14+00:00,0,
 1454,PEOPLE,people:colombians,parent entry (shared culture of its children),pending,2026-12-18T09:38:14+00:00,0,
+1460,PEOPLE,people:akan-baoule,majority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,people:akan
+1461,PEOPLE,people:akan,parent entry (shared culture of its children),pending,2026-12-18T09:42:35+00:00,0,
+1462,PEOPLE,people:akan-agni,minority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,people:akan
+1464,PEOPLE,people:akan-abron,minority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,people:akan
+1466,PEOPLE,people:lagoon-peoples,minority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,1,people:akan
+1468,PEOPLE,people:bete,minority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,
+1469,PEOPLE,people:dan,minority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,
+1470,PEOPLE,people:gouro,minority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,
+1471,PEOPLE,people:malinke,minority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,
+1472,PEOPLE,people:kulango,minority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,
+1473,PEOPLE,people:croats-dalmatian,majority people in Croatia,pending,2026-12-18T09:42:35+00:00,0,people:croats
+1475,PEOPLE,people:croats-istrian,majority people in Croatia,pending,2026-12-18T09:42:35+00:00,0,people:croats
+1477,PEOPLE,people:croats-slavonian,majority people in Croatia,pending,2026-12-18T09:42:35+00:00,0,people:croats
+1479,PEOPLE,people:croats-zagorje,majority people in Croatia,pending,2026-12-18T09:42:35+00:00,0,people:croats
+1481,PEOPLE,people:italians-istrian,minority people in Croatia,pending,2026-12-18T09:42:35+00:00,0,people:italians
+1483,PEOPLE,people:rusyns-pannonian,minority people in Croatia,pending,2026-12-18T09:42:35+00:00,0,
+1484,PEOPLE,people:cubans,majority people in Cuba,pending,2026-12-18T09:42:35+00:00,1,
+1485,PEOPLE,people:afro-cubans,minority people in Cuba,pending,2026-12-18T09:42:35+00:00,0,
+1486,PEOPLE,people:canarians,diaspora people in Cuba,pending,2026-12-18T09:42:35+00:00,0,
+1487,PEOPLE,people:asturians,diaspora people in Cuba,pending,2026-12-18T09:42:35+00:00,0,
+1488,PEOPLE,people:afro-haitians-cuban,minority people in Cuba,pending,2026-12-18T09:42:35+00:00,0,
+1489,PEOPLE,people:greek-cypriots,majority people in Cyprus,pending,2026-12-18T09:42:35+00:00,0,
+1490,PEOPLE,people:turkish-cypriots,minority people in Cyprus,pending,2026-12-18T09:42:35+00:00,0,
+1491,PEOPLE,people:maronites-cypriot,minority people in Cyprus,pending,2026-12-18T09:42:35+00:00,0,
+1492,PEOPLE,people:latins-cypriot,minority people in Cyprus,pending,2026-12-18T09:42:35+00:00,0,
+1493,PEOPLE,people:moravians,majority people in Czechia,pending,2026-12-18T09:42:35+00:00,0,
+1494,PEOPLE,people:poles-zaolzie,minority people in Czechia,pending,2026-12-18T09:42:35+00:00,0,people:poles

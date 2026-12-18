@@ -1,0 +1,96 @@
+{
+ "countries": [
+  {
+   "id": "country:CY",
+   "name": "Cyprus",
+   "region": "Eastern Mediterranean",
+   "staples": [
+    "wheat bread",
+    "halloumi",
+    "pulses",
+    "olive oil",
+    "pork and lamb",
+    "bulgur",
+    "carob"
+   ],
+   "key_flavours": [
+    "mint",
+    "coriander seed",
+    "lemon",
+    "cinnamon",
+    "carob syrup"
+   ],
+   "food_customs": "Cypriot cuisine is shared by Greek Cypriots and Turkish Cypriots: halloumi, meze tables, slow-roasted kleftiko / firin kebab, koupepia / dolma and wild greens. Each community also has its own festival foods tied to the Orthodox and Muslim calendars. The Maronites of Kormakitis keep dishes such as shamamous carob pastry.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cypriot_cuisine",
+    "https://en.wikipedia.org/wiki/Maronite_Cypriots",
+    "https://cyprus-mail.com/2024/03/17/the-cypriot-village-with-a-language-of-its-own",
+    "https://www.cyprusfoodmuseum.com/en/sylloges/paradosiakes-syntages/shamamous",
+    "https://en.wikipedia.org/wiki/Armenian_Cypriots",
+    "https://publications.gov.cy/en/assets/user/publications/ARMENIANS/EN/Armenians_EN_2016.pdf"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:greek-cypriots",
+   "country_id": "country:CY",
+   "region_in_country": "south and nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turkish-cypriots",
+   "country_id": "country:CY",
+   "region_in_country": "north",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maronites-cypriot",
+   "country_id": "country:CY",
+   "region_in_country": "Nicosia; Kormakitis",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:CY",
+   "region_in_country": "Nicosia, Larnaca, Limassol",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:latins-cypriot",
+   "country_id": "country:CY",
+   "region_in_country": "Nicosia, Limassol",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:greek-cypriots",
+   "reason": "majority people in Cyprus"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:turkish-cypriots",
+   "reason": "minority people in Cyprus"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maronites-cypriot",
+   "reason": "minority people in Cyprus"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:latins-cypriot",
+   "reason": "minority people in Cyprus"
+  }
+ ]
+}

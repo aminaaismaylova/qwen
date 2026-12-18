@@ -1,0 +1,180 @@
+{
+ "countries": [
+  {
+   "id": "country:HR",
+   "name": "Croatia",
+   "region": "Southern Europe (Balkans / Adriatic)",
+   "staples": [
+    "wheat bread",
+    "potatoes",
+    "pork",
+    "fish and seafood (coast)",
+    "olive oil (coast)",
+    "maize",
+    "cheese"
+   ],
+   "key_flavours": [
+    "olive oil, garlic and herbs (Adriatic)",
+    "paprika (Slavonia)",
+    "truffle (Istria)",
+    "smoked and cured meats"
+   ],
+   "food_customs": "Croatian cooking is strongly regional: Dalmatian and Istrian kitchens are Mediterranean (olive oil, fish, peka slow-cooked under an iron bell, Istrian fuzi with truffles), Slavonia is Pannonian (paprika-rich kulen sausage, fis paprikas), and Zagorje is known for strukli, a boiled or baked cheese pastry on the UNESCO list.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2021_Croatian_census",
+    "https://en.wikipedia.org/wiki/Minority_languages_of_Croatia",
+    "https://en.wikipedia.org/wiki/Bosniaks_of_Croatia",
+    "https://en.wikipedia.org/wiki/Croatian_cuisine",
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes",
+    "https://www.greatbritishchefs.com/features/croatia-food-guide"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:croats",
+   "country_id": "country:HR",
+   "region_in_country": "nationwide",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:croats-dalmatian",
+   "country_id": "country:HR",
+   "region_in_country": "Dalmatia",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:croats-istrian",
+   "country_id": "country:HR",
+   "region_in_country": "Istria",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:croats-slavonian",
+   "country_id": "country:HR",
+   "region_in_country": "Slavonia",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:croats-zagorje",
+   "country_id": "country:HR",
+   "region_in_country": "Hrvatsko Zagorje",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:serbs",
+   "country_id": "country:HR",
+   "region_in_country": "Lika, Banovina, eastern Slavonia",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bosniaks",
+   "country_id": "country:HR",
+   "region_in_country": "Zagreb, Istria, Rijeka",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:HR",
+   "region_in_country": "Medimurje, Zagreb",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:albanians",
+   "country_id": "country:HR",
+   "region_in_country": "Zagreb, Istria; Arbanasi of Zadar",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians-istrian",
+   "country_id": "country:HR",
+   "region_in_country": "Istria, Rijeka, Dalmatia",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hungarians",
+   "country_id": "country:HR",
+   "region_in_country": "Baranja, eastern Slavonia",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:czechs",
+   "country_id": "country:HR",
+   "region_in_country": "Daruvar (Bjelovar-Bilogora)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:slovenes",
+   "country_id": "country:HR",
+   "region_in_country": "border regions, Zagreb",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:slovaks",
+   "country_id": "country:HR",
+   "region_in_country": "Slavonia (Nasice, Ilok)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:rusyns-pannonian",
+   "country_id": "country:HR",
+   "region_in_country": "eastern Slavonia (Petrovci)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:croats-dalmatian",
+   "reason": "majority people in Croatia",
+   "parent_id": "people:croats"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:croats-istrian",
+   "reason": "majority people in Croatia",
+   "parent_id": "people:croats"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:croats-slavonian",
+   "reason": "majority people in Croatia",
+   "parent_id": "people:croats"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:croats-zagorje",
+   "reason": "majority people in Croatia",
+   "parent_id": "people:croats"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:italians-istrian",
+   "reason": "minority people in Croatia",
+   "parent_id": "people:italians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rusyns-pannonian",
+   "reason": "minority people in Croatia"
+  }
+ ]
+}
