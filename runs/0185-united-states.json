@@ -1,0 +1,585 @@
+{
+ "countries": [
+  {
+   "id": "country:US",
+   "name": "United States",
+   "region": "North America",
+   "staples": [
+    "wheat (bread)",
+    "maize (cornbread, grits, tortillas)",
+    "beef",
+    "pork",
+    "chicken",
+    "potatoes",
+    "rice (South, Louisiana, Hawai'i)",
+    "beans"
+   ],
+   "key_flavours": [
+    "smoke and barbecue",
+    "chile (Southwest)",
+    "sweet-savoury",
+    "butter and cream",
+    "hot sauce",
+    "Cajun and Creole spice",
+    "soy and shoyu (Hawai'i)"
+   ],
+   "food_customs": "Food is organised by region and community rather than one national cuisine: Indigenous foodways (corn, beans and squash, wild rice, salmon, bison, poi, akutaq), African American and Southern cooking, Louisiana Creole and Cajun, Pennsylvania Dutch, New Mexican chile cuisine, Tex-Mex, and the cooking of many immigrant communities. Shared national feasts include Thanksgiving (turkey, stuffing, cranberry, pie) and the Fourth of July cookout. Puerto Rico, Guam and American Samoa are US territories with their own peoples and cuisines. 570+ federally recognised tribes.",
+   "sources": [
+    "https://www.census.gov/library/stories/2023/09/2020-census-dhc-a-race-overview.html",
+    "https://www.census.gov/newsroom/press-releases/2023/2020-census-detailed-dhc-file-a.html",
+    "https://www.census.gov/library/stories/2022/05/aanhpi-population-diverse-geographically-dispersed.html",
+    "https://cdc.gov/diabetes-ndwp/media/Part_V-Traditional_Foods_in_Native-_America_508tagged.pdf",
+    "https://ruralhealth.und.edu/projects/nrcnaa/pdf/cookbook.pdf",
+    "https://food.ebci-nsn.gov/cherokee-foodways/",
+    "https://guampedia.com/?p=7804",
+    "https://en.wikipedia.com/wiki/Asian_Americans_in_California",
+    "https://www.pewresearch.org/short-reads/2023/05/23/71-of-asian-restaurants-in-the-u-s-serve-chinese-japanese-or-thai-food/",
+    "https://www.chowhound.com/1930493/tarpon-springs-greek-food/",
+    "https://newengland.com/?p=1529194",
+    "https://www.michigan.org/article/trip-idea/global-cuisine-eat-around-world-detroit",
+    "https://religionsmn.carleton.edu/exhibits/show/hmong-religiosity/history-of-the-hmong-diaspora/hmong--in-st--paul/hmongtown-marketplace",
+    "https://guam.stripes.com/food-drink/a-fiesta-of-culture-in-guam's-traditional-foods.html",
+    "https://en.wikipedia.org/wiki/List_of_regional_dishes_of_the_United_States",
+    "https://en.wikipedia.org/wiki/Soul_food",
+    "https://en.wikipedia.org/wiki/Gullah",
+    "https://en.wikipedia.org/wiki/Louisiana_Creole_cuisine",
+    "https://en.wikipedia.org/wiki/Cajun_cuisine",
+    "https://en.wikipedia.org/wiki/Pennsylvania_Dutch_cuisine",
+    "https://en.wikipedia.org/wiki/Tex-Mex",
+    "https://en.wikipedia.org/wiki/New_Mexican_cuisine",
+    "https://en.wikipedia.org/wiki/Appalachian_cuisine",
+    "https://en.wikipedia.org/wiki/Puerto_Rican_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:dine",
+   "country_id": "country:US",
+   "region_in_country": "Navajo Nation (Arizona, New Mexico, Utah)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pueblo-peoples",
+   "country_id": "country:US",
+   "region_in_country": "New Mexico and Arizona (Hopi, Zuni, Rio Grande Pueblos)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cherokee",
+   "country_id": "country:US",
+   "region_in_country": "Oklahoma (Cherokee Nation, UKB) and western North Carolina (Eastern Band)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lakota",
+   "country_id": "country:US",
+   "region_in_country": "South and North Dakota (Pine Ridge, Rosebud, Standing Rock)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dakota",
+   "country_id": "country:US",
+   "region_in_country": "Minnesota and the Dakotas",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mandan-hidatsa-arikara",
+   "country_id": "country:US",
+   "region_in_country": "Fort Berthold, North Dakota",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:anishinaabe",
+   "country_id": "country:US",
+   "region_in_country": "Great Lakes: Minnesota, Wisconsin, Michigan (Ojibwe, Odawa, Potawatomi)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:haudenosaunee",
+   "country_id": "country:US",
+   "region_in_country": "New York State (Seneca, Onondaga, Mohawk, Oneida, Cayuga, Tuscarora)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:muscogee",
+   "country_id": "country:US",
+   "region_in_country": "Oklahoma and Alabama (Muscogee Creek Nation, Poarch Band)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:choctaw",
+   "country_id": "country:US",
+   "region_in_country": "Oklahoma and Mississippi",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:apache",
+   "country_id": "country:US",
+   "region_in_country": "Arizona, New Mexico and Oklahoma",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tlingit",
+   "country_id": "country:US",
+   "region_in_country": "Southeast Alaska",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:yupik-central",
+   "country_id": "country:US",
+   "region_in_country": "Western Alaska (Yukon–Kuskokwim delta)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:inupiat",
+   "country_id": "country:US",
+   "region_in_country": "Northern and northwestern Alaska",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kanaka-maoli",
+   "country_id": "country:US",
+   "region_in_country": "Hawai'i",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chamorro",
+   "country_id": "country:US",
+   "region_in_country": "Guam and the Northern Mariana Islands (US territories)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:samoans",
+   "country_id": "country:US",
+   "region_in_country": "American Samoa (US territory) and Hawai'i, California",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:african-americans",
+   "country_id": "country:US",
+   "region_in_country": "Whole country; historic heartland in the South",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gullah-geechee",
+   "country_id": "country:US",
+   "region_in_country": "Sea Islands and Lowcountry of South Carolina, Georgia, northern Florida",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:creoles-louisiana",
+   "country_id": "country:US",
+   "region_in_country": "New Orleans and southern Louisiana",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cajuns",
+   "country_id": "country:US",
+   "region_in_country": "Acadiana, southern Louisiana",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pennsylvania-dutch",
+   "country_id": "country:US",
+   "region_in_country": "Southeastern Pennsylvania, Ohio, Indiana (incl. Amish and Mennonites)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:appalachians",
+   "country_id": "country:US",
+   "region_in_country": "Appalachian mountains (West Virginia, Kentucky, Tennessee, North Carolina)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:americans-southern",
+   "country_id": "country:US",
+   "region_in_country": "Southern states",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hispanos",
+   "country_id": "country:US",
+   "region_in_country": "Northern New Mexico and southern Colorado",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tejanos",
+   "country_id": "country:US",
+   "region_in_country": "Texas",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mexican-americans",
+   "country_id": "country:US",
+   "region_in_country": "Southwest, California, Texas, Chicago and nationwide",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:puerto-ricans",
+   "country_id": "country:US",
+   "region_in_country": "Puerto Rico (US territory); New York, Florida and the Northeast",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:english",
+   "country_id": "country:US",
+   "region_in_country": "Whole country (largest reported ancestry)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans",
+   "country_id": "country:US",
+   "region_in_country": "Midwest, Pennsylvania and Texas Hill Country",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:irish",
+   "country_id": "country:US",
+   "region_in_country": "Northeast and Midwest cities",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:US",
+   "region_in_country": "Northeast cities (New York, Philadelphia, Boston), Chicago",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:US",
+   "region_in_country": "Chicago, Detroit, Buffalo, the Northeast",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:norwegians",
+   "country_id": "country:US",
+   "region_in_country": "Upper Midwest (Minnesota, Wisconsin, North Dakota)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:swedes",
+   "country_id": "country:US",
+   "region_in_country": "Upper Midwest (Minnesota, Illinois)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:US",
+   "region_in_country": "New York and major cities",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks",
+   "country_id": "country:US",
+   "region_in_country": "Chicago, New York (Astoria), Tarpon Springs",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:US",
+   "region_in_country": "New England (Fall River, New Bedford) and California; mainly Azorean",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cubans",
+   "country_id": "country:US",
+   "region_in_country": "South Florida (Miami)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dominicans-dr",
+   "country_id": "country:US",
+   "region_in_country": "New York (Washington Heights), New Jersey, Massachusetts",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:salvadorans",
+   "country_id": "country:US",
+   "region_in_country": "Los Angeles, Washington DC area, Houston",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-americans",
+   "country_id": "country:US",
+   "region_in_country": "San Francisco, New York, Los Angeles and nationwide",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indian-americans",
+   "country_id": "country:US",
+   "region_in_country": "New Jersey, California, Texas and nationwide (Gujarati, Punjabi, Telugu and others)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:filipinos",
+   "country_id": "country:US",
+   "region_in_country": "California, Hawai'i and nationwide",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:vietnamese",
+   "country_id": "country:US",
+   "region_in_country": "California (Orange County, San Jose), Texas, Louisiana",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:koreans",
+   "country_id": "country:US",
+   "region_in_country": "Los Angeles Koreatown, New York and New Jersey",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nikkei-americans",
+   "country_id": "country:US",
+   "region_in_country": "Hawai'i, California, Pacific Northwest",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:US",
+   "region_in_country": "Michigan (Dearborn), Northeast and nationwide",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:persians",
+   "country_id": "country:US",
+   "region_in_country": "Los Angeles and California",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arabs-yemeni",
+   "country_id": "country:US",
+   "region_in_country": "Dearborn and Hamtramck, Michigan; New York",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:US",
+   "region_in_country": "Glendale and Los Angeles, Boston area, Fresno",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:haitians",
+   "country_id": "country:US",
+   "region_in_country": "Miami and New York",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:hmong",
+   "country_id": "country:US",
+   "region_in_country": "Minnesota, Wisconsin, California (since 1975)",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:dine",
+   "reason": "indigenous people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pueblo-peoples",
+   "reason": "indigenous people in United States",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:cherokee",
+   "reason": "indigenous people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lakota",
+   "reason": "indigenous people in United States",
+   "parent_id": "people:oceti-sakowin"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dakota",
+   "reason": "indigenous people in United States",
+   "parent_id": "people:oceti-sakowin"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mandan-hidatsa-arikara",
+   "reason": "indigenous people in United States",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:muscogee",
+   "reason": "indigenous people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:choctaw",
+   "reason": "indigenous people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:apache",
+   "reason": "indigenous people in United States",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tlingit",
+   "reason": "indigenous people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yupik-central",
+   "reason": "indigenous people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:inupiat",
+   "reason": "indigenous people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kanaka-maoli",
+   "reason": "indigenous people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chamorro",
+   "reason": "indigenous people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:african-americans",
+   "reason": "majority people in United States",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gullah-geechee",
+   "reason": "minority people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:creoles-louisiana",
+   "reason": "minority people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:cajuns",
+   "reason": "minority people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pennsylvania-dutch",
+   "reason": "minority people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:appalachians",
+   "reason": "minority people in United States",
+   "parent_id": "people:americans-southern"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:americans-southern",
+   "reason": "majority people in United States",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hispanos",
+   "reason": "minority people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tejanos",
+   "reason": "minority people in United States",
+   "parent_id": "people:mexican-americans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mexican-americans",
+   "reason": "diaspora people in United States",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:puerto-ricans",
+   "reason": "majority people in United States"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-americans",
+   "reason": "diaspora people in United States",
+   "parent_id": "people:han"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indian-americans",
+   "reason": "diaspora people in United States",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nikkei-americans",
+   "reason": "diaspora people in United States"
+  }
+ ]
+}

@@ -2147,3 +2147,56 @@ people:ashkali,country:XK,"Ferizaj, Pristina, Fushë Kosovë (self-identified)",
 people:balkan-egyptians,country:XK,"Gjakova, Peja (self-identified)",minority,source
 people:gorani,country:XK,Gora (Dragash municipality),indigenous,source
 people:roma,country:XK,"Prizren, Mitrovica and across Kosovo",minority,source
+people:dine,country:US,"Navajo Nation (Arizona, New Mexico, Utah)",indigenous,source
+people:pueblo-peoples,country:US,"New Mexico and Arizona (Hopi, Zuni, Rio Grande Pueblos)",indigenous,source
+people:cherokee,country:US,"Oklahoma (Cherokee Nation, UKB) and western North Carolina (Eastern Band)",indigenous,source
+people:lakota,country:US,"South and North Dakota (Pine Ridge, Rosebud, Standing Rock)",indigenous,source
+people:dakota,country:US,Minnesota and the Dakotas,indigenous,source
+people:mandan-hidatsa-arikara,country:US,"Fort Berthold, North Dakota",indigenous,source
+people:anishinaabe,country:US,"Great Lakes: Minnesota, Wisconsin, Michigan (Ojibwe, Odawa, Potawatomi)",indigenous,source
+people:haudenosaunee,country:US,"New York State (Seneca, Onondaga, Mohawk, Oneida, Cayuga, Tuscarora)",indigenous,source
+people:muscogee,country:US,"Oklahoma and Alabama (Muscogee Creek Nation, Poarch Band)",indigenous,general_knowledge
+people:choctaw,country:US,Oklahoma and Mississippi,indigenous,general_knowledge
+people:apache,country:US,"Arizona, New Mexico and Oklahoma",indigenous,general_knowledge
+people:tlingit,country:US,Southeast Alaska,indigenous,general_knowledge
+people:yupik-central,country:US,Western Alaska (Yukon–Kuskokwim delta),indigenous,source
+people:inupiat,country:US,Northern and northwestern Alaska,indigenous,source
+people:kanaka-maoli,country:US,Hawai'i,indigenous,source
+people:chamorro,country:US,Guam and the Northern Mariana Islands (US territories),indigenous,source
+people:samoans,country:US,"American Samoa (US territory) and Hawai'i, California",indigenous,source
+people:african-americans,country:US,Whole country; historic heartland in the South,majority,source
+people:gullah-geechee,country:US,"Sea Islands and Lowcountry of South Carolina, Georgia, northern Florida",minority,source
+people:creoles-louisiana,country:US,New Orleans and southern Louisiana,minority,source
+people:cajuns,country:US,"Acadiana, southern Louisiana",minority,source
+people:pennsylvania-dutch,country:US,"Southeastern Pennsylvania, Ohio, Indiana (incl. Amish and Mennonites)",minority,source
+people:appalachians,country:US,"Appalachian mountains (West Virginia, Kentucky, Tennessee, North Carolina)",minority,source
+people:americans-southern,country:US,Southern states,majority,source
+people:hispanos,country:US,Northern New Mexico and southern Colorado,minority,source
+people:tejanos,country:US,Texas,minority,source
+people:mexican-americans,country:US,"Southwest, California, Texas, Chicago and nationwide",diaspora,source
+people:puerto-ricans,country:US,"Puerto Rico (US territory); New York, Florida and the Northeast",majority,source
+people:english,country:US,Whole country (largest reported ancestry),diaspora,source
+people:germans,country:US,"Midwest, Pennsylvania and Texas Hill Country",diaspora,source
+people:irish,country:US,Northeast and Midwest cities,diaspora,source
+people:italians,country:US,"Northeast cities (New York, Philadelphia, Boston), Chicago",diaspora,source
+people:poles,country:US,"Chicago, Detroit, Buffalo, the Northeast",diaspora,source
+people:norwegians,country:US,"Upper Midwest (Minnesota, Wisconsin, North Dakota)",diaspora,general_knowledge
+people:swedes,country:US,"Upper Midwest (Minnesota, Illinois)",diaspora,general_knowledge
+people:jews-ashkenazi,country:US,New York and major cities,diaspora,source
+people:greeks,country:US,"Chicago, New York (Astoria), Tarpon Springs",diaspora,source
+people:portuguese,country:US,"New England (Fall River, New Bedford) and California; mainly Azorean",diaspora,source
+people:cubans,country:US,South Florida (Miami),diaspora,source
+people:dominicans-dr,country:US,"New York (Washington Heights), New Jersey, Massachusetts",diaspora,source
+people:salvadorans,country:US,"Los Angeles, Washington DC area, Houston",diaspora,source
+people:chinese-americans,country:US,"San Francisco, New York, Los Angeles and nationwide",diaspora,source
+people:indian-americans,country:US,"New Jersey, California, Texas and nationwide (Gujarati, Punjabi, Telugu and others)",diaspora,source
+people:filipinos,country:US,"California, Hawai'i and nationwide",diaspora,source
+people:vietnamese,country:US,"California (Orange County, San Jose), Texas, Louisiana",diaspora,source
+people:koreans,country:US,"Los Angeles Koreatown, New York and New Jersey",diaspora,source
+people:nikkei-americans,country:US,"Hawai'i, California, Pacific Northwest",diaspora,general_knowledge
+people:lebanese,country:US,"Michigan (Dearborn), Northeast and nationwide",diaspora,source
+people:persians,country:US,Los Angeles and California,diaspora,source
+people:arabs-yemeni,country:US,"Dearborn and Hamtramck, Michigan; New York",diaspora,source
+people:armenians,country:US,"Glendale and Los Angeles, Boston area, Fresno",diaspora,general_knowledge
+people:haitians,country:US,Miami and New York,diaspora,general_knowledge
+people:hmong,country:US,"Minnesota, Wisconsin, California (since 1975)",diaspora,source
