@@ -666,3 +666,24 @@ people:belarusians,country:EE,"Tallinn, Ida-Viru",minority,source
 people:finns,country:EE,Tallinn,minority,source
 people:setos,country:EE,Setomaa (south-east),indigenous,source
 people:russians-old-believers,country:EE,western shore of Lake Peipus,minority,general_knowledge
+people:luba,country:CD,Kasai and Katanga,majority,source
+people:mongo,country:CD,"central basin (Equateur, Tshuapa)",majority,source
+people:bakongo,country:CD,"Kongo Central, Kinshasa",majority,source
+people:mangbetu,country:CD,Haut-Uele,minority,source
+people:zande,country:CD,"Bas-Uele, Haut-Uele",minority,source
+people:ngbaka,country:CD,Sud-Ubangi,minority,source
+people:ngbandi,country:CD,Nord-Ubangi,minority,source
+people:tetela,country:CD,"Sankuru, Maniema",minority,source
+people:lunda,country:CD,"Lualaba, south Katanga",minority,source
+people:chokwe,country:CD,"Kwango, Katanga, Kasai",minority,source
+people:yaka,country:CD,Kwango,minority,source
+people:teke,country:CD,Plateaux near Kinshasa,minority,general_knowledge
+people:shi,country:CD,South Kivu (Bukavu),minority,source
+people:lega,country:CD,"Maniema, South Kivu",minority,source
+people:nande,country:CD,"North Kivu (Butembo, Beni)",minority,source
+people:hunde,country:CD,North Kivu (Masisi),minority,source
+people:nyanga,country:CD,North Kivu (Walikale),minority,source
+people:twa,country:CD,"Kivu, Tanganyika, Equateur",indigenous,source
+people:mbuti,country:CD,Ituri forest,indigenous,source
+people:greeks,country:CD,"Kinshasa, Lubumbashi",diaspora,source
+people:lebanese,country:CD,Kinshasa (Gombe),diaspora,source

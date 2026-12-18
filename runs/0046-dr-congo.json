@@ -1,0 +1,254 @@
+{
+ "countries": [
+  {
+   "id": "country:CD",
+   "name": "Democratic Republic of the Congo",
+   "region": "Central Africa",
+   "staples": [
+    "cassava (fufu, chikwangue)",
+    "cassava leaves (pondu / saka-saka)",
+    "plantain",
+    "rice",
+    "maize (south-east)",
+    "fish (fresh and smoked)",
+    "palm oil"
+   ],
+   "key_flavours": [
+    "palm nut (moambe)",
+    "smoked and salted fish",
+    "chili (pili-pili)",
+    "peanut",
+    "bitter leaves"
+   ],
+   "food_customs": "Moambe (chicken in palm-nut sauce) is often called the national dish, with fufu or chikwangue (fermented cassava bread) and pondu (pounded cassava leaves). Liboke means fish or meat steamed in banana-leaf parcels over coals. The west cooks with palm oil; the east, with goat and highland crops. Forest peoples such as the Mbuti and Twa gather honey, game and wild plants.",
+   "sources": [
+    "https://minorityrights.org/country/democratic-republic-of-the-congo/",
+    "https://iwgia.org/en/democratic-republic-of-congo/5350-iw-2024-drc.html",
+    "https://www.cia.gov/the-world-factbook/about/archives/2022/countries/congo-democratic-republic-of-the/summaries",
+    "https://www.worldatlas.com/articles/ethnic-groups-in-the-democratic-republic-of-the-congo-congo-kinshasa.html",
+    "https://english.congovirtuel.com/?p=60",
+    "https://joshuaproject.net/countries/cg?o=desc",
+    "https://www.refworld.org/node/60735",
+    "https://en.wikipedia.org/wiki/Greeks_in_the_Democratic_Republic_of_the_Congo",
+    "https://en.wikipedia.org/wiki/Congolese_cuisine",
+    "https://www.remitly.com/blog/en-au/food/national-dish-of-democratic-republic-of-the-congo"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:luba",
+   "country_id": "country:CD",
+   "region_in_country": "Kasai and Katanga",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mongo",
+   "country_id": "country:CD",
+   "region_in_country": "central basin (Equateur, Tshuapa)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bakongo",
+   "country_id": "country:CD",
+   "region_in_country": "Kongo Central, Kinshasa",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mangbetu",
+   "country_id": "country:CD",
+   "region_in_country": "Haut-Uele",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:zande",
+   "country_id": "country:CD",
+   "region_in_country": "Bas-Uele, Haut-Uele",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ngbaka",
+   "country_id": "country:CD",
+   "region_in_country": "Sud-Ubangi",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ngbandi",
+   "country_id": "country:CD",
+   "region_in_country": "Nord-Ubangi",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tetela",
+   "country_id": "country:CD",
+   "region_in_country": "Sankuru, Maniema",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lunda",
+   "country_id": "country:CD",
+   "region_in_country": "Lualaba, south Katanga",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chokwe",
+   "country_id": "country:CD",
+   "region_in_country": "Kwango, Katanga, Kasai",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yaka",
+   "country_id": "country:CD",
+   "region_in_country": "Kwango",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:teke",
+   "country_id": "country:CD",
+   "region_in_country": "Plateaux near Kinshasa",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:shi",
+   "country_id": "country:CD",
+   "region_in_country": "South Kivu (Bukavu)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lega",
+   "country_id": "country:CD",
+   "region_in_country": "Maniema, South Kivu",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nande",
+   "country_id": "country:CD",
+   "region_in_country": "North Kivu (Butembo, Beni)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hunde",
+   "country_id": "country:CD",
+   "region_in_country": "North Kivu (Masisi)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nyanga",
+   "country_id": "country:CD",
+   "region_in_country": "North Kivu (Walikale)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:twa",
+   "country_id": "country:CD",
+   "region_in_country": "Kivu, Tanganyika, Equateur",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mbuti",
+   "country_id": "country:CD",
+   "region_in_country": "Ituri forest",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:greeks",
+   "country_id": "country:CD",
+   "region_in_country": "Kinshasa, Lubumbashi",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:CD",
+   "region_in_country": "Kinshasa (Gombe)",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:luba",
+   "reason": "majority people in Democratic Republic of the Congo",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mongo",
+   "reason": "majority people in Democratic Republic of the Congo",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mangbetu",
+   "reason": "minority people in Democratic Republic of the Congo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ngbandi",
+   "reason": "minority people in Democratic Republic of the Congo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tetela",
+   "reason": "minority people in Democratic Republic of the Congo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yaka",
+   "reason": "minority people in Democratic Republic of the Congo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:shi",
+   "reason": "minority people in Democratic Republic of the Congo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lega",
+   "reason": "minority people in Democratic Republic of the Congo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nande",
+   "reason": "minority people in Democratic Republic of the Congo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hunde",
+   "reason": "minority people in Democratic Republic of the Congo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nyanga",
+   "reason": "minority people in Democratic Republic of the Congo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mbuti",
+   "reason": "indigenous people in Democratic Republic of the Congo"
+  }
+ ]
+}

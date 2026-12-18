@@ -10,3 +10,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 4 | Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Canada, Central African Republic, Chad, Chile, China, Colombia, Comoros, Congo (Republic of the Congo), Costa Rica | 314 | 50 | 16% | after fix-04 re-check (was 33% before) |
 | 5 | Cote d'Ivoire, Croatia, Cuba, Cyprus, Czechia | 51 | 4 | 8% | short batch: stopped before DR Congo |
 | 6 | Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia | 71 | 6 | 8% |  |
+| 7 | Democratic Republic of the Congo | 21 | 1 | 5% | held: Banyamulenge, Banyarwanda, Hema, Lendu (awaiting decision) |
