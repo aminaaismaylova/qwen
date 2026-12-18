@@ -4,11 +4,11 @@ id,mode,item,reason,status,added_at
 3,COUNTRY,Algeria,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
 4,COUNTRY,Andorra,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
 5,COUNTRY,Angola,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
-6,COUNTRY,Antigua and Barbuda,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-7,COUNTRY,Argentina,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-8,COUNTRY,Armenia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-9,COUNTRY,Australia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
-10,COUNTRY,Austria,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
+6,COUNTRY,Antigua and Barbuda,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
+7,COUNTRY,Argentina,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
+8,COUNTRY,Armenia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
+9,COUNTRY,Australia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
+10,COUNTRY,Austria,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00
 11,COUNTRY,Azerbaijan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
 12,COUNTRY,Bahamas,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
 13,COUNTRY,Bahrain,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00
@@ -244,3 +244,53 @@ id,mode,item,reason,status,added_at
 243,PEOPLE,people:herero,pastoral people of south-west Angola,pending,2026-12-18T09:09:01+00:00
 244,PEOPLE,people:san,Indigenous Khoisan people of southern Angola,pending,2026-12-18T09:09:01+00:00
 245,PEOPLE,people:mesticos-angolan,Creole urban community of Angola,pending,2026-12-18T09:09:01+00:00
+442,PEOPLE,people:afro-antiguans-barbudans,majority people of Antigua and Barbuda,pending,2026-12-18T09:15:23+00:00
+443,PEOPLE,people:lebanese,Lebanese diaspora (Antigua),pending,2026-12-18T09:15:23+00:00
+444,PEOPLE,people:syrians,Syrian diaspora (Antigua),pending,2026-12-18T09:15:23+00:00
+445,PEOPLE,people:dominicans-dr,Dominican (Dominican Republic) community in Antigua,pending,2026-12-18T09:15:23+00:00
+446,PEOPLE,people:guyanese,Guyanese community in Antigua,pending,2026-12-18T09:15:23+00:00
+447,PEOPLE,people:argentines,majority people of Argentina,pending,2026-12-18T09:15:23+00:00
+448,PEOPLE,people:mapuche,largest Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
+449,PEOPLE,people:guarani,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
+450,PEOPLE,people:diaguita,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
+451,PEOPLE,people:qom,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
+452,PEOPLE,people:kolla,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
+453,PEOPLE,people:wichi,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
+454,PEOPLE,people:quechua,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
+455,PEOPLE,people:mocovi,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
+456,PEOPLE,people:huarpe,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00
+457,PEOPLE,people:tehuelche,Indigenous people of Patagonia,pending,2026-12-18T09:15:23+00:00
+458,PEOPLE,people:italians,major diaspora in Argentina,pending,2026-12-18T09:15:23+00:00
+459,PEOPLE,people:galicians,major Spanish-origin diaspora in Argentina,pending,2026-12-18T09:15:23+00:00
+460,PEOPLE,people:germans-volga,Volga German colonies in Argentina,pending,2026-12-18T09:15:23+00:00
+461,PEOPLE,people:welsh-patagonian,Welsh settlement in Chubut,pending,2026-12-18T09:15:23+00:00
+462,PEOPLE,people:jews-ashkenazi,largest Jewish community in Latin America,pending,2026-12-18T09:15:23+00:00
+463,PEOPLE,people:armenians,Armenian community in Argentina,pending,2026-12-18T09:15:23+00:00
+464,PEOPLE,people:paraguayans,large Paraguayan community in Argentina,pending,2026-12-18T09:15:23+00:00
+465,PEOPLE,people:yazidis,largest minority of Armenia,pending,2026-12-18T09:15:23+00:00
+466,PEOPLE,people:russians,minority in Armenia,pending,2026-12-18T09:15:23+00:00
+467,PEOPLE,people:molokans,Russian Spiritual Christian villages in Armenia,pending,2026-12-18T09:15:23+00:00
+468,PEOPLE,people:assyrians,Assyrian villages in Armenia,pending,2026-12-18T09:15:23+00:00
+469,PEOPLE,people:kurds-kurmanji,Kurdish minority in Armenia,pending,2026-12-18T09:15:23+00:00
+470,PEOPLE,people:ukrainians,minority in Armenia,pending,2026-12-18T09:15:23+00:00
+471,PEOPLE,people:greeks-pontic,Pontic Greek community in Armenia,pending,2026-12-18T09:15:23+00:00
+472,PEOPLE,people:aboriginal-australians,Indigenous peoples of Australia (umbrella; split into nations later if sources allow),pending,2026-12-18T09:15:23+00:00
+473,PEOPLE,people:torres-strait-islanders,Indigenous people of the Torres Strait,pending,2026-12-18T09:15:23+00:00
+474,PEOPLE,people:anglo-australians,majority population of Australia,pending,2026-12-18T09:15:23+00:00
+475,PEOPLE,people:han-cantonese,Chinese diaspora in Australia,pending,2026-12-18T09:15:23+00:00
+476,PEOPLE,people:punjabis,Punjabi community in Australia,pending,2026-12-18T09:15:23+00:00
+477,PEOPLE,people:kinh,Vietnamese community in Australia,pending,2026-12-18T09:15:23+00:00
+478,PEOPLE,people:maltese,Maltese community in Australia,pending,2026-12-18T09:15:23+00:00
+479,PEOPLE,people:filipinos-tagalog,Filipino community in Australia,pending,2026-12-18T09:15:23+00:00
+480,PEOPLE,people:austrians,majority people of Austria,pending,2026-12-18T09:15:23+00:00
+481,PEOPLE,people:croats-burgenland,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00
+482,PEOPLE,people:slovenes,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00
+483,PEOPLE,people:hungarians,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00
+484,PEOPLE,people:czechs,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00
+485,PEOPLE,people:slovaks,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00
+486,PEOPLE,people:roma-burgenland,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00
+487,PEOPLE,people:yenish,"Yenish community (Tyrol, Vorarlberg)",pending,2026-12-18T09:15:23+00:00
+488,PEOPLE,people:germans,largest foreign group in Austria,pending,2026-12-18T09:15:23+00:00
+489,PEOPLE,people:turks,long-standing diaspora in Austria,pending,2026-12-18T09:15:23+00:00
+490,PEOPLE,people:croats,Croat community in Austria,pending,2026-12-18T09:15:23+00:00
+491,PEOPLE,people:romanians,large community in Austria,pending,2026-12-18T09:15:23+00:00

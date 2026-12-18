@@ -1,0 +1,26 @@
+{
+ "countries": [{
+  "id": "country:AG", "name": "Antigua and Barbuda", "region": "Caribbean (Leeward Islands)",
+  "staples": ["cornmeal (fungee)", "okra", "salt fish", "fresh fish and lobster", "aubergine, spinach, pumpkin", "rice", "sweet potato", "Antigua black pineapple"],
+  "key_flavours": ["thyme", "scotch bonnet pepper", "garlic", "onion", "salted meat and fish"],
+  "food_customs": "The national dish is fungee (cornmeal and okra, turned into a firm mound, related to West African staples) and pepperpot (a stew of greens, vegetables and salted meat or fish). Ducana and saltfish is a classic Saturday or Sunday meal. Cooking is rooted in the African heritage of the majority, with Portuguese, Lebanese/Syrian and more recent Dominican and Guyanese layers."
+  ,"sources": ["https://en.wikipedia.org/wiki/Ethnicity_in_Antigua_and_Barbuda", "https://en.wikipedia.org/wiki/Antigua_and_Barbuda_cuisine", "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/antiguans-and-barbudans"]
+ }],
+ "peoples": [],
+ "people_country": [
+  {"people_id": "people:afro-antiguans-barbudans", "country_id": "country:AG", "region_in_country": "both islands; c. 87% (2011 census)", "type": "majority"},
+  {"people_id": "people:portuguese", "country_id": "country:AG", "region_in_country": "Antigua, Madeiran-origin community since 19th century", "type": "diaspora"},
+  {"people_id": "people:lebanese", "country_id": "country:AG", "region_in_country": "St John's, Syrian-Lebanese merchant community since c. 1900", "type": "diaspora"},
+  {"people_id": "people:syrians", "country_id": "country:AG", "region_in_country": "St John's, Syrian-Lebanese merchant community since c. 1900", "type": "diaspora"},
+  {"people_id": "people:dominicans-dr", "country_id": "country:AG", "region_in_country": "Antigua, recent decades", "type": "diaspora"},
+  {"people_id": "people:guyanese", "country_id": "country:AG", "region_in_country": "Antigua, recent decades", "type": "diaspora"}
+ ],
+ "dishes": [], "variants": [],
+ "new_queue": [
+  {"mode": "PEOPLE", "item": "people:afro-antiguans-barbudans", "reason": "majority people of Antigua and Barbuda"},
+  {"mode": "PEOPLE", "item": "people:lebanese", "reason": "Lebanese diaspora (Antigua)"},
+  {"mode": "PEOPLE", "item": "people:syrians", "reason": "Syrian diaspora (Antigua)"},
+  {"mode": "PEOPLE", "item": "people:dominicans-dr", "reason": "Dominican (Dominican Republic) community in Antigua"},
+  {"mode": "PEOPLE", "item": "people:guyanese", "reason": "Guyanese community in Antigua"}
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "countries": [{
+  "id": "country:AM", "name": "Armenia", "region": "Western Asia (South Caucasus)",
+  "staples": ["lavash (thin flatbread)", "wheat and bulgur", "lamb, pork, beef, chicken", "yogurt (matsun) and cheese", "fresh herbs", "aubergine, peppers, tomatoes", "apricots and other fruit", "lentils and beans"],
+  "key_flavours": ["fresh herbs (tarragon, coriander, dill, basil, mint)", "garlic", "matsun (yogurt)", "dried fruit", "sumac", "red pepper"],
+  "food_customs": "Lavash accompanies almost every meal; its making is on UNESCO's intangible heritage list. Khorovats (grilled meat) is the centrepiece of feasts and gatherings; harissa (slow-cooked wheat and meat porridge) is held by many as a national dish and served at Easter. Dolma (stuffed vine and cabbage leaves) is celebrated at the annual Uduli festival. Bulgur is often preferred over rice. Tables are laid with plates of fresh herbs, cheese and lavash, with long toasts led by a tamada."
+  ,"sources": ["https://en.wikipedia.org/wiki/Armenian_cuisine", "https://armenia.travel/things-to-do/armenian-cuisine/", "https://www.wanderlust.co.uk/content/best-traditional-armenian-food/", "https://en.wikipedia.org/wiki/Ethnic_minorities_in_Armenia", "https://www.refworld.org/docid/49749d60c.html"]
+ }],
+ "peoples": [],
+ "people_country": [
+  {"people_id": "people:armenians", "country_id": "country:AM", "region_in_country": "nationwide", "type": "majority"},
+  {"people_id": "people:yazidis", "country_id": "country:AM", "region_in_country": "Aragatsotn, Armavir; c. 31,000 (2022)", "type": "minority"},
+  {"people_id": "people:russians", "country_id": "country:AM", "region_in_country": "Yerevan and towns; 14,074 (2022)", "type": "minority"},
+  {"people_id": "people:molokans", "country_id": "country:AM", "region_in_country": "Lori and Tavush villages (Fioletovo, Lermontovo)", "type": "minority"},
+  {"people_id": "people:assyrians", "country_id": "country:AM", "region_in_country": "Ararat valley villages (Verin Dvin, Dimitrov, Arzni); c. 2,755 (2022)", "type": "minority"},
+  {"people_id": "people:kurds-kurmanji", "country_id": "country:AM", "region_in_country": "small Muslim Kurdish community; 1,663 (2022)", "type": "minority"},
+  {"people_id": "people:ukrainians", "country_id": "country:AM", "region_in_country": "Yerevan; c. 1,005 (2022)", "type": "minority"},
+  {"people_id": "people:greeks-pontic", "country_id": "country:AM", "region_in_country": "Lori (Alaverdi area); c. 364 (2022)", "type": "minority"}
+ ],
+ "dishes": [], "variants": [],
+ "new_queue": [
+  {"mode": "PEOPLE", "item": "people:yazidis", "reason": "largest minority of Armenia"},
+  {"mode": "PEOPLE", "item": "people:russians", "reason": "minority in Armenia"},
+  {"mode": "PEOPLE", "item": "people:molokans", "reason": "Russian Spiritual Christian villages in Armenia"},
+  {"mode": "PEOPLE", "item": "people:assyrians", "reason": "Assyrian villages in Armenia"},
+  {"mode": "PEOPLE", "item": "people:kurds-kurmanji", "reason": "Kurdish minority in Armenia"},
+  {"mode": "PEOPLE", "item": "people:ukrainians", "reason": "minority in Armenia"},
+  {"mode": "PEOPLE", "item": "people:greeks-pontic", "reason": "Pontic Greek community in Armenia"}
+ ]
+}

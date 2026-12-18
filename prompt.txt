@@ -40,7 +40,7 @@ OUTPUT: ONLY valid JSON
 {
  "countries": [{
    "id", "name", "region", "staples", "key_flavours",
-   "food_customs"
+   "food_customs", "sources"
  }],
  "peoples": [{
    "id", "name_english", "name_own_language",

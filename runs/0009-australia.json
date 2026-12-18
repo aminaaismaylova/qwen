@@ -1,0 +1,34 @@
+{
+ "countries": [{
+  "id": "country:AU", "name": "Australia", "region": "Oceania",
+  "staples": ["wheat bread", "beef and lamb", "seafood", "potatoes", "rice and noodles (widely)", "dairy", "native foods: kangaroo, emu, bunya nuts, wattleseed, yams, warrigal greens, finger lime, lemon myrtle"],
+  "key_flavours": ["lemon myrtle", "wattleseed", "pepperberry", "Vegemite (yeast extract)", "Mediterranean and Asian flavours in everyday cooking"],
+  "food_customs": "Aboriginal and Torres Strait Islander peoples have eaten thousands of native plant and animal species for tens of thousands of years; colonisation from 1788 disrupted these foodways, and bush foods have seen a revival since the 1970s. Post-war migration (Mediterranean, then East, South-East and South Asian) reshaped everyday food. Eating outdoors and the barbecue ('barbie') are central social customs, often with 'bring a plate' sharing."
+  ,"sources": ["https://www.abs.gov.au/media-centre/media-releases/2021-census-highlights-increasing-cultural-diversity", "https://www.abs.gov.au/statistics/people/people-and-communities/cultural-diversity-census/2021", "https://en.wikipedia.org/wiki/Australian_cuisine", "https://en.wikipedia.org/wiki/Bush_tucker", "https://www.australia.com/en-gb/things-to-do/food-and-drinks/guide-to-australian-cuisine.html"]
+ }],
+ "peoples": [],
+ "people_country": [
+  {"people_id": "people:aboriginal-australians", "country_id": "country:AU", "region_in_country": "nationwide; hundreds of distinct nations; 741,311 ancestry responses (2021)", "type": "indigenous"},
+  {"people_id": "people:torres-strait-islanders", "country_id": "country:AU", "region_in_country": "Torres Strait Islands, north Queensland", "type": "indigenous"},
+  {"people_id": "people:anglo-australians", "country_id": "country:AU", "region_in_country": "nationwide (English, Irish, Scottish and 'Australian' ancestries)", "type": "majority"},
+  {"people_id": "people:italians", "country_id": "country:AU", "region_in_country": "Melbourne, Sydney, Adelaide; 4.4% ancestry", "type": "diaspora"},
+  {"people_id": "people:greeks", "country_id": "country:AU", "region_in_country": "Melbourne, Sydney, Adelaide; 1.7% ancestry", "type": "diaspora"},
+  {"people_id": "people:han-cantonese", "country_id": "country:AU", "region_in_country": "Sydney, Melbourne; since the 1850s gold rush (Chinese ancestry 5.5%, mixed origins)", "type": "diaspora"},
+  {"people_id": "people:punjabis", "country_id": "country:AU", "region_in_country": "Melbourne, Sydney, Woolgoolga; Indian ancestry 2.6%", "type": "diaspora"},
+  {"people_id": "people:kinh", "country_id": "country:AU", "region_in_country": "Sydney (Cabramatta), Melbourne (Footscray, Richmond)", "type": "diaspora"},
+  {"people_id": "people:lebanese", "country_id": "country:AU", "region_in_country": "Sydney (south-west), Melbourne", "type": "diaspora"},
+  {"people_id": "people:maltese", "country_id": "country:AU", "region_in_country": "Melbourne, Sydney", "type": "diaspora"},
+  {"people_id": "people:filipinos-tagalog", "country_id": "country:AU", "region_in_country": "Sydney, Melbourne", "type": "diaspora"}
+ ],
+ "dishes": [], "variants": [],
+ "new_queue": [
+  {"mode": "PEOPLE", "item": "people:aboriginal-australians", "reason": "Indigenous peoples of Australia (umbrella; split into nations later if sources allow)"},
+  {"mode": "PEOPLE", "item": "people:torres-strait-islanders", "reason": "Indigenous people of the Torres Strait"},
+  {"mode": "PEOPLE", "item": "people:anglo-australians", "reason": "majority population of Australia"},
+  {"mode": "PEOPLE", "item": "people:han-cantonese", "reason": "Chinese diaspora in Australia"},
+  {"mode": "PEOPLE", "item": "people:punjabis", "reason": "Punjabi community in Australia"},
+  {"mode": "PEOPLE", "item": "people:kinh", "reason": "Vietnamese community in Australia"},
+  {"mode": "PEOPLE", "item": "people:maltese", "reason": "Maltese community in Australia"},
+  {"mode": "PEOPLE", "item": "people:filipinos-tagalog", "reason": "Filipino community in Australia"}
+ ]
+}

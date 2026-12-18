@@ -1,0 +1,42 @@
+{
+ "countries": [{
+  "id": "country:AT", "name": "Austria", "region": "Central Europe",
+  "staples": ["wheat and rye bread", "potatoes", "pork, veal and beef", "dumplings (Knödel)", "cabbage and sauerkraut", "dairy and Alpine cheese", "apples and apricots", "freshwater fish"],
+  "key_flavours": ["caraway", "paprika (east)", "horseradish", "marjoram", "Styrian pumpkin seed oil", "vanilla, cinnamon, poppy seed (pastries)"],
+  "food_customs": "Classics include Wiener Schnitzel (origin disputed: often traced to northern Italy, also claimed by Vienna), Tafelspitz (boiled beef) and dishes from across the former Habsburg lands. Regions differ: hearty mountain food in Tyrol (Gröstl, Knödel), pumpkin seed oil in Styria, lake fish, and wine-based cooking in the east. Jause / Brettljause is a mid-morning or afternoon snack of bread, cheese and cured meats. Mehlspeisen (cakes, strudel, sweet dumplings) are eaten as dessert or a sweet main course. Heurigen wine taverns and the Viennese coffeehouse (UNESCO intangible heritage) are central institutions."
+  ,"sources": ["https://en.wikipedia.org/wiki/Austrian_cuisine", "https://www.austria.info/en/inspiration/food-and-drink/", "https://www.bundeskanzleramt.gv.at/en/topics/ethnic-groups.html", "https://en.wikipedia.org/wiki/Minority_languages_of_Austria", "https://www.statistik.at/en/statistics/population-and-society/population/migration-and-naturalisation/foreign-background"]
+ }],
+ "peoples": [],
+ "people_country": [
+  {"people_id": "people:austrians", "country_id": "country:AT", "region_in_country": "nationwide", "type": "majority"},
+  {"people_id": "people:croats-burgenland", "country_id": "country:AT", "region_in_country": "Burgenland, Vienna (recognised ethnic group)", "type": "minority"},
+  {"people_id": "people:slovenes", "country_id": "country:AT", "region_in_country": "southern Carinthia, Styria (recognised ethnic group)", "type": "minority"},
+  {"people_id": "people:hungarians", "country_id": "country:AT", "region_in_country": "Burgenland (Oberwart), Vienna (recognised ethnic group)", "type": "minority"},
+  {"people_id": "people:czechs", "country_id": "country:AT", "region_in_country": "Vienna (recognised ethnic group)", "type": "minority"},
+  {"people_id": "people:slovaks", "country_id": "country:AT", "region_in_country": "Vienna (recognised ethnic group)", "type": "minority"},
+  {"people_id": "people:roma-burgenland", "country_id": "country:AT", "region_in_country": "Burgenland, Vienna (recognised ethnic group)", "type": "minority"},
+  {"people_id": "people:yenish", "country_id": "country:AT", "region_in_country": "Tyrol, Vorarlberg (not officially recognised)", "type": "minority"},
+  {"people_id": "people:germans", "country_id": "country:AT", "region_in_country": "nationwide; largest foreign-national group", "type": "diaspora"},
+  {"people_id": "people:turks", "country_id": "country:AT", "region_in_country": "Vienna, Vorarlberg, Upper Austria; guest-worker migration since 1960s", "type": "diaspora"},
+  {"people_id": "people:serbs", "country_id": "country:AT", "region_in_country": "Vienna and cities; guest-worker migration since 1960s", "type": "diaspora"},
+  {"people_id": "people:bosniaks", "country_id": "country:AT", "region_in_country": "Vienna, Upper Austria, Salzburg", "type": "diaspora"},
+  {"people_id": "people:croats", "country_id": "country:AT", "region_in_country": "Vienna and cities (migrants, separate from Burgenland Croats)", "type": "diaspora"},
+  {"people_id": "people:romanians", "country_id": "country:AT", "region_in_country": "Vienna and cities; c. 156,000 citizens (2025)", "type": "diaspora"},
+  {"people_id": "people:jews-ashkenazi", "country_id": "country:AT", "region_in_country": "Vienna", "type": "minority"}
+ ],
+ "dishes": [], "variants": [],
+ "new_queue": [
+  {"mode": "PEOPLE", "item": "people:austrians", "reason": "majority people of Austria"},
+  {"mode": "PEOPLE", "item": "people:croats-burgenland", "reason": "recognised ethnic group of Austria"},
+  {"mode": "PEOPLE", "item": "people:slovenes", "reason": "recognised ethnic group of Austria"},
+  {"mode": "PEOPLE", "item": "people:hungarians", "reason": "recognised ethnic group of Austria"},
+  {"mode": "PEOPLE", "item": "people:czechs", "reason": "recognised ethnic group of Austria"},
+  {"mode": "PEOPLE", "item": "people:slovaks", "reason": "recognised ethnic group of Austria"},
+  {"mode": "PEOPLE", "item": "people:roma-burgenland", "reason": "recognised ethnic group of Austria"},
+  {"mode": "PEOPLE", "item": "people:yenish", "reason": "Yenish community (Tyrol, Vorarlberg)"},
+  {"mode": "PEOPLE", "item": "people:germans", "reason": "largest foreign group in Austria"},
+  {"mode": "PEOPLE", "item": "people:turks", "reason": "long-standing diaspora in Austria"},
+  {"mode": "PEOPLE", "item": "people:croats", "reason": "Croat community in Austria"},
+  {"mode": "PEOPLE", "item": "people:romanians", "reason": "large community in Austria"}
+ ]
+}

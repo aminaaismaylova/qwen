@@ -30,7 +30,7 @@ CONFIDENCE = {"high", "medium", "low"}
 # table -> (columns, primary key columns). List/object fields are stored as JSON text.
 TABLES = {
     "countries": (["id", "name", "region", "staples", "key_flavours",
-                   "food_customs"], ["id"]),
+                   "food_customs", "sources"], ["id"]),
     "peoples": (["id", "name_english", "name_own_language", "also_known_as",
                  "language", "religion_main", "history_short",
                  "food_philosophy", "meal_customs", "festival_foods",
@@ -67,6 +67,10 @@ def init():
         coldefs = ", ".join(f"{c} TEXT" for c in cols)
         con.execute(f"CREATE TABLE IF NOT EXISTS {table} ({coldefs}, "
                     f"PRIMARY KEY ({', '.join(pk)}))")
+        have = {r[1] for r in con.execute(f"PRAGMA table_info({table})")}
+        for c in cols:
+            if c not in have:  # migrate older databases
+                con.execute(f"ALTER TABLE {table} ADD COLUMN {c} TEXT")
     con.execute("""CREATE TABLE IF NOT EXISTS queue (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         mode TEXT NOT NULL,

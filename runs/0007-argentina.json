@@ -1,0 +1,53 @@
+{
+ "countries": [{
+  "id": "country:AR", "name": "Argentina", "region": "South America (Southern Cone)",
+  "staples": ["beef", "wheat (bread, pasta, empanada dough)", "maize", "potatoes", "squash", "beans", "dulce de leche", "yerba mate"],
+  "key_flavours": ["chimichurri (parsley, garlic, oregano, chili, vinegar)", "coarse salt on grilled meat", "pimentón", "cumin (north-west)", "dulce de leche"],
+  "food_customs": "The asado (wood or charcoal grill of beef, offal and sausages) is a weekly ritual, typically shared by families on Sundays and among friends, with the asador in charge. Mate is drunk all day and passed around a group from one gourd as a gesture of companionship. Cooking blends Indigenous ingredients (maize, potato, squash, mate), Spanish colonial dishes (empanadas, locro) and the mass Italian and Spanish immigration of the 19th-20th centuries (pasta, pizza, milanesa). The north-west keeps strong Andean traditions."
+  ,"sources": ["https://en.wikipedia.org/wiki/Argentine_cuisine", "https://www.eatright.org/food/cultural-cuisines-and-traditions/central-and-south-american/my-global-table-argentina", "https://en.wikipedia.org/wiki/Indigenous_peoples_in_Argentina", "https://hoydia.com.ar/sociedad/el-censo-2022-registro-en-el-pais-58-pueblos-indigenas-y-53-lenguas-ancestrales", "https://en.wikipedia.org/wiki/Ethnic_groups_of_Argentina"]
+ }],
+ "peoples": [],
+ "people_country": [
+  {"people_id": "people:argentines", "country_id": "country:AR", "region_in_country": "nationwide (criollo and European-descended majority)", "type": "majority"},
+  {"people_id": "people:mapuche", "country_id": "country:AR", "region_in_country": "Neuquén, Río Negro, Chubut, Buenos Aires; 145,783 (2022)", "type": "indigenous"},
+  {"people_id": "people:guarani", "country_id": "country:AR", "region_in_country": "Misiones, Corrientes, Salta, Jujuy; 135,232 (2022)", "type": "indigenous"},
+  {"people_id": "people:diaguita", "country_id": "country:AR", "region_in_country": "Catamarca, Tucumán, Salta, La Rioja; 86,022 (2022)", "type": "indigenous"},
+  {"people_id": "people:qom", "country_id": "country:AR", "region_in_country": "Chaco, Formosa, Santa Fe; 80,124 (2022)", "type": "indigenous"},
+  {"people_id": "people:kolla", "country_id": "country:AR", "region_in_country": "Jujuy, Salta puna; 69,121 (2022)", "type": "indigenous"},
+  {"people_id": "people:wichi", "country_id": "country:AR", "region_in_country": "Salta, Formosa, Chaco; 69,080 (2022)", "type": "indigenous"},
+  {"people_id": "people:quechua", "country_id": "country:AR", "region_in_country": "north-west and Buenos Aires; 52,154 (2022)", "type": "indigenous"},
+  {"people_id": "people:mocovi", "country_id": "country:AR", "region_in_country": "Santa Fe, Chaco", "type": "indigenous"},
+  {"people_id": "people:huarpe", "country_id": "country:AR", "region_in_country": "Mendoza, San Juan, San Luis", "type": "indigenous"},
+  {"people_id": "people:tehuelche", "country_id": "country:AR", "region_in_country": "Patagonia (Chubut, Santa Cruz)", "type": "indigenous"},
+  {"people_id": "people:italians", "country_id": "country:AR", "region_in_country": "nationwide, esp. Buenos Aires, Santa Fe, Córdoba", "type": "diaspora"},
+  {"people_id": "people:galicians", "country_id": "country:AR", "region_in_country": "Buenos Aires (largest Spanish-origin group)", "type": "diaspora"},
+  {"people_id": "people:germans-volga", "country_id": "country:AR", "region_in_country": "Buenos Aires province (Coronel Suárez, Hinojo), Entre Ríos, La Pampa", "type": "diaspora"},
+  {"people_id": "people:welsh-patagonian", "country_id": "country:AR", "region_in_country": "Chubut (Gaiman, Trelew, Trevelin)", "type": "diaspora"},
+  {"people_id": "people:lebanese", "country_id": "country:AR", "region_in_country": "nationwide, esp. north-west and Buenos Aires", "type": "diaspora"},
+  {"people_id": "people:syrians", "country_id": "country:AR", "region_in_country": "nationwide, esp. north-west and Buenos Aires", "type": "diaspora"},
+  {"people_id": "people:jews-ashkenazi", "country_id": "country:AR", "region_in_country": "Buenos Aires (Once, Villa Crespo), former Entre Ríos colonies", "type": "diaspora"},
+  {"people_id": "people:armenians", "country_id": "country:AR", "region_in_country": "Buenos Aires (Palermo), Córdoba", "type": "diaspora"},
+  {"people_id": "people:paraguayans", "country_id": "country:AR", "region_in_country": "Greater Buenos Aires, north-east", "type": "diaspora"}
+ ],
+ "dishes": [], "variants": [],
+ "new_queue": [
+  {"mode": "PEOPLE", "item": "people:argentines", "reason": "majority people of Argentina"},
+  {"mode": "PEOPLE", "item": "people:mapuche", "reason": "largest Indigenous people of Argentina"},
+  {"mode": "PEOPLE", "item": "people:guarani", "reason": "Indigenous people of Argentina"},
+  {"mode": "PEOPLE", "item": "people:diaguita", "reason": "Indigenous people of Argentina"},
+  {"mode": "PEOPLE", "item": "people:qom", "reason": "Indigenous people of Argentina"},
+  {"mode": "PEOPLE", "item": "people:kolla", "reason": "Indigenous people of Argentina"},
+  {"mode": "PEOPLE", "item": "people:wichi", "reason": "Indigenous people of Argentina"},
+  {"mode": "PEOPLE", "item": "people:quechua", "reason": "Indigenous people of Argentina"},
+  {"mode": "PEOPLE", "item": "people:mocovi", "reason": "Indigenous people of Argentina"},
+  {"mode": "PEOPLE", "item": "people:huarpe", "reason": "Indigenous people of Argentina"},
+  {"mode": "PEOPLE", "item": "people:tehuelche", "reason": "Indigenous people of Patagonia"},
+  {"mode": "PEOPLE", "item": "people:italians", "reason": "major diaspora in Argentina"},
+  {"mode": "PEOPLE", "item": "people:galicians", "reason": "major Spanish-origin diaspora in Argentina"},
+  {"mode": "PEOPLE", "item": "people:germans-volga", "reason": "Volga German colonies in Argentina"},
+  {"mode": "PEOPLE", "item": "people:welsh-patagonian", "reason": "Welsh settlement in Chubut"},
+  {"mode": "PEOPLE", "item": "people:jews-ashkenazi", "reason": "largest Jewish community in Latin America"},
+  {"mode": "PEOPLE", "item": "people:armenians", "reason": "Armenian community in Argentina"},
+  {"mode": "PEOPLE", "item": "people:paraguayans", "reason": "large Paraguayan community in Argentina"}
+ ]
+}
