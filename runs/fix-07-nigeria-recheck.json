@@ -1,0 +1,44 @@
+{
+ "set_basis": [
+  {
+   "people_id": "people:itsekiri",
+   "country_id": "country:NG",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:isoko",
+   "country_id": "country:NG",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:idoma",
+   "country_id": "country:NG",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:igala",
+   "country_id": "country:NG",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gbagyi",
+   "country_id": "country:NG",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jukun",
+   "country_id": "country:NG",
+   "basis": "source"
+  }
+ ],
+ "add_country_sources": [
+  {
+   "country_id": "country:NG",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Idoma_people",
+    "https://minorityrights.org/communities/jukun-in-nigeria/",
+    "https://awajis.com/complete-list-of-ethnic-groups-in-nigeria/"
+   ]
+  }
+ ]
+}
