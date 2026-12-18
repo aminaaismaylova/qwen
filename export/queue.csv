@@ -108,7 +108,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 107,COUNTRY,Marshall Islands,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 108,COUNTRY,Mauritania,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 109,COUNTRY,Mauritius,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
-110,COUNTRY,Mexico,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
+110,COUNTRY,Mexico,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 111,COUNTRY,Micronesia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0,
 112,COUNTRY,Moldova,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
 113,COUNTRY,Monaco,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0,
@@ -1105,3 +1105,39 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2057,PEOPLE,people:yap-outer-islanders,indigenous people in Micronesia (Federated States),pending,2026-12-18T10:30:51+00:00,0,
 2058,PEOPLE,people:kapingamarangi,indigenous people in Micronesia (Federated States),pending,2026-12-18T10:30:51+00:00,0,
 2059,PEOPLE,people:nukuoro,indigenous people in Micronesia (Federated States),pending,2026-12-18T10:30:51+00:00,0,
+2060,PEOPLE,people:mexicans,majority people in Mexico,pending,2026-12-18T10:31:58+00:00,1,
+2061,PEOPLE,people:yucatecans,majority people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:mexicans
+2063,PEOPLE,people:oaxacans,majority people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:mexicans
+2065,PEOPLE,people:poblanos,majority people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:mexicans
+2067,PEOPLE,people:michoacanos,majority people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:mexicans
+2069,PEOPLE,people:jaliscans,majority people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:mexicans
+2071,PEOPLE,people:nortenos,majority people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:mexicans
+2073,PEOPLE,people:veracruzanos,majority people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:mexicans
+2075,PEOPLE,people:nahua,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,1,
+2076,PEOPLE,people:maya-tzeltal,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:maya
+2078,PEOPLE,people:maya-tzotzil,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:maya
+2080,PEOPLE,people:maya-chol,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:maya
+2082,PEOPLE,people:maya-tojolabal,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:maya
+2084,PEOPLE,people:zapotec,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2085,PEOPLE,people:mixtec,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2086,PEOPLE,people:otomi,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2087,PEOPLE,people:totonac,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2088,PEOPLE,people:mazatec,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2089,PEOPLE,people:mazahua,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2090,PEOPLE,people:purepecha,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2091,PEOPLE,people:teenek,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2092,PEOPLE,people:mixe,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2093,PEOPLE,people:chinantec,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2094,PEOPLE,people:triqui,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2095,PEOPLE,people:amuzgo,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2096,PEOPLE,people:raramuri,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2097,PEOPLE,people:yaqui,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2098,PEOPLE,people:mayo-yoreme,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2099,PEOPLE,people:seri,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2100,PEOPLE,people:wixarika,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2101,PEOPLE,people:tepehuan,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2102,PEOPLE,people:pame,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2103,PEOPLE,people:kumiai,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2104,PEOPLE,people:cucapa,indigenous people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2105,PEOPLE,people:afro-mexicans,minority people in Mexico,pending,2026-12-18T10:31:58+00:00,0,
+2106,PEOPLE,people:chinese-mexicans,diaspora people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:han

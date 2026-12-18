@@ -1292,3 +1292,44 @@ people:yapese,country:FM,Yap main islands,majority,source
 people:yap-outer-islanders,country:FM,"Yap outer islands (Ulithi, Woleai and others)",indigenous,source
 people:kapingamarangi,country:FM,Kapingamarangi atoll and Porakied (Pohnpei); Polynesian outlier,indigenous,general_knowledge
 people:nukuoro,country:FM,Nukuoro atoll (Pohnpei); Polynesian outlier,indigenous,general_knowledge
+people:mexicans,country:MX,Whole country (mestizo majority; strongly regional cuisines),majority,source
+people:yucatecans,country:MX,"Yucatán Peninsula (Yucatán, Campeche, Quintana Roo)",majority,source
+people:oaxacans,country:MX,Oaxaca,majority,source
+people:poblanos,country:MX,Puebla,majority,source
+people:michoacanos,country:MX,Michoacán,majority,source
+people:jaliscans,country:MX,Jalisco (Guadalajara),majority,source
+people:nortenos,country:MX,"Northern states (Nuevo León, Coahuila, Chihuahua, Sonora, Tamaulipas)",majority,source
+people:veracruzanos,country:MX,Veracruz,majority,source
+people:nahua,country:MX,"Central Mexico: Puebla, Veracruz, Hidalgo (Huasteca), Guerrero, San Luis Potosí, State of Mexico",indigenous,source
+people:maya-yucatec,country:MX,Yucatán Peninsula,indigenous,source
+people:maya-tzeltal,country:MX,Chiapas highlands,indigenous,source
+people:maya-tzotzil,country:MX,"Chiapas highlands (San Juan Chamula, Zinacantán)",indigenous,source
+people:maya-chol,country:MX,"Northern Chiapas, Tabasco",indigenous,general_knowledge
+people:maya-tojolabal,country:MX,"Chiapas (Las Margaritas, Comitán)",indigenous,general_knowledge
+people:zapotec,country:MX,"Oaxaca (Valleys, Isthmus, Sierra Norte)",indigenous,source
+people:mixtec,country:MX,"Oaxaca, Guerrero, Puebla (La Mixteca)",indigenous,source
+people:otomi,country:MX,"Hidalgo (Valle del Mezquital), Querétaro, State of Mexico",indigenous,source
+people:totonac,country:MX,"Totonacapan (northern Veracruz, Sierra Norte de Puebla)",indigenous,source
+people:mazatec,country:MX,Sierra Mazateca (Oaxaca),indigenous,source
+people:mazahua,country:MX,"State of Mexico, Michoacán",indigenous,source
+people:purepecha,country:MX,"Michoacán (Meseta, Lake Pátzcuaro)",indigenous,source
+people:teenek,country:MX,"Huasteca (San Luis Potosí, Veracruz)",indigenous,source
+people:mixe,country:MX,Sierra Mixe (Oaxaca),indigenous,source
+people:chinantec,country:MX,Chinantla (Oaxaca),indigenous,general_knowledge
+people:triqui,country:MX,Oaxaca (San Juan Copala),indigenous,general_knowledge
+people:amuzgo,country:MX,"Costa Chica (Guerrero, Oaxaca)",indigenous,general_knowledge
+people:raramuri,country:MX,Sierra Tarahumara (Chihuahua),indigenous,source
+people:yaqui,country:MX,Río Yaqui (Sonora),indigenous,source
+people:mayo-yoreme,country:MX,"Río Mayo and Fuerte valleys (Sonora, Sinaloa)",indigenous,source
+people:seri,country:MX,Coast of Sonora (Comcaac),indigenous,source
+people:wixarika,country:MX,"Sierra Madre (Jalisco, Nayarit)",indigenous,general_knowledge
+people:tepehuan,country:MX,Durango and Chihuahua sierras,indigenous,general_knowledge
+people:pame,country:MX,"Sierra Gorda (San Luis Potosí, Querétaro)",indigenous,source
+people:kumiai,country:MX,Baja California,indigenous,general_knowledge
+people:cucapa,country:MX,"Colorado River delta (Baja California, Sonora)",indigenous,source
+people:afro-mexicans,country:MX,"Costa Chica (Guerrero, Oaxaca), Veracruz",minority,source
+people:lebanese,country:MX,"Mexico City, Puebla, Mérida, Monterrey (since late 19th c.)",diaspora,source
+people:chinese-mexicans,country:MX,"Mexicali, Tijuana, Mexico City, Tapachula",diaspora,source
+people:japanese,country:MX,"Mexico City, Guadalajara (Nikkei community)",diaspora,source
+people:mennonites-low-german,country:MX,"Cuauhtémoc (Chihuahua), Durango, Campeche",minority,source
+people:basques,country:MX,"Mexico City, Monterrey (Spanish and Basque immigrant families)",diaspora,general_knowledge

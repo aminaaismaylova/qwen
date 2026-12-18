@@ -1,0 +1,539 @@
+{
+ "countries": [
+  {
+   "id": "country:MX",
+   "name": "Mexico",
+   "region": "North America (Mesoamerica)",
+   "staples": [
+    "maize (nixtamalised: tortillas, tamales, atole)",
+    "beans",
+    "squash",
+    "chillies",
+    "tomatoes and tomatillos",
+    "cacao",
+    "quelites (wild greens)",
+    "wheat (north)",
+    "beef and goat (north)",
+    "pork and chicken"
+   ],
+   "key_flavours": [
+    "chilli (fresh, dried, smoked)",
+    "epazote",
+    "achiote",
+    "lime",
+    "cacao and spices in mole",
+    "hoja santa",
+    "vanilla",
+    "corn masa"
+   ],
+   "food_customs": "Traditional Mexican cuisine, inscribed by UNESCO in 2010 (the Michoacán paradigm), is a whole system of milpa farming, nixtamal, ritual and community cooking. Regional cuisines differ strongly: Oaxacan moles, Yucatecan Maya-mestizo pibil, Poblano convent dishes, Norteño grilled beef and wheat tortillas. Día de Muertos altars hold pan de muerto, tamales and the dead's favourite foods; Christmas posadas bring tamales, ponche and bacalao; mole is the dish of weddings and fiestas.",
+   "sources": [
+    "https://www.inegi.org.mx/contenidos/saladeprensa/aproposito/2020/Indigenas2020.pdf",
+    "https://www.gob.mx/cms/uploads/attachment/file/907689/Conapo.__2024_._Poblacion_indigena._Caracteristicas_sociodemograficas_2020..pdf",
+    "https://www.minorityrights.org/4456/mexico/indigenous-peoples.html",
+    "https://ich.unesco.org/en/RL/traditional-mexican-cuisine-ancestral-community-culture-the-michoacan-paradigm-00400",
+    "https://embamex.sre.gob.mx/irlanda/index.php/destacados/254-mexico-and-its-regional-flavours",
+    "https://www.tastingtable.com/1915132/mexican-states-unique-dishes/",
+    "https://www.nacionmulticultural.unam.mx/edespimich/wp-content/uploads/2017/01/R7.3.pdf",
+    "https://artsandculture.google.com/story/TgWhb6l0SwXlBA",
+    "https://artsandculture.google.com/story/vgURq6mstA9A_Q",
+    "https://blogs.ubc.ca/ashleyhlatinamericanstudies303/?p=52",
+    "https://explore-sonora.com/?p=15307",
+    "https://minorityrights.org/communities/afro-mexicans/",
+    "https://www.wilsoncenter.org/article/infographic-afrodescendants-mexico",
+    "https://mexiconewsdaily.com/mexico-living/foreign-cuisines-in-mexico/",
+    "https://theculturetrip.com/north-america/mexico/articles/a-glimpse-into-the-immigrant-communities-who-have-made-mexico-their-home",
+    "https://dia.upenn.edu/en/maps/MEX0359",
+    "https://dia.upenn.edu/es/maps/MEX0004"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:mexicans",
+   "country_id": "country:MX",
+   "region_in_country": "Whole country (mestizo majority; strongly regional cuisines)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yucatecans",
+   "country_id": "country:MX",
+   "region_in_country": "Yucatán Peninsula (Yucatán, Campeche, Quintana Roo)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:oaxacans",
+   "country_id": "country:MX",
+   "region_in_country": "Oaxaca",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:poblanos",
+   "country_id": "country:MX",
+   "region_in_country": "Puebla",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:michoacanos",
+   "country_id": "country:MX",
+   "region_in_country": "Michoacán",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jaliscans",
+   "country_id": "country:MX",
+   "region_in_country": "Jalisco (Guadalajara)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nortenos",
+   "country_id": "country:MX",
+   "region_in_country": "Northern states (Nuevo León, Coahuila, Chihuahua, Sonora, Tamaulipas)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:veracruzanos",
+   "country_id": "country:MX",
+   "region_in_country": "Veracruz",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nahua",
+   "country_id": "country:MX",
+   "region_in_country": "Central Mexico: Puebla, Veracruz, Hidalgo (Huasteca), Guerrero, San Luis Potosí, State of Mexico",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maya-yucatec",
+   "country_id": "country:MX",
+   "region_in_country": "Yucatán Peninsula",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maya-tzeltal",
+   "country_id": "country:MX",
+   "region_in_country": "Chiapas highlands",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maya-tzotzil",
+   "country_id": "country:MX",
+   "region_in_country": "Chiapas highlands (San Juan Chamula, Zinacantán)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maya-chol",
+   "country_id": "country:MX",
+   "region_in_country": "Northern Chiapas, Tabasco",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:maya-tojolabal",
+   "country_id": "country:MX",
+   "region_in_country": "Chiapas (Las Margaritas, Comitán)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:zapotec",
+   "country_id": "country:MX",
+   "region_in_country": "Oaxaca (Valleys, Isthmus, Sierra Norte)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mixtec",
+   "country_id": "country:MX",
+   "region_in_country": "Oaxaca, Guerrero, Puebla (La Mixteca)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:otomi",
+   "country_id": "country:MX",
+   "region_in_country": "Hidalgo (Valle del Mezquital), Querétaro, State of Mexico",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:totonac",
+   "country_id": "country:MX",
+   "region_in_country": "Totonacapan (northern Veracruz, Sierra Norte de Puebla)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mazatec",
+   "country_id": "country:MX",
+   "region_in_country": "Sierra Mazateca (Oaxaca)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mazahua",
+   "country_id": "country:MX",
+   "region_in_country": "State of Mexico, Michoacán",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:purepecha",
+   "country_id": "country:MX",
+   "region_in_country": "Michoacán (Meseta, Lake Pátzcuaro)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:teenek",
+   "country_id": "country:MX",
+   "region_in_country": "Huasteca (San Luis Potosí, Veracruz)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mixe",
+   "country_id": "country:MX",
+   "region_in_country": "Sierra Mixe (Oaxaca)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinantec",
+   "country_id": "country:MX",
+   "region_in_country": "Chinantla (Oaxaca)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:triqui",
+   "country_id": "country:MX",
+   "region_in_country": "Oaxaca (San Juan Copala)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:amuzgo",
+   "country_id": "country:MX",
+   "region_in_country": "Costa Chica (Guerrero, Oaxaca)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:raramuri",
+   "country_id": "country:MX",
+   "region_in_country": "Sierra Tarahumara (Chihuahua)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yaqui",
+   "country_id": "country:MX",
+   "region_in_country": "Río Yaqui (Sonora)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mayo-yoreme",
+   "country_id": "country:MX",
+   "region_in_country": "Río Mayo and Fuerte valleys (Sonora, Sinaloa)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:seri",
+   "country_id": "country:MX",
+   "region_in_country": "Coast of Sonora (Comcaac)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wixarika",
+   "country_id": "country:MX",
+   "region_in_country": "Sierra Madre (Jalisco, Nayarit)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tepehuan",
+   "country_id": "country:MX",
+   "region_in_country": "Durango and Chihuahua sierras",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:pame",
+   "country_id": "country:MX",
+   "region_in_country": "Sierra Gorda (San Luis Potosí, Querétaro)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kumiai",
+   "country_id": "country:MX",
+   "region_in_country": "Baja California",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:cucapa",
+   "country_id": "country:MX",
+   "region_in_country": "Colorado River delta (Baja California, Sonora)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-mexicans",
+   "country_id": "country:MX",
+   "region_in_country": "Costa Chica (Guerrero, Oaxaca), Veracruz",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:MX",
+   "region_in_country": "Mexico City, Puebla, Mérida, Monterrey (since late 19th c.)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-mexicans",
+   "country_id": "country:MX",
+   "region_in_country": "Mexicali, Tijuana, Mexico City, Tapachula",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:japanese",
+   "country_id": "country:MX",
+   "region_in_country": "Mexico City, Guadalajara (Nikkei community)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mennonites-low-german",
+   "country_id": "country:MX",
+   "region_in_country": "Cuauhtémoc (Chihuahua), Durango, Campeche",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:basques",
+   "country_id": "country:MX",
+   "region_in_country": "Mexico City, Monterrey (Spanish and Basque immigrant families)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:mexicans",
+   "reason": "majority people in Mexico",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yucatecans",
+   "reason": "majority people in Mexico",
+   "parent_id": "people:mexicans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:oaxacans",
+   "reason": "majority people in Mexico",
+   "parent_id": "people:mexicans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:poblanos",
+   "reason": "majority people in Mexico",
+   "parent_id": "people:mexicans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:michoacanos",
+   "reason": "majority people in Mexico",
+   "parent_id": "people:mexicans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jaliscans",
+   "reason": "majority people in Mexico",
+   "parent_id": "people:mexicans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nortenos",
+   "reason": "majority people in Mexico",
+   "parent_id": "people:mexicans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:veracruzanos",
+   "reason": "majority people in Mexico",
+   "parent_id": "people:mexicans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nahua",
+   "reason": "indigenous people in Mexico",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maya-tzeltal",
+   "reason": "indigenous people in Mexico",
+   "parent_id": "people:maya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maya-tzotzil",
+   "reason": "indigenous people in Mexico",
+   "parent_id": "people:maya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maya-chol",
+   "reason": "indigenous people in Mexico",
+   "parent_id": "people:maya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maya-tojolabal",
+   "reason": "indigenous people in Mexico",
+   "parent_id": "people:maya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:zapotec",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mixtec",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:otomi",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:totonac",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mazatec",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mazahua",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:purepecha",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:teenek",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mixe",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinantec",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:triqui",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:amuzgo",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:raramuri",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yaqui",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mayo-yoreme",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:seri",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:wixarika",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tepehuan",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pame",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kumiai",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:cucapa",
+   "reason": "indigenous people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-mexicans",
+   "reason": "minority people in Mexico"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-mexicans",
+   "reason": "diaspora people in Mexico",
+   "parent_id": "people:han"
+  }
+ ]
+}
