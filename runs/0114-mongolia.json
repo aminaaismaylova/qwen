@@ -1,0 +1,145 @@
+{
+ "countries": [
+  {
+   "id": "country:MN",
+   "name": "Mongolia",
+   "region": "East Asia (Inner Asia)",
+   "staples": [
+    "mutton and goat",
+    "beef, yak and horse",
+    "dairy (airag, aaruul, urum, tea with milk)",
+    "wheat flour (buuz, khuushuur, noodles)"
+   ],
+   "key_flavours": [
+    "meat fat",
+    "salt",
+    "milk tea (süütei tsai)",
+    "fermented mare's milk"
+   ],
+   "food_customs": "Herding life gives the 'white foods' (dairy) of summer and 'red foods' (meat) of winter. Guests are offered milk tea and dairy at the ger. Tsagaan Sar (lunar new year) brings mountains of buuz and a ceremonial sheep's back (uuts); Naadam brings khuushuur and airag. Kazakhs of Bayan-Ölgii, Buryats, Tuvans and Dukha (Tsaatan) reindeer herders keep distinct foodways.",
+   "sources": [
+    "https://www.discovermongolia.mn/blog-news-mongolia-ethnic/",
+    "https://countrystudies.us/mongolia/38.htm",
+    "https://webarchive.archive.unhcr.org/20230520222934oe_/https://www.refworld.org/docid/4a66d9ac32.html",
+    "https://factsanddetails.com/central-asia/Mongolia/sub8_2c/entry-4582.html",
+    "https://en.wikipedia.org/wiki/Mongolian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:khalkha",
+   "country_id": "country:MN",
+   "region_in_country": "Whole country (central and eastern)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kazakhs",
+   "country_id": "country:MN",
+   "region_in_country": "Bayan-Ölgii (west)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dorvod",
+   "country_id": "country:MN",
+   "region_in_country": "Uvs (west)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bayad",
+   "country_id": "country:MN",
+   "region_in_country": "Uvs (west)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:buryats",
+   "country_id": "country:MN",
+   "region_in_country": "Khentii, Dornod, Selenge (north and east)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tuvans",
+   "country_id": "country:MN",
+   "region_in_country": "Khovd, Bayan-Ölgii, Khövsgöl",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dukha",
+   "country_id": "country:MN",
+   "region_in_country": "Khövsgöl taiga (Tsaatan reindeer herders)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dariganga",
+   "country_id": "country:MN",
+   "region_in_country": "Sükhbaatar (southeast)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:zakhchin",
+   "country_id": "country:MN",
+   "region_in_country": "Khovd",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:khalkha",
+   "reason": "majority people in Mongolia",
+   "parent_id": "people:mongols"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dorvod",
+   "reason": "indigenous people in Mongolia",
+   "parent_id": "people:mongols"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bayad",
+   "reason": "indigenous people in Mongolia",
+   "parent_id": "people:mongols"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:buryats",
+   "reason": "indigenous people in Mongolia",
+   "parent_id": "people:mongols"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tuvans",
+   "reason": "indigenous people in Mongolia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dukha",
+   "reason": "indigenous people in Mongolia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dariganga",
+   "reason": "indigenous people in Mongolia",
+   "parent_id": "people:mongols"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:zakhchin",
+   "reason": "indigenous people in Mongolia",
+   "parent_id": "people:mongols"
+  }
+ ]
+}

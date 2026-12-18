@@ -1333,3 +1333,93 @@ people:chinese-mexicans,country:MX,"Mexicali, Tijuana, Mexico City, Tapachula",d
 people:japanese,country:MX,"Mexico City, Guadalajara (Nikkei community)",diaspora,source
 people:mennonites-low-german,country:MX,"Cuauhtémoc (Chihuahua), Durango, Campeche",minority,source
 people:basques,country:MX,"Mexico City, Monterrey (Spanish and Basque immigrant families)",diaspora,general_knowledge
+people:moldovans,country:MD,Whole country; also Transnistria (breakaway region; internationally recognised as part of Moldova) (self-identified; overlaps with Romanian identity),majority,source
+people:romanians,country:MD,"Whole country, esp. Chișinău (self-identified; overlaps with Moldovan identity)",majority,source
+people:ukrainians,country:MD,"North (Bălți, Ocnița) and Transnistria (breakaway region; internationally recognised as part of Moldova)",minority,source
+people:gagauz,country:MD,"Gagauzia autonomous region (Comrat, Ceadîr-Lunga, Vulcănești)",indigenous,source
+people:russians,country:MD,"Chișinău, Bălți and Transnistria (breakaway region; internationally recognised as part of Moldova)",minority,source
+people:bulgarians,country:MD,Taraclia district (south),minority,source
+people:roma,country:MD,Soroca and across Moldova,minority,source
+people:monegasques,country:MC,Whole principality,majority,source
+people:french,country:MC,Whole principality,diaspora,source
+people:italians,country:MC,Whole principality (Ligurian and Piedmontese families),diaspora,source
+people:khalkha,country:MN,Whole country (central and eastern),majority,source
+people:kazakhs,country:MN,Bayan-Ölgii (west),minority,source
+people:dorvod,country:MN,Uvs (west),indigenous,source
+people:bayad,country:MN,Uvs (west),indigenous,source
+people:buryats,country:MN,"Khentii, Dornod, Selenge (north and east)",indigenous,source
+people:tuvans,country:MN,"Khovd, Bayan-Ölgii, Khövsgöl",indigenous,source
+people:dukha,country:MN,Khövsgöl taiga (Tsaatan reindeer herders),indigenous,source
+people:dariganga,country:MN,Sükhbaatar (southeast),indigenous,general_knowledge
+people:zakhchin,country:MN,Khovd,indigenous,general_knowledge
+people:montenegrins,country:ME,Whole country (self-identified),majority,source
+people:serbs,country:ME,"Whole country, esp. north (Pljevlja, Herceg Novi) (self-identified)",majority,source
+people:bosniaks,country:ME,"Sandžak (Rožaje, Plav, Bijelo Polje)",minority,source
+people:muslims-montenegro,country:ME,North and Podgorica (self-identified ethnic Muslims),minority,source
+people:albanians,country:ME,"Ulcinj, Tuzi, Plav, Gusinje",minority,source
+people:croats-boka,country:ME,"Bay of Kotor (Tivat, Kotor)",minority,source
+people:roma,country:ME,Podgorica (Konik) and towns,minority,source
+people:arabs-moroccan,country:MA,Whole country (Arabic/Darija speakers),majority,source
+people:amazigh-riffian,country:MA,Rif mountains (north),indigenous,source
+people:amazigh-central-atlas,country:MA,Middle Atlas (Tamazight speakers),indigenous,source
+people:amazigh-shilha,country:MA,"High Atlas, Anti-Atlas, Souss (Tashelhit speakers)",indigenous,source
+people:sahrawis,country:MA,"Western Sahara (non-self-governing territory per UN; administered by Morocco, claimed by SADR); Guelmim-Oued Noun, Tan-Tan",indigenous,source
+people:jews-moroccan,country:MA,"Casablanca, Marrakesh, Fez (small remaining community; large heritage)",minority,source
+people:gnawa,country:MA,"Essaouira, Marrakesh (Sub-Saharan-descended community)",minority,general_knowledge
+people:haratine,country:MA,Drâa and Tafilalet oases (southern Morocco),minority,general_knowledge
+people:makhuwa,country:MZ,"North (Nampula, Niassa, Cabo Delgado, Zambézia)",majority,source
+people:tsonga,country:MZ,"South (Gaza, Inhambane, Maputo; Shangaan, Ronga, Changana)",majority,source
+people:sena,country:MZ,"Lower Zambezi (Sofala, Tete)",indigenous,source
+people:ndau,country:MZ,"Sofala, Manica (centre)",indigenous,source
+people:shona,country:MZ,"Manica (west, border with Zimbabwe)",indigenous,source
+people:makonde,country:MZ,Cabo Delgado (Mueda plateau),indigenous,source
+people:lomwe,country:MZ,"Zambézia, Nampula",indigenous,source
+people:wayao,country:MZ,Niassa (Lichinga),indigenous,general_knowledge
+people:chuabo,country:MZ,Quelimane (Zambézia),indigenous,general_knowledge
+people:mozambican-asians,country:MZ,"Maputo, Beira, Nampula (Indian, Ismaili and Goan heritage)",minority,source
+people:portuguese,country:MZ,"Maputo, Beira",minority,general_knowledge
+people:bamar,country:MM,Irrawaddy valley (central Myanmar),majority,source
+people:shan,country:MM,Shan State,indigenous,source
+people:karen,country:MM,"Kayin State, Irrawaddy delta, Tanintharyi",indigenous,source
+people:rakhine,country:MM,Rakhine State,indigenous,source
+people:chin,country:MM,Chin State,indigenous,source
+people:kachin,country:MM,Kachin State,indigenous,source
+people:mon,country:MM,Mon State,indigenous,source
+people:karenni,country:MM,Kayah State,indigenous,source
+people:kayan,country:MM,Kayah and southern Shan State,indigenous,source
+people:wa,country:MM,Wa region (northeast Shan State),indigenous,source
+people:pa-o,country:MM,Southern Shan State (Taunggyi),indigenous,source
+people:intha,country:MM,Inle Lake (Shan State),indigenous,general_knowledge
+people:rohingya,country:MM,Rakhine State (northern); citizenship and recognition denied by the state; most displaced to Bangladesh since 2017,indigenous,source
+people:chinese-burmese,country:MM,"Yangon, Mandalay, northern Shan (Kokang)",minority,source
+people:indian-burmese,country:MM,"Yangon, Mandalay (Tamil, Bengali and other heritage)",minority,source
+people:ovambo,country:NA,"North (Ohangwena, Omusati, Oshana, Oshikoto)",majority,source
+people:kavango,country:NA,Kavango East and West,indigenous,source
+people:herero,country:NA,"Otjozondjupa, Omaheke, Windhoek",indigenous,source
+people:himba,country:NA,Kunene (northwest),indigenous,source
+people:damara,country:NA,"Kunene, Erongo, central",indigenous,source
+people:nama,country:NA,"South (Hardap, ǁKaras)",indigenous,source
+people:san,country:NA,"Omaheke, Otjozondjupa (Tsumkwe), Kavango",indigenous,source
+people:lozi,country:NA,Zambezi region (Caprivi),indigenous,source
+people:tswana,country:NA,Omaheke (Aminuis),indigenous,source
+people:basters,country:NA,Rehoboth,minority,source
+people:afrikaners,country:NA,Windhoek and farms,minority,source
+people:german-namibians,country:NA,"Windhoek, Swakopmund, Lüderitz",minority,source
+people:nauruans,country:NR,Whole island,majority,source
+people:i-kiribati,country:NR,Whole island,minority,source
+people:chinese-nauruans,country:NR,Aiwo and shops island-wide,diaspora,source
+people:khas-arya,country:NP,"Hills (Chhetri, Bahun, Thakuri and Hill Dalit communities)",majority,source
+people:magar,country:NP,Western and central hills,indigenous,source
+people:tharu,country:NP,Terai (west to east),indigenous,source
+people:tamang,country:NP,Hills around Kathmandu Valley,indigenous,source
+people:newar,country:NP,Kathmandu Valley,indigenous,source
+people:rai,country:NP,Eastern hills,indigenous,source
+people:gurung,country:NP,"Gandaki hills (Kaski, Lamjung, Manang)",indigenous,source
+people:limbu,country:NP,"Far eastern hills (Taplejung, Panchthar)",indigenous,source
+people:sherpa,country:NP,Solukhumbu and high Himalaya,indigenous,source
+people:thakali,country:NP,Thak Khola (Mustang),indigenous,source
+people:maithils,country:NP,"Madhesh (Janakpur, eastern Terai)",indigenous,source
+people:madhesi,country:NP,"Terai (Bhojpuri, Awadhi and other Madhesi communities incl. Yadav)",indigenous,source
+people:muslims-nepal,country:NP,Terai,minority,source
+people:tibetans,country:NP,"Kathmandu (Boudha, Jawalakhel), Pokhara (refugee settlements since 1959)",diaspora,general_knowledge
+people:dhimal,country:NP,"Jhapa, Morang (eastern Terai)",indigenous,source

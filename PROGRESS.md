@@ -28,6 +28,10 @@ One row per batch. Links = people_country rows for those countries (current valu
 - Mali: northern regions use the official names (Kidal, Timbuktu, Gao, Ménaka), with no "Azawad" label.
 - Lebanon: one "lebanese" entry covers all religious communities (food is shared across them). Druze, Alawites, Armenians, Assyrians, Kurds and Palestinians are linked separately.
 - Kuwait: Bidoon are linked as a minority with the note "stateless residents; citizenship claims unresolved".
+- Moldova: people:moldovans and people:romanians are both linked as self-identified groups (the identities overlap), with no shared parent. Transnistria regions get the note "breakaway region; internationally recognised as part of Moldova". Gagauz are linked to Gagauzia.
+- Morocco / Western Sahara: Sahrawis are linked under country:MA with region "Western Sahara (non-self-governing territory per UN; administered by Morocco, claimed by SADR)" and southern Morocco proper. There is no separate country row.
+- Myanmar: Rohingya are linked as indigenous with the note "citizenship and recognition denied by the state; most displaced to Bangladesh since 2017".
+- Montenegro: Montenegrins and Serbs are linked separately as self-identified groups with no shared parent.
 
 ## Batch log (continued)
 
@@ -43,3 +47,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 15 | Kyrgyzstan, Laos, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg | 76 | 16 | 21% | 36% before save; 11 links confirmed by follow-up searches |
 | 16 | Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Mauritania, Mauritius, Micronesia | 76 | 16 | 21% |  |
 | 17 | Mexico | 41 | 9 | 22% |  |
+| 18 | Moldova, Monaco, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal | 90 | 9 | 10% |  |

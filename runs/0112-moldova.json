@@ -1,0 +1,97 @@
+{
+ "countries": [
+  {
+   "id": "country:MD",
+   "name": "Moldova",
+   "region": "Eastern Europe",
+   "staples": [
+    "maize (mămăligă)",
+    "wheat (plăcintă, bread)",
+    "vegetables (peppers, cabbage, aubergine)",
+    "pork and poultry",
+    "dairy (brânză, smântână)",
+    "wine and fruit"
+   ],
+   "key_flavours": [
+    "dill and parsley",
+    "garlic (mujdei)",
+    "sour (borș fermented bran)",
+    "smântână"
+   ],
+   "food_customs": "Mămăligă with brânză and smântână, sarmale and zeamă (sour chicken soup) are everyday and festive foods; plăcinte are baked for guests. Wine-making is a household tradition. Easter (cozonac, painted eggs), Christmas and Hram village feasts are the main food occasions. Moldovan and Romanian identities are both self-identified and overlap; Gagauz, Ukrainian, Russian and Bulgarian communities keep their own dishes.",
+   "sources": [
+    "https://statistica.gov.md/en/preliminary-results-of-the-2024-population-and-housing-census-10077_61626.html",
+    "https://en.wikipedia.org/wiki/2024_Moldovan_census",
+    "https://en.wikipedia.org/wiki/Demographics_of_Moldova",
+    "https://www.moldpres.md/eng/society/final-findings-of-2024-census-in-moldova-national-statistics-bureau-presents-data-on-ethnic-cultural-ristics-of-the-population",
+    "https://en.wikipedia.org/wiki/Moldovan_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:moldovans",
+   "country_id": "country:MD",
+   "region_in_country": "Whole country; also Transnistria (breakaway region; internationally recognised as part of Moldova) (self-identified; overlaps with Romanian identity)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:romanians",
+   "country_id": "country:MD",
+   "region_in_country": "Whole country, esp. Chișinău (self-identified; overlaps with Moldovan identity)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:MD",
+   "region_in_country": "North (Bălți, Ocnița) and Transnistria (breakaway region; internationally recognised as part of Moldova)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gagauz",
+   "country_id": "country:MD",
+   "region_in_country": "Gagauzia autonomous region (Comrat, Ceadîr-Lunga, Vulcănești)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:MD",
+   "region_in_country": "Chișinău, Bălți and Transnistria (breakaway region; internationally recognised as part of Moldova)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bulgarians",
+   "country_id": "country:MD",
+   "region_in_country": "Taraclia district (south)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:MD",
+   "region_in_country": "Soroca and across Moldova",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:moldovans",
+   "reason": "majority people in Moldova"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gagauz",
+   "reason": "indigenous people in Moldova"
+  }
+ ]
+}

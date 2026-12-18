@@ -1,0 +1,116 @@
+{
+ "countries": [
+  {
+   "id": "country:MA",
+   "name": "Morocco",
+   "region": "North Africa (Maghreb)",
+   "staples": [
+    "wheat and semolina (couscous, khobz, msemen)",
+    "barley",
+    "lamb and chicken",
+    "olive oil and argan oil",
+    "olives and preserved lemons",
+    "dates and almonds",
+    "vegetables",
+    "fish (Atlantic)"
+   ],
+   "key_flavours": [
+    "ras el hanout",
+    "cumin, ginger, saffron, cinnamon",
+    "preserved lemon",
+    "smen (aged butter)",
+    "mint tea",
+    "sweet-savoury (honey, fruit)"
+   ],
+   "food_customs": "Couscous is shared from one dish after Friday prayers; tagines are slow-cooked in clay; mint tea is the sign of welcome. Ramadan brings harira, chebakia and dates; Eid al-Adha is the great family feast. Amazigh regions (Rif, Middle Atlas, Souss) have their own breads, tagines and argan traditions; Moroccan Jewish heritage includes dafina/skhina and Mimouna; Sahrawi pastoral food centres on camel milk and tea.",
+   "sources": [
+    "https://minorityrights.org/minorities/berber/",
+    "https://www.refworld.org/reference/countryrep/mrgi/2008/65040",
+    "https://www.moroccoworldnews.com/2022/07/43141/moroccos-multilingual-amazigh-the-pursuit-of-languages-amid-fight-for-recognition/",
+    "https://www.wikiwand.com/en/articles/Population_of_Morocco",
+    "https://en.wikipedia.org/wiki/Moroccan_cuisine",
+    "https://en.wikipedia.org/wiki/Mizrahi_Jewish_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:arabs-moroccan",
+   "country_id": "country:MA",
+   "region_in_country": "Whole country (Arabic/Darija speakers)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:amazigh-riffian",
+   "country_id": "country:MA",
+   "region_in_country": "Rif mountains (north)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:amazigh-central-atlas",
+   "country_id": "country:MA",
+   "region_in_country": "Middle Atlas (Tamazight speakers)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:amazigh-shilha",
+   "country_id": "country:MA",
+   "region_in_country": "High Atlas, Anti-Atlas, Souss (Tashelhit speakers)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sahrawis",
+   "country_id": "country:MA",
+   "region_in_country": "Western Sahara (non-self-governing territory per UN; administered by Morocco, claimed by SADR); Guelmim-Oued Noun, Tan-Tan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-moroccan",
+   "country_id": "country:MA",
+   "region_in_country": "Casablanca, Marrakesh, Fez (small remaining community; large heritage)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gnawa",
+   "country_id": "country:MA",
+   "region_in_country": "Essaouira, Marrakesh (Sub-Saharan-descended community)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:haratine",
+   "country_id": "country:MA",
+   "region_in_country": "Drâa and Tafilalet oases (southern Morocco)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:amazigh-central-atlas",
+   "reason": "indigenous people in Morocco",
+   "parent_id": "people:amazigh"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:amazigh-shilha",
+   "reason": "indigenous people in Morocco",
+   "parent_id": "people:amazigh"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gnawa",
+   "reason": "minority people in Morocco"
+  }
+ ]
+}

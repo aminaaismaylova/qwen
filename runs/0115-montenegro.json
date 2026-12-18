@@ -1,0 +1,97 @@
+{
+ "countries": [
+  {
+   "id": "country:ME",
+   "name": "Montenegro",
+   "region": "Southern Europe (Balkans)",
+   "staples": [
+    "bread and maize (cicvara, kačamak)",
+    "dairy (kajmak, cheese)",
+    "lamb and pork",
+    "smoked ham (Njeguški pršut)",
+    "fish (coast, Lake Skadar)",
+    "olive oil (coast)"
+   ],
+   "key_flavours": [
+    "smoked meat",
+    "kajmak",
+    "olive oil and herbs (coast)",
+    "rakija"
+   ],
+   "food_customs": "Mountain cooking (kačamak, cicvara, lamb ispod sača) contrasts with Adriatic coastal dishes of fish, olive oil and wine. Hospitality centres on rakija and coffee. Orthodox Christmas and Slava, Bajram and Catholic feasts bring community foods. Montenegrins and Serbs are self-identified, separate groups; Bosniaks, Albanians, Croats and Roma are long-standing communities.",
+   "sources": [
+    "https://monstat.org/uploads/files/popis%202021/saopstenja/SAOPSTENJE_Popis%20stanovnistva%202023%20II_ENG.pdf",
+    "https://www.euronews.com/2024/10/15/montenegro-census-results-reveal-majority-identifies-as-montenegrin",
+    "https://eurydice.eacea.ec.europa.eu/national-education-systems/montenegro/population-demographic-situation-languages-and-religions",
+    "https://en.wikipedia.org/wiki/Montenegrin_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:montenegrins",
+   "country_id": "country:ME",
+   "region_in_country": "Whole country (self-identified)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:serbs",
+   "country_id": "country:ME",
+   "region_in_country": "Whole country, esp. north (Pljevlja, Herceg Novi) (self-identified)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bosniaks",
+   "country_id": "country:ME",
+   "region_in_country": "Sandžak (Rožaje, Plav, Bijelo Polje)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:muslims-montenegro",
+   "country_id": "country:ME",
+   "region_in_country": "North and Podgorica (self-identified ethnic Muslims)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:albanians",
+   "country_id": "country:ME",
+   "region_in_country": "Ulcinj, Tuzi, Plav, Gusinje",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:croats-boka",
+   "country_id": "country:ME",
+   "region_in_country": "Bay of Kotor (Tivat, Kotor)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:ME",
+   "region_in_country": "Podgorica (Konik) and towns",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:muslims-montenegro",
+   "reason": "minority people in Montenegro"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:croats-boka",
+   "reason": "minority people in Montenegro",
+   "parent_id": "people:croats"
+  }
+ ]
+}

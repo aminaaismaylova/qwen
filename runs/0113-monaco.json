@@ -1,0 +1,62 @@
+{
+ "countries": [
+  {
+   "id": "country:MC",
+   "name": "Monaco",
+   "region": "Western Europe (Mediterranean)",
+   "staples": [
+    "wheat (pastry, socca)",
+    "Swiss chard",
+    "olive oil",
+    "fish and seafood",
+    "citrus"
+   ],
+   "key_flavours": [
+    "olive oil",
+    "chard",
+    "anise (fougasse)",
+    "Ligurian herbs"
+   ],
+   "food_customs": "Monegasque cooking is close to Niçois and Ligurian cuisine; barbajuans (fried chard-and-ricotta pastries) are the national dish, served at the Fête Nationale on 19 November; stocafi (stockfish stew) and fougasse monégasque are festive foods. About three-quarters of residents are foreign nationals, mainly French and Italian.",
+   "sources": [
+    "https://www.monacostatistics.mc/switchlanguage/to/imsee_eng/Population-and-employment/Population-census",
+    "https://monacolife.net/145-nationalities-from-around-the-world-contribute-to-monacos-diverse-population",
+    "https://mission-onu-ny.gouv.mc/en/destination-monaco/facts-and-figures",
+    "https://en.wikipedia.org/wiki/Mon%C3%A9gasque_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:monegasques",
+   "country_id": "country:MC",
+   "region_in_country": "Whole principality",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:french",
+   "country_id": "country:MC",
+   "region_in_country": "Whole principality",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:MC",
+   "region_in_country": "Whole principality (Ligurian and Piedmontese families)",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:monegasques",
+   "reason": "majority people in Monaco"
+  }
+ ]
+}

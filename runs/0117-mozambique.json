@@ -1,0 +1,154 @@
+{
+ "countries": [
+  {
+   "id": "country:MZ",
+   "name": "Mozambique",
+   "region": "Southern/East Africa",
+   "staples": [
+    "maize (xima)",
+    "cassava (leaves and roots)",
+    "rice",
+    "groundnuts",
+    "coconut",
+    "seafood (prawns, crab, fish)",
+    "beans"
+   ],
+   "key_flavours": [
+    "piri-piri chilli",
+    "coconut milk",
+    "groundnut",
+    "garlic and lemon"
+   ],
+   "food_customs": "Xima (maize porridge) with stews is the everyday meal; matapa (cassava leaves with groundnut and coconut) is the signature dish, especially in the south. Piri-piri, prawns and Portuguese breads (pão) reflect long Portuguese and Indian Ocean contact; the Indian community shaped chamuças and curries.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mozambican_cuisine",
+    "https://en.wikipedia.org/wiki/Matapa",
+    "https://www.worldatlas.com/articles/the-culture-of-mozambique.html",
+    "https://www.originaltravel.co.uk/travel-guide/mozambique/culture",
+    "https://theculturetrip.com/africa/mozambique/maputo/articles/these-are-mozambiques-must-try-dishes"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:makhuwa",
+   "country_id": "country:MZ",
+   "region_in_country": "North (Nampula, Niassa, Cabo Delgado, Zambézia)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tsonga",
+   "country_id": "country:MZ",
+   "region_in_country": "South (Gaza, Inhambane, Maputo; Shangaan, Ronga, Changana)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sena",
+   "country_id": "country:MZ",
+   "region_in_country": "Lower Zambezi (Sofala, Tete)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ndau",
+   "country_id": "country:MZ",
+   "region_in_country": "Sofala, Manica (centre)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:shona",
+   "country_id": "country:MZ",
+   "region_in_country": "Manica (west, border with Zimbabwe)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:makonde",
+   "country_id": "country:MZ",
+   "region_in_country": "Cabo Delgado (Mueda plateau)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lomwe",
+   "country_id": "country:MZ",
+   "region_in_country": "Zambézia, Nampula",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wayao",
+   "country_id": "country:MZ",
+   "region_in_country": "Niassa (Lichinga)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:chuabo",
+   "country_id": "country:MZ",
+   "region_in_country": "Quelimane (Zambézia)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:mozambican-asians",
+   "country_id": "country:MZ",
+   "region_in_country": "Maputo, Beira, Nampula (Indian, Ismaili and Goan heritage)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:MZ",
+   "region_in_country": "Maputo, Beira",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:makhuwa",
+   "reason": "majority people in Mozambique"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tsonga",
+   "reason": "majority people in Mozambique",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ndau",
+   "reason": "indigenous people in Mozambique",
+   "parent_id": "people:shona"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:shona",
+   "reason": "indigenous people in Mozambique"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:makonde",
+   "reason": "indigenous people in Mozambique"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chuabo",
+   "reason": "indigenous people in Mozambique"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mozambican-asians",
+   "reason": "minority people in Mozambique",
+   "needs_split": true
+  }
+ ]
+}

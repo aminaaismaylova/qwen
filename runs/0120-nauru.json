@@ -1,0 +1,64 @@
+{
+ "countries": [
+  {
+   "id": "country:NR",
+   "name": "Nauru",
+   "region": "Oceania (Micronesia)",
+   "staples": [
+    "fish (noddy birds historically)",
+    "coconut",
+    "pandanus",
+    "rice and imported foods"
+   ],
+   "key_flavours": [
+    "coconut",
+    "salt fish"
+   ],
+   "food_customs": "Fishing and coconut were the traditional base; most food is now imported after phosphate mining stripped the island's interior. Angam Day (26 October) and family feasts bring shared fish and coconut dishes.",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/countries/nauru/summaries",
+    "https://en.wikipedia.org/wiki/Demographics_of_Nauru",
+    "https://en.wikipedia.org/wiki/Chinese_people_in_Nauru"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:nauruans",
+   "country_id": "country:NR",
+   "region_in_country": "Whole island",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:i-kiribati",
+   "country_id": "country:NR",
+   "region_in_country": "Whole island",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-nauruans",
+   "country_id": "country:NR",
+   "region_in_country": "Aiwo and shops island-wide",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:nauruans",
+   "reason": "majority people in Nauru"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-nauruans",
+   "reason": "diaspora people in Nauru",
+   "parent_id": "people:han"
+  }
+ ]
+}

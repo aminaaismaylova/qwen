@@ -1,0 +1,216 @@
+{
+ "countries": [
+  {
+   "id": "country:NP",
+   "name": "Nepal",
+   "region": "South Asia (Himalaya)",
+   "staples": [
+    "rice (dal-bhat)",
+    "lentils",
+    "maize and millet (dhido, hills)",
+    "buckwheat and barley (mountains)",
+    "vegetables and greens (gundruk)",
+    "buffalo, goat and chicken",
+    "dairy (yak, buffalo)"
+   ],
+   "key_flavours": [
+    "timmur (Sichuan pepper)",
+    "jimbu",
+    "fenugreek, cumin, turmeric",
+    "fermented greens (gundruk) and radish (sinki)",
+    "chilli achar",
+    "ghee"
+   ],
+   "food_customs": "Dal-bhat-tarkari with achar is eaten twice daily across the country. Food rules vary by caste and community: many Bahun households are vegetarian; Newar feasts (bhoj) and samay baji mark festivals; Thakali dal-bhat sets the trekking standard; mountain peoples eat tsampa, potatoes and yak dairy. Dashain (goat meat, sel roti) and Tihar are the great feasts; Madhesi communities celebrate Chhath with thekuwa.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Nepal",
+    "https://en.wikipedia.org/wiki/2021_Nepal_census",
+    "https://kathmandupost.com/national/2023/06/03/number-of-caste-ethnicity-in-nepal-increases-to-142",
+    "https://www.lahurnip.org/uploads/resource/file/caste-ethnicity-report-nphc-2021.pdf",
+    "https://english.onlinekhabar.com/popular-ethnic-food-items-in-nepal.html",
+    "https://nepalitimes.com/exploring-nepal-s-culinary-diversity",
+    "https://en.wikipedia.org/wiki/Samay_Baji",
+    "https://www.nepaltraveller.com/sidetrack/3381"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:khas-arya",
+   "country_id": "country:NP",
+   "region_in_country": "Hills (Chhetri, Bahun, Thakuri and Hill Dalit communities)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:magar",
+   "country_id": "country:NP",
+   "region_in_country": "Western and central hills",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tharu",
+   "country_id": "country:NP",
+   "region_in_country": "Terai (west to east)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tamang",
+   "country_id": "country:NP",
+   "region_in_country": "Hills around Kathmandu Valley",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:newar",
+   "country_id": "country:NP",
+   "region_in_country": "Kathmandu Valley",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rai",
+   "country_id": "country:NP",
+   "region_in_country": "Eastern hills",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gurung",
+   "country_id": "country:NP",
+   "region_in_country": "Gandaki hills (Kaski, Lamjung, Manang)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:limbu",
+   "country_id": "country:NP",
+   "region_in_country": "Far eastern hills (Taplejung, Panchthar)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sherpa",
+   "country_id": "country:NP",
+   "region_in_country": "Solukhumbu and high Himalaya",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:thakali",
+   "country_id": "country:NP",
+   "region_in_country": "Thak Khola (Mustang)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maithils",
+   "country_id": "country:NP",
+   "region_in_country": "Madhesh (Janakpur, eastern Terai)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:madhesi",
+   "country_id": "country:NP",
+   "region_in_country": "Terai (Bhojpuri, Awadhi and other Madhesi communities incl. Yadav)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:muslims-nepal",
+   "country_id": "country:NP",
+   "region_in_country": "Terai",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tibetans",
+   "country_id": "country:NP",
+   "region_in_country": "Kathmandu (Boudha, Jawalakhel), Pokhara (refugee settlements since 1959)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:dhimal",
+   "country_id": "country:NP",
+   "region_in_country": "Jhapa, Morang (eastern Terai)",
+   "type": "indigenous",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:khas-arya",
+   "reason": "majority people in Nepal",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:magar",
+   "reason": "indigenous people in Nepal"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tharu",
+   "reason": "indigenous people in Nepal"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tamang",
+   "reason": "indigenous people in Nepal"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:newar",
+   "reason": "indigenous people in Nepal"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rai",
+   "reason": "indigenous people in Nepal"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gurung",
+   "reason": "indigenous people in Nepal"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:limbu",
+   "reason": "indigenous people in Nepal"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sherpa",
+   "reason": "indigenous people in Nepal"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:thakali",
+   "reason": "indigenous people in Nepal"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:madhesi",
+   "reason": "indigenous people in Nepal",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:muslims-nepal",
+   "reason": "minority people in Nepal"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dhimal",
+   "reason": "indigenous people in Nepal"
+  }
+ ]
+}

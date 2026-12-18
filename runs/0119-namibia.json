@@ -1,0 +1,170 @@
+{
+ "countries": [
+  {
+   "id": "country:NA",
+   "name": "Namibia",
+   "region": "Southern Africa",
+   "staples": [
+    "pearl millet (mahangu) porridge (oshifima)",
+    "maize (pap)",
+    "beef, mutton and game",
+    "dairy (omaere sour milk)",
+    "sorghum",
+    "marula and wild foods"
+   ],
+   "key_flavours": [
+    "grilled meat (kapana)",
+    "biltong drying",
+    "sour milk",
+    "Cape and German baking"
+   ],
+   "food_customs": "Oshifima (millet porridge) with relish is the staple of the north; kapana (street-grilled beef) is Windhoek's social food. Herero and Himba herders value sour milk (omaere) and cattle; San keep foraging knowledge. German-heritage bakeries and Afrikaner braai and potjiekos are part of everyday life.",
+   "sources": [
+    "https://worldatlas.com/articles/tribes-and-ethnic-groups-of-namibia.html",
+    "https://webarchive.archive.unhcr.org/20240419092412mp_/https://www.refworld.org/docid/4954ce36c.html",
+    "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/namibians",
+    "https://en.wikibooks.org/wiki/World_Cultures/Culture_in_Africa/Culture_of_Namibia",
+    "https://en.wikipedia.org/wiki/Namibian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:ovambo",
+   "country_id": "country:NA",
+   "region_in_country": "North (Ohangwena, Omusati, Oshana, Oshikoto)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kavango",
+   "country_id": "country:NA",
+   "region_in_country": "Kavango East and West",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:herero",
+   "country_id": "country:NA",
+   "region_in_country": "Otjozondjupa, Omaheke, Windhoek",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:himba",
+   "country_id": "country:NA",
+   "region_in_country": "Kunene (northwest)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:damara",
+   "country_id": "country:NA",
+   "region_in_country": "Kunene, Erongo, central",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nama",
+   "country_id": "country:NA",
+   "region_in_country": "South (Hardap, ǁKaras)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:san",
+   "country_id": "country:NA",
+   "region_in_country": "Omaheke, Otjozondjupa (Tsumkwe), Kavango",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lozi",
+   "country_id": "country:NA",
+   "region_in_country": "Zambezi region (Caprivi)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tswana",
+   "country_id": "country:NA",
+   "region_in_country": "Omaheke (Aminuis)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:basters",
+   "country_id": "country:NA",
+   "region_in_country": "Rehoboth",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afrikaners",
+   "country_id": "country:NA",
+   "region_in_country": "Windhoek and farms",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:german-namibians",
+   "country_id": "country:NA",
+   "region_in_country": "Windhoek, Swakopmund, Lüderitz",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:kavango",
+   "reason": "indigenous people in Namibia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:himba",
+   "reason": "indigenous people in Namibia",
+   "parent_id": "people:herero"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:damara",
+   "reason": "indigenous people in Namibia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nama",
+   "reason": "indigenous people in Namibia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:san",
+   "reason": "indigenous people in Namibia",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lozi",
+   "reason": "indigenous people in Namibia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:basters",
+   "reason": "minority people in Namibia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afrikaners",
+   "reason": "minority people in Namibia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:german-namibians",
+   "reason": "minority people in Namibia",
+   "parent_id": "people:germans"
+  }
+ ]
+}

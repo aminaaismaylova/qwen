@@ -1,0 +1,214 @@
+{
+ "countries": [
+  {
+   "id": "country:MM",
+   "name": "Myanmar",
+   "region": "Southeast Asia (Mainland)",
+   "staples": [
+    "rice",
+    "noodles (rice and wheat)",
+    "river and sea fish",
+    "pulses and chickpeas",
+    "leafy greens",
+    "fermented tea leaves (lahpet)",
+    "pork (hills), chicken"
+   ],
+   "key_flavours": [
+    "ngapi (fermented fish/shrimp paste)",
+    "turmeric",
+    "shallots and garlic",
+    "chilli",
+    "lime and tamarind",
+    "fish sauce",
+    "fried shallot oil"
+   ],
+   "food_customs": "Rice with several curries (hin), soup and salads is shared at the table; mohinga fish-noodle soup is the national breakfast; lahpet thoke (fermented tea leaf salad) is offered to guests and at ceremonies. Buddhist novitiation (shinbyu) and Thingyan festivals bring communal feasts. Shan, Kachin, Rakhine, Mon, Chin and other peoples keep distinct cuisines; Chinese and Indian Burmese communities shaped everyday food.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burmese_cuisine",
+    "https://www.wikiwand.com/en/articles/Ethnic_groups_in_Myanmar",
+    "https://www.rainforestcruises.com/guides/ethnic-groups-of-myanmar",
+    "https://www.irrawaddy.com/?p=36689",
+    "https://www.travelfish.org/blogs/burma/2013/07/burmese-food-a-brief-introduction/",
+    "https://metrosouth.health.qld.gov.au/__data/assets/pdf_file/0017/242252/heau-cultural-profile-burmese.pdf"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:bamar",
+   "country_id": "country:MM",
+   "region_in_country": "Irrawaddy valley (central Myanmar)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:shan",
+   "country_id": "country:MM",
+   "region_in_country": "Shan State",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:karen",
+   "country_id": "country:MM",
+   "region_in_country": "Kayin State, Irrawaddy delta, Tanintharyi",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rakhine",
+   "country_id": "country:MM",
+   "region_in_country": "Rakhine State",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chin",
+   "country_id": "country:MM",
+   "region_in_country": "Chin State",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kachin",
+   "country_id": "country:MM",
+   "region_in_country": "Kachin State",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mon",
+   "country_id": "country:MM",
+   "region_in_country": "Mon State",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:karenni",
+   "country_id": "country:MM",
+   "region_in_country": "Kayah State",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kayan",
+   "country_id": "country:MM",
+   "region_in_country": "Kayah and southern Shan State",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:wa",
+   "country_id": "country:MM",
+   "region_in_country": "Wa region (northeast Shan State)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pa-o",
+   "country_id": "country:MM",
+   "region_in_country": "Southern Shan State (Taunggyi)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:intha",
+   "country_id": "country:MM",
+   "region_in_country": "Inle Lake (Shan State)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:rohingya",
+   "country_id": "country:MM",
+   "region_in_country": "Rakhine State (northern); citizenship and recognition denied by the state; most displaced to Bangladesh since 2017",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-burmese",
+   "country_id": "country:MM",
+   "region_in_country": "Yangon, Mandalay, northern Shan (Kokang)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indian-burmese",
+   "country_id": "country:MM",
+   "region_in_country": "Yangon, Mandalay (Tamil, Bengali and other heritage)",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:bamar",
+   "reason": "majority people in Myanmar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:shan",
+   "reason": "indigenous people in Myanmar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:karen",
+   "reason": "indigenous people in Myanmar",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chin",
+   "reason": "indigenous people in Myanmar",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kachin",
+   "reason": "indigenous people in Myanmar",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mon",
+   "reason": "indigenous people in Myanmar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:karenni",
+   "reason": "indigenous people in Myanmar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kayan",
+   "reason": "indigenous people in Myanmar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pa-o",
+   "reason": "indigenous people in Myanmar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:intha",
+   "reason": "indigenous people in Myanmar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-burmese",
+   "reason": "minority people in Myanmar",
+   "needs_split": true,
+   "parent_id": "people:han"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indian-burmese",
+   "reason": "minority people in Myanmar",
+   "needs_split": true
+  }
+ ]
+}
