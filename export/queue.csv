@@ -715,3 +715,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1568,PEOPLE,people:hunde,minority people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,0,
 1569,PEOPLE,people:nyanga,minority people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,0,
 1570,PEOPLE,people:mbuti,indigenous people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,0,
+1571,PEOPLE,people:banyamulenge,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),pending,2026-12-18T10:09:39+00:00,0,
+1572,PEOPLE,people:banyarwanda,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),pending,2026-12-18T10:09:39+00:00,0,
+1573,PEOPLE,people:hema,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),pending,2026-12-18T10:09:39+00:00,0,
+1574,PEOPLE,people:lendu,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),pending,2026-12-18T10:09:39+00:00,0,

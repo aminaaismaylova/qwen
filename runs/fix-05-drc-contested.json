@@ -1,0 +1,64 @@
+{
+ "people_country": [
+  {
+   "people_id": "people:banyamulenge",
+   "country_id": "country:CD",
+   "region_in_country": "South Kivu highlands (Mulenge); status contested",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:banyarwanda",
+   "country_id": "country:CD",
+   "region_in_country": "North Kivu (Masisi, Rutshuru); status contested",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hema",
+   "country_id": "country:CD",
+   "region_in_country": "Ituri; status contested",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lendu",
+   "country_id": "country:CD",
+   "region_in_country": "Ituri",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:banyamulenge",
+   "reason": "minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:banyarwanda",
+   "reason": "minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hema",
+   "reason": "minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lendu",
+   "reason": "minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision)"
+  }
+ ],
+ "add_country_sources": [
+  {
+   "country_id": "country:CD",
+   "sources": [
+    "https://www.refworld.org/node/121731",
+    "https://www.ushmm.org/en/genocide-prevention/blog/democratic-republic-of-congo-rising-concern-banyamulenge",
+    "https://gsp.yale.edu/sites/default/files/gsp_working_paper_39_drc_prevention_model.pdf"
+   ]
+  }
+ ]
+}
