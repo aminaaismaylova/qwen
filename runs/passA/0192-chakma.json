@@ -1,0 +1,100 @@
+{
+ "peoples": [
+  {
+   "id": "people:chakma",
+   "name_english": "Chakma",
+   "name_own_language": "Changma",
+   "also_known_as": [],
+   "language": "Chakma (Changma Vaj)",
+   "religion_main": "Buddhism (Theravada)",
+   "history_short": "Indigenous people of the Chittagong Hill Tracts (Bangladesh) and Mizoram, Tripura and Arunachal (India).",
+   "food_philosophy": "Fresh herbs, few spices, bamboo shoots, dried fish and fish paste; steaming and cooking in leaves or bamboo.",
+   "meal_customs": "Bamboo shoots gathered in the rainy season.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.thedailystar.net/node/1290535",
+    "https://www.thedailystar.net/lifestyle/news/flavours-the-hills-2045465",
+    "https://www.thedailystar.net/node/2936456"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:hebang",
+   "name_english": "Hebang",
+   "name_local": "hebang",
+   "name_local_script": null,
+   "category": "cooking method / dish",
+   "occasion": "everyday",
+   "story": "Meat, fish, egg or vegetables marinated, wrapped in banana leaf and steamed or baked in the embers.",
+   "origin_claimed_by": [
+    "people:chakma"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.thedailystar.net/lifestyle/news/flavours-the-hills-2045465",
+    "https://www.thedailystar.net/node/2936456"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bachchuri-taaba",
+   "name_english": "Bachchuri taaba",
+   "name_local": "bachchuri",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "rainy season",
+   "story": "Bamboo shoots cooked with dried prawn.",
+   "origin_claimed_by": [
+    "people:chakma"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.thedailystar.net/node/1290535"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sumoh",
+   "name_english": "Sumoh (bamboo-tube cooking)",
+   "name_local": "sumoh",
+   "name_local_script": null,
+   "category": "cooking method / dish",
+   "occasion": "special",
+   "story": "Food cooked inside green bamboo tubes.",
+   "origin_claimed_by": [
+    "people:chakma"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.thedailystar.net/lifestyle/news/flavours-the-hills-2045465"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:hebang",
+   "people_id": "people:chakma",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bachchuri-taaba",
+   "people_id": "people:chakma",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sumoh",
+   "people_id": "people:chakma",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

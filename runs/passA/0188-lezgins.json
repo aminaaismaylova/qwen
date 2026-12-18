@@ -1,0 +1,104 @@
+{
+ "peoples": [
+  {
+   "id": "people:lezgins",
+   "name_english": "Lezgins",
+   "name_own_language": "Lezgiar (Лезгияр)",
+   "also_known_as": [],
+   "language": "Lezgian",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Nezkh-Dagestanian people of southern Dagestan (Russia) and northern Azerbaijan (Qusar, Quba).",
+   "food_philosophy": "Mountain food of meat, dough and dairy shared with other Dagestani peoples; flatbreads that keep well.",
+   "meal_customs": "Guests served khinkal and pies.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caucasian_cuisine",
+    "https://www.remitly.com/blog/food/dagestani-cuisine",
+    "https://www.russiadiscovery.com/news/national-cuisine-of-dagestan/",
+    "https://www.gw2ru.com/russian-kitchen/237083-khinkal-national-dish-dagestan"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:khinkal",
+   "name_english": "Khinkal",
+   "name_local": "хинкал",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "everyday",
+   "story": "Pieces of boiled dough with meat, broth and garlic sauce; the symbol of Dagestani cuisine, with Avar and Lak forms.",
+   "origin_claimed_by": [
+    "people:avars"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.remitly.com/blog/food/dagestani-cuisine",
+    "https://www.russiadiscovery.com/news/national-cuisine-of-dagestan/",
+    "https://www.gw2ru.com/russian-kitchen/237083-khinkal-national-dish-dagestan"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kurze",
+   "name_english": "Kurze",
+   "name_local": "курзе",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "everyday",
+   "story": "Dumplings with meat, pumpkin or nettle, sealed with a braided edge.",
+   "origin_claimed_by": [
+    "country:RU"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.remitly.com/blog/food/dagestani-cuisine",
+    "https://www.russiadiscovery.com/news/national-cuisine-of-dagestan/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chudu",
+   "name_english": "Chudu",
+   "name_local": "чуду",
+   "name_local_script": null,
+   "category": "pie",
+   "occasion": "everyday",
+   "story": "Thin pies of unleavened dough filled with meat, cheese, greens or pumpkin, buttered after cooking.",
+   "origin_claimed_by": [
+    "country:RU"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.remitly.com/blog/food/dagestani-cuisine",
+    "https://www.russiadiscovery.com/news/national-cuisine-of-dagestan/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:khinkal",
+   "people_id": "people:lezgins",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kurze",
+   "people_id": "people:lezgins",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chudu",
+   "people_id": "people:lezgins",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

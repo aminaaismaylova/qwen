@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:yenish",
+   "name_english": "Yenish",
+   "name_own_language": "Jenische",
+   "also_known_as": [
+    "Yeniche"
+   ],
+   "language": "Yenish (German variety), German",
+   "religion_main": "Christianity (Catholic, Reformed)",
+   "history_short": "Formerly itinerant people of Switzerland, Austria, Germany and France; recognised as a Swiss national minority in 2016; some still travel in caravans.",
+   "food_philosophy": "No documented distinct cuisine was found (to be researched in Pass B).",
+   "meal_customs": "Family-centred life; music and storytelling.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yenish_people",
+    "https://www.swissinfo.ch/eng/ethnic-groups_jenish-and-sinti-fully-recognised-as-minorities/42450958",
+    "https://www.bfs.admin.ch/bfs/en/home/statistics/population/migration-integration/diversity-coexistence-switzerland/itinerant-way-life.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

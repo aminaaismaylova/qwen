@@ -1,0 +1,68 @@
+{
+ "peoples": [
+  {
+   "id": "people:munda",
+   "name_english": "Munda",
+   "name_own_language": "Horoko",
+   "also_known_as": [
+    "Mundari"
+   ],
+   "language": "Mundari",
+   "religion_main": "Sarna religion, Christianity",
+   "history_short": "Austroasiatic Indigenous people of Jharkhand (Khunti, Ranchi) and neighbouring states and Bangladesh.",
+   "food_philosophy": "Rice with sautéed leafy greens, tubers, pulses and sometimes meat or fish; 194 indigenous foods recorded, many now declining.",
+   "meal_customs": "Two to three rice meals a day.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.frontiersin.org/articles/10.3389/fnut.2020.600470/full",
+    "https://www.indiawaterportal.org/agriculture/farm/indigenous-food-systems-peril",
+    "https://oteats.outlooktraveller.com/features/rugra-handia-and-dhuska-heres-a-guide-to-jharkhands-tribal-dishes"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:wild-greens-saag",
+   "name_english": "Saag (sautéed wild greens)",
+   "name_local": "saag",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "every meal",
+   "story": "Forest and field leafy greens sautéed or curried, eaten with rice; 57 kinds recorded among the Munda.",
+   "origin_claimed_by": [
+    "people:munda"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.frontiersin.org/articles/10.3389/fnut.2020.600470/full",
+    "https://www.indiawaterportal.org/agriculture/farm/indigenous-food-systems-peril"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:rugra",
+   "people_id": "people:munda",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:wild-greens-saag",
+   "people_id": "people:munda",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:handia",
+   "people_id": "people:munda",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

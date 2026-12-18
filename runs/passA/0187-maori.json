@@ -1,0 +1,105 @@
+{
+ "peoples": [
+  {
+   "id": "people:maori",
+   "name_english": "Māori",
+   "name_own_language": "Māori",
+   "also_known_as": [],
+   "language": "Te reo Māori, English",
+   "religion_main": "Christianity, Māori religion",
+   "history_short": "Polynesian Indigenous people of Aotearoa New Zealand, arrived c. 1300; large community in Australia.",
+   "food_philosophy": "Kūmara, seafood (kaimoana), birds and fern root, later pork and potatoes; the hāngī earth oven for gatherings.",
+   "meal_customs": "Hāngī for large gatherings and tangihanga; manaakitanga (hospitality).",
+   "festival_foods": [
+    "hāngī at hui and tangihanga"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://teara.govt.nz/en/maori-foods-kai-maori",
+    "https://www.newzealand.com/int/feature/traditional-maori-foods/",
+    "https://www.tastingtable.com/1159980/traditional-foods-of-new-zealands-maori-people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:hangi",
+   "name_english": "Hāngī",
+   "name_local": "hāngī",
+   "name_local_script": null,
+   "category": "cooking method / feast",
+   "occasion": "gatherings",
+   "story": "Meat and vegetables cooked on heated stones in an earth oven.",
+   "origin_claimed_by": [
+    "people:maori"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://teara.govt.nz/en/maori-foods-kai-maori",
+    "https://www.newzealand.com/int/feature/traditional-maori-foods/",
+    "https://www.tastingtable.com/1159980/traditional-foods-of-new-zealands-maori-people"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rewena",
+   "name_english": "Rēwena bread",
+   "name_local": "parāoa rēwena",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Bread leavened with a fermented potato starter.",
+   "origin_claimed_by": [
+    "people:maori"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://teara.govt.nz/en/maori-foods-kai-maori",
+    "https://www.newzealand.com/int/feature/traditional-maori-foods/",
+    "https://www.tastingtable.com/1159980/traditional-foods-of-new-zealands-maori-people"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:boil-up",
+   "name_english": "Boil-up",
+   "name_local": "boil-up",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Pork bones, pūhā, potatoes and doughboys boiled together.",
+   "origin_claimed_by": [
+    "people:maori"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://teara.govt.nz/en/maori-foods-kai-maori"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:hangi",
+   "people_id": "people:maori",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rewena",
+   "people_id": "people:maori",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:boil-up",
+   "people_id": "people:maori",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

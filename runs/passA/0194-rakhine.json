@@ -1,0 +1,80 @@
+{
+ "peoples": [
+  {
+   "id": "people:rakhine",
+   "name_english": "Rakhine",
+   "name_own_language": "Rakhaing (ရခိုင်)",
+   "also_known_as": [
+    "Arakanese"
+   ],
+   "language": "Rakhine (Arakanese Burmese)",
+   "religion_main": "Buddhism (Theravada)",
+   "history_short": "Buddhist people of Rakhine State (Myanmar), heirs of the Mrauk U kingdom, with communities in Bangladesh (Cox's Bazar, Patuakhali); food traditions strained by conflict since 2023.",
+   "food_philosophy": "Spicier, more sour and more fish-paste-forward than Bamar cooking; coastal fish.",
+   "meal_customs": "Rice-noodle soups for breakfast.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.irrawaddy.com/?p=78658",
+    "https://en.wikipedia.org/wiki/Mohinga",
+    "https://www.austinbushphotography.com/blog/blog/eating-in-rakhine-state.html",
+    "https://www.thestar.com.my/lifestyle/living/2026/05/20/tasting-myanmar039s-coastal-cuisine-pushed-to-the-brink-by-war"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:rakhine-monti",
+   "name_english": "Rakhine monti",
+   "name_local": "မုန့်တီ",
+   "name_local_script": null,
+   "category": "noodles",
+   "occasion": "breakfast",
+   "story": "Rice noodles in fiery fish broth with chilli, coriander and egg.",
+   "origin_claimed_by": [
+    "people:rakhine"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.irrawaddy.com/?p=78658",
+    "https://www.austinbushphotography.com/blog/blog/eating-in-rakhine-state.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mohinga",
+   "name_english": "Mohinga",
+   "name_local": "မုန့်ဟင်းခါး",
+   "name_local_script": null,
+   "category": "noodles",
+   "occasion": "breakfast",
+   "story": "Rice noodles in fish broth with lemongrass and banana stem; Myanmar's national breakfast; the Rakhine version has more fish paste and less soup.",
+   "origin_claimed_by": [
+    "country:MM"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mohinga"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:rakhine-monti",
+   "people_id": "people:rakhine",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mohinga",
+   "people_id": "people:rakhine",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

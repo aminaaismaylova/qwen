@@ -1,0 +1,130 @@
+{
+ "peoples": [
+  {
+   "id": "people:mapuche",
+   "name_english": "Mapuche",
+   "name_own_language": "Mapuche",
+   "also_known_as": [
+    "Araucanians (exonym)"
+   ],
+   "language": "Mapudungun, Spanish",
+   "religion_main": "Mapuche religion, Christianity",
+   "history_short": "Indigenous people of south-central Chile (Araucanía) and Argentine Patagonia, never conquered by the Inca and resisting Spanish rule for three centuries.",
+   "food_philosophy": "Wheat, maize, potatoes, piñones from the araucaria, smoked chilli; food offered in ceremonies (ngillatun).",
+   "meal_customs": "Offerings of muday, catuto and merkén at ceremonies.",
+   "festival_foods": [
+    "muday and catutos at ngillatun"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.marcachile.cl/en/gastronomia-alimentacion-de-los-mapuches/",
+    "https://en.wikipedia.org/wiki/Merk%C3%A9n",
+    "https://www.foodrepublic.com/2012/04/11/chile-breaking-bread-with-the-mapuche-tribe",
+    "https://www.andbeyond.com/magazine/mapuche-wisdom/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:merken",
+   "name_english": "Merkén",
+   "name_local": "merkén",
+   "name_local_script": null,
+   "category": "seasoning",
+   "occasion": "every day",
+   "story": "Smoked cacho de cabra chilli ground with toasted coriander seed.",
+   "origin_claimed_by": [
+    "people:mapuche"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.marcachile.cl/en/gastronomia-alimentacion-de-los-mapuches/",
+    "https://en.wikipedia.org/wiki/Merk%C3%A9n"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:catuto",
+   "name_english": "Catuto (mültrün)",
+   "name_local": "mültrün",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "ceremonies, everyday",
+   "story": "Unleavened bread of cooked, pounded wheat, eaten with honey or chilli.",
+   "origin_claimed_by": [
+    "people:mapuche"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.marcachile.cl/en/gastronomia-alimentacion-de-los-mapuches/",
+    "https://www.foodrepublic.com/2012/04/11/chile-breaking-bread-with-the-mapuche-tribe"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:muday",
+   "name_english": "Muday",
+   "name_local": "muday",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "ceremonies",
+   "story": "Fermented drink of cooked wheat or maize.",
+   "origin_claimed_by": [
+    "people:mapuche"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.marcachile.cl/en/gastronomia-alimentacion-de-los-mapuches/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pinones",
+   "name_english": "Piñones",
+   "name_local": "ngülliw",
+   "name_local_script": null,
+   "category": "seeds",
+   "occasion": "winter",
+   "story": "Araucaria seeds boiled or roasted, seasoned with merkén.",
+   "origin_claimed_by": [
+    "people:mapuche"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.foodrepublic.com/2012/04/11/chile-breaking-bread-with-the-mapuche-tribe",
+    "https://www.andbeyond.com/magazine/mapuche-wisdom/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:merken",
+   "people_id": "people:mapuche",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:catuto",
+   "people_id": "people:mapuche",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:muday",
+   "people_id": "people:mapuche",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pinones",
+   "people_id": "people:mapuche",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

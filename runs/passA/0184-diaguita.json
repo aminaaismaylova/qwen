@@ -1,0 +1,82 @@
+{
+ "peoples": [
+  {
+   "id": "people:diaguita",
+   "name_english": "Diaguita",
+   "name_own_language": "Diaguita",
+   "also_known_as": [],
+   "language": "Spanish (Kakán historically)",
+   "religion_main": "Christianity, Indigenous traditions",
+   "history_short": "Andean Indigenous people of Chile's Norte Chico (Huasco, Elqui) and north-west Argentina (Catamarca, La Rioja, Calchaquí valleys).",
+   "food_philosophy": "Maize, potatoes, squash, quinoa and beans with gathered desert fruits (chañar, copao, algarrobo); goat cheese and charqui.",
+   "meal_customs": "Algarrobo treated as a sacred tree.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.meteored.cl/noticias/ocio/cocina-diaguita-como-los-frutos-del-desierto-y-la-caza-dieron-forma-a-una-gastronomia-unica-en-el-norte-chico.html",
+    "https://www.cultura.gob.cl/eventos-actividades/reconocida-cultora-diaguita-realiza-talleres-de-gastronomia-identitaria-del-valle-del-huasco/",
+    "https://en.wikipedia.org/wiki/Chilean_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:anapa",
+   "name_english": "Añapa",
+   "name_local": "añapa",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "everyday",
+   "story": "Drink and dessert of ground algarrobo (carob) pods.",
+   "origin_claimed_by": [
+    "people:diaguita"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.meteored.cl/noticias/ocio/cocina-diaguita-como-los-frutos-del-desierto-y-la-caza-dieron-forma-a-una-gastronomia-unica-en-el-norte-chico.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:churrasca",
+   "name_english": "Churrasca",
+   "name_local": "churrasca",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Flatbread cooked on embers; eaten across Chile but an emblem of Diaguita cooking.",
+   "origin_claimed_by": [
+    "people:diaguita"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.meteored.cl/noticias/ocio/cocina-diaguita-como-los-frutos-del-desierto-y-la-caza-dieron-forma-a-una-gastronomia-unica-en-el-norte-chico.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:anapa",
+   "people_id": "people:diaguita",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:churrasca",
+   "people_id": "people:diaguita",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:quinoa",
+   "people_id": "people:diaguita",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

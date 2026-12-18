@@ -1,0 +1,128 @@
+{
+ "peoples": [
+  {
+   "id": "people:meitei",
+   "name_english": "Meitei",
+   "name_own_language": "Meetei",
+   "also_known_as": [
+    "Manipuris"
+   ],
+   "language": "Meitei (Manipuri)",
+   "religion_main": "Hinduism (Vaishnavism), Sanamahism",
+   "history_short": "Majority people of the Manipur valley (India), with communities in Assam, Tripura, Bangladesh and Myanmar.",
+   "food_philosophy": "Rice, fish and many leafy vegetables, flavoured with fermented fish (ngari); little oil.",
+   "meal_customs": "Rice with eromba and kangshoi.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Manipuri_cuisine",
+    "https://en.wikipedia.org/wiki/Singju",
+    "https://indianculture.gov.in/cuisine/manipuri-cuisine-unique-experience-earthy-flavours",
+    "https://ifp.co.in/food/five-must-have-ethnic-dishes-of-meitei-community"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ngari",
+   "name_english": "Ngari",
+   "name_local": "ngari",
+   "name_local_script": null,
+   "category": "fermented fish",
+   "occasion": "every day",
+   "story": "Fermented small fish, the backbone of Manipuri flavour.",
+   "origin_claimed_by": [
+    "people:meitei"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Manipuri_cuisine",
+    "https://indianculture.gov.in/cuisine/manipuri-cuisine-unique-experience-earthy-flavours"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:eromba",
+   "name_english": "Eromba",
+   "name_local": "eromba",
+   "name_local_script": null,
+   "category": "mash",
+   "occasion": "every meal",
+   "story": "Mash of boiled vegetables with ngari and chilli.",
+   "origin_claimed_by": [
+    "people:meitei"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://indianculture.gov.in/cuisine/manipuri-cuisine-unique-experience-earthy-flavours",
+    "https://ifp.co.in/food/five-must-have-ethnic-dishes-of-meitei-community"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:singju",
+   "name_english": "Singju",
+   "name_local": "singju",
+   "name_local_script": null,
+   "category": "salad",
+   "occasion": "snack",
+   "story": "Salad of seasonal vegetables, with or without ngari.",
+   "origin_claimed_by": [
+    "people:meitei"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Singju"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chamthong",
+   "name_english": "Chamthong (kangshoi)",
+   "name_local": "kangshoi",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Vegetable stew with onion, ginger and ngari, little or no oil.",
+   "origin_claimed_by": [
+    "people:meitei"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Manipuri_cuisine",
+    "https://indianculture.gov.in/cuisine/manipuri-cuisine-unique-experience-earthy-flavours"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ngari",
+   "people_id": "people:meitei",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:eromba",
+   "people_id": "people:meitei",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:singju",
+   "people_id": "people:meitei",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chamthong",
+   "people_id": "people:meitei",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

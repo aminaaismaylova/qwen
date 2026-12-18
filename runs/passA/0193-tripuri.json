@@ -1,0 +1,129 @@
+{
+ "peoples": [
+  {
+   "id": "people:tripuri",
+   "name_english": "Tripuri",
+   "name_own_language": "Borok",
+   "also_known_as": [
+    "Tipra"
+   ],
+   "language": "Kokborok",
+   "religion_main": "Hinduism, Christianity",
+   "history_short": "Indigenous people of Tripura (India), heirs of the Manikya kings, with communities in Bangladesh's Chittagong Hill Tracts.",
+   "food_philosophy": "Fermented fish (berma), bamboo shoots and chilli, cooked with little or no oil.",
+   "meal_customs": "Rice with berma-based dishes.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tripuri_cuisine",
+    "https://tripura.gov.in/food-habit",
+    "https://tripuratourism.gov.in/food.php",
+    "https://en.wikipedia.org/wiki/Mosdeng"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mui-borok",
+   "name_english": "Mui borok",
+   "name_local": "mui borok",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Bamboo shoots and vegetables cooked with berma, without oil; the flagship Tripuri dish.",
+   "origin_claimed_by": [
+    "people:tripuri"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tripuri_cuisine",
+    "https://tripura.gov.in/food-habit",
+    "https://tripuratourism.gov.in/food.php"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:berma",
+   "name_english": "Berma",
+   "name_local": "berma",
+   "name_local_script": null,
+   "category": "fermented fish",
+   "occasion": "every day",
+   "story": "Dried and fermented small fish, the core flavour of Tripuri food.",
+   "origin_claimed_by": [
+    "people:tripuri"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tripuri_cuisine",
+    "https://tripura.gov.in/food-habit"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:wahan-mosdeng",
+   "name_english": "Wahan mosdeng",
+   "name_local": "wahan mosdeng",
+   "name_local_script": null,
+   "category": "pork",
+   "occasion": "special",
+   "story": "Spiced pork with chilli and onion, traditionally wild boar.",
+   "origin_claimed_by": [
+    "people:tripuri"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://tripuratourism.gov.in/food.php",
+    "https://en.wikipedia.org/wiki/Mosdeng"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gudok",
+   "name_english": "Gudok (bamboo rice)",
+   "name_local": "gudok",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "special",
+   "story": "Rice cooked in bamboo pipes.",
+   "origin_claimed_by": [
+    "people:tripuri"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tripuri_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mui-borok",
+   "people_id": "people:tripuri",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:berma",
+   "people_id": "people:tripuri",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:wahan-mosdeng",
+   "people_id": "people:tripuri",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gudok",
+   "people_id": "people:tripuri",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

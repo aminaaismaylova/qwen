@@ -1,0 +1,91 @@
+{
+ "peoples": [
+  {
+   "id": "people:sahrawis",
+   "name_english": "Sahrawis",
+   "name_own_language": "Ṣaḥrāwiyyūn (صحراويون)",
+   "also_known_as": [],
+   "language": "Hassaniya Arabic, Spanish",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Hassaniya-speaking people of Western Sahara, southern Morocco, northern Mauritania and the refugee camps near Tindouf (Algeria).",
+   "food_philosophy": "Desert pastoral food: couscous, camel and goat meat, milk; tea as the centre of social life.",
+   "meal_customs": "Three rounds of sweet mint green tea prepared over embers and shared in the afternoon.",
+   "festival_foods": [
+    "grilled camel or goat at Ramadan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Western_Saharan_cuisine",
+    "https://www.moroccoworldnews.com/2016/01/178601/sahrawi-tea-surviving-throughout-the-ages/",
+    "https://www.unhcr.org/uk/node/21087",
+    "https://www.moroccoworldnews.com/2022/04/348431/moroccan-cuisine-traditional-sahrawi-recipes-for-ramadan"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mreifisa",
+   "name_english": "Mreifisa",
+   "name_local": "مريفيسة",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "special",
+   "story": "Stew of rabbit, lamb or camel with onion and garlic over unleavened bread baked in sand.",
+   "origin_claimed_by": [
+    "people:sahrawis"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Western_Saharan_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:panafa",
+   "name_english": "Panafa",
+   "name_local": "panafa",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday (camps)",
+   "story": "Camel meat cooked with onion, potatoes and spices, as made in the Tindouf camps.",
+   "origin_claimed_by": [
+    "people:sahrawis"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.unhcr.org/uk/node/21087"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:couscous",
+   "people_id": "people:sahrawis",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mint-tea",
+   "people_id": "people:sahrawis",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mreifisa",
+   "people_id": "people:sahrawis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:panafa",
+   "people_id": "people:sahrawis",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

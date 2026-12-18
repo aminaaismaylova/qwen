@@ -1,0 +1,88 @@
+{
+ "peoples": [
+  {
+   "id": "people:oraon",
+   "name_english": "Oraon (Kurukh)",
+   "name_own_language": "Kurukh",
+   "also_known_as": [
+    "Oraon"
+   ],
+   "language": "Kurukh (Dravidian)",
+   "religion_main": "Sarna religion, Christianity, Hinduism",
+   "history_short": "Dravidian-speaking Indigenous people of Jharkhand, Odisha, Chhattisgarh and West Bengal (and Bangladesh), the second-largest Adivasi people of Jharkhand.",
+   "food_philosophy": "Rice, foraged forest foods, meat and rice beer.",
+   "meal_customs": "Karam branch washed with milk and rice beer; rice pounded for festival food.",
+   "festival_foods": [
+    "handia at Karam"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://oteats.outlooktraveller.com/features/rugra-handia-and-dhuska-heres-a-guide-to-jharkhands-tribal-dishes",
+    "https://en.wikipedia.org/wiki/Culture_of_Jharkhand",
+    "https://en.wikipedia.org/wiki/Karam_festival",
+    "https://www.frontiersin.org/articles/10.3389/fsufs.2023.969264/full"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dhuska",
+   "name_english": "Dhuska",
+   "name_local": "dhuska",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "festivals, haats",
+   "story": "Deep-fried batter disc of rice and lentils.",
+   "origin_claimed_by": [
+    "country:IN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://oteats.outlooktraveller.com/features/rugra-handia-and-dhuska-heres-a-guide-to-jharkhands-tribal-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rugra",
+   "name_english": "Rugra",
+   "name_local": "rugra",
+   "name_local_script": null,
+   "category": "mushroom",
+   "occasion": "monsoon",
+   "story": "Wild mushroom from sal tree roots, foraged mainly by Munda and Oraon.",
+   "origin_claimed_by": [
+    "people:munda",
+    "people:oraon"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://oteats.outlooktraveller.com/features/rugra-handia-and-dhuska-heres-a-guide-to-jharkhands-tribal-dishes"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:handia",
+   "people_id": "people:oraon",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dhuska",
+   "people_id": "people:oraon",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rugra",
+   "people_id": "people:oraon",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

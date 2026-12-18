@@ -1,0 +1,106 @@
+{
+ "peoples": [
+  {
+   "id": "people:garo",
+   "name_english": "Garo",
+   "name_own_language": "A·chik",
+   "also_known_as": [],
+   "language": "Garo (A·chik)",
+   "religion_main": "Christianity, Songsarek",
+   "history_short": "Matrilineal Tibeto-Burman people of the Garo Hills (Meghalaya) and northern Bangladesh.",
+   "food_philosophy": "Pork, chicken and dried or fermented fish, boiled or steamed with alkaline ash water rather than oil.",
+   "meal_customs": "Rice with a meat or fish curry.",
+   "festival_foods": [
+    "Wangala harvest festival foods"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://oteats.outlooktraveller.com/features/chef-profile/take-a-closer-look-at-the-garo-cuisine-with-chef-nambie-jessica-marak",
+    "https://www.slurrp.com/article/garo-cuisine-the-tribal-taste-of-meghalaya-1668440533024",
+    "https://en.wikipedia.org/wiki/Meghalayan_cuisine",
+    "https://meghalayatourism.in/experiences/culture-&-lifestyle/indigenous-cuisines"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:nakham-bitchi",
+   "name_english": "Nakham bitchi",
+   "name_local": "nakham bitchi",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Spicy soup of dried or fermented fish.",
+   "origin_claimed_by": [
+    "people:garo"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://oteats.outlooktraveller.com/features/chef-profile/take-a-closer-look-at-the-garo-cuisine-with-chef-nambie-jessica-marak",
+    "https://www.slurrp.com/article/garo-cuisine-the-tribal-taste-of-meghalaya-1668440533024",
+    "https://en.wikipedia.org/wiki/Meghalayan_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:doo-kapa",
+   "name_english": "Do'o kapa",
+   "name_local": "do'o kapa",
+   "name_local_script": null,
+   "category": "chicken",
+   "occasion": "everyday",
+   "story": "Chicken cooked with alkaline soda and herbs.",
+   "origin_claimed_by": [
+    "people:garo"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://oteats.outlooktraveller.com/features/chef-profile/take-a-closer-look-at-the-garo-cuisine-with-chef-nambie-jessica-marak",
+    "https://www.slurrp.com/article/garo-cuisine-the-tribal-taste-of-meghalaya-1668440533024"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:wak-pura",
+   "name_english": "Wak pura",
+   "name_local": "wak pura",
+   "name_local_script": null,
+   "category": "pork",
+   "occasion": "special",
+   "story": "Pork cooked with rice flour, ash-water soda and greens or bamboo shoot.",
+   "origin_claimed_by": [
+    "people:garo"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.slurrp.com/article/garo-cuisine-the-tribal-taste-of-meghalaya-1668440533024",
+    "https://en.wikipedia.org/wiki/Meghalayan_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:nakham-bitchi",
+   "people_id": "people:garo",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:doo-kapa",
+   "people_id": "people:garo",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:wak-pura",
+   "people_id": "people:garo",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

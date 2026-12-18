@@ -1,0 +1,63 @@
+{
+ "peoples": [
+  {
+   "id": "people:kolla",
+   "name_english": "Kolla",
+   "name_own_language": "Qulla",
+   "also_known_as": [
+    "Coya"
+   ],
+   "language": "Spanish, Quechua",
+   "religion_main": "Christianity, Andean religion (Pachamama)",
+   "history_short": "Andean Indigenous people of the Argentine Puna and Quebrada (Jujuy, Salta, Catamarca) and Chile's Atacama.",
+   "food_philosophy": "Highland potatoes, maize, beans and llama; food given to Pachamama each August and on the first of the month.",
+   "meal_customs": "'Dar de comer' to Pachamama in August.",
+   "festival_foods": [
+    "calapurca at the Pachamama festival"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://zairaasis.substack.com/p/356-days-of-pachamama",
+    "https://festival.si.edu/blog/2015/an-offering-to-pachamama/",
+    "https://www.culturalsurvival.org/node/10366"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:calapurca",
+   "name_english": "Calapurca",
+   "name_local": "kalapurca / pari rucru",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "Pachamama festival",
+   "story": "Puna soup of maize and meat heated with red-hot stones.",
+   "origin_claimed_by": [
+    "people:kolla"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://zairaasis.substack.com/p/356-days-of-pachamama"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:calapurca",
+   "people_id": "people:kolla",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chuno",
+   "people_id": "people:kolla",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

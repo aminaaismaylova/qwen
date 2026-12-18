@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:chokwe",
+   "name_english": "Chokwe",
+   "name_own_language": "Tuchokwe",
+   "also_known_as": [
+    "Cokwe",
+    "Quioco"
+   ],
+   "language": "Chokwe (Wuchokwe)",
+   "religion_main": "Christianity, Chokwe religion",
+   "history_short": "Bantu people of north-eastern Angola (Lunda), southern DR Congo and Zambia, famed for their sculpture.",
+   "food_philosophy": "Cassava planted by all, with maize, millet, beans and peanuts; hunting for meat; women process and cook.",
+   "meal_customs": "Women pound and cook cassava.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chokwe_people",
+    "https://dice.missouri.edu/assets/docs/niger-congo/Chokwe.pdf",
+    "https://en.wikipedia.org/wiki/Angolan_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:funje",
+   "name_english": "Funje (cassava paste)",
+   "name_local": "funge",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Smooth paste of cassava flour cooked in water; eaten at most meals in Angola.",
+   "origin_claimed_by": [
+    "country:AO"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angolan_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mongozo",
+   "name_english": "Mongozo",
+   "name_local": "mongozo",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "social",
+   "story": "Palm-nut beer brewed by the Chokwe before Europeans came; now made commercially.",
+   "origin_claimed_by": [
+    "people:chokwe"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angolan_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:funje",
+   "people_id": "people:chokwe",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:mongozo",
+   "people_id": "people:chokwe",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

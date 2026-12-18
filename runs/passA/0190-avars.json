@@ -1,0 +1,41 @@
+{
+ "peoples": [
+  {
+   "id": "people:avars",
+   "name_english": "Avars",
+   "name_own_language": "Maarulal (МагӀарулал)",
+   "also_known_as": [],
+   "language": "Avar",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Largest people of Dagestan (Russia), with communities in northern Azerbaijan (Zaqatala, Balakan).",
+   "food_philosophy": "Mountain cooking of meat, broth, dough and dairy.",
+   "meal_customs": "Khinkal with broth and sauce served in separate parts.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.gw2ru.com/russian-kitchen/237083-khinkal-national-dish-dagestan",
+    "https://www.remitly.com/blog/food/dagestani-cuisine",
+    "https://recepty.mobi/en/main-dishes/meat-dishes/main-courses-with-beef/avar-kinkal.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:khinkal",
+   "people_id": "people:avars",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chudu",
+   "people_id": "people:avars",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

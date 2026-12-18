@@ -1,0 +1,60 @@
+{
+ "peoples": [
+  {
+   "id": "people:santal",
+   "name_english": "Santal",
+   "name_own_language": "Hor / Santal",
+   "also_known_as": [
+    "Santhal"
+   ],
+   "language": "Santali (Ol Chiki script)",
+   "religion_main": "Sarna religion, Hinduism, Christianity",
+   "history_short": "Austroasiatic Indigenous people of Jharkhand, West Bengal, Odisha and Bihar (India) and northern Bangladesh.",
+   "food_philosophy": "Rice with vegetables, fish, crab and meat, little oil; rice beer central to ritual.",
+   "meal_customs": "Handia shared from leaf or clay cups at gatherings.",
+   "festival_foods": [
+    "khichuri and rice beer at Sohrai"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.outlooktraveller.com/ot-pours/what-is-handia-exploring-jharkhands-centuries-old-traditional-rice-beer",
+    "https://www.indiantribalheritage.org/?p=16684",
+    "https://cultureandheritage.org/2024/03/exploring-the-flavors-of-santhal-tribes-cuisine-a-journey-into-tribal-cooking-of-india.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:handia",
+   "name_english": "Handia (rice beer)",
+   "name_local": "handia",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "festivals, rituals",
+   "story": "Rice fermented with a ranu herbal starter in earthen pots.",
+   "origin_claimed_by": [
+    "people:santal",
+    "people:oraon",
+    "people:munda"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.outlooktraveller.com/ot-pours/what-is-handia-exploring-jharkhands-centuries-old-traditional-rice-beer",
+    "https://en.wikipedia.org/wiki/Culture_of_Jharkhand"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:handia",
+   "people_id": "people:santal",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

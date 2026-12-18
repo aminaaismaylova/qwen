@@ -1,0 +1,94 @@
+{
+ "peoples": [
+  {
+   "id": "people:baharna",
+   "name_english": "Baharna",
+   "name_own_language": "Al-Baḥārna (البحارنة)",
+   "also_known_as": [],
+   "language": "Bahrani Arabic",
+   "religion_main": "Islam (Shia)",
+   "history_short": "Arab Shia people indigenous to Bahrain and to Qatif and al-Ahsa in eastern Saudi Arabia, historically farmers, pearl divers and fishers.",
+   "food_philosophy": "Gulf cooking of rice, fish and dates with Persian and Indian spices (Baharna-specific sources not found).",
+   "meal_customs": "Shared rice platters.",
+   "festival_foods": [
+    "balaleet in Ramadan"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bahraini_cuisine",
+    "https://www.nationalgeographic.com/travel/article/bahrain-middle-easts-smallest-state-best-food",
+    "https://www.chefspencil.com/23-most-popular-bahraini-foods/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:muhammar",
+   "name_english": "Muhammar",
+   "name_local": "محمر",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "Sweet rice cooked with date syrup or sugar, served with fried fish.",
+   "origin_claimed_by": [
+    "country:BH"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bahraini_cuisine",
+    "https://www.chefspencil.com/23-most-popular-bahraini-foods/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:balaleet",
+   "name_english": "Balaleet",
+   "name_local": "بلاليط",
+   "name_local_script": null,
+   "category": "breakfast",
+   "occasion": "breakfast, Ramadan",
+   "story": "Sweet vermicelli with cardamom and saffron topped with an omelette.",
+   "origin_claimed_by": [
+    "country:BH",
+    "country:AE"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bahraini_cuisine",
+    "https://www.nationalgeographic.com/travel/article/bahrain-middle-easts-smallest-state-best-food",
+    "https://www.chefspencil.com/23-most-popular-bahraini-foods/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:machboos",
+   "people_id": "people:baharna",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:muhammar",
+   "people_id": "people:baharna",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:balaleet",
+   "people_id": "people:baharna",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:harees",
+   "people_id": "people:baharna",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

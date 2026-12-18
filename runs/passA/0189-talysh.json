@@ -1,0 +1,43 @@
+{
+ "peoples": [
+  {
+   "id": "people:talysh",
+   "name_english": "Talysh",
+   "name_own_language": "Tolışon",
+   "also_known_as": [],
+   "language": "Talysh",
+   "religion_main": "Islam (Shia)",
+   "history_short": "Iranian-speaking people of the Caspian coast in southern Azerbaijan (Lankaran, Lerik, Astara, Masalli) and Iran's Gilan.",
+   "food_philosophy": "Stuffed chicken and fish, rice, citrus and herbs of the humid Lankaran lowlands.",
+   "meal_customs": "Chicken lavangi expected at weddings, memorials and holidays.",
+   "festival_foods": [
+    "lavangi at weddings and holidays"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.meydan.tv/en/article/lavangi-is-our-best-work-traditional-talysh-cuisine-in-azerbaijan/",
+    "https://azerbaijan.travel/lankarans-rich-local-cuisine",
+    "https://en.wikipedia.org/wiki/Levengi"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:lavangi",
+   "people_id": "people:talysh",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:plov",
+   "people_id": "people:talysh",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,129 @@
+{
+ "peoples": [
+  {
+   "id": "people:khasi",
+   "name_english": "Khasi",
+   "name_own_language": "Ki Khasi",
+   "also_known_as": [
+    "Hynniewtrep"
+   ],
+   "language": "Khasi",
+   "religion_main": "Christianity, Ka Niam Khasi",
+   "history_short": "Matrilineal Austroasiatic people of the Khasi and Jaintia hills (Meghalaya) and Sylhet (Bangladesh).",
+   "food_philosophy": "Pork, rice and fermented soybean with few spices and little fat.",
+   "meal_customs": "Jadoh as an everyday meal.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Meghalayan_cuisine",
+    "https://oteats.outlooktraveller.com/amp/story/recipes/the-khasi-people-of-meghalaya-love-their-jadoh-and-you-might-too",
+    "https://meghalayatourism.in/explore/about-meghalaya/culinary-heritage/",
+    "https://www.onmanorama.com/food/features/2018/09/17/taste-of-meghalaya-khasi-hills.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:jadoh",
+   "name_english": "Jadoh",
+   "name_local": "jadoh",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "Rice cooked with pork and its fat or blood.",
+   "origin_claimed_by": [
+    "people:khasi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Meghalayan_cuisine",
+    "https://oteats.outlooktraveller.com/amp/story/recipes/the-khasi-people-of-meghalaya-love-their-jadoh-and-you-might-too"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dohkhlieh",
+   "name_english": "Dohkhlieh",
+   "name_local": "dohkhlieh",
+   "name_local_script": null,
+   "category": "salad",
+   "occasion": "everyday",
+   "story": "Boiled pork salad with onion, ginger and chilli.",
+   "origin_claimed_by": [
+    "people:khasi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Meghalayan_cuisine",
+    "https://www.onmanorama.com/food/features/2018/09/17/taste-of-meghalaya-khasi-hills.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dohneiiong",
+   "name_english": "Dohneiiong",
+   "name_local": "dohneiiong",
+   "name_local_script": null,
+   "category": "pork",
+   "occasion": "everyday",
+   "story": "Pork in black sesame gravy.",
+   "origin_claimed_by": [
+    "people:khasi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Meghalayan_cuisine",
+    "https://www.onmanorama.com/food/features/2018/09/17/taste-of-meghalaya-khasi-hills.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tungrymbai",
+   "name_english": "Tungrymbai",
+   "name_local": "tungrymbai",
+   "name_local_script": null,
+   "category": "fermented soybean",
+   "occasion": "everyday",
+   "story": "Fermented soybeans cooked with black sesame and sometimes pork.",
+   "origin_claimed_by": [
+    "people:khasi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Meghalayan_cuisine",
+    "https://meghalayatourism.in/explore/about-meghalaya/culinary-heritage/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:jadoh",
+   "people_id": "people:khasi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dohkhlieh",
+   "people_id": "people:khasi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dohneiiong",
+   "people_id": "people:khasi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tungrymbai",
+   "people_id": "people:khasi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
