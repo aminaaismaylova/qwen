@@ -9,16 +9,16 @@ id,mode,item,reason,status,added_at,needs_split
 8,COUNTRY,Armenia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
 9,COUNTRY,Australia,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
 10,COUNTRY,Austria,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
-11,COUNTRY,Azerbaijan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-12,COUNTRY,Bahamas,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-13,COUNTRY,Bahrain,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-14,COUNTRY,Bangladesh,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-15,COUNTRY,Barbados,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-16,COUNTRY,Belarus,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-17,COUNTRY,Belgium,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-18,COUNTRY,Belize,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-19,COUNTRY,Benin,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
-20,COUNTRY,Bhutan,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
+11,COUNTRY,Azerbaijan,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+12,COUNTRY,Bahamas,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+13,COUNTRY,Bahrain,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+14,COUNTRY,Bangladesh,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+15,COUNTRY,Barbados,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+16,COUNTRY,Belarus,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+17,COUNTRY,Belgium,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+18,COUNTRY,Belize,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+19,COUNTRY,Benin,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
+20,COUNTRY,Bhutan,seed: UN member / observer / partially recognised,done,2026-12-18T09:05:35+00:00,0
 21,COUNTRY,Bolivia,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
 22,COUNTRY,Bosnia and Herzegovina,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
 23,COUNTRY,Botswana,seed: UN member / observer / partially recognised,pending,2026-12-18T09:05:35+00:00,0
@@ -311,3 +311,79 @@ id,mode,item,reason,status,added_at,needs_split
 705,PEOPLE,people:han-taiwanese,Taiwanese diaspora (Argentina),pending,2026-12-18T09:20:44+00:00,0
 706,PEOPLE,people:okinawans,Okinawan-origin Japanese-Argentines,pending,2026-12-18T09:20:44+00:00,0
 707,PEOPLE,people:basques,Basque diaspora (Argentina),pending,2026-12-18T09:20:44+00:00,0
+708,PEOPLE,people:azerbaijanis,majority people of Azerbaijan,pending,2026-12-18T09:23:29+00:00,0
+709,PEOPLE,people:lezgins,largest minority of Azerbaijan,pending,2026-12-18T09:23:29+00:00,0
+710,PEOPLE,people:talysh,Indigenous people of south-east Azerbaijan,pending,2026-12-18T09:23:29+00:00,0
+711,PEOPLE,people:avars,Avar communities of north-west Azerbaijan,pending,2026-12-18T09:23:29+00:00,0
+712,PEOPLE,people:tsakhurs,Indigenous people of north-west Azerbaijan,pending,2026-12-18T09:23:29+00:00,0
+713,PEOPLE,people:georgians-ingiloy,Ingiloy Georgians of Azerbaijan,pending,2026-12-18T09:23:29+00:00,0
+714,PEOPLE,people:jews-mountain,Mountain Jews of Quba,pending,2026-12-18T09:23:29+00:00,0
+715,PEOPLE,people:tats,Tat people of Azerbaijan,pending,2026-12-18T09:23:29+00:00,0
+716,PEOPLE,people:udi,Udi people of Azerbaijan,pending,2026-12-18T09:23:29+00:00,0
+717,PEOPLE,people:khinalugs,Khinalug people of the Shahdag area,pending,2026-12-18T09:23:29+00:00,0
+718,PEOPLE,people:turks-meskhetian,Meskhetian Turks in Azerbaijan,pending,2026-12-18T09:23:29+00:00,0
+719,PEOPLE,people:afro-bahamians,majority people of the Bahamas,pending,2026-12-18T09:23:29+00:00,0
+720,PEOPLE,people:white-bahamians,European-descended Bahamians,pending,2026-12-18T09:23:29+00:00,0
+721,PEOPLE,people:haitians,Haitian community in the Bahamas,pending,2026-12-18T09:23:29+00:00,0
+722,PEOPLE,people:baharna,Indigenous Shia Arab people of Bahrain,pending,2026-12-18T09:23:29+00:00,0
+723,PEOPLE,people:arabs-bahraini,Sunni Arab Bahrainis,pending,2026-12-18T09:23:29+00:00,0
+724,PEOPLE,people:ajam,Persian-origin Ajam of Bahrain,pending,2026-12-18T09:23:29+00:00,0
+725,PEOPLE,people:huwala,Huwala of Bahrain,pending,2026-12-18T09:23:29+00:00,0
+726,PEOPLE,people:malayalis,Malayali diaspora (Bahrain),pending,2026-12-18T09:23:29+00:00,0
+727,PEOPLE,people:bengalis,"Bengali people (Bangladesh, India) and diaspora",pending,2026-12-18T09:23:29+00:00,1
+729,PEOPLE,people:chakma,largest Indigenous people of Bangladesh,pending,2026-12-18T09:23:29+00:00,0
+730,PEOPLE,people:marma,Indigenous people of the CHT,pending,2026-12-18T09:23:29+00:00,0
+731,PEOPLE,people:tripuri,Indigenous people of the CHT and Sylhet,pending,2026-12-18T09:23:29+00:00,0
+732,PEOPLE,people:tanchangya,Indigenous people of the CHT,pending,2026-12-18T09:23:29+00:00,0
+733,PEOPLE,people:mro,Indigenous people of the CHT,pending,2026-12-18T09:23:29+00:00,0
+734,PEOPLE,people:bawm,Indigenous people of the CHT,pending,2026-12-18T09:23:29+00:00,0
+735,PEOPLE,people:rakhine,Rakhine community of coastal Bangladesh,pending,2026-12-18T09:23:29+00:00,0
+736,PEOPLE,people:santal,Indigenous people of north-west Bangladesh,pending,2026-12-18T09:23:29+00:00,0
+737,PEOPLE,people:oraon,Indigenous people of north-west Bangladesh,pending,2026-12-18T09:23:29+00:00,0
+738,PEOPLE,people:munda,Indigenous people of Bangladesh,pending,2026-12-18T09:23:29+00:00,0
+739,PEOPLE,people:garo,Garo (A·chik / Mandi) people,pending,2026-12-18T09:23:29+00:00,0
+740,PEOPLE,people:hajong,Hajong people,pending,2026-12-18T09:23:29+00:00,0
+741,PEOPLE,people:khasi,Khasi people,pending,2026-12-18T09:23:29+00:00,0
+742,PEOPLE,people:meitei,Meitei (Manipuri) community,pending,2026-12-18T09:23:29+00:00,0
+743,PEOPLE,people:biharis,Urdu-speaking Bihari community,pending,2026-12-18T09:23:29+00:00,0
+744,PEOPLE,people:rohingya,Rohingya refugee community,pending,2026-12-18T09:23:29+00:00,0
+745,PEOPLE,people:afro-barbadians,majority people of Barbados,pending,2026-12-18T09:23:29+00:00,0
+746,PEOPLE,people:white-barbadians,European-descended Barbadians incl. Redlegs,pending,2026-12-18T09:23:29+00:00,0
+747,PEOPLE,people:indo-guyanese,Indo-Guyanese community in Barbados,pending,2026-12-18T09:23:29+00:00,0
+748,PEOPLE,people:belarusians,majority people of Belarus,pending,2026-12-18T09:23:29+00:00,0
+749,PEOPLE,people:poles,Polish minority in Belarus,pending,2026-12-18T09:23:29+00:00,0
+750,PEOPLE,people:tatars-lipka,"Lipka Tatars of Belarus, Lithuania, Poland",pending,2026-12-18T09:23:29+00:00,0
+751,PEOPLE,people:lithuanians,Lithuanian minority,pending,2026-12-18T09:23:29+00:00,0
+752,PEOPLE,people:roma-ruska,Ruska Roma of Belarus and Russia,pending,2026-12-18T09:23:29+00:00,0
+753,PEOPLE,people:flemings,majority people of Belgium,pending,2026-12-18T09:23:29+00:00,0
+754,PEOPLE,people:walloons,French-speaking people of Wallonia,pending,2026-12-18T09:23:29+00:00,0
+755,PEOPLE,people:belgians-german-speaking,German-speaking Community of Belgium,pending,2026-12-18T09:23:29+00:00,0
+756,PEOPLE,people:amazigh-riffian,Riffian Amazigh diaspora (Belgium),pending,2026-12-18T09:23:29+00:00,0
+757,PEOPLE,people:arabs-moroccan,Moroccan Arab people and diaspora,pending,2026-12-18T09:23:29+00:00,0
+758,PEOPLE,people:congolese,Congolese diaspora (Belgium); many peoples,pending,2026-12-18T09:23:29+00:00,1
+759,PEOPLE,people:dutch,Dutch people,pending,2026-12-18T09:23:29+00:00,0
+760,PEOPLE,people:mestizos-belizean,Mestizo Belizeans,pending,2026-12-18T09:23:29+00:00,0
+761,PEOPLE,people:kriols-belizean,Kriol people of Belize,pending,2026-12-18T09:23:29+00:00,0
+762,PEOPLE,people:maya-qeqchi,Q'eqchi' Maya,pending,2026-12-18T09:23:29+00:00,0
+763,PEOPLE,people:maya-mopan,Mopan Maya,pending,2026-12-18T09:23:29+00:00,0
+764,PEOPLE,people:maya-yucatec,Yucatec Maya,pending,2026-12-18T09:23:29+00:00,0
+765,PEOPLE,people:garifuna,Garifuna people,pending,2026-12-18T09:23:29+00:00,0
+766,PEOPLE,people:mennonites-low-german,Low German Mennonites,pending,2026-12-18T09:23:29+00:00,0
+767,PEOPLE,people:indo-belizeans,East Indian Belizeans,pending,2026-12-18T09:23:29+00:00,0
+768,PEOPLE,people:fon,majority people of Benin,pending,2026-12-18T09:23:29+00:00,0
+769,PEOPLE,people:adja,Adja people,pending,2026-12-18T09:23:29+00:00,0
+770,PEOPLE,people:gun,Gun people of Porto-Novo,pending,2026-12-18T09:23:29+00:00,0
+771,PEOPLE,people:mina,Mina (Gen) people,pending,2026-12-18T09:23:29+00:00,0
+772,PEOPLE,people:yoruba,Yoruba people,pending,2026-12-18T09:23:29+00:00,0
+773,PEOPLE,people:bariba,Bariba (Baatombu) people,pending,2026-12-18T09:23:29+00:00,0
+774,PEOPLE,people:fulani,Fulani (Fulɓe) people; many regional groups,pending,2026-12-18T09:23:29+00:00,1
+775,PEOPLE,people:betammaribe,Betammaribe (Otammari) people,pending,2026-12-18T09:23:29+00:00,0
+776,PEOPLE,people:dendi,Dendi people,pending,2026-12-18T09:23:29+00:00,0
+777,PEOPLE,people:agudas,Aguda (Afro-Brazilian) community,pending,2026-12-18T09:23:29+00:00,0
+778,PEOPLE,people:ngalop,dominant people of western Bhutan,pending,2026-12-18T09:23:29+00:00,0
+779,PEOPLE,people:sharchops,Sharchop people of eastern Bhutan,pending,2026-12-18T09:23:29+00:00,0
+780,PEOPLE,people:kheng,Kheng people of central Bhutan,pending,2026-12-18T09:23:29+00:00,0
+781,PEOPLE,people:lhotshampa,Nepali-speaking Lhotshampa,pending,2026-12-18T09:23:29+00:00,0
+782,PEOPLE,people:brokpa,semi-nomadic herders of eastern Bhutan,pending,2026-12-18T09:23:29+00:00,0
+783,PEOPLE,people:lepcha,Lepcha people,pending,2026-12-18T09:23:29+00:00,0
+784,PEOPLE,people:lhop,Lhop (Doya) people,pending,2026-12-18T09:23:29+00:00,0

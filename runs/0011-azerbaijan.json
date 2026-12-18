@@ -1,0 +1,177 @@
+{
+ "countries": [
+  {
+   "id": "country:AZ",
+   "name": "Azerbaijan",
+   "region": "Western Asia (South Caucasus)",
+   "staples": [
+    "rice (plov)",
+    "wheat bread (tandir, lavash)",
+    "lamb and mutton",
+    "beef",
+    "chicken",
+    "yogurt and ayran",
+    "fresh herbs",
+    "chestnuts",
+    "pomegranates and other fruit",
+    "Caspian fish"
+   ],
+   "key_flavours": [
+    "saffron (Absheron)",
+    "dried mint",
+    "sumac",
+    "dill and coriander",
+    "dried fruit (apricots, chestnuts, alycha)",
+    "pomegranate (narsharab)"
+   ],
+   "food_customs": "Meals often run in three courses: light appetisers, then soups and meat, then plov. Plov is the centrepiece of feasts and the Novruz spring festival, with dozens of regional varieties; it is paired with sour drinks such as ayran or tea with lemon. Dolma making is on UNESCO's intangible heritage list (2017). Black tea served in pear-shaped armudu glasses with jams and dried fruit is a symbol of hospitality; chaykhana tea houses are traditional meeting places. The guest is at the centre of the food culture.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_minorities_in_Azerbaijan",
+    "https://en.wikipedia.org/wiki/Census_in_Azerbaijan",
+    "https://minorityrights.org/1922/azerbaijan/azerbaijan-overview.html",
+    "https://en.wikipedia.org/wiki/Azerbaijani_cuisine",
+    "https://www.nationalgeographic.com/travel/article/paid-content-azerbaijan-dishes-food"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:azerbaijanis",
+   "country_id": "country:AZ",
+   "region_in_country": "nationwide; 94.8% (2019)",
+   "type": "majority"
+  },
+  {
+   "people_id": "people:lezgins",
+   "country_id": "country:AZ",
+   "region_in_country": "north (Qusar, Khachmaz, Qabala), Baku; 1.7% (2019)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:talysh",
+   "country_id": "country:AZ",
+   "region_in_country": "south-east (Lankaran, Astara, Lerik, Masally); 87,600 by census, figure disputed",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:AZ",
+   "region_in_country": "Baku and cities; 71,000 (2019)",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:avars",
+   "country_id": "country:AZ",
+   "region_in_country": "north-west (Zaqatala, Balakan); 48,600 (2019)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:tsakhurs",
+   "country_id": "country:AZ",
+   "region_in_country": "Zaqatala and Qakh; 13,400 (2019)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:georgians-ingiloy",
+   "country_id": "country:AZ",
+   "region_in_country": "Qakh, Zaqatala, Balakan; Georgians 8,400 (2019)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:jews-mountain",
+   "country_id": "country:AZ",
+   "region_in_country": "Quba (Qirmizi Qasaba), Baku; 5,100 (2019)",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:kurds-kurmanji",
+   "country_id": "country:AZ",
+   "region_in_country": "scattered; 4,100 (2019)",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:tats",
+   "country_id": "country:AZ",
+   "region_in_country": "Absheron, Quba, Shamakhi, Ismayilli",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:udi",
+   "country_id": "country:AZ",
+   "region_in_country": "Nij (Qabala), Oghuz",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:khinalugs",
+   "country_id": "country:AZ",
+   "region_in_country": "Khinalug village (Quba district)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:turks-meskhetian",
+   "country_id": "country:AZ",
+   "region_in_country": "Saatly, Sabirabad, Baku; since 1989",
+   "type": "diaspora"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:azerbaijanis",
+   "reason": "majority people of Azerbaijan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lezgins",
+   "reason": "largest minority of Azerbaijan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:talysh",
+   "reason": "Indigenous people of south-east Azerbaijan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:avars",
+   "reason": "Avar communities of north-west Azerbaijan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tsakhurs",
+   "reason": "Indigenous people of north-west Azerbaijan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:georgians-ingiloy",
+   "reason": "Ingiloy Georgians of Azerbaijan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-mountain",
+   "reason": "Mountain Jews of Quba"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tats",
+   "reason": "Tat people of Azerbaijan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:udi",
+   "reason": "Udi people of Azerbaijan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:khinalugs",
+   "reason": "Khinalug people of the Shahdag area"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:turks-meskhetian",
+   "reason": "Meskhetian Turks in Azerbaijan"
+  }
+ ]
+}

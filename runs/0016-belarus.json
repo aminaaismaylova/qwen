@@ -1,0 +1,114 @@
+{
+ "countries": [
+  {
+   "id": "country:BY",
+   "name": "Belarus",
+   "region": "Eastern Europe",
+   "staples": [
+    "potatoes ('second bread')",
+    "rye bread (sourdough)",
+    "pork and salo",
+    "buckwheat, barley, oats",
+    "mushrooms and forest berries",
+    "cabbage, beetroot",
+    "dairy (sour cream, tvarog)"
+   ],
+   "key_flavours": [
+    "sour cream",
+    "dill",
+    "caraway",
+    "onion and pork fat",
+    "sourdough tang",
+    "smoked meat"
+   ],
+   "food_customs": "Potatoes are called the 'second bread'; draniki (potato pancakes), babka and kalduny (stuffed dumplings) are everyday dishes, often served with sour cream or machanka (pork and sour cream stew) scooped up with pancakes. Traditional bread is a heavy, sour rye loaf made with leaven. Foraging mushrooms and berries is a national pastime. Kupalle (summer solstice) is one of the oldest festivals.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Belarusian_census",
+    "https://en.wikipedia.org/wiki/Russians_in_Belarus",
+    "https://en.wikipedia.org/wiki/Poles_in_Belarus",
+    "https://en.wikipedia.org/wiki/Belarusian_cuisine",
+    "https://belarus.by/en/about-belarus/cuisine/draniki"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:belarusians",
+   "country_id": "country:BY",
+   "region_in_country": "nationwide; c. 85%",
+   "type": "majority"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:BY",
+   "region_in_country": "cities, east; 706,992 (2019)",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:BY",
+   "region_in_country": "west (Grodno region); 287,693 (2019), Polish estimates higher",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:BY",
+   "region_in_country": "south (Brest, Gomel regions)",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:BY",
+   "region_in_country": "Minsk, Gomel, Vitebsk (Litvak heritage)",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:tatars-lipka",
+   "country_id": "country:BY",
+   "region_in_country": "Grodno region, Minsk; Lipka Tatars since 14th century",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:lithuanians",
+   "country_id": "country:BY",
+   "region_in_country": "north-west (Grodno, Vitebsk regions)",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:roma-ruska",
+   "country_id": "country:BY",
+   "region_in_country": "nationwide",
+   "type": "minority"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:belarusians",
+   "reason": "majority people of Belarus"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:poles",
+   "reason": "Polish minority in Belarus"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tatars-lipka",
+   "reason": "Lipka Tatars of Belarus, Lithuania, Poland"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lithuanians",
+   "reason": "Lithuanian minority"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:roma-ruska",
+   "reason": "Ruska Roma of Belarus and Russia"
+  }
+ ]
+}

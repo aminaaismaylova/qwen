@@ -1,0 +1,153 @@
+{
+ "countries": [
+  {
+   "id": "country:BJ",
+   "name": "Benin",
+   "region": "West Africa",
+   "staples": [
+    "maize (pâte, akassa)",
+    "cassava (gari)",
+    "yam (pounded yam, igname pilée)",
+    "sorghum and millet (north)",
+    "beans",
+    "palm oil",
+    "fish (coast and lagoons)",
+    "tomato, okra, leafy greens",
+    "wagashi cheese (north)"
+   ],
+   "key_flavours": [
+    "red palm oil",
+    "chili",
+    "tomato and onion",
+    "fermented locust bean (afitin / soumbala)",
+    "smoked fish",
+    "peanut"
+   ],
+   "food_customs": "Pâte (stiff maize, sorghum or cassava porridge) or akassa (fermented maize dough wrapped in leaves) is eaten daily with sauces of vegetables, fish or meat. The south (Fon, Gun, Adja, Yoruba) cooks with palm oil, fish and maize; the north (Bariba, Fulani) relies more on millet, sorghum, yams and dairy, including wagashi cheese. Meals are shared from common bowls.",
+   "sources": [
+    "https://minorityrights.org/3892/benin/benin-overview.html",
+    "https://www.worldatlas.com/articles/major-ethnic-groups-of-benin.html",
+    "https://en.wikipedia.org/wiki/Benin_cuisine",
+    "https://togetherwomenrise.org/customsandcuisine/customs-and-cuisine-of-benin/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:fon",
+   "country_id": "country:BJ",
+   "region_in_country": "south (Zou, Atlantique, Abomey); Fon and related 38.4% (2013)",
+   "type": "majority"
+  },
+  {
+   "people_id": "people:adja",
+   "country_id": "country:BJ",
+   "region_in_country": "south-west (Couffo, Mono); 15.1% (2013)",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:gun",
+   "country_id": "country:BJ",
+   "region_in_country": "Porto-Novo, Ouémé",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:mina",
+   "country_id": "country:BJ",
+   "region_in_country": "Mono coast (Grand-Popo); Gen/Mina",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:yoruba",
+   "country_id": "country:BJ",
+   "region_in_country": "south-east (Plateau, Ouémé; Nago, Holi, Ketu); 12% (2013)",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:bariba",
+   "country_id": "country:BJ",
+   "region_in_country": "north-east (Borgou, Alibori); 9.6% (2013)",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:BJ",
+   "region_in_country": "north (Borgou, Alibori, Atacora); 8.6% (2013)",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:betammaribe",
+   "country_id": "country:BJ",
+   "region_in_country": "north-west (Atacora)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:dendi",
+   "country_id": "country:BJ",
+   "region_in_country": "far north (Alibori, Niger valley)",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:agudas",
+   "country_id": "country:BJ",
+   "region_in_country": "Ouidah, Porto-Novo, Cotonou; Afro-Brazilian returnee descendants since 19th century",
+   "type": "minority"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:fon",
+   "reason": "majority people of Benin"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:adja",
+   "reason": "Adja people"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gun",
+   "reason": "Gun people of Porto-Novo"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mina",
+   "reason": "Mina (Gen) people"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:yoruba",
+   "reason": "Yoruba people"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bariba",
+   "reason": "Bariba (Baatombu) people"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:fulani",
+   "reason": "Fulani (Fulɓe) people; many regional groups",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:betammaribe",
+   "reason": "Betammaribe (Otammari) people"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dendi",
+   "reason": "Dendi people"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:agudas",
+   "reason": "Aguda (Afro-Brazilian) community"
+  }
+ ]
+}

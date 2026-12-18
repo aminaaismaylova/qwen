@@ -1,0 +1,124 @@
+{
+ "countries": [
+  {
+   "id": "country:BH",
+   "name": "Bahrain",
+   "region": "Western Asia (Persian Gulf)",
+   "staples": [
+    "rice",
+    "fish (hamour, safi, sobaity) and shrimp",
+    "chicken and lamb",
+    "dates",
+    "wheat (harees, flatbreads)",
+    "flatbreads"
+   ],
+   "key_flavours": [
+    "loomi (dried black lime)",
+    "saffron",
+    "cardamom",
+    "rosewater",
+    "baharat",
+    "turmeric"
+   ],
+   "food_customs": "Machboos (rice cooked in spiced broth with meat, chicken or fish) is the national dish; muhammar (sweet rice with dates or sugar) is eaten with fried or grilled fish. Harees is made especially for Ramadan and Eid. Guests are welcomed with Arabic coffee flavoured with cardamom and saffron, dates and sweets such as Bahraini halwa. Fishing and pearling shaped the island's food; long trade links with Persia and India add spices and dishes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic,_cultural_and_religious_groups_of_Bahrain",
+    "https://webarchive.archive.unhcr.org/20230525153743oe_/https://www.refworld.org/docid/4954ce30c.html",
+    "https://fanack.com/bahrain/population-of-bahrain/",
+    "https://en.wikipedia.org/wiki/Bahraini_cuisine",
+    "https://almatar.com/blog/traditional-food-in-bahrain-a-taste-of-culture/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:baharna",
+   "country_id": "country:BH",
+   "region_in_country": "villages and old towns of Bahrain island and Muharraq; Shia Arabs",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:arabs-bahraini",
+   "country_id": "country:BH",
+   "region_in_country": "Riffa, Muharraq, Manama; Sunni Arab tribes",
+   "type": "majority"
+  },
+  {
+   "people_id": "people:ajam",
+   "country_id": "country:BH",
+   "region_in_country": "Manama (Ajam quarter); Persian-origin Shia, c. 14%",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:huwala",
+   "country_id": "country:BH",
+   "region_in_country": "Manama, Muharraq; Sunni of Persian-coast origin since 19th c.",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:malayalis",
+   "country_id": "country:BH",
+   "region_in_country": "Manama and nationwide; Indian community since 1970s",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:gujaratis",
+   "country_id": "country:BH",
+   "region_in_country": "Manama souq; merchant families since 19th century",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:baloch",
+   "country_id": "country:BH",
+   "region_in_country": "nationwide; long-standing community",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:bengalis",
+   "country_id": "country:BH",
+   "region_in_country": "Manama and nationwide; since 1980s",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:filipinos",
+   "country_id": "country:BH",
+   "region_in_country": "Manama and nationwide; since 1970s-80s",
+   "type": "diaspora"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:baharna",
+   "reason": "Indigenous Shia Arab people of Bahrain"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-bahraini",
+   "reason": "Sunni Arab Bahrainis"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ajam",
+   "reason": "Persian-origin Ajam of Bahrain"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:huwala",
+   "reason": "Huwala of Bahrain"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:malayalis",
+   "reason": "Malayali diaspora (Bahrain)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bengalis",
+   "reason": "Bengali people (Bangladesh, India) and diaspora"
+  }
+ ]
+}

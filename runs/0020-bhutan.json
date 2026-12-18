@@ -1,0 +1,118 @@
+{
+ "countries": [
+  {
+   "id": "country:BT",
+   "name": "Bhutan",
+   "region": "South Asia (Himalaya)",
+   "staples": [
+    "red rice",
+    "buckwheat (north and centre)",
+    "maize (east)",
+    "chilies (eaten as a vegetable)",
+    "datshi (farm cheese)",
+    "yak and cow dairy",
+    "pork, beef, yak meat",
+    "potatoes, mushrooms, radish"
+   ],
+   "key_flavours": [
+    "chili",
+    "datshi cheese",
+    "Sichuan pepper (thingye)",
+    "garlic and ginger",
+    "butter tea (suja)"
+   ],
+   "food_customs": "Red rice, the rice that grows at altitude, is eaten with almost every meal, together with chili dishes. Ema datshi (chilies and cheese) is the national dish, with variants such as kewa datshi (potato) and shamu datshi (mushroom); phaksha paa (pork with radish and chili) is also loved. Suja (butter tea) is offered to guests. Food reflects Buddhist tradition and differs between the Ngalop west, the Sharchop east (maize), and the Lhotshampa south (Nepali-style dishes).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Bhutan",
+    "https://webarchive.archive.unhcr.org/20230519113122mp_/https://www.refworld.org/country,,,,BTN,,4954ce62c,0.html",
+    "https://countrystudies.us/bhutan/19.htm",
+    "https://en.wikipedia.org/wiki/Bhutanese_cuisine",
+    "https://www.ifad.org/en/w/recipes-for-change/recipes-for-change-ema-datshi-and-millet-momos"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:ngalop",
+   "country_id": "country:BT",
+   "region_in_country": "west and north (Thimphu, Paro, Punakha, Haa)",
+   "type": "majority"
+  },
+  {
+   "people_id": "people:sharchops",
+   "country_id": "country:BT",
+   "region_in_country": "east (Trashigang, Mongar, Samdrup Jongkhar)",
+   "type": "majority"
+  },
+  {
+   "people_id": "people:kheng",
+   "country_id": "country:BT",
+   "region_in_country": "central Bhutan (Zhemgang)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:lhotshampa",
+   "country_id": "country:BT",
+   "region_in_country": "south (Samtse, Sarpang, Tsirang); many expelled 1990s",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:brokpa",
+   "country_id": "country:BT",
+   "region_in_country": "Merak and Sakteng (east)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:lepcha",
+   "country_id": "country:BT",
+   "region_in_country": "south-west",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:lhop",
+   "country_id": "country:BT",
+   "region_in_country": "Samtse district (south-west)",
+   "type": "indigenous"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:ngalop",
+   "reason": "dominant people of western Bhutan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sharchops",
+   "reason": "Sharchop people of eastern Bhutan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kheng",
+   "reason": "Kheng people of central Bhutan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lhotshampa",
+   "reason": "Nepali-speaking Lhotshampa"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:brokpa",
+   "reason": "semi-nomadic herders of eastern Bhutan"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lepcha",
+   "reason": "Lepcha people"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lhop",
+   "reason": "Lhop (Doya) people"
+  }
+ ]
+}

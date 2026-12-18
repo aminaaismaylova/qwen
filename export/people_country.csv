@@ -136,3 +136,97 @@ people:okinawans,country:AR,Buenos Aires and province; most Japanese-Argentines 
 people:basques,country:AR,"Buenos Aires province, nationwide (Basque centres)",diaspora
 people:germans,country:AR,"Córdoba (Villa General Belgrano), Misiones, Buenos Aires, Patagonia",diaspora
 people:ukrainians,country:AR,"Misiones (Apóstoles, since 1897), Buenos Aires",diaspora
+people:azerbaijanis,country:AZ,nationwide; 94.8% (2019),majority
+people:lezgins,country:AZ,"north (Qusar, Khachmaz, Qabala), Baku; 1.7% (2019)",indigenous
+people:talysh,country:AZ,"south-east (Lankaran, Astara, Lerik, Masally); 87,600 by census, figure disputed",indigenous
+people:russians,country:AZ,"Baku and cities; 71,000 (2019)",minority
+people:avars,country:AZ,"north-west (Zaqatala, Balakan); 48,600 (2019)",indigenous
+people:tsakhurs,country:AZ,"Zaqatala and Qakh; 13,400 (2019)",indigenous
+people:georgians-ingiloy,country:AZ,"Qakh, Zaqatala, Balakan; Georgians 8,400 (2019)",indigenous
+people:jews-mountain,country:AZ,"Quba (Qirmizi Qasaba), Baku; 5,100 (2019)",minority
+people:kurds-kurmanji,country:AZ,"scattered; 4,100 (2019)",minority
+people:tats,country:AZ,"Absheron, Quba, Shamakhi, Ismayilli",indigenous
+people:udi,country:AZ,"Nij (Qabala), Oghuz",indigenous
+people:khinalugs,country:AZ,Khinalug village (Quba district),indigenous
+people:turks-meskhetian,country:AZ,"Saatly, Sabirabad, Baku; since 1989",diaspora
+people:afro-bahamians,country:BS,all islands; c. 85-90%,majority
+people:white-bahamians,country:BS,"Abaco, Eleuthera, Spanish Wells, Nassau; c. 5%",minority
+people:haitians,country:BS,"New Providence, Abaco and other islands; 20,000-70,000 est.",diaspora
+people:greeks,country:BS,Nassau; sponge-trade settlers since the 1880s,diaspora
+people:baharna,country:BH,villages and old towns of Bahrain island and Muharraq; Shia Arabs,indigenous
+people:arabs-bahraini,country:BH,"Riffa, Muharraq, Manama; Sunni Arab tribes",majority
+people:ajam,country:BH,"Manama (Ajam quarter); Persian-origin Shia, c. 14%",minority
+people:huwala,country:BH,"Manama, Muharraq; Sunni of Persian-coast origin since 19th c.",minority
+people:malayalis,country:BH,Manama and nationwide; Indian community since 1970s,diaspora
+people:gujaratis,country:BH,Manama souq; merchant families since 19th century,diaspora
+people:baloch,country:BH,nationwide; long-standing community,diaspora
+people:bengalis,country:BH,Manama and nationwide; since 1980s,diaspora
+people:filipinos,country:BH,Manama and nationwide; since 1970s-80s,diaspora
+people:bengalis,country:BD,nationwide; c. 98%,majority
+people:chakma,country:BD,"Chittagong Hill Tracts (Rangamati, Khagrachari)",indigenous
+people:marma,country:BD,"Chittagong Hill Tracts (Bandarban, Khagrachari)",indigenous
+people:tripuri,country:BD,"Chittagong Hill Tracts, Sylhet, Comilla",indigenous
+people:tanchangya,country:BD,Chittagong Hill Tracts,indigenous
+people:mro,country:BD,Bandarban,indigenous
+people:bawm,country:BD,Bandarban,indigenous
+people:rakhine,country:BD,"Cox's Bazar, Patuakhali, Barguna",indigenous
+people:santal,country:BD,"north-west (Rajshahi, Dinajpur)",indigenous
+people:oraon,country:BD,"north-west (Rajshahi, Dinajpur, Rangpur)",indigenous
+people:munda,country:BD,north-west and Khulna (Sundarbans),indigenous
+people:garo,country:BD,"Mymensingh (Haluaghat), Tangail (Madhupur)",indigenous
+people:hajong,country:BD,"Mymensingh, Netrokona, Sherpur",indigenous
+people:khasi,country:BD,Sylhet hills,indigenous
+people:meitei,country:BD,"Sylhet, Moulvibazar",minority
+people:biharis,country:BD,"Dhaka (Mohammadpur, Mirpur), Saidpur; c. 300,000 Urdu-speakers",minority
+people:rohingya,country:BD,"Cox's Bazar camps; refugees since 1978, 1991-92 and 2017",diaspora
+people:afro-barbadians,country:BB,nationwide; c. 92%,majority
+people:white-barbadians,country:BB,"St Philip, St John, St Andrew, west coast; incl. 'Redleg' (Irish-descended) communities",minority
+people:gujaratis,country:BB,Bridgetown; Gujarati Muslim traders since early 20th century,diaspora
+people:indo-guyanese,country:BB,Bridgetown and nationwide,diaspora
+people:belarusians,country:BY,nationwide; c. 85%,majority
+people:russians,country:BY,"cities, east; 706,992 (2019)",minority
+people:poles,country:BY,"west (Grodno region); 287,693 (2019), Polish estimates higher",minority
+people:ukrainians,country:BY,"south (Brest, Gomel regions)",minority
+people:jews-ashkenazi,country:BY,"Minsk, Gomel, Vitebsk (Litvak heritage)",minority
+people:tatars-lipka,country:BY,"Grodno region, Minsk; Lipka Tatars since 14th century",minority
+people:lithuanians,country:BY,"north-west (Grodno, Vitebsk regions)",minority
+people:roma-ruska,country:BY,nationwide,minority
+people:flemings,country:BE,"Flanders, Brussels; c. 59%",majority
+people:walloons,country:BE,"Wallonia, Brussels",majority
+people:belgians-german-speaking,country:BE,"East Cantons (Eupen, Sankt Vith); c. 1%",minority
+people:italians,country:BE,"Wallonia (Liège, Charleroi, Mons), Limburg, Brussels; since 1946 mining migration",diaspora
+people:amazigh-riffian,country:BE,"Brussels, Antwerp; most Belgian Moroccans trace roots to the Rif, since 1964",diaspora
+people:arabs-moroccan,country:BE,"Brussels, Antwerp, Liège; since 1964",diaspora
+people:turks,country:BE,"Brussels (Schaerbeek, Saint-Josse), Ghent, Limburg; since 1964",diaspora
+people:congolese,country:BE,"Brussels (Matonge, Ixelles); since 1960",diaspora
+people:greeks,country:BE,"Brussels, Liège; since 1950s",diaspora
+people:portuguese,country:BE,Brussels; since 1960s,diaspora
+people:poles,country:BE,"Limburg, Liège, Brussels; mining migration since interwar years",diaspora
+people:jews-ashkenazi,country:BE,"Antwerp (diamond district), Brussels",minority
+people:dutch,country:BE,"Flanders border areas, Brussels",diaspora
+people:french,country:BE,"Brussels, Wallonia",diaspora
+people:mestizos-belizean,country:BZ,"Corozal, Orange Walk, Cayo; 52.9% (2010)",majority
+people:kriols-belizean,country:BZ,"Belize District, Belize City; c. 26%",majority
+people:maya-qeqchi,country:BZ,"Toledo, Stann Creek",indigenous
+people:maya-mopan,country:BZ,"Toledo, Cayo",indigenous
+people:maya-yucatec,country:BZ,"Corozal, Orange Walk, Cayo",indigenous
+people:garifuna,country:BZ,"Dangriga, Hopkins, Punta Gorda, Seine Bight; 6.1% (2010)",indigenous
+people:mennonites-low-german,country:BZ,"Spanish Lookout, Shipyard, Blue Creek; since 1958",minority
+people:indo-belizeans,country:BZ,"Toledo, Belize District",minority
+people:fon,country:BJ,"south (Zou, Atlantique, Abomey); Fon and related 38.4% (2013)",majority
+people:adja,country:BJ,"south-west (Couffo, Mono); 15.1% (2013)",minority
+people:gun,country:BJ,"Porto-Novo, Ouémé",minority
+people:mina,country:BJ,Mono coast (Grand-Popo); Gen/Mina,minority
+people:yoruba,country:BJ,"south-east (Plateau, Ouémé; Nago, Holi, Ketu); 12% (2013)",minority
+people:bariba,country:BJ,"north-east (Borgou, Alibori); 9.6% (2013)",minority
+people:fulani,country:BJ,"north (Borgou, Alibori, Atacora); 8.6% (2013)",minority
+people:betammaribe,country:BJ,north-west (Atacora),indigenous
+people:dendi,country:BJ,"far north (Alibori, Niger valley)",minority
+people:agudas,country:BJ,"Ouidah, Porto-Novo, Cotonou; Afro-Brazilian returnee descendants since 19th century",minority
+people:ngalop,country:BT,"west and north (Thimphu, Paro, Punakha, Haa)",majority
+people:sharchops,country:BT,"east (Trashigang, Mongar, Samdrup Jongkhar)",majority
+people:kheng,country:BT,central Bhutan (Zhemgang),indigenous
+people:lhotshampa,country:BT,"south (Samtse, Sarpang, Tsirang); many expelled 1990s",minority
+people:brokpa,country:BT,Merak and Sakteng (east),indigenous
+people:lepcha,country:BT,south-west,indigenous
+people:lhop,country:BT,Samtse district (south-west),indigenous

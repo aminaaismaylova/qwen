@@ -1,0 +1,81 @@
+{
+ "countries": [
+  {
+   "id": "country:BS",
+   "name": "Bahamas",
+   "region": "Caribbean (Lucayan Archipelago)",
+   "staples": [
+    "conch",
+    "fish and spiny lobster (crawfish)",
+    "rice and pigeon peas",
+    "grits",
+    "johnnycake (pan bread)",
+    "chicken",
+    "sweet potato, cassava",
+    "tropical fruit (guava, pineapple)"
+   ],
+   "key_flavours": [
+    "lime",
+    "goat pepper",
+    "thyme",
+    "onion and sweet pepper",
+    "tomato"
+   ],
+   "food_customs": "Conch is held as the national food, eaten raw in conch salad with lime and goat pepper, cracked (fried), stewed or as fritters. Peas 'n' rice with pigeon peas is a Sunday staple. Souse (a lime-and-pepper broth of chicken, sheep tongue or pig's feet) and boiled fish are eaten with johnnycake or grits, often for breakfast. Junkanoo (Boxing Day and New Year's Day) is the great festival. Cooking blends African, British and Caribbean influences.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Afro-Bahamians",
+    "https://www.worldatlas.com/articles/what-is-the-ethnic-composition-of-the-bahamas.html",
+    "https://www.refworld.org/node/64979",
+    "https://en.wikipedia.org/wiki/Greek_Bahamians",
+    "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+    "https://www.bahamas.com/blog/4-authentic-bahamian-foods-you-have-to-try"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:afro-bahamians",
+   "country_id": "country:BS",
+   "region_in_country": "all islands; c. 85-90%",
+   "type": "majority"
+  },
+  {
+   "people_id": "people:white-bahamians",
+   "country_id": "country:BS",
+   "region_in_country": "Abaco, Eleuthera, Spanish Wells, Nassau; c. 5%",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:haitians",
+   "country_id": "country:BS",
+   "region_in_country": "New Providence, Abaco and other islands; 20,000-70,000 est.",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:greeks",
+   "country_id": "country:BS",
+   "region_in_country": "Nassau; sponge-trade settlers since the 1880s",
+   "type": "diaspora"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-bahamians",
+   "reason": "majority people of the Bahamas"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:white-bahamians",
+   "reason": "European-descended Bahamians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:haitians",
+   "reason": "Haitian community in the Bahamas"
+  }
+ ]
+}

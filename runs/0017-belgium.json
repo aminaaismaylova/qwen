@@ -1,0 +1,163 @@
+{
+ "countries": [
+  {
+   "id": "country:BE",
+   "name": "Belgium",
+   "region": "Western Europe",
+   "staples": [
+    "potatoes (frites, stoemp)",
+    "bread",
+    "beef and pork",
+    "mussels and North Sea fish",
+    "chicory (witloof), leeks, Brussels sprouts",
+    "beer (also as cooking liquid)",
+    "butter and cream",
+    "chocolate"
+   ],
+   "key_flavours": [
+    "beer (lambic, brown ale)",
+    "mustard",
+    "butter",
+    "nutmeg",
+    "brown sugar (cassonade)",
+    "speculoos spice"
+   ],
+   "food_customs": "Moules-frites and frites from the frietkot / friterie with mayonnaise are national institutions. Flemish cooking (stoofvlees, waterzooi, paling in 't groen, stoemp) has Dutch influence and cooks with beer; Walloon cooking is close to French. Beer culture is on UNESCO's intangible heritage list. Brussels is home to large Italian, Moroccan, Turkish and Congolese (Matonge) communities with their own markets and restaurants.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Communities,_regions_and_language_areas_of_Belgium",
+    "https://eurydice.eacea.ec.europa.eu/eurypedia/belgium-french-community/population-demographic-situation-languages-and-religions",
+    "https://en.wikipedia.org/wiki/Immigration_to_Belgium",
+    "https://www.ucl.ac.uk/dutchstudies/an/SP_LINKS_UCL_POPUP/SPs_english/brussels/wereldcentrum.html",
+    "https://en.wikipedia.org/wiki/Belgian_cuisine",
+    "https://www.expatica.com/be/lifestyle/food-drink/top-belgian-foods-with-recipes-108654/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:flemings",
+   "country_id": "country:BE",
+   "region_in_country": "Flanders, Brussels; c. 59%",
+   "type": "majority"
+  },
+  {
+   "people_id": "people:walloons",
+   "country_id": "country:BE",
+   "region_in_country": "Wallonia, Brussels",
+   "type": "majority"
+  },
+  {
+   "people_id": "people:belgians-german-speaking",
+   "country_id": "country:BE",
+   "region_in_country": "East Cantons (Eupen, Sankt Vith); c. 1%",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:BE",
+   "region_in_country": "Wallonia (Liège, Charleroi, Mons), Limburg, Brussels; since 1946 mining migration",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:amazigh-riffian",
+   "country_id": "country:BE",
+   "region_in_country": "Brussels, Antwerp; most Belgian Moroccans trace roots to the Rif, since 1964",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:arabs-moroccan",
+   "country_id": "country:BE",
+   "region_in_country": "Brussels, Antwerp, Liège; since 1964",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:turks",
+   "country_id": "country:BE",
+   "region_in_country": "Brussels (Schaerbeek, Saint-Josse), Ghent, Limburg; since 1964",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:congolese",
+   "country_id": "country:BE",
+   "region_in_country": "Brussels (Matonge, Ixelles); since 1960",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:greeks",
+   "country_id": "country:BE",
+   "region_in_country": "Brussels, Liège; since 1950s",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:BE",
+   "region_in_country": "Brussels; since 1960s",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:BE",
+   "region_in_country": "Limburg, Liège, Brussels; mining migration since interwar years",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:BE",
+   "region_in_country": "Antwerp (diamond district), Brussels",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:dutch",
+   "country_id": "country:BE",
+   "region_in_country": "Flanders border areas, Brussels",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:french",
+   "country_id": "country:BE",
+   "region_in_country": "Brussels, Wallonia",
+   "type": "diaspora"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:flemings",
+   "reason": "majority people of Belgium"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:walloons",
+   "reason": "French-speaking people of Wallonia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:belgians-german-speaking",
+   "reason": "German-speaking Community of Belgium"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:amazigh-riffian",
+   "reason": "Riffian Amazigh diaspora (Belgium)"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-moroccan",
+   "reason": "Moroccan Arab people and diaspora"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:congolese",
+   "reason": "Congolese diaspora (Belgium); many peoples",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dutch",
+   "reason": "Dutch people"
+  }
+ ]
+}

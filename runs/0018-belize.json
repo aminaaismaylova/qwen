@@ -1,0 +1,130 @@
+{
+ "countries": [
+  {
+   "id": "country:BZ",
+   "name": "Belize",
+   "region": "Central America",
+   "staples": [
+    "rice and red kidney beans",
+    "maize (tortillas, tamales)",
+    "coconut",
+    "cassava",
+    "plantain",
+    "chicken and pork",
+    "fish, conch and lobster",
+    "habanero (hot sauce)"
+   ],
+   "key_flavours": [
+    "coconut milk",
+    "recado (achiote paste)",
+    "habanero",
+    "culantro",
+    "allspice",
+    "lime"
+   ],
+   "food_customs": "Rice and beans (cooked together in coconut milk) with stewed chicken and plantain is the national Sunday meal of Kriol tradition. Mestizo cooking brings tamales, relleno, escabeche and tortillas; Garifuna cooking centres on seafood, cassava bread (ereba) and hudut (fish in coconut broth with mashed plantain); Maya cooking centres on maize. Mennonite farms supply much of the country's dairy and poultry.",
+   "sources": [
+    "https://www.belize.gov.bz/Home/OurPeople",
+    "https://www.ebsco.com/research-starters/geography-and-cartography/belize",
+    "https://en.wikipedia.org/wiki/Culture_of_Belize",
+    "https://www.travelbelize.org/culture/",
+    "https://belize-travel-blog.chaacreek.com/2016/08/belize-culture/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:mestizos-belizean",
+   "country_id": "country:BZ",
+   "region_in_country": "Corozal, Orange Walk, Cayo; 52.9% (2010)",
+   "type": "majority"
+  },
+  {
+   "people_id": "people:kriols-belizean",
+   "country_id": "country:BZ",
+   "region_in_country": "Belize District, Belize City; c. 26%",
+   "type": "majority"
+  },
+  {
+   "people_id": "people:maya-qeqchi",
+   "country_id": "country:BZ",
+   "region_in_country": "Toledo, Stann Creek",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:maya-mopan",
+   "country_id": "country:BZ",
+   "region_in_country": "Toledo, Cayo",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:maya-yucatec",
+   "country_id": "country:BZ",
+   "region_in_country": "Corozal, Orange Walk, Cayo",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:garifuna",
+   "country_id": "country:BZ",
+   "region_in_country": "Dangriga, Hopkins, Punta Gorda, Seine Bight; 6.1% (2010)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:mennonites-low-german",
+   "country_id": "country:BZ",
+   "region_in_country": "Spanish Lookout, Shipyard, Blue Creek; since 1958",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:indo-belizeans",
+   "country_id": "country:BZ",
+   "region_in_country": "Toledo, Belize District",
+   "type": "minority"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:mestizos-belizean",
+   "reason": "Mestizo Belizeans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kriols-belizean",
+   "reason": "Kriol people of Belize"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maya-qeqchi",
+   "reason": "Q'eqchi' Maya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maya-mopan",
+   "reason": "Mopan Maya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maya-yucatec",
+   "reason": "Yucatec Maya"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:garifuna",
+   "reason": "Garifuna people"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mennonites-low-german",
+   "reason": "Low German Mennonites"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indo-belizeans",
+   "reason": "East Indian Belizeans"
+  }
+ ]
+}

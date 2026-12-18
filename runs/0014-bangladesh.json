@@ -1,0 +1,232 @@
+{
+ "countries": [
+  {
+   "id": "country:BD",
+   "name": "Bangladesh",
+   "region": "South Asia",
+   "staples": [
+    "rice",
+    "freshwater and sea fish (hilsa/ilish, rui, pabda)",
+    "lentils (dal)",
+    "vegetables and leafy greens",
+    "mustard oil",
+    "beef, chicken, mutton",
+    "rice flour breads (chaler ruti)",
+    "fermented and dried fish (CHT, Chittagong, Sylhet)"
+   ],
+   "key_flavours": [
+    "mustard oil and mustard seed",
+    "green chili",
+    "turmeric",
+    "panch phoron (five-spice)",
+    "coriander leaf",
+    "shatkora citrus (Sylhet)",
+    "dried fish (shutki)"
+   ],
+   "food_customs": "'Machh-e bhat-e Bangali' (fish and rice make a Bengali). A home meal runs from bhorta (mashes) and bitter vegetables to fish, meat and finally dal. Eid is about hospitality: every visitor is fed, with dishes such as beef with chaler ruti or paratha and semai. Regional cuisines differ (Dhaka, Chittagong mezban beef feasts, Sylhet). Indigenous peoples of the Chittagong Hill Tracts and the north cook with fermented fish, bamboo shoot and jum crops.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_minorities_in_Bangladesh",
+    "https://www.refworld.org/reference/countryrep/mrgi/2018/en/121723",
+    "https://minorityrights.org/communities/adivasis/",
+    "https://en.wikipedia.org/wiki/Bangladeshi_cuisine",
+    "https://en.banglapedia.org/index.php/Food_Habits",
+    "https://thefinancialexpress.com.bd/food/eid-foods-across-bangladesh"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:bengalis",
+   "country_id": "country:BD",
+   "region_in_country": "nationwide; c. 98%",
+   "type": "majority"
+  },
+  {
+   "people_id": "people:chakma",
+   "country_id": "country:BD",
+   "region_in_country": "Chittagong Hill Tracts (Rangamati, Khagrachari)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:marma",
+   "country_id": "country:BD",
+   "region_in_country": "Chittagong Hill Tracts (Bandarban, Khagrachari)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:tripuri",
+   "country_id": "country:BD",
+   "region_in_country": "Chittagong Hill Tracts, Sylhet, Comilla",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:tanchangya",
+   "country_id": "country:BD",
+   "region_in_country": "Chittagong Hill Tracts",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:mro",
+   "country_id": "country:BD",
+   "region_in_country": "Bandarban",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:bawm",
+   "country_id": "country:BD",
+   "region_in_country": "Bandarban",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:rakhine",
+   "country_id": "country:BD",
+   "region_in_country": "Cox's Bazar, Patuakhali, Barguna",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:santal",
+   "country_id": "country:BD",
+   "region_in_country": "north-west (Rajshahi, Dinajpur)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:oraon",
+   "country_id": "country:BD",
+   "region_in_country": "north-west (Rajshahi, Dinajpur, Rangpur)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:munda",
+   "country_id": "country:BD",
+   "region_in_country": "north-west and Khulna (Sundarbans)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:garo",
+   "country_id": "country:BD",
+   "region_in_country": "Mymensingh (Haluaghat), Tangail (Madhupur)",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:hajong",
+   "country_id": "country:BD",
+   "region_in_country": "Mymensingh, Netrokona, Sherpur",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:khasi",
+   "country_id": "country:BD",
+   "region_in_country": "Sylhet hills",
+   "type": "indigenous"
+  },
+  {
+   "people_id": "people:meitei",
+   "country_id": "country:BD",
+   "region_in_country": "Sylhet, Moulvibazar",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:biharis",
+   "country_id": "country:BD",
+   "region_in_country": "Dhaka (Mohammadpur, Mirpur), Saidpur; c. 300,000 Urdu-speakers",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:rohingya",
+   "country_id": "country:BD",
+   "region_in_country": "Cox's Bazar camps; refugees since 1978, 1991-92 and 2017",
+   "type": "diaspora"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:bengalis",
+   "reason": "majority people of Bangladesh; regional cuisines (Dhaka, Chittagong, Sylhet, West Bengal) differ",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chakma",
+   "reason": "largest Indigenous people of Bangladesh"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:marma",
+   "reason": "Indigenous people of the CHT"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tripuri",
+   "reason": "Indigenous people of the CHT and Sylhet"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tanchangya",
+   "reason": "Indigenous people of the CHT"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mro",
+   "reason": "Indigenous people of the CHT"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bawm",
+   "reason": "Indigenous people of the CHT"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rakhine",
+   "reason": "Rakhine community of coastal Bangladesh"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:santal",
+   "reason": "Indigenous people of north-west Bangladesh"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:oraon",
+   "reason": "Indigenous people of north-west Bangladesh"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:munda",
+   "reason": "Indigenous people of Bangladesh"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:garo",
+   "reason": "Garo (A·chik / Mandi) people"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hajong",
+   "reason": "Hajong people"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:khasi",
+   "reason": "Khasi people"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:meitei",
+   "reason": "Meitei (Manipuri) community"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:biharis",
+   "reason": "Urdu-speaking Bihari community"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:rohingya",
+   "reason": "Rohingya refugee community"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "countries": [
+  {
+   "id": "country:BB",
+   "name": "Barbados",
+   "region": "Caribbean (Lesser Antilles)",
+   "staples": [
+    "cornmeal (cou-cou)",
+    "okra",
+    "flying fish and other fish",
+    "sweet potato",
+    "breadfruit",
+    "pork",
+    "rice and peas",
+    "salt fish"
+   ],
+   "key_flavours": [
+    "Bajan seasoning (herbs, scotch bonnet, garlic, onion, lime)",
+    "thyme and marjoram",
+    "lime",
+    "scotch bonnet pepper"
+   ],
+   "food_customs": "The national dish is cou-cou (cornmeal and okra) with flying fish in a spicy gravy. Pudding and souse (steamed sweet potato and pickled pork) is a traditional Saturday lunch. Cooking blends African, British, Irish, Portuguese, Indian and Indigenous influences. Crop Over, dating from the 1780s end-of-harvest celebrations and revived in the 1970s, is the great summer festival.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20240423181712mp_/https://www.refworld.org/docid/4954ce3023.html",
+    "https://en.wikipedia.org/wiki/Redleg",
+    "https://en.wikipedia.org/wiki/Afro-Barbadians",
+    "https://en.wikipedia.org/wiki/Barbadian_cuisine",
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-cou-cou-flying-fish-barbados"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:afro-barbadians",
+   "country_id": "country:BB",
+   "region_in_country": "nationwide; c. 92%",
+   "type": "majority"
+  },
+  {
+   "people_id": "people:white-barbadians",
+   "country_id": "country:BB",
+   "region_in_country": "St Philip, St John, St Andrew, west coast; incl. 'Redleg' (Irish-descended) communities",
+   "type": "minority"
+  },
+  {
+   "people_id": "people:gujaratis",
+   "country_id": "country:BB",
+   "region_in_country": "Bridgetown; Gujarati Muslim traders since early 20th century",
+   "type": "diaspora"
+  },
+  {
+   "people_id": "people:indo-guyanese",
+   "country_id": "country:BB",
+   "region_in_country": "Bridgetown and nationwide",
+   "type": "diaspora"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-barbadians",
+   "reason": "majority people of Barbados"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:white-barbadians",
+   "reason": "European-descended Barbadians incl. Redlegs"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indo-guyanese",
+   "reason": "Indo-Guyanese community in Barbados"
+  }
+ ]
+}
