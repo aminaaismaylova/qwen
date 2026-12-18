@@ -1,0 +1,52 @@
+{
+ "countries": [
+  {
+   "id": "country:SM",
+   "name": "San Marino",
+   "region": "Southern Europe (Italian Peninsula)",
+   "staples": [
+    "wheat (piadina, pasta)",
+    "pork",
+    "olive oil",
+    "cheese",
+    "wine (Sangiovese)"
+   ],
+   "key_flavours": [
+    "rosemary",
+    "sage",
+    "chestnut and honey"
+   ],
+   "food_customs": "Sammarinese cooking is close to the Romagna and Marche traditions: piadina, cappelletti, nidi di rondine and torta tre monti (a layered wafer cake) are local specialities, served at the Feast of Saint Marinus (3 September).",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/countries/san-marino/summaries",
+    "https://en.wikipedia.org/wiki/Sammarinese_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:sammarinese",
+   "country_id": "country:SM",
+   "region_in_country": "Whole republic",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:SM",
+   "region_in_country": "Whole republic (resident Italian citizens)",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:sammarinese",
+   "reason": "majority people in San Marino"
+  }
+ ]
+}

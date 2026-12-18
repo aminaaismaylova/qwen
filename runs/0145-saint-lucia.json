@@ -1,0 +1,60 @@
+{
+ "countries": [
+  {
+   "id": "country:LC",
+   "name": "Saint Lucia",
+   "region": "Caribbean (Lesser Antilles)",
+   "staples": [
+    "green bananas (green figs)",
+    "saltfish",
+    "breadfruit",
+    "dasheen and provisions",
+    "fish",
+    "coconut and cocoa"
+   ],
+   "key_flavours": [
+    "thyme, chives and seasoning peppers",
+    "Scotch bonnet",
+    "curry (Indo-Saint Lucian)",
+    "cocoa (cocoa tea)"
+   ],
+   "food_customs": "Green fig and saltfish is the national dish; bouyon (one-pot soup), callaloo, accra and bakes are everyday foods, and Kwéyòl Jounen Kwéyòl (October) celebrates Creole food and language. Fish fry nights at Gros Islet and Anse La Raye are weekly social events; roti came with Indian indentured labourers.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saint_Lucian_cuisine",
+    "https://stlucia.org/en/discover-saint-lucia/culinary/",
+    "https://www.cia.gov/the-world-factbook/countries/saint-lucia/summaries"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:saint-lucians-afro",
+   "country_id": "country:LC",
+   "region_in_country": "Whole country (Kwéyòl-speaking)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indo-saint-lucians",
+   "country_id": "country:LC",
+   "region_in_country": "Vieux Fort, Micoud and the south",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:saint-lucians-afro",
+   "reason": "majority people in Saint Lucia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indo-saint-lucians",
+   "reason": "minority people in Saint Lucia"
+  }
+ ]
+}

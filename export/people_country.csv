@@ -1706,3 +1706,63 @@ people:roma,country:RU,Across the country,minority,source
 people:georgians,country:RU,Moscow and cities,diaspora,general_knowledge
 people:uzbeks,country:RU,Moscow and cities,diaspora,general_knowledge
 people:tajiks,country:RU,Moscow and cities,diaspora,general_knowledge
+people:saint-lucians-afro,country:LC,Whole country (Kwéyòl-speaking),majority,source
+people:indo-saint-lucians,country:LC,"Vieux Fort, Micoud and the south",minority,source
+people:afro-vincentians,country:VC,Whole country,majority,source
+people:garifuna,country:VC,"North-east Saint Vincent (Sandy Bay, Greiggs)",indigenous,source
+people:kalinago,country:VC,Sandy Bay and the north,indigenous,source
+people:indo-vincentians,country:VC,"Saint Vincent (Calliaqua, Kingstown)",minority,source
+people:portuguese-caribbean,country:VC,Saint Vincent (Madeiran-origin),minority,source
+people:samoans,country:WS,Whole country,majority,source
+people:sammarinese,country:SM,Whole republic,majority,source
+people:italians,country:SM,Whole republic (resident Italian citizens),minority,source
+people:forros,country:ST,São Tomé island (majority),majority,source
+people:angolares,country:ST,"South coast of São Tomé (Angolares, fishing communities)",minority,general_knowledge
+people:tongas,country:ST,Roça plantation communities,minority,source
+people:cape-verdeans,country:ST,Roça communities and Príncipe,minority,source
+people:minue,country:ST,Príncipe island,minority,general_knowledge
+people:arabs-saudi,country:SA,"Whole country (Najdi, Hejazi, Asiri, Eastern and northern tribal and urban communities)",majority,source
+people:baharna,country:SA,"Eastern Province (Qatif, al-Ahsa)",indigenous,general_knowledge
+people:hadramis,country:SA,Jeddah and Hejaz (Hadrami-origin merchant families),minority,general_knowledge
+people:afro-arabs-gulf,country:SA,"Hejaz (Jeddah, Mecca) and coast",minority,general_knowledge
+people:wolof,country:SN,"North-west, Dakar, Thiès, Saint-Louis",majority,source
+people:lebou,country:SN,Cap-Vert peninsula (Dakar) and Petite Côte,indigenous,source
+people:halpulaar,country:SN,Senegal river valley (Fouta Toro) and east,majority,source
+people:fulani,country:SN,Ferlo and across the country (pastoral Fula),minority,source
+people:serer,country:SN,"Sine-Saloum, Thiès, Petite Côte",majority,source
+people:mandinka,country:SN,"Casamance (Sédhiou, Kolda) and Tambacounda",minority,source
+people:jola,country:SN,Lower Casamance (Ziguinchor),indigenous,source
+people:soninke,country:SN,Bakel and the upper Senegal river,minority,source
+people:bassari,country:SN,Kédougou hills,indigenous,source
+people:lebanese,country:SN,Dakar (merchant community since late 19th century),diaspora,source
+people:cape-verdeans,country:SN,Dakar,diaspora,general_knowledge
+people:serbs,country:RS,Whole country,majority,source
+people:hungarians,country:RS,"Vojvodina (Subotica, Senta, Kanjiža)",minority,source
+people:bosniaks,country:RS,"Sandžak (Novi Pazar, Tutin, Sjenica)",minority,source
+people:roma,country:RS,Across the country,minority,source
+people:croats,country:RS,"Vojvodina (Subotica, Srem)",minority,source
+people:bunjevci,country:RS,"Subotica area, Bačka (self-identified)",minority,source
+people:slovaks,country:RS,"Vojvodina (Bački Petrovac, Kovačica)",minority,source
+people:romanians,country:RS,Banat (Vojvodina),minority,source
+people:vlachs-timok,country:RS,"Eastern Serbia (Timok, Bor, Negotin; self-identified)",minority,source
+people:rusyns-pannonian,country:RS,"Vojvodina (Ruski Krstur, Kucura)",minority,source
+people:albanians,country:RS,"Preševo valley (Preševo, Bujanovac, Medveđa)",minority,source
+people:bulgarians,country:RS,Dimitrovgrad and Bosilegrad,minority,source
+people:montenegrins,country:RS,"Vojvodina (Vrbas, Kula) and Belgrade",minority,source
+people:macedonians,country:RS,"Belgrade, Pančevo",minority,source
+people:gorani,country:RS,Belgrade and cities,minority,source
+people:seychellois-creoles,country:SC,"Whole country (Mahé, Praslin, La Digue)",majority,source
+people:indo-seychellois,country:SC,Victoria (Mahé),minority,general_knowledge
+people:chinese-seychellois,country:SC,Victoria (Mahé),minority,general_knowledge
+people:temne,country:SL,"North and north-west (Port Loko, Kambia, Bombali)",majority,source
+people:mende,country:SL,"South and east (Bo, Kenema, Pujehun)",majority,source
+people:limba,country:SL,"North (Koinadugu, Bombali)",minority,source
+people:kono,country:SL,Kono district,minority,source
+people:koranko,country:SL,North-east (Koinadugu),minority,source
+people:fulani,country:SL,"Across the country, esp. Freetown and north",minority,source
+people:mandinka,country:SL,North-east,minority,source
+people:loko,country:SL,Bombali and Port Loko,minority,source
+people:sherbro,country:SL,Bonthe and the south coast,indigenous,source
+people:krio,country:SL,Freetown and the Western Area,minority,source
+people:kissi,country:SL,Kailahun (east),minority,source
+people:lebanese,country:SL,"Freetown, Bo, Kenema",diaspora,general_knowledge

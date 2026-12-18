@@ -1,0 +1,120 @@
+{
+ "countries": [
+  {
+   "id": "country:SN",
+   "name": "Senegal",
+   "region": "West Africa",
+   "staples": [
+    "rice",
+    "fish (thiof, sardinella)",
+    "millet (thiakry, lakh)",
+    "groundnuts",
+    "onions",
+    "vegetables"
+   ],
+   "key_flavours": [
+    "onion and lime (yassa)",
+    "nététou (fermented locust bean)",
+    "guedj (dried fish)",
+    "chilli",
+    "bissap and baobab"
+   ],
+   "food_customs": "Thiéboudienne (rice with fish and vegetables) is the national dish, shared from a common bowl; yassa from Casamance and mafé are widely eaten. Teranga (hospitality) shapes meals, and attaya tea is a daily social ritual. Tabaski (Eid al-Adha), Korité and the Grand Magal of Touba are major food occasions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Senegal",
+    "https://webarchive.archive.unhcr.org/20171005020851mp_/http://www.refworld.org/type,COUNTRYPROF,,SEN,4954ce6023,0.html",
+    "https://www.ebsco.com/research-starters/geography-and-cartography/senegal",
+    "https://en.wikipedia.org/wiki/Senegalese_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:wolof",
+   "country_id": "country:SN",
+   "region_in_country": "North-west, Dakar, Thiès, Saint-Louis",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebou",
+   "country_id": "country:SN",
+   "region_in_country": "Cap-Vert peninsula (Dakar) and Petite Côte",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:halpulaar",
+   "country_id": "country:SN",
+   "region_in_country": "Senegal river valley (Fouta Toro) and east",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:SN",
+   "region_in_country": "Ferlo and across the country (pastoral Fula)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:serer",
+   "country_id": "country:SN",
+   "region_in_country": "Sine-Saloum, Thiès, Petite Côte",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mandinka",
+   "country_id": "country:SN",
+   "region_in_country": "Casamance (Sédhiou, Kolda) and Tambacounda",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jola",
+   "country_id": "country:SN",
+   "region_in_country": "Lower Casamance (Ziguinchor)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:soninke",
+   "country_id": "country:SN",
+   "region_in_country": "Bakel and the upper Senegal river",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bassari",
+   "country_id": "country:SN",
+   "region_in_country": "Kédougou hills",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:SN",
+   "region_in_country": "Dakar (merchant community since late 19th century)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cape-verdeans",
+   "country_id": "country:SN",
+   "region_in_country": "Dakar",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:lebou",
+   "reason": "indigenous people in Senegal"
+  }
+ ]
+}

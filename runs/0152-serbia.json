@@ -1,0 +1,153 @@
+{
+ "countries": [
+  {
+   "id": "country:RS",
+   "name": "Serbia",
+   "region": "South-Eastern Europe (Balkans)",
+   "staples": [
+    "pork and lamb",
+    "peppers (ajvar)",
+    "wheat (bread, burek, gibanica)",
+    "cheese and kajmak",
+    "beans and cabbage",
+    "plums (rakija)"
+   ],
+   "key_flavours": [
+    "paprika",
+    "garlic",
+    "kajmak",
+    "smoke (grilled meat)"
+   ],
+   "food_customs": "Grilled meat (ćevapi, pljeskavica), sarma, gibanica, proja and ajvar are national favourites; the slava (family patron saint's day) with slavski kolač and žito is the central household feast, alongside Christmas (česnica bread) and Easter. Vojvodina has Hungarian, Slovak and Romanian-influenced cuisine, and Sandžak has Bosniak pita and baklava traditions. Kosovo declared independence in 2008; recognised by about half of UN members, not by Serbia. Kosovo's peoples are linked at Kosovo (country:XK).",
+   "sources": [
+    "https://www.stat.gov.rs/en-US/vesti/20230428-konacnirezpopisa",
+    "https://popis2022.stat.gov.rs/en-us/5-vestisaopstenja/news-events/20230616-st/",
+    "https://rm.coe.int/serbiairia5-en/1680b59152",
+    "https://bgazrt.hu/wp-content/uploads/NPKI_folyoiratok/Hungarian%20Journal%20of%20Minority%20Studies%20VOL%20I/2024_HJMS/6.Palusek.pdf",
+    "https://en.wikipedia.org/wiki/Serbian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:serbs",
+   "country_id": "country:RS",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hungarians",
+   "country_id": "country:RS",
+   "region_in_country": "Vojvodina (Subotica, Senta, Kanjiža)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bosniaks",
+   "country_id": "country:RS",
+   "region_in_country": "Sandžak (Novi Pazar, Tutin, Sjenica)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:RS",
+   "region_in_country": "Across the country",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:croats",
+   "country_id": "country:RS",
+   "region_in_country": "Vojvodina (Subotica, Srem)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bunjevci",
+   "country_id": "country:RS",
+   "region_in_country": "Subotica area, Bačka (self-identified)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:slovaks",
+   "country_id": "country:RS",
+   "region_in_country": "Vojvodina (Bački Petrovac, Kovačica)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:romanians",
+   "country_id": "country:RS",
+   "region_in_country": "Banat (Vojvodina)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:vlachs-timok",
+   "country_id": "country:RS",
+   "region_in_country": "Eastern Serbia (Timok, Bor, Negotin; self-identified)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:rusyns-pannonian",
+   "country_id": "country:RS",
+   "region_in_country": "Vojvodina (Ruski Krstur, Kucura)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:albanians",
+   "country_id": "country:RS",
+   "region_in_country": "Preševo valley (Preševo, Bujanovac, Medveđa)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bulgarians",
+   "country_id": "country:RS",
+   "region_in_country": "Dimitrovgrad and Bosilegrad",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:montenegrins",
+   "country_id": "country:RS",
+   "region_in_country": "Vojvodina (Vrbas, Kula) and Belgrade",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:macedonians",
+   "country_id": "country:RS",
+   "region_in_country": "Belgrade, Pančevo",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gorani",
+   "country_id": "country:RS",
+   "region_in_country": "Belgrade and cities",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:bunjevci",
+   "reason": "minority people in Serbia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:vlachs-timok",
+   "reason": "minority people in Serbia"
+  }
+ ]
+}

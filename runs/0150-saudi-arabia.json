@@ -1,0 +1,76 @@
+{
+ "countries": [
+  {
+   "id": "country:SA",
+   "name": "Saudi Arabia",
+   "region": "Western Asia (Arabian Peninsula)",
+   "staples": [
+    "rice",
+    "wheat (marqouq, jareesh, mutabbaq)",
+    "lamb, goat and camel",
+    "dates",
+    "dairy (laban)",
+    "fish (Red Sea, Gulf coasts)"
+   ],
+   "key_flavours": [
+    "kabsa spices (cardamom, cinnamon, black lime)",
+    "saffron",
+    "cumin and coriander",
+    "rosewater (sweets)"
+   ],
+   "food_customs": "Arabic coffee with dates is the core of hospitality. The Culinary Arts Commission recognises a heritage dish for each region, e.g. marqouq (Riyadh), saleeg (Makkah), madini rice (Madinah), hasawi rice (Eastern Province), haneeth (Asir), maghsh (Jazan). Kabsa is the best-known shared dish. Ramadan iftar (sambusa, harees, dates) and Eid feasts are central; Hejazi cuisine reflects centuries of pilgrims from Asia and Africa.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saudi_Arabian_cuisine",
+    "https://saudipedia.com/en/saudi-cuisine",
+    "https://www.frontiersin.org/articles/10.3389/fnut.2025.1590522/full",
+    "https://www.wanderlustmagazine.com/inspiration/tastes-of-saudi-eastern-province/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:arabs-saudi",
+   "country_id": "country:SA",
+   "region_in_country": "Whole country (Najdi, Hejazi, Asiri, Eastern and northern tribal and urban communities)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:baharna",
+   "country_id": "country:SA",
+   "region_in_country": "Eastern Province (Qatif, al-Ahsa)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:hadramis",
+   "country_id": "country:SA",
+   "region_in_country": "Jeddah and Hejaz (Hadrami-origin merchant families)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:afro-arabs-gulf",
+   "country_id": "country:SA",
+   "region_in_country": "Hejaz (Jeddah, Mecca) and coast",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-saudi",
+   "reason": "majority people in Saudi Arabia",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hadramis",
+   "reason": "minority people in Saudi Arabia"
+  }
+ ]
+}

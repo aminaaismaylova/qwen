@@ -1,0 +1,92 @@
+{
+ "countries": [
+  {
+   "id": "country:ST",
+   "name": "Sao Tome and Principe",
+   "region": "Central Africa (Gulf of Guinea)",
+   "staples": [
+    "breadfruit",
+    "bananas and plantain",
+    "fish",
+    "cassava",
+    "palm oil",
+    "cocoa and coffee"
+   ],
+   "key_flavours": [
+    "palm oil",
+    "malagueta pepper",
+    "herbs (micocó)",
+    "coconut"
+   ],
+   "food_customs": "Calulu (fish or chicken stewed with palm oil, okra and many local herbs) is the national dish, cooked for families and religious festivals; fish grilled on the beach, banana-based dishes and palm wine are everyday. Cocoa plantations (roças) shaped the islands' communities, including descendants of Cape Verdean and Angolan contract workers.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "https://muse.jhu.edu/article/217882/summary",
+    "https://www.untourism.int/africa/african-gastronomy/sao-tome-and-principe",
+    "https://www.cia.gov/the-world-factbook/countries/sao-tome-and-principe/summaries"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:forros",
+   "country_id": "country:ST",
+   "region_in_country": "São Tomé island (majority)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:angolares",
+   "country_id": "country:ST",
+   "region_in_country": "South coast of São Tomé (Angolares, fishing communities)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tongas",
+   "country_id": "country:ST",
+   "region_in_country": "Roça plantation communities",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cape-verdeans",
+   "country_id": "country:ST",
+   "region_in_country": "Roça communities and Príncipe",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:minue",
+   "country_id": "country:ST",
+   "region_in_country": "Príncipe island",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:forros",
+   "reason": "majority people in Sao Tome and Principe"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:angolares",
+   "reason": "minority people in Sao Tome and Principe"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tongas",
+   "reason": "minority people in Sao Tome and Principe"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:minue",
+   "reason": "minority people in Sao Tome and Principe"
+  }
+ ]
+}

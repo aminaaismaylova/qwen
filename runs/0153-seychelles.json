@@ -1,0 +1,73 @@
+{
+ "countries": [
+  {
+   "id": "country:SC",
+   "name": "Seychelles",
+   "region": "East Africa (Indian Ocean)",
+   "staples": [
+    "fish (red snapper, tuna, octopus)",
+    "rice",
+    "breadfruit",
+    "coconut",
+    "cassava and sweet potato",
+    "fruit bat (traditional)"
+   ],
+   "key_flavours": [
+    "coconut milk",
+    "curry and masala",
+    "ginger, garlic and chilli",
+    "turmeric",
+    "lime"
+   ],
+   "food_customs": "Seychellois Creole cooking mixes African, French, Indian and Chinese influences: fish curries, octopus curry with coconut, grilled fish, ladob (plantain or breadfruit in coconut milk) and satini. Fish is eaten daily, and Festival Kreol (October) celebrates Creole food.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seychellois_cuisine",
+    "https://www.cia.gov/the-world-factbook/countries/seychelles/summaries",
+    "https://unwto.org/node?page=148"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:seychellois-creoles",
+   "country_id": "country:SC",
+   "region_in_country": "Whole country (Mahé, Praslin, La Digue)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indo-seychellois",
+   "country_id": "country:SC",
+   "region_in_country": "Victoria (Mahé)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:chinese-seychellois",
+   "country_id": "country:SC",
+   "region_in_country": "Victoria (Mahé)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:seychellois-creoles",
+   "reason": "majority people in Seychelles"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indo-seychellois",
+   "reason": "minority people in Seychelles"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-seychellois",
+   "reason": "minority people in Seychelles"
+  }
+ ]
+}

@@ -34,6 +34,8 @@ One row per batch. Links = people_country rows for those countries (current valu
 - Montenegro: Montenegrins and Serbs are linked separately as self-identified groups with no shared parent.
 - Rwanda: one people:banyarwanda (all Kinyarwanda speakers) as majority, with no Hutu/Tutsi split, plus people:twa (Batwa) as indigenous.
 - Russia/Ukraine: Crimea and the Russian-occupied Ukrainian regions stay out of country:RU. Crimea's peoples are linked at country:UA with "Crimea (annexed by Russia in 2014; internationally recognised as part of Ukraine)".
+- Serbia/Kosovo: country:RS excludes Kosovo, and Kosovo's peoples are linked only at country:XK. Both rows carry the note "Kosovo declared independence in 2008; recognised by about half of UN members, not by Serbia".
+- Taiwan: own country:TW row with the note "self-governing; status disputed; claimed by the PRC". Its peoples are linked only at TW.
 
 ## Batch log (continued)
 
@@ -55,3 +57,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 21 | Netherlands, New Zealand, Nicaragua, Niger, North Korea, North Macedonia, Norway, Oman, Palau, Panama | 86 | 14 | 16% |  |
 | 22 | Papua New Guinea, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Kitts and Nevis | 89 | 13 | 15% |  |
 | 23 | Russia | 64 | 10 | 16% |  |
+| 24 | Saint Lucia, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone | 60 | 9 | 15% |  |

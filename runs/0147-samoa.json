@@ -1,0 +1,41 @@
+{
+ "countries": [
+  {
+   "id": "country:WS",
+   "name": "Samoa",
+   "region": "Oceania (Polynesia)",
+   "staples": [
+    "taro",
+    "breadfruit",
+    "coconut",
+    "bananas",
+    "pork and chicken",
+    "fish and seafood"
+   ],
+   "key_flavours": [
+    "coconut cream (pe'e)",
+    "smoke (umu)",
+    "lime"
+   ],
+   "food_customs": "Fa'a Samoa (the Samoan way) organises food around the 'aiga (extended family) and village: Sunday to'ona'i is cooked in the umu (earth oven) with palusami, taro, pork and fish, and food is presented at ceremonies (fa'alavelave) by rank. Oka (raw fish in coconut cream) and koko Samoa (cocoa drink) are everyday favourites.",
+   "sources": [
+    "https://home.nps.gov/npsa/learn/historyculture/samoan-food-and-culture.htm",
+    "https://www.cia.gov/the-world-factbook/countries/samoa/summaries",
+    "https://en.wikipedia.org/wiki/Samoan_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:samoans",
+   "country_id": "country:WS",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": []
+}

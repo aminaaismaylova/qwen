@@ -1,0 +1,82 @@
+{
+ "countries": [
+  {
+   "id": "country:VC",
+   "name": "Saint Vincent and the Grenadines",
+   "region": "Caribbean (Lesser Antilles)",
+   "staples": [
+    "breadfruit",
+    "dasheen and provisions",
+    "saltfish and jackfish",
+    "arrowroot",
+    "plantain",
+    "coconut"
+   ],
+   "key_flavours": [
+    "Scotch bonnet",
+    "thyme and chives",
+    "coconut",
+    "curry (Indo-Vincentian)"
+   ],
+   "food_customs": "Roasted breadfruit with fried jackfish is the national dish; callaloo made with dasheen leaves, arrowroot products and fish dishes are distinctive. Vincy Mas (carnival) and Nine Mornings before Christmas are major food occasions. Garifuna and Kalinago communities in the north keep cassava and fish traditions.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20191103224404oe_/https://www.refworld.org/docid/4954ce54c.html",
+    "https://mobileapps.wikiwand.com/en/Indo-Vincentian",
+    "https://en.wikipedia.org/wiki/Garifuna",
+    "https://www.internationalcuisine.com/about-food-and-culture-of-the-saints/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:afro-vincentians",
+   "country_id": "country:VC",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:garifuna",
+   "country_id": "country:VC",
+   "region_in_country": "North-east Saint Vincent (Sandy Bay, Greiggs)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kalinago",
+   "country_id": "country:VC",
+   "region_in_country": "Sandy Bay and the north",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indo-vincentians",
+   "country_id": "country:VC",
+   "region_in_country": "Saint Vincent (Calliaqua, Kingstown)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:portuguese-caribbean",
+   "country_id": "country:VC",
+   "region_in_country": "Saint Vincent (Madeiran-origin)",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-vincentians",
+   "reason": "majority people in Saint Vincent and the Grenadines"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indo-vincentians",
+   "reason": "minority people in Saint Vincent and the Grenadines"
+  }
+ ]
+}

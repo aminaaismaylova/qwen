@@ -1,0 +1,163 @@
+{
+ "countries": [
+  {
+   "id": "country:SL",
+   "name": "Sierra Leone",
+   "region": "West Africa",
+   "staples": [
+    "rice",
+    "cassava and cassava leaves",
+    "sweet potato leaves",
+    "palm oil",
+    "groundnuts",
+    "fish"
+   ],
+   "key_flavours": [
+    "palm oil",
+    "pepper",
+    "ogiri (fermented sesame)",
+    "dried fish",
+    "bitter leaf"
+   ],
+   "food_customs": "Rice is the core of every proper meal, eaten with plasas (sauces of cassava leaves, potato leaves or groundnut). Krio cooking from Freetown (jollof, fufu, binch akara, ginger beer) is shared across the country; Awujoh feasts honour ancestors among the Krio. Eid and Christmas bring rice bread and large communal meals.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Sierra_Leone",
+    "https://minorityrights.org/4807/sierra-leone/sierra-leone-overview.html",
+    "https://www.cia.gov/the-world-factbook/countries/sierra-leone/summaries",
+    "https://www.globalsecurity.org/military/world/africa/sl-people-ethnic-profile.htm",
+    "https://en.wikipedia.org/wiki/Sierra_Leonean_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:temne",
+   "country_id": "country:SL",
+   "region_in_country": "North and north-west (Port Loko, Kambia, Bombali)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mende",
+   "country_id": "country:SL",
+   "region_in_country": "South and east (Bo, Kenema, Pujehun)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:limba",
+   "country_id": "country:SL",
+   "region_in_country": "North (Koinadugu, Bombali)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kono",
+   "country_id": "country:SL",
+   "region_in_country": "Kono district",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:koranko",
+   "country_id": "country:SL",
+   "region_in_country": "North-east (Koinadugu)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:SL",
+   "region_in_country": "Across the country, esp. Freetown and north",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mandinka",
+   "country_id": "country:SL",
+   "region_in_country": "North-east",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:loko",
+   "country_id": "country:SL",
+   "region_in_country": "Bombali and Port Loko",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sherbro",
+   "country_id": "country:SL",
+   "region_in_country": "Bonthe and the south coast",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:krio",
+   "country_id": "country:SL",
+   "region_in_country": "Freetown and the Western Area",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kissi",
+   "country_id": "country:SL",
+   "region_in_country": "Kailahun (east)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:SL",
+   "region_in_country": "Freetown, Bo, Kenema",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:temne",
+   "reason": "majority people in Sierra Leone"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mende",
+   "reason": "majority people in Sierra Leone"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:limba",
+   "reason": "minority people in Sierra Leone"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kono",
+   "reason": "minority people in Sierra Leone"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:koranko",
+   "reason": "minority people in Sierra Leone"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:loko",
+   "reason": "minority people in Sierra Leone"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sherbro",
+   "reason": "indigenous people in Sierra Leone"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:krio",
+   "reason": "minority people in Sierra Leone"
+  }
+ ]
+}
