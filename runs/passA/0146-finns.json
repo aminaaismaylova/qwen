@@ -1,0 +1,105 @@
+{
+ "peoples": [
+  {
+   "id": "people:finns",
+   "name_english": "Finns",
+   "name_own_language": "Suomalaiset",
+   "also_known_as": [],
+   "language": "Finnish",
+   "religion_main": "Christianity (Lutheran)",
+   "history_short": "Finnic people of Finland, with Swedish Finns as a separate community; Finnish communities in Sweden, Estonia, Russian Karelia and the US.",
+   "food_philosophy": "Rye, fish, berries, mushrooms and dairy; long-cooked dishes kept for holidays; foraging as everyman's right.",
+   "meal_customs": "Rye bread with every meal; coffee breaks; berries and mushrooms gathered in summer.",
+   "festival_foods": [
+    "mämmi at Easter",
+    "Christmas ham and casseroles"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/",
+    "https://en.wikipedia.org/wiki/Finnish_cuisine",
+    "https://visitfinland.com/articles/finnish-food-culture"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:karjalanpiirakka",
+   "name_english": "Karjalanpiirakka (Karelian pie)",
+   "name_local": "karjalanpiirakka",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "everyday",
+   "story": "Thin rye crust filled with rice porridge or potato, with egg butter; EU TSG.",
+   "origin_claimed_by": [
+    "country:FI"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/",
+    "https://en.wikipedia.org/wiki/Finnish_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kalakukko",
+   "name_english": "Kalakukko",
+   "name_local": "kalakukko",
+   "name_local_script": null,
+   "category": "pie",
+   "occasion": "everyday",
+   "story": "Fish and pork baked inside a rye loaf, from Savo; EU TSG.",
+   "origin_claimed_by": [
+    "people:finns"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/",
+    "https://en.wikipedia.org/wiki/Finnish_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mammi",
+   "name_english": "Mämmi",
+   "name_local": "mämmi",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "Easter",
+   "story": "Baked rye malt pudding eaten with cream and sugar.",
+   "origin_claimed_by": [
+    "people:finns"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/",
+    "https://en.wikipedia.org/wiki/Finnish_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:karjalanpiirakka",
+   "people_id": "people:finns",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kalakukko",
+   "people_id": "people:finns",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mammi",
+   "people_id": "people:finns",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

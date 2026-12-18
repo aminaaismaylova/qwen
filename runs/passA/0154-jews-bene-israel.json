@@ -1,0 +1,60 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-bene-israel",
+   "name_english": "Bene Israel",
+   "name_own_language": "Bene Israel",
+   "also_known_as": [
+    "Shanivar Teli"
+   ],
+   "language": "Marathi, Hebrew",
+   "religion_main": "Judaism",
+   "history_short": "Jewish community of the Konkan coast and Mumbai; most moved to Israel after 1948.",
+   "food_philosophy": "Konkani fish, coconut, rice and spices adapted to kashrut, with coconut milk in place of dairy.",
+   "meal_customs": "Malida ceremony of thanksgiving offered to Elijah the Prophet.",
+   "festival_foods": [
+    "malida at thanksgiving and life events"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://forward.com/food/193868/the-flavors-of-jewish-india",
+    "https://newlinesmag.com/reportage/indias-bene-israel-food-creates-a-fusion-of-coconut-and-kosher/",
+    "https://atlasobscura.com/articles/indian-jewish-food",
+    "https://www.brandeis.edu/hbi/blog/2021/0913-bene.html"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:malida-bene-israel",
+   "name_english": "Malida (Bene Israel)",
+   "name_local": "malida",
+   "name_local_script": null,
+   "category": "sweet",
+   "occasion": "thanksgiving ceremony",
+   "story": "Sweetened beaten rice (poha) with coconut, fruit, nuts and cardamom, offered to Elijah and shared.",
+   "origin_claimed_by": [
+    "people:jews-bene-israel"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://forward.com/food/193868/the-flavors-of-jewish-india",
+    "https://newlinesmag.com/reportage/indias-bene-israel-food-creates-a-fusion-of-coconut-and-kosher/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:malida-bene-israel",
+   "people_id": "people:jews-bene-israel",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

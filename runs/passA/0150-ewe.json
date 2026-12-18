@@ -1,0 +1,102 @@
+{
+ "peoples": [
+  {
+   "id": "people:ewe",
+   "name_english": "Ewe",
+   "name_own_language": "Eʋeawo",
+   "also_known_as": [],
+   "language": "Ewe",
+   "religion_main": "Christianity, Vodun",
+   "history_short": "Gbe-speaking people of south-eastern Ghana (Volta), southern Togo and Benin, who trace their migration from Notsé.",
+   "food_philosophy": "Maize and cassava doughs with okra and palm-oil soups, fish from the coast and lagoons.",
+   "meal_customs": "Akple eaten by hand from a shared bowl.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://myghanadaily.com/the-volta-delicacy-akple-and-fetri-detsi",
+    "https://en.wikipedia.org/wiki/Ewe_people",
+    "https://ghanaculture.gov.gh/?p=15830",
+    "https://www.modernghana.com/news/1393590/promoting-sustainable-food-tourism-in-volta-region.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:akple",
+   "name_english": "Akple",
+   "name_local": "akple",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Stiff dough of corn flour (sometimes cassava) shaped into balls.",
+   "origin_claimed_by": [
+    "people:ewe"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://myghanadaily.com/the-volta-delicacy-akple-and-fetri-detsi",
+    "https://ghanaculture.gov.gh/?p=15830"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fetri-detsi",
+   "name_english": "Fetri detsi (okra soup)",
+   "name_local": "fetri detsi",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Slimy okra soup with palm oil, fish and meat, eaten with akple.",
+   "origin_claimed_by": [
+    "people:ewe"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://myghanadaily.com/the-volta-delicacy-akple-and-fetri-detsi",
+    "https://www.modernghana.com/news/1393590/promoting-sustainable-food-tourism-in-volta-region.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:abolo",
+   "name_english": "Abolo",
+   "name_local": "abolo",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Sweet-sour steamed dumpling of rice or corn.",
+   "origin_claimed_by": [
+    "people:ewe"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://ghanaculture.gov.gh/?p=15830"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:akple",
+   "people_id": "people:ewe",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fetri-detsi",
+   "people_id": "people:ewe",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:abolo",
+   "people_id": "people:ewe",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

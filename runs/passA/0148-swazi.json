@@ -1,0 +1,147 @@
+{
+ "peoples": [
+  {
+   "id": "people:swazi",
+   "name_english": "Swazi",
+   "name_own_language": "emaSwati",
+   "also_known_as": [],
+   "language": "siSwati",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Nguni people of Eswatini and Mpumalanga (South Africa), led by the Ngwenyama; the Incwala and Umhlanga ceremonies mark the year.",
+   "food_philosophy": "Maize, sorghum, beans, sour milk and beef; cattle slaughtered for ceremonies.",
+   "meal_customs": "Beer shared at ceremonies and work parties.",
+   "festival_foods": [
+    "beef at Incwala, weddings and funerals"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Eswatini",
+    "https://theculturetrip.com/africa/swaziland/articles/10-delicious-swazi-foods-you-have-to-try",
+    "https://togetherwomenrise.org/?p=41568"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sishwala",
+   "name_english": "Sishwala",
+   "name_local": "sishwala",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Thick porridge of maize meal and sugar beans, served with meat or vegetables.",
+   "origin_claimed_by": [
+    "people:swazi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Eswatini",
+    "https://theculturetrip.com/africa/swaziland/articles/10-delicious-swazi-foods-you-have-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:emasi",
+   "name_english": "Emasi (sour milk)",
+   "name_local": "emasi",
+   "name_local_script": null,
+   "category": "dairy",
+   "occasion": "everyday",
+   "story": "Soured milk, the main dairy food, eaten with maize meal.",
+   "origin_claimed_by": [
+    "people:swazi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Eswatini",
+    "https://theculturetrip.com/africa/swaziland/articles/10-delicious-swazi-foods-you-have-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:incwancwa",
+   "name_english": "Incwancwa",
+   "name_local": "incwancwa",
+   "name_local_script": null,
+   "category": "porridge",
+   "occasion": "breakfast",
+   "story": "Sour porridge of fermented maize meal.",
+   "origin_claimed_by": [
+    "people:swazi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Eswatini"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:umncweba",
+   "name_english": "Umncweba",
+   "name_local": "umncweba",
+   "name_local_script": null,
+   "category": "dried meat",
+   "occasion": "everyday",
+   "story": "Dried spiced meat, like biltong.",
+   "origin_claimed_by": [
+    "people:swazi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Eswatini"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sorghum-beer",
+   "name_english": "Sorghum beer (various local names)",
+   "name_local": "tjwala / umqombothi / merisa",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "ceremonies, gatherings",
+   "story": "Traditional opaque beer of sorghum or maize brewed across eastern and southern Africa.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Eswatini"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sishwala",
+   "people_id": "people:swazi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:emasi",
+   "people_id": "people:swazi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:incwancwa",
+   "people_id": "people:swazi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:umncweba",
+   "people_id": "people:swazi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sorghum-beer",
+   "people_id": "people:swazi",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

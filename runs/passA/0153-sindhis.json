@@ -1,0 +1,115 @@
+{
+ "peoples": [
+  {
+   "id": "people:sindhis",
+   "name_english": "Sindhis",
+   "name_own_language": "Sindhī (سنڌي / सिन्धी)",
+   "also_known_as": [],
+   "language": "Sindhi",
+   "religion_main": "Islam (in Sindh), Hinduism (Sindhi Hindus, mostly in India since 1947)",
+   "history_short": "People of Sindh in Pakistan; Sindhi Hindus moved to India and a worldwide diaspora after Partition.",
+   "food_philosophy": "Wheat and rice with dals, greens and fish; both vegetarian and meat-rich traditions.",
+   "meal_customs": "Koki with tea for breakfast; dal pakwan on Sundays.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sindhi_cuisine",
+    "https://dawn.com/news/1473441",
+    "https://www.thebetterindia.com/134874/sindhi-cuisine-traditional-recipes",
+    "https://www.outlookindia.com/traveller/cuisine/best-of-sindhi-cuisine/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sai-bhaji",
+   "name_english": "Sai bhaji",
+   "name_local": "sai bhaji",
+   "name_local_script": null,
+   "category": "curry",
+   "occasion": "everyday",
+   "story": "Spinach cooked with chana dal and vegetables, eaten with rice.",
+   "origin_claimed_by": [
+    "people:sindhis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sindhi_cuisine",
+    "https://www.thebetterindia.com/134874/sindhi-cuisine-traditional-recipes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:koki",
+   "name_english": "Koki",
+   "name_local": "koki",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "breakfast",
+   "story": "Thick wheat flatbread with onion and chilli.",
+   "origin_claimed_by": [
+    "people:sindhis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.thebetterindia.com/134874/sindhi-cuisine-traditional-recipes",
+    "https://www.outlookindia.com/traveller/cuisine/best-of-sindhi-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dal-pakwan",
+   "name_english": "Dal pakwan",
+   "name_local": "dal pakwan",
+   "name_local_script": null,
+   "category": "breakfast",
+   "occasion": "weekends",
+   "story": "Chana dal with crisp fried flatbread; mostly eaten by Sindhi Hindus.",
+   "origin_claimed_by": [
+    "people:sindhis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.thebetterindia.com/134874/sindhi-cuisine-traditional-recipes",
+    "https://www.outlookindia.com/traveller/cuisine/best-of-sindhi-cuisine/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sai-bhaji",
+   "people_id": "people:sindhis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:koki",
+   "people_id": "people:sindhis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dal-pakwan",
+   "people_id": "people:sindhis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:biryani",
+   "people_id": "people:sindhis",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kadhi",
+   "people_id": "people:sindhis",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

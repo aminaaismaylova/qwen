@@ -1,0 +1,118 @@
+{
+ "peoples": [
+  {
+   "id": "people:egyptians",
+   "name_english": "Egyptians",
+   "name_own_language": "Al-Maṣriyyūn (المصريون)",
+   "also_known_as": [
+    "Masryeen"
+   ],
+   "language": "Egyptian Arabic",
+   "religion_main": "Islam (Sunni), Christianity (Coptic Orthodox)",
+   "history_short": "Arabic-speaking people of the Nile valley and delta; Coptic Christians are a large community within them; diaspora in the Gulf and beyond.",
+   "food_philosophy": "Legumes, bread (aish baladi), rice and vegetables; many dishes vegan for Coptic fasting days.",
+   "meal_customs": "Ful for breakfast; family iftar in Ramadan.",
+   "festival_foods": [
+    "fattah at Eid al-Adha",
+    "fesikh at Sham el-Nessim"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Egyptian_cuisine",
+    "https://www.sbs.com.au/food/article/about-egyptian-food/1o8dh36n2",
+    "https://www.intrepidtravel.com/us/egypt/things-to-eat-egypt",
+    "https://www.tastingtable.com/1513590/egyptian-dishes-you-need-to-try"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:koshari",
+   "name_english": "Koshari",
+   "name_local": "كشري",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday, street food",
+   "story": "Rice, lentils and macaroni with spiced vinegary tomato sauce and fried onions; often called the national dish.",
+   "origin_claimed_by": [
+    "people:egyptians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Egyptian_cuisine",
+    "https://www.sbs.com.au/food/article/about-egyptian-food/1o8dh36n2",
+    "https://www.intrepidtravel.com/us/egypt/things-to-eat-egypt"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ful-medames",
+   "name_english": "Ful medames",
+   "name_local": "فول مدمس",
+   "name_local_script": null,
+   "category": "legumes",
+   "occasion": "breakfast",
+   "story": "Slow-cooked fava beans with oil, cumin and lemon.",
+   "origin_claimed_by": [
+    "people:egyptians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Egyptian_cuisine",
+    "https://www.sbs.com.au/food/article/about-egyptian-food/1o8dh36n2",
+    "https://www.intrepidtravel.com/us/egypt/things-to-eat-egypt",
+    "https://www.tastingtable.com/1513590/egyptian-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:molokhia",
+   "name_english": "Molokhia",
+   "name_local": "ملوخية",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Minced jute leaves cooked in stock with garlic fried in ghee, served with rice.",
+   "origin_claimed_by": [
+    "people:egyptians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/article/about-egyptian-food/1o8dh36n2",
+    "https://www.intrepidtravel.com/us/egypt/things-to-eat-egypt",
+    "https://www.tastingtable.com/1513590/egyptian-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:koshari",
+   "people_id": "people:egyptians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ful-medames",
+   "people_id": "people:egyptians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:molokhia",
+   "people_id": "people:egyptians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:falafel",
+   "people_id": "people:egyptians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

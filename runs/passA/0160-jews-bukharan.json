@@ -1,0 +1,114 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-bukharan",
+   "name_english": "Bukharan Jews",
+   "name_own_language": "Bukhori (бухорӣ)",
+   "also_known_as": [
+    "Bukharian Jews"
+   ],
+   "language": "Bukhori (Judeo-Tajik), Russian, Hebrew",
+   "religion_main": "Judaism",
+   "history_short": "Persian-speaking Jewish community of Central Asia (Bukhara, Samarkand, Tashkent); most moved to Israel and Queens (New York) from the 1970s.",
+   "food_philosophy": "Central Asian rice, meat and bread cooking within kashrut, with fruit and herbs.",
+   "meal_customs": "Friday night starts with fried fish and boyjon; oshi sabo for Shabbat lunch.",
+   "festival_foods": [
+    "oshi sabo on Shabbat"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bukharan_Jewish_cuisine",
+    "https://www.myjewishlearning.com/the-nosher/8-essential-jewish-bhukarian-dishes/",
+    "https://aish.com/bukharian-jewry-the-spice-filled-cuisine-of-ancient-silk-road-jews/",
+    "https://www.jewishfoodsociety.org/collections/bukharian-central-asian-jewish-recipes"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:oshi-sabo",
+   "name_english": "Oshi sabo",
+   "name_local": "оши сабо",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "Shabbat lunch",
+   "story": "Meat, rice, vegetables and fruit cooked overnight in a pot; Bukharan Shabbat stew.",
+   "origin_claimed_by": [
+    "people:jews-bukharan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bukharan_Jewish_cuisine",
+    "https://www.myjewishlearning.com/the-nosher/8-essential-jewish-bhukarian-dishes/",
+    "https://aish.com/bukharian-jewry-the-spice-filled-cuisine-of-ancient-silk-road-jews/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bakhsh",
+   "name_english": "Bakhsh",
+   "name_local": "бахш",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "Shabbat, everyday",
+   "story": "Green rice with meat and much coriander, often cooked in a bag.",
+   "origin_claimed_by": [
+    "people:jews-bukharan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bukharan_Jewish_cuisine",
+    "https://www.jewishfoodsociety.org/collections/bukharian-central-asian-jewish-recipes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:boyjon",
+   "name_english": "Boyjon",
+   "name_local": "бойҷон",
+   "name_local_script": null,
+   "category": "salad",
+   "occasion": "Friday night",
+   "story": "Eggplant puree with garlic, starter of the Friday night meal.",
+   "origin_claimed_by": [
+    "people:jews-bukharan"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bukharan_Jewish_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:oshi-sabo",
+   "people_id": "people:jews-bukharan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bakhsh",
+   "people_id": "people:jews-bukharan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:plov",
+   "people_id": "people:jews-bukharan",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:boyjon",
+   "people_id": "people:jews-bukharan",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

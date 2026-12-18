@@ -1,0 +1,153 @@
+{
+ "peoples": [
+  {
+   "id": "people:banyarwanda",
+   "name_english": "Banyarwanda",
+   "name_own_language": "Abanyarwanda",
+   "also_known_as": [
+    "Rwandans",
+    "Kinyarwanda speakers"
+   ],
+   "language": "Kinyarwanda",
+   "religion_main": "Christianity, Islam",
+   "history_short": "All Kinyarwanda speakers of Rwanda and of North Kivu in DR Congo, treated as one people in line with Rwanda's post-1994 policy; Twa are linked separately.",
+   "food_philosophy": "Beans, bananas, sweet potatoes, cassava and greens; cattle and milk valued highly.",
+   "meal_customs": "Milk shared as a sign of friendship; brochettes at bars.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rwandan_cuisine",
+    "https://en.wikipedia.org/wiki/Isombe",
+    "https://www.lonelyplanet.com/articles/gateway-to-rwanda-food",
+    "https://www.newtimes.co.rw/lifestyle/dishes-define-rwandan-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:isombe",
+   "name_english": "Isombe",
+   "name_local": "isombe",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Pounded cassava leaves cooked with groundnuts, aubergine and palm oil.",
+   "origin_claimed_by": [
+    "country:RW"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rwandan_cuisine",
+    "https://en.wikipedia.org/wiki/Isombe",
+    "https://www.lonelyplanet.com/articles/gateway-to-rwanda-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ubugali",
+   "name_english": "Ubugali",
+   "name_local": "ubugali",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Stiff porridge of cassava or maize flour.",
+   "origin_claimed_by": [
+    "country:RW"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rwandan_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ibihaza",
+   "name_english": "Ibihaza",
+   "name_local": "ibihaza",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Pumpkin cooked with beans.",
+   "origin_claimed_by": [
+    "country:RW"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rwandan_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ikivuguto",
+   "name_english": "Ikivuguto",
+   "name_local": "ikivuguto",
+   "name_local_script": null,
+   "category": "dairy",
+   "occasion": "everyday",
+   "story": "Slightly fermented, tangy milk.",
+   "origin_claimed_by": [
+    "country:RW"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rwandan_cuisine",
+    "https://www.lonelyplanet.com/articles/gateway-to-rwanda-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:brochettes-rw",
+   "name_english": "Brochettes",
+   "name_local": "brochettes",
+   "name_local_script": null,
+   "category": "grilled meat",
+   "occasion": "social",
+   "story": "Grilled goat or beef skewers, among the most eaten dishes in Rwanda.",
+   "origin_claimed_by": [
+    "country:RW"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rwandan_cuisine",
+    "https://www.lonelyplanet.com/articles/gateway-to-rwanda-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:isombe",
+   "people_id": "people:banyarwanda",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ubugali",
+   "people_id": "people:banyarwanda",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ibihaza",
+   "people_id": "people:banyarwanda",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ikivuguto",
+   "people_id": "people:banyarwanda",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:brochettes-rw",
+   "people_id": "people:banyarwanda",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

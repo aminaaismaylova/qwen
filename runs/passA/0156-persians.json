@@ -1,0 +1,161 @@
+{
+ "peoples": [
+  {
+   "id": "people:persians",
+   "name_english": "Persians",
+   "name_own_language": "Fārsī-zabānān / Irāniyān (ایرانیان)",
+   "also_known_as": [
+    "Iranians (Persian-speaking)"
+   ],
+   "language": "Persian (Farsi)",
+   "religion_main": "Islam (Shia)",
+   "history_short": "Persian-speaking majority of Iran; large diaspora in the US (Los Angeles), Canada, Germany and the UK since 1979.",
+   "food_philosophy": "Herbs, rice and slow stews balancing sour and sweet (pomegranate, dried lime), saffron.",
+   "meal_customs": "Rice with tahdig as the prized crust; sofreh spread on the floor.",
+   "festival_foods": [
+    "sabzi polo ba mahi at Nowruz",
+    "fesenjan at weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.saveur.com/best-persian-recipes",
+    "https://surfiran.com/mag/cats/iranian-food",
+    "https://www.tastingtable.com/1541956/dishes-for-nowruz/",
+    "https://www.foodrepublic.com/2014/10/29/persian-food-primer-10-essential-iranian-dishes/Middle"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ghormeh-sabzi",
+   "name_english": "Ghormeh sabzi",
+   "name_local": "قورمه‌سبزی",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Herb stew with lamb, kidney beans and dried limes; often called the national dish.",
+   "origin_claimed_by": [
+    "people:persians",
+    "country:IR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://surfiran.com/mag/cats/iranian-food",
+    "https://www.tastingtable.com/1541956/dishes-for-nowruz/",
+    "https://www.foodrepublic.com/2014/10/29/persian-food-primer-10-essential-iranian-dishes/Middle"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fesenjan",
+   "name_english": "Fesenjan",
+   "name_local": "فسنجان",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "weddings",
+   "story": "Pomegranate and walnut stew with chicken or duck.",
+   "origin_claimed_by": [
+    "people:persians",
+    "country:IR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://surfiran.com/mag/cats/iranian-food",
+    "https://www.tastingtable.com/1541956/dishes-for-nowruz/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tahdig",
+   "name_english": "Tahdig",
+   "name_local": "ته‌دیگ",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "every meal",
+   "story": "Crisp golden rice crust from the bottom of the pot.",
+   "origin_claimed_by": [
+    "people:persians",
+    "country:IR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.saveur.com/best-persian-recipes",
+    "https://surfiran.com/mag/cats/iranian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chelow-kabab",
+   "name_english": "Chelow kabab",
+   "name_local": "چلوکباب",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Saffron rice with grilled kabab (koobideh or barg); considered a national dish.",
+   "origin_claimed_by": [
+    "people:persians",
+    "country:IR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://surfiran.com/mag/cats/iranian-food",
+    "https://www.foodrepublic.com/2014/10/29/persian-food-primer-10-essential-iranian-dishes/Middle"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sabzi-polo-mahi",
+   "name_english": "Sabzi polo ba mahi",
+   "name_local": "سبزی‌پلو با ماهی",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "Nowruz",
+   "story": "Herbed rice with fish for the Persian New Year.",
+   "origin_claimed_by": [
+    "people:persians",
+    "country:IR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tastingtable.com/1541956/dishes-for-nowruz/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ghormeh-sabzi",
+   "people_id": "people:persians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fesenjan",
+   "people_id": "people:persians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tahdig",
+   "people_id": "people:persians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chelow-kabab",
+   "people_id": "people:persians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sabzi-polo-mahi",
+   "people_id": "people:persians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

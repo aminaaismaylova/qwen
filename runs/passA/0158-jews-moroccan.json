@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-moroccan",
+   "name_english": "Moroccan Jews",
+   "name_own_language": "Yahud el-Maghrib (יהודי מרוקו)",
+   "also_known_as": [],
+   "language": "Judeo-Moroccan Arabic, Haketia, French, Hebrew",
+   "religion_main": "Judaism",
+   "history_short": "Jewish community of Morocco of Amazigh-era and Sephardic (post-1492) roots; most moved to Israel, France and Canada after 1948, with a community remaining in Casablanca.",
+   "food_philosophy": "Moroccan cooking within kashrut: olive oil instead of butter, slow Shabbat stews, spices and preserved lemons.",
+   "meal_customs": "Open houses at Mimouna; dafina left on low heat from Friday to Saturday noon.",
+   "festival_foods": [
+    "mufleta at Mimouna",
+    "sfenj at Hanukkah",
+    "pastilla at weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moroccan_Jewish_cuisine",
+    "https://moroccanjews.org/home/moroccan-jewish-culture/moroccan-jewish-cuisine/",
+    "https://en.wikipedia.org/wiki/Mofletta",
+    "https://aish.com/moroccan-jewish-cuisine-a-delicious-blend-of-cultures/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mufleta",
+   "name_english": "Mufleta",
+   "name_local": "mofletta",
+   "name_local_script": null,
+   "category": "pancake",
+   "occasion": "Mimouna",
+   "story": "Thin pancake fried and stacked, topped with butter and honey, eaten the night Passover ends.",
+   "origin_claimed_by": [
+    "people:jews-moroccan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://moroccanjews.org/home/moroccan-jewish-culture/moroccan-jewish-cuisine/",
+    "https://en.wikipedia.org/wiki/Mofletta",
+    "https://aish.com/moroccan-jewish-cuisine-a-delicious-blend-of-cultures/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:adafina",
+   "people_id": "people:jews-moroccan",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mufleta",
+   "people_id": "people:jews-moroccan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pastilla",
+   "people_id": "people:jews-moroccan",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:couscous",
+   "people_id": "people:jews-moroccan",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

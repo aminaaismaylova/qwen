@@ -1,0 +1,63 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-cochin",
+   "name_english": "Cochin Jews",
+   "name_own_language": "Kochi Jews",
+   "also_known_as": [
+    "Malabari Jews"
+   ],
+   "language": "Judeo-Malayalam, Malayalam, Hebrew",
+   "religion_main": "Judaism",
+   "history_short": "Ancient Jewish community of Kerala (Kochi's Jew Town); nearly all moved to Israel in the 1950s.",
+   "food_philosophy": "Kerala coconut and spice cooking within kashrut; economical home cooking.",
+   "meal_customs": "Rosh Hashanah cake and festival foods.",
+   "festival_foods": [
+    "Cochin Jewish cake at Rosh Hashanah"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://forward.com/food/193868/the-flavors-of-jewish-india",
+    "https://atlasobscura.com/articles/indian-jewish-food"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:chuttulli-meen",
+   "name_english": "Chuttulli meen",
+   "name_local": "chuttulli meen",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "festive",
+   "story": "Fish grilled in a roasted shallot paste.",
+   "origin_claimed_by": [
+    "people:jews-cochin"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://forward.com/food/193868/the-flavors-of-jewish-india"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:appam",
+   "people_id": "people:jews-cochin",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chuttulli-meen",
+   "people_id": "people:jews-cochin",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

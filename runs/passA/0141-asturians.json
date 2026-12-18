@@ -1,0 +1,154 @@
+{
+ "peoples": [
+  {
+   "id": "people:asturians",
+   "name_english": "Asturians",
+   "name_own_language": "Asturianos / Asturianos (asturianu)",
+   "also_known_as": [],
+   "language": "Spanish, Asturian (asturianu)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the Principality of Asturias on Spain's green north coast, with a long-standing emigrant community in Cuba and Latin America.",
+   "food_philosophy": "Hearty bean stews, Asturian beef, many cheeses and cider from a rainy apple-growing land.",
+   "meal_customs": "Cider poured from height (escanciar) and shared at sidrerías and espichas (cider parties).",
+   "festival_foods": [
+    "frixuelos at Antroxu (Carnival)"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Asturian_cuisine",
+    "https://www.spain.info/en/top/asturias-on-a-plate-a-culinary-journey",
+    "https://www.civitatis.com/blog/en/guide-asturian-cuisine/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:fabada",
+   "name_english": "Fabada asturiana",
+   "name_local": "fabada asturiana",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday, winter",
+   "story": "Stew of large local white beans (fabes) with pork belly, chorizo and morcilla; the region's best-known dish.",
+   "origin_claimed_by": [
+    "people:asturians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Asturian_cuisine",
+    "https://www.spain.info/en/top/asturias-on-a-plate-a-culinary-journey",
+    "https://www.civitatis.com/blog/en/guide-asturian-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cachopo",
+   "name_english": "Cachopo",
+   "name_local": "cachopo",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Two Asturian beef fillets filled with ham and cheese, breaded and fried.",
+   "origin_claimed_by": [
+    "people:asturians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Asturian_cuisine",
+    "https://www.spain.info/en/top/asturias-on-a-plate-a-culinary-journey",
+    "https://www.civitatis.com/blog/en/guide-asturian-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sidra-asturiana",
+   "name_english": "Asturian cider (sidra)",
+   "name_local": "sidra",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "everyday, espichas",
+   "story": "Natural hard cider drunk in Asturias since pre-Roman times, poured from height to aerate it.",
+   "origin_claimed_by": [
+    "people:asturians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Asturian_cuisine",
+    "https://www.spain.info/en/top/asturias-on-a-plate-a-culinary-journey"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pote-asturiano",
+   "name_english": "Pote asturiano",
+   "name_local": "pote asturianu",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "winter",
+   "story": "Stew of beans, cabbage, potatoes and cured pork.",
+   "origin_claimed_by": [
+    "people:asturians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Asturian_cuisine",
+    "https://www.civitatis.com/blog/en/guide-asturian-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:frixuelos",
+   "name_english": "Frixuelos",
+   "name_local": "frixuelos",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "Carnival",
+   "story": "Thin Asturian pancakes.",
+   "origin_claimed_by": [
+    "people:asturians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Asturian_cuisine",
+    "https://www.civitatis.com/blog/en/guide-asturian-cuisine/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:fabada",
+   "people_id": "people:asturians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cachopo",
+   "people_id": "people:asturians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sidra-asturiana",
+   "people_id": "people:asturians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pote-asturiano",
+   "people_id": "people:asturians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:frixuelos",
+   "people_id": "people:asturians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

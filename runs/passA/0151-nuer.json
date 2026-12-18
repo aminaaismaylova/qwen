@@ -1,0 +1,60 @@
+{
+ "peoples": [
+  {
+   "id": "people:nuer",
+   "name_english": "Nuer",
+   "name_own_language": "Naath",
+   "also_known_as": [],
+   "language": "Thok Naath (Nuer)",
+   "religion_main": "Christianity, Nuer religion",
+   "history_short": "Nilotic cattle-herding people of the Upper Nile (South Sudan) and Gambela (Ethiopia).",
+   "food_philosophy": "Milk all year, millet or sorghum porridge, fish in the dry season; cattle are sacred and rarely killed for food.",
+   "meal_customs": "Women and children milk twice a day; cattle eaten only when old, sick or sacrificed.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nuer_people",
+    "https://laulima.hawaii.edu/access/content/user/millerg/ANTH_200/A200Unit2/Nuer.html",
+    "https://ebsco.com/research-starters/ethnic-and-cultural-studies/nuer-people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:millet-porridge-milk",
+   "name_english": "Millet or sorghum porridge with milk",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Boiled millet or sorghum porridge, mixed with fresh or soured milk.",
+   "origin_claimed_by": [
+    "people:nuer"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nuer_people",
+    "https://laulima.hawaii.edu/access/content/user/millerg/ANTH_200/A200Unit2/Nuer.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:millet-porridge-milk",
+   "people_id": "people:nuer",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sorghum-beer",
+   "people_id": "people:nuer",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

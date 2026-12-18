@@ -1,0 +1,153 @@
+{
+ "peoples": [
+  {
+   "id": "people:salvadorans",
+   "name_english": "Salvadorans",
+   "name_own_language": "Salvadoreños / Guanacos",
+   "also_known_as": [],
+   "language": "Spanish",
+   "religion_main": "Christianity (Catholic, Evangelical)",
+   "history_short": "People of El Salvador, largely mestizo with Pipil (Nahua) and Lenca roots; large diaspora in the US (Los Angeles, Washington DC).",
+   "food_philosophy": "Maize-based food: pupusas, tamales, atoles; yuca, beans and curtido.",
+   "meal_customs": "Pupusas shared on weekends; Christmas panes con pavo.",
+   "festival_foods": [
+    "panes con pavo at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salvadoran_cuisine",
+    "https://en.wikipedia.org/wiki/Pupusa",
+    "https://travelfoodatlas.com/salvadoran-food",
+    "https://www.chefspencil.com/exploring-salvadoran-cuisine/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pupusa",
+   "name_english": "Pupusa",
+   "name_local": "pupusa",
+   "name_local_script": null,
+   "category": "stuffed tortilla",
+   "occasion": "everyday, weekends",
+   "story": "Thick hand-made corn tortilla filled with cheese, beans or pork, served with curtido.",
+   "origin_claimed_by": [
+    "country:SV"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salvadoran_cuisine",
+    "https://en.wikipedia.org/wiki/Pupusa"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:curtido",
+   "name_english": "Curtido",
+   "name_local": "curtido",
+   "name_local_script": null,
+   "category": "condiment",
+   "occasion": "with pupusas",
+   "story": "Lightly fermented cabbage slaw with carrot and oregano.",
+   "origin_claimed_by": [
+    "country:SV"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salvadoran_cuisine",
+    "https://travelfoodatlas.com/salvadoran-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:yuca-frita",
+   "name_english": "Yuca frita con chicharrón",
+   "name_local": "yuca frita",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "street food",
+   "story": "Fried or boiled cassava with curtido, tomato sauce and pork.",
+   "origin_claimed_by": [
+    "country:SV"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://travelfoodatlas.com/salvadoran-food",
+    "https://www.chefspencil.com/exploring-salvadoran-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sopa-de-pata",
+   "name_english": "Sopa de pata",
+   "name_local": "sopa de pata",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "weekends",
+   "story": "Cow's foot soup, often with tripe, corn, plantain and vegetables.",
+   "origin_claimed_by": [
+    "country:SV"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salvadoran_cuisine",
+    "https://travelfoodatlas.com/salvadoran-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:panes-con-pavo",
+   "name_english": "Panes con pavo",
+   "name_local": "panes con pavo",
+   "name_local_script": null,
+   "category": "sandwich",
+   "occasion": "Christmas",
+   "story": "Marinated roast turkey in bread rolls with sauce and vegetables.",
+   "origin_claimed_by": [
+    "country:SV"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salvadoran_cuisine",
+    "https://travelfoodatlas.com/salvadoran-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pupusa",
+   "people_id": "people:salvadorans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:curtido",
+   "people_id": "people:salvadorans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:yuca-frita",
+   "people_id": "people:salvadorans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sopa-de-pata",
+   "people_id": "people:salvadorans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:panes-con-pavo",
+   "people_id": "people:salvadorans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

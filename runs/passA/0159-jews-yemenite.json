@@ -1,0 +1,156 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-yemenite",
+   "name_english": "Yemenite Jews",
+   "name_own_language": "Teimanim (תימנים)",
+   "also_known_as": [],
+   "language": "Judeo-Yemeni Arabic, Hebrew",
+   "religion_main": "Judaism",
+   "history_short": "Ancient Jewish community of Yemen; nearly all moved to Israel in 1949–50 (Operation On Wings of Eagles).",
+   "food_philosophy": "Breads and simple soups with strong condiments: zhug, hilbeh; slow overnight breads for Shabbat.",
+   "meal_customs": "Overnight Shabbat breads eaten on Saturday morning.",
+   "festival_foods": [
+    "jachnun and kubaneh on Shabbat morning"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myjewishlearning.com/the-nosher/the-9-jewish-yemenite-foods-you-must-try/",
+    "https://tabletmag.com/sections/food/articles/jachnun-malawach-yemenite-pastries",
+    "https://aish.com/the-humble-origins-of-jewish-yemenite-food/",
+    "https://www.sbs.com.au/food/recipe/jewish-yemeni-bread-kubaneh-with-zhug/z3jg4f4eh"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:jachnun",
+   "name_english": "Jachnun",
+   "name_local": "ג'חנון",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "Shabbat morning",
+   "story": "Rolled dough baked overnight at low heat, with grated tomato, egg and zhug; originated with Adeni Jews.",
+   "origin_claimed_by": [
+    "people:jews-yemenite"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myjewishlearning.com/the-nosher/the-9-jewish-yemenite-foods-you-must-try/",
+    "https://tabletmag.com/sections/food/articles/jachnun-malawach-yemenite-pastries",
+    "https://aish.com/the-humble-origins-of-jewish-yemenite-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:malawach",
+   "name_english": "Malawach",
+   "name_local": "מלאווח",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Flaky pan-fried flatbread, same dough as jachnun; now Israeli street food.",
+   "origin_claimed_by": [
+    "people:jews-yemenite"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myjewishlearning.com/the-nosher/the-9-jewish-yemenite-foods-you-must-try/",
+    "https://tabletmag.com/sections/food/articles/jachnun-malawach-yemenite-pastries"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kubaneh",
+   "name_english": "Kubaneh",
+   "name_local": "כובאנה",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "Shabbat morning",
+   "story": "Buttery yeast bread baked overnight in a sealed pot.",
+   "origin_claimed_by": [
+    "people:jews-yemenite"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myjewishlearning.com/the-nosher/the-9-jewish-yemenite-foods-you-must-try/",
+    "https://www.sbs.com.au/food/recipe/jewish-yemeni-bread-kubaneh-with-zhug/z3jg4f4eh"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:zhug",
+   "name_english": "Zhug",
+   "name_local": "סחוג",
+   "name_local_script": null,
+   "category": "condiment",
+   "occasion": "every meal",
+   "story": "Hot green sauce of chillies, coriander, garlic, cumin and cardamom.",
+   "origin_claimed_by": [
+    "people:jews-yemenite",
+    "country:YE"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myjewishlearning.com/the-nosher/the-9-jewish-yemenite-foods-you-must-try/",
+    "https://www.sbs.com.au/food/recipe/jewish-yemeni-bread-kubaneh-with-zhug/z3jg4f4eh"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hilbeh",
+   "name_english": "Hilbeh",
+   "name_local": "חילבה",
+   "name_local_script": null,
+   "category": "condiment",
+   "occasion": "every meal",
+   "story": "Whipped fenugreek relish, slightly bitter.",
+   "origin_claimed_by": [
+    "people:jews-yemenite",
+    "country:YE"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myjewishlearning.com/the-nosher/the-9-jewish-yemenite-foods-you-must-try/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:jachnun",
+   "people_id": "people:jews-yemenite",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:malawach",
+   "people_id": "people:jews-yemenite",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kubaneh",
+   "people_id": "people:jews-yemenite",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zhug",
+   "people_id": "people:jews-yemenite",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hilbeh",
+   "people_id": "people:jews-yemenite",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

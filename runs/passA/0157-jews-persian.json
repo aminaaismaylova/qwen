@@ -1,0 +1,72 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-persian",
+   "name_english": "Persian Jews",
+   "name_own_language": "Yahudiyān-e Irān",
+   "also_known_as": [
+    "Iranian Jews"
+   ],
+   "language": "Persian, Judeo-Persian dialects, Hebrew",
+   "religion_main": "Judaism",
+   "history_short": "Jewish community of Iran for over 2,500 years; most now in Israel and Los Angeles, with a community remaining in Iran.",
+   "food_philosophy": "Persian cooking within kashrut plus a few dishes unique to the community.",
+   "meal_customs": "Gondi for Friday night Shabbat dinner.",
+   "festival_foods": [
+    "gondi on Shabbat"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gondi_(food)",
+    "https://myjewishlearning.com/the-nosher/the-8-jewish-persian-dishes-you-need-to-try",
+    "https://www.jewishfoodsociety.org/collections/persian-jewish-recipes"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:gondi",
+   "name_english": "Gondi",
+   "name_local": "گندی",
+   "name_local_script": null,
+   "category": "dumplings",
+   "occasion": "Shabbat",
+   "story": "Chickpea-flour and ground poultry dumplings with cardamom in chicken soup over rice; unique to Iranian Jews.",
+   "origin_claimed_by": [
+    "people:jews-persian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gondi_(food)",
+    "https://myjewishlearning.com/the-nosher/the-8-jewish-persian-dishes-you-need-to-try",
+    "https://www.jewishfoodsociety.org/collections/persian-jewish-recipes"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:gondi",
+   "people_id": "people:jews-persian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ghormeh-sabzi",
+   "people_id": "people:jews-persian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tahdig",
+   "people_id": "people:jews-persian",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

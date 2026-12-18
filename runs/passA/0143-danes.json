@@ -1,0 +1,129 @@
+{
+ "peoples": [
+  {
+   "id": "people:danes",
+   "name_english": "Danes",
+   "name_own_language": "Danskere",
+   "also_known_as": [],
+   "language": "Danish",
+   "religion_main": "Christianity (Lutheran)",
+   "history_short": "Nordic people of Denmark, with a Danish minority in Southern Schleswig (Germany) and descendants in the US.",
+   "food_philosophy": "Rye bread, pork, potatoes, herring and dairy; hygge around shared meals; New Nordic revival.",
+   "meal_customs": "Smørrebrød lunch; long Christmas and Easter lunches with herring and schnapps.",
+   "festival_foods": [
+    "risalamande and roast pork or duck at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visitdenmark.com/denmark/things-do/eat-drink/traditional-danish-food",
+    "https://www.sbs.com.au/food/article/about-danish-food/p1gxd5is7",
+    "https://denmark.dk/people-and-culture/cuisine/",
+    "https://www.visitdenmark.com/denmark/things-do/danish-food/burning-love"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:smorrebrod",
+   "name_english": "Smørrebrød",
+   "name_local": "smørrebrød",
+   "name_local_script": null,
+   "category": "open sandwich",
+   "occasion": "lunch",
+   "story": "Open sandwich on buttered rye bread with toppings such as herring, liver pâté or frikadeller.",
+   "origin_claimed_by": [
+    "people:danes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visitdenmark.com/denmark/things-do/eat-drink/traditional-danish-food",
+    "https://www.sbs.com.au/food/article/about-danish-food/p1gxd5is7",
+    "https://denmark.dk/people-and-culture/cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:stegt-flaesk",
+   "name_english": "Stegt flæsk med persillesovs",
+   "name_local": "stegt flæsk",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Crisp pork belly with potatoes and parsley sauce; voted national dish in 2014.",
+   "origin_claimed_by": [
+    "people:danes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visitdenmark.com/denmark/things-do/eat-drink/traditional-danish-food",
+    "https://www.sbs.com.au/food/article/about-danish-food/p1gxd5is7"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:frikadeller",
+   "name_english": "Frikadeller",
+   "name_local": "frikadeller",
+   "name_local_script": null,
+   "category": "meatballs",
+   "occasion": "everyday",
+   "story": "Pan-fried meatballs of pork and veal with onion.",
+   "origin_claimed_by": [
+    "people:danes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visitdenmark.com/denmark/things-do/eat-drink/traditional-danish-food",
+    "https://www.sbs.com.au/food/article/about-danish-food/p1gxd5is7"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:braendende-kaerlighed",
+   "name_english": "Brændende kærlighed (burning love)",
+   "name_local": "brændende kærlighed",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Mashed potatoes topped with fried bacon and onions.",
+   "origin_claimed_by": [
+    "people:danes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visitdenmark.com/denmark/things-do/danish-food/burning-love"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:smorrebrod",
+   "people_id": "people:danes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:stegt-flaesk",
+   "people_id": "people:danes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:frikadeller",
+   "people_id": "people:danes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:braendende-kaerlighed",
+   "people_id": "people:danes",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

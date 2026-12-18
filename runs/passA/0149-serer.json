@@ -1,0 +1,84 @@
+{
+ "peoples": [
+  {
+   "id": "people:serer",
+   "name_english": "Serer",
+   "name_own_language": "Seereer",
+   "also_known_as": [],
+   "language": "Serer",
+   "religion_main": "Islam, Christianity, Serer religion (A ƭat Roog)",
+   "history_short": "Farming people of west-central Senegal (Sine, Saloum, Petite Côte) and the Gambia, heirs of the kingdoms of Sine and Saloum.",
+   "food_philosophy": "Millet at the centre; hand-pounded millet couscous with baobab leaf; fish on the coast.",
+   "meal_customs": "Girls traditionally learn to prepare thiéré from an early age.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thiere",
+    "https://en.wikipedia.org/wiki/Senegalese_cuisine",
+    "https://www.visitezlesenegal.com/en/quoi-faire/gastronomie/thiere/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:thiere",
+   "name_english": "Thiéré (millet couscous)",
+   "name_local": "saadj / cere",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "dinner, breakfast",
+   "story": "Millet couscous pounded by hand with baobab leaf, eaten with cowpeas, peanut sauce, fish or milk; developed among the Serer.",
+   "origin_claimed_by": [
+    "people:serer"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thiere",
+    "https://en.wikipedia.org/wiki/Senegalese_cuisine",
+    "https://www.visitezlesenegal.com/en/quoi-faire/gastronomie/thiere/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ngalakh",
+   "name_english": "Ngalakh",
+   "name_local": "ngalakh",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "special occasions",
+   "story": "Millet with a sauce of peanut and baobab pulp; sources differ on whether savoury or sweet.",
+   "origin_claimed_by": [
+    "country:SN"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Senegalese_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:thiere",
+   "people_id": "people:serer",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ngalakh",
+   "people_id": "people:serer",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:thiakry",
+   "people_id": "people:serer",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,157 @@
+{
+ "peoples": [
+  {
+   "id": "people:greek-cypriots",
+   "name_english": "Greek Cypriots",
+   "name_own_language": "Ελληνοκύπριοι (Ellinokýprioi)",
+   "also_known_as": [],
+   "language": "Greek (Cypriot Greek)",
+   "religion_main": "Christianity (Church of Cyprus, Orthodox)",
+   "history_short": "Greek-speaking majority of Cyprus, with a large community in the UK (London) and Australia.",
+   "food_philosophy": "Halloumi, charcoal-grilled meats, pulses, vegetables and long meze spreads shared with neighbours across the island.",
+   "meal_customs": "Meze of many small plates; souvla at family gatherings.",
+   "festival_foods": [
+    "souvla at Easter, after the Lenten fast"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/cyprus/articles/the-10-best-foods-in-cyprus",
+    "https://www.roughguides.com/destinations/europe/cyprus/food-drink",
+    "https://cyprus-mail.com/2025/12/09/traditional-cypriot-dishes-a-guide-to-the-most-popular-foods-in-cyprus",
+    "https://www.inyourpocket.com/cyprus/limassol/articles/greek-cypriot-food-traditional-dishes-to-try-in"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:halloumi",
+   "name_english": "Halloumi",
+   "name_local": "χαλλούμι / hellim",
+   "name_local_script": null,
+   "category": "cheese",
+   "occasion": "everyday",
+   "story": "Sheep's and goat's milk cheese that keeps its shape when grilled; signature cheese of Cyprus, eaten by both communities.",
+   "origin_claimed_by": [
+    "people:greek-cypriots",
+    "people:turkish-cypriots"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/cyprus/articles/the-10-best-foods-in-cyprus",
+    "https://www.roughguides.com/destinations/europe/cyprus/food-drink",
+    "https://cyprus-mail.com/2025/12/09/traditional-cypriot-dishes-a-guide-to-the-most-popular-foods-in-cyprus"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:souvla",
+   "name_english": "Souvla",
+   "name_local": "σούβλα",
+   "name_local_script": null,
+   "category": "grilled meat",
+   "occasion": "Easter, gatherings",
+   "story": "Large pieces of lamb or pork slow-grilled on skewers over charcoal.",
+   "origin_claimed_by": [
+    "people:greek-cypriots"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/europe/cyprus/articles/the-10-best-foods-in-cyprus",
+    "https://www.roughguides.com/destinations/europe/cyprus/food-drink",
+    "https://cyprus-mail.com/2025/12/09/traditional-cypriot-dishes-a-guide-to-the-most-popular-foods-in-cyprus"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:koupepia",
+   "name_english": "Koupepia",
+   "name_local": "κουπέπια",
+   "name_local_script": null,
+   "category": "stuffed leaves",
+   "occasion": "everyday",
+   "story": "Vine leaves stuffed with minced meat and rice, with yoghurt.",
+   "origin_claimed_by": [
+    "people:greek-cypriots"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.roughguides.com/destinations/europe/cyprus/food-drink",
+    "https://cyprus-mail.com/2025/12/09/traditional-cypriot-dishes-a-guide-to-the-most-popular-foods-in-cyprus"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sheftalia",
+   "name_english": "Sheftalia",
+   "name_local": "σεφταλιά",
+   "name_local_script": null,
+   "category": "grilled meat",
+   "occasion": "meze",
+   "story": "Minced pork sausage wrapped in caul fat and grilled.",
+   "origin_claimed_by": [
+    "country:CY"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://cyprus-mail.com/2025/12/09/traditional-cypriot-dishes-a-guide-to-the-most-popular-foods-in-cyprus",
+    "https://www.inyourpocket.com/cyprus/limassol/articles/greek-cypriot-food-traditional-dishes-to-try-in"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kleftiko",
+   "name_english": "Kleftiko",
+   "name_local": "κλέφτικο",
+   "name_local_script": null,
+   "category": "main",
+   "occasion": "Sunday",
+   "story": "Lamb slow-cooked in a sealed clay oven.",
+   "origin_claimed_by": [
+    "country:CY",
+    "country:GR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://cyprus-mail.com/2025/12/09/traditional-cypriot-dishes-a-guide-to-the-most-popular-foods-in-cyprus",
+    "https://www.inyourpocket.com/cyprus/limassol/articles/greek-cypriot-food-traditional-dishes-to-try-in"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:halloumi",
+   "people_id": "people:greek-cypriots",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:souvla",
+   "people_id": "people:greek-cypriots",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:koupepia",
+   "people_id": "people:greek-cypriots",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sheftalia",
+   "people_id": "people:greek-cypriots",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kleftiko",
+   "people_id": "people:greek-cypriots",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:kpelle",
+   "name_english": "Kpelle",
+   "name_own_language": "Kpɛlɛ",
+   "also_known_as": [
+    "Guerze (Guinea)"
+   ],
+   "language": "Kpelle",
+   "religion_main": "Christianity, traditional religion (Poro, Sande)",
+   "history_short": "Mande people of central Liberia and south-east Guinea, the largest group in Liberia.",
+   "food_philosophy": "Upland rice as staple (women keep many varieties), palm oil, wild greens and fish gathered by women.",
+   "meal_customs": "Household farming; men clear, women plant.",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kpelle_people",
+    "https://ehrafworldcultures.yale.edu/cultures/fd06/summary",
+    "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/kpelle"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:palm-wine",
+   "name_english": "Palm wine",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "everyday",
+   "story": "Fermented palm sap tapped from oil or raffia palms across West and Central Africa.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://ehrafworldcultures.yale.edu/cultures/fd06/summary"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:palm-wine",
+   "people_id": "people:kpelle",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:palm-butter",
+   "people_id": "people:kpelle",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}
