@@ -1,0 +1,87 @@
+{
+ "peoples": [
+  {
+   "id": "people:anishinaabe",
+   "name_english": "Anishinaabe",
+   "name_own_language": "Anishinaabeg",
+   "also_known_as": [
+    "Ojibwe",
+    "Odawa",
+    "Potawatomi",
+    "Algonquin"
+   ],
+   "language": "Anishinaabemowin (Ojibwemowin)",
+   "religion_main": "Midewiwin, Christianity",
+   "history_short": "Algonquian peoples of the Great Lakes (Ojibwe, Odawa, Potawatomi and related nations) in Canada and the US.",
+   "food_philosophy": "Manoomin (wild rice) as a sacred food; maple sugar from spring sugar bush camps; fish, game and berries.",
+   "meal_customs": "Wild rice feasts as social and religious gatherings; families camp together at the sugar bush.",
+   "festival_foods": [
+    "manoomin at rice feasts",
+    "maple sugar in spring"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://aihd.ku.edu/foods/Anishinabe.html",
+    "https://canadashistory.ca/explore/first-nations-inuit-metis/celebrating-wild-rice",
+    "https://www.canr.msu.edu/resources/manoomin-wild-rice",
+    "https://americanindian.si.edu/environment/ojibwe/People.cshtml"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:manoomin",
+   "name_english": "Manoomin (wild rice)",
+   "name_local": "manoomin",
+   "name_local_script": null,
+   "category": "grain",
+   "occasion": "feasts, everyday",
+   "story": "Wild rice harvested by canoe from shallow lakes; 'good berry', near-sacred food.",
+   "origin_claimed_by": [
+    "people:anishinaabe"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://aihd.ku.edu/foods/Anishinabe.html",
+    "https://canadashistory.ca/explore/first-nations-inuit-metis/celebrating-wild-rice",
+    "https://www.canr.msu.edu/resources/manoomin-wild-rice"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:maple-sugar",
+   "name_english": "Maple sugar",
+   "name_local": "ziinzibaakwad",
+   "name_local_script": null,
+   "category": "sweet",
+   "occasion": "spring",
+   "story": "Sap boiled to syrup, sugar and cakes at sugar bush camps.",
+   "origin_claimed_by": [
+    "people:anishinaabe"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://aihd.ku.edu/foods/Anishinabe.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:manoomin",
+   "people_id": "people:anishinaabe",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:maple-sugar",
+   "people_id": "people:anishinaabe",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

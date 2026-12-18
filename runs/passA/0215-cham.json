@@ -1,0 +1,62 @@
+{
+ "peoples": [
+  {
+   "id": "people:cham",
+   "name_english": "Cham",
+   "name_own_language": "Urang Campa",
+   "also_known_as": [
+    "Chams"
+   ],
+   "language": "Cham",
+   "religion_main": "Islam (Sunni; Bani in central Vietnam), Hinduism (Balamon)",
+   "history_short": "Austronesian heirs of Champa in central Vietnam (Ninh Thuận, Bình Thuận), An Giang and Cambodia, mostly Muslim.",
+   "food_philosophy": "Halal curries with rice, coconut, beef and lemongrass; coconut-milk dishes influenced central Vietnamese food.",
+   "meal_customs": "Curry with rice for family meals.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chams",
+    "https://en.nhandan.vn/cham-curry-specialty-of-cham-people-in-an-giang-post31624.html",
+    "https://vietnamnet.vn/en/15-hour-simmering-creates-the-perfect-cham-style-beef-pho-in-chau-doc-2343889.html",
+    "https://en.wikipedia.org/wiki/Vietnamese_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cham-curry",
+   "name_english": "Cham curry",
+   "name_local": "cà ri Chăm",
+   "name_local_script": null,
+   "category": "curry",
+   "occasion": "everyday, festivals",
+   "story": "Beef or chicken curry eaten with rice or bread; pride of An Giang's Cham.",
+   "origin_claimed_by": [
+    "people:cham"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.nhandan.vn/cham-curry-specialty-of-cham-people-in-an-giang-post31624.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cham-curry",
+   "people_id": "people:cham",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pho",
+   "people_id": "people:cham",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

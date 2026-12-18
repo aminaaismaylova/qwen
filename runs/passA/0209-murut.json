@@ -1,0 +1,77 @@
+{
+ "peoples": [
+  {
+   "id": "people:murut",
+   "name_english": "Murut",
+   "name_own_language": "Murut",
+   "also_known_as": [],
+   "language": "Murutic languages, Malay",
+   "religion_main": "Christianity, Islam",
+   "history_short": "Indigenous people of the interior of south-west Sabah (Malaysia), Brunei and North Kalimantan; the 1915 rising was partly against a tax on tapai.",
+   "food_philosophy": "Cassava and its leaves, rice, river fish; tapai offered to every guest.",
+   "meal_customs": "Guests drink tapai through bamboo straws from the jar on arrival at the longhouse.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.mysabah.com/wordpress/sabah-wine-tapai-lihing/",
+    "https://thesun.my/lifestyle/a-z-of-sabah-indigenous-food-cm8680613/",
+    "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tapai",
+   "name_english": "Tapai",
+   "name_local": "tapai",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "guests, festivals",
+   "story": "Rice or cassava wine fermented in jars; the iconic drink of Sabah.",
+   "origin_claimed_by": [
+    "country:MY"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.mysabah.com/wordpress/sabah-wine-tapai-lihing/",
+    "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ubi-daun-kayu",
+   "name_english": "Ubi daun kayu (cassava leaves)",
+   "name_local": "ubi daun kayu",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Cassava leaves, traditional food of Murut and Lun Bawang.",
+   "origin_claimed_by": [
+    "people:murut"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://thesun.my/lifestyle/a-z-of-sabah-indigenous-food-cm8680613/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tapai",
+   "people_id": "people:murut",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ubi-daun-kayu",
+   "people_id": "people:murut",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

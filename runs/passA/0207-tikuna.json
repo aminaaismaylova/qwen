@@ -1,0 +1,56 @@
+{
+ "peoples": [
+  {
+   "id": "people:tikuna",
+   "name_english": "Tikuna",
+   "name_own_language": "Magüta",
+   "also_known_as": [
+    "Ticuna"
+   ],
+   "language": "Tikuna",
+   "religion_main": "Christianity, Tikuna religion",
+   "history_short": "Largest Indigenous people of the Amazon tri-border area (Brazil, Colombia, Peru).",
+   "food_philosophy": "Manioc flour (fariña), plantains and fish or game; origin stories of people fished from the river.",
+   "meal_customs": "Fish stew thickened with fariña.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://dice.missouri.edu/assets/docs/south-america-other/Ticuna.pdf",
+    "https://en.wikipedia.org/wiki/Ticuna_people",
+    "https://m.icbf.gov.co/sites/default/files/recetario_amazonas_print_1.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:farinha",
+   "name_english": "Fariña (manioc flour)",
+   "name_local": "fariña / farinha",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Toasted coarse cassava flour eaten across the Amazon.",
+   "origin_claimed_by": [
+    "country:BR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://dice.missouri.edu/assets/docs/south-america-other/Ticuna.pdf",
+    "https://m.icbf.gov.co/sites/default/files/recetario_amazonas_print_1.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:farinha",
+   "people_id": "people:tikuna",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

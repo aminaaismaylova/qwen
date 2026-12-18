@@ -1,0 +1,139 @@
+{
+ "peoples": [
+  {
+   "id": "people:maya-yucatec",
+   "name_english": "Yucatec Maya",
+   "name_own_language": "Maaya",
+   "also_known_as": [
+    "Maya of Yucatán"
+   ],
+   "language": "Yucatec Maya (maaya t'aan), Spanish",
+   "religion_main": "Christianity (Catholic), Maya traditions",
+   "history_short": "Maya people of the Yucatán Peninsula (Mexico) and northern Belize.",
+   "food_philosophy": "Achiote, sour orange, habanero, pumpkin seed and turkey; cooking in the pib earth oven.",
+   "meal_customs": "Pib cooking for Hanal Pixán (Day of the Dead).",
+   "festival_foods": [
+    "mucbipollo (pib) at Hanal Pixán",
+    "relleno negro at weddings and Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/north-america/mexico/articles/yucatecan-cuisine-unique-mexican-fare-with-ancient-maya-roots",
+    "https://www.willflyforfood.net/yucatan-food-mayan-cuisine/",
+    "https://yucatantoday.com/en/gastronomia-yucateca",
+    "https://www.mexicodesconocido.com.mx/gastronomia-de-yucatan.html"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:maya"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cochinita-pibil",
+   "name_english": "Cochinita pibil",
+   "name_local": "cochinita pibil",
+   "name_local_script": null,
+   "category": "meat",
+   "occasion": "Sundays, celebrations",
+   "story": "Pork marinated in achiote and sour orange, wrapped in banana leaves and cooked in an earth pit (pib).",
+   "origin_claimed_by": [
+    "people:maya-yucatec"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/north-america/mexico/articles/yucatecan-cuisine-unique-mexican-fare-with-ancient-maya-roots",
+    "https://www.willflyforfood.net/yucatan-food-mayan-cuisine/",
+    "https://yucatantoday.com/en/gastronomia-yucateca"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sopa-de-lima",
+   "name_english": "Sopa de lima",
+   "name_local": "sopa de lima",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Chicken or turkey broth soured with local lime, with fried tortilla strips.",
+   "origin_claimed_by": [
+    "people:maya-yucatec"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.willflyforfood.net/yucatan-food-mayan-cuisine/",
+    "https://yucatantoday.com/en/gastronomia-yucateca"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:papadzules",
+   "name_english": "Papadzules",
+   "name_local": "papadzules",
+   "name_local_script": null,
+   "category": "tortilla dish",
+   "occasion": "everyday",
+   "story": "Tortillas dipped in pumpkin-seed sauce and filled with chopped egg.",
+   "origin_claimed_by": [
+    "people:maya-yucatec"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.willflyforfood.net/yucatan-food-mayan-cuisine/",
+    "https://yucatantoday.com/en/gastronomia-yucateca"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:relleno-negro",
+   "name_english": "Relleno negro",
+   "name_local": "relleno negro",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "weddings, Christmas, Day of the Dead",
+   "story": "Turkey in a black sauce of charred chillies.",
+   "origin_claimed_by": [
+    "people:maya-yucatec"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.willflyforfood.net/yucatan-food-mayan-cuisine/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cochinita-pibil",
+   "people_id": "people:maya-yucatec",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sopa-de-lima",
+   "people_id": "people:maya-yucatec",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:papadzules",
+   "people_id": "people:maya-yucatec",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:relleno-negro",
+   "people_id": "people:maya-yucatec",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tortilla-maize",
+   "people_id": "people:maya-yucatec",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,52 @@
+{
+ "peoples": [
+  {
+   "id": "people:kotoko",
+   "name_english": "Kotoko",
+   "name_own_language": "Kotoko",
+   "also_known_as": [],
+   "language": "Kotoko (Chadic)",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Chadic people of the Logone and Chari rivers (Cameroon, Chad, Nigeria), seen as heirs of the Sao civilisation.",
+   "food_philosophy": "River fish caught with fences and canoes, smoked or dried; farming and some cattle (no dish-level sources found).",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kotoko_people",
+    "https://www.fao.org/docrep/pdf/010/y5118e/y5118e07b.pdf",
+    "https://journals.openedition.org/ephaistos/3407"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:smoked-dried-fish",
+   "name_english": "Smoked and dried river fish",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "River and lake fish smoked or sun-dried for keeping and sale.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kotoko_people",
+    "https://www.fao.org/docrep/pdf/010/y5118e/y5118e07b.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:smoked-dried-fish",
+   "people_id": "people:kotoko",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,68 @@
+{
+ "peoples": [
+  {
+   "id": "people:maya-qeqchi",
+   "name_english": "Q'eqchi' Maya",
+   "name_own_language": "Q'eqchi'",
+   "also_known_as": [
+    "Kekchi"
+   ],
+   "language": "Q'eqchi'",
+   "religion_main": "Christianity, Maya spirituality",
+   "history_short": "Maya people of Alta and Baja Verapaz (Guatemala), the Petén and southern Belize.",
+   "food_philosophy": "Maize, beans, turkey, chile cobanero, achiote and cacao from the Verapaz highlands.",
+   "meal_customs": "Kak'ik with small masa tamales at ceremonies and Christmas.",
+   "festival_foods": [
+    "kak'ik at Christmas and ceremonies"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.ifad.org/en/w/recipes-for-change/guatemala-kak-ik-turkey-soup-",
+    "https://atlasobscura.com/foods/kakik-kaqik-guatemala-turkey-soup",
+    "https://www.revuemag.com/kaqik/",
+    "https://en.wikipedia.org/wiki/Kak%27ik"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:maya"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kakik",
+   "name_english": "Kak'ik",
+   "name_local": "kak'ik",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "ceremonies, Christmas",
+   "story": "Spicy red turkey soup with tomato, achiote and chile cobanero; pre-Hispanic, declared Guatemalan heritage in 2007.",
+   "origin_claimed_by": [
+    "people:maya-qeqchi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.ifad.org/en/w/recipes-for-change/guatemala-kak-ik-turkey-soup-",
+    "https://atlasobscura.com/foods/kakik-kaqik-guatemala-turkey-soup",
+    "https://www.revuemag.com/kaqik/",
+    "https://en.wikipedia.org/wiki/Kak%27ik"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kakik",
+   "people_id": "people:maya-qeqchi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tortilla-maize",
+   "people_id": "people:maya-qeqchi",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

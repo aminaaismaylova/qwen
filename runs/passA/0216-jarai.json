@@ -1,0 +1,57 @@
+{
+ "peoples": [
+  {
+   "id": "people:jarai",
+   "name_english": "Jarai",
+   "name_own_language": "Jarai",
+   "also_known_as": [],
+   "language": "Jarai",
+   "religion_main": "Traditional religion, Christianity",
+   "history_short": "Largest upland people of Vietnam's Central Highlands (Gia Lai), with communities in Ratanakiri (Cambodia).",
+   "food_philosophy": "Rice with corn, vegetables, chilli and soup; jar rice wine shared through bamboo straws.",
+   "meal_customs": "Whole village shares jar wine at the rông house after the elder opens the first jar.",
+   "festival_foods": [
+    "new-rice wine at the New Rice Celebration (Nov–Dec)"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jarai_people",
+    "https://special.nhandan.vn/jarai-ethnic-minority-group/index.html",
+    "https://heritagevietnamairlines.com/en/the-new-rice-celebration/",
+    "https://vietnamnews.vn/sunday/features/484810/ruou-can-hits-the-spot-during-tet.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ruou-can",
+   "name_english": "Rượu cần (jar wine)",
+   "name_local": "rượu cần",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "festivals",
+   "story": "Wine of sticky rice, maize or cassava fermented in jars and drunk communally through long bamboo straws.",
+   "origin_claimed_by": [
+    "country:VN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://heritagevietnamairlines.com/en/the-new-rice-celebration/",
+    "https://vietnamnews.vn/sunday/features/484810/ruou-can-hits-the-spot-during-tet.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ruou-can",
+   "people_id": "people:jarai",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

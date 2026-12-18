@@ -1,0 +1,105 @@
+{
+ "peoples": [
+  {
+   "id": "people:lepcha",
+   "name_english": "Lepcha",
+   "name_own_language": "Róngkup / Mutanchi Rongkup",
+   "also_known_as": [],
+   "language": "Lepcha (Róng)",
+   "religion_main": "Buddhism, Mun (Bongthing) religion, Christianity",
+   "history_short": "Indigenous people of Sikkim and Darjeeling (India), with communities in Bhutan and Nepal.",
+   "food_philosophy": "Simple, mildly spiced food cooked over log fires: rice, maize, millet and buckwheat, wild greens, fish and fermented drinks.",
+   "meal_customs": "Chi offered to the gods at ceremonies.",
+   "festival_foods": [
+    "chi at ceremonies"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/heritage-and-culture-of-the-native-people-of-sikkim",
+    "https://trisikkim.org/tribes/lepcha-tribe/",
+    "https://www.sahapedia.org/sikkims-flavourful-kitchen-grains-plate",
+    "https://assets.atlasobscura.com/foods/tunglubuk-chi"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:chi-lepcha",
+   "name_english": "Chi (millet beer)",
+   "name_local": "chi",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "ceremonies, everyday",
+   "story": "Fermented finger millet sipped with warm water added; also made from rice or tapioca.",
+   "origin_claimed_by": [
+    "people:lepcha"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/heritage-and-culture-of-the-native-people-of-sikkim",
+    "https://trisikkim.org/tribes/lepcha-tribe/",
+    "https://assets.atlasobscura.com/foods/tunglubuk-chi"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:khuri",
+   "name_english": "Khuri",
+   "name_local": "khuri",
+   "name_local_script": null,
+   "category": "pancake",
+   "occasion": "everyday",
+   "story": "Millet or buckwheat crepe filled with wild greens and herbs.",
+   "origin_claimed_by": [
+    "people:lepcha"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://trisikkim.org/tribes/lepcha-tribe/",
+    "https://www.sahapedia.org/sikkims-flavourful-kitchen-grains-plate"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ponguzom",
+   "name_english": "Ponguzom",
+   "name_local": "ponguzom",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "special",
+   "story": "Rice, fish and vegetables cooked in a bamboo stem.",
+   "origin_claimed_by": [
+    "people:lepcha"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://trisikkim.org/tribes/lepcha-tribe/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:chi-lepcha",
+   "people_id": "people:lepcha",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khuri",
+   "people_id": "people:lepcha",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ponguzom",
+   "people_id": "people:lepcha",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

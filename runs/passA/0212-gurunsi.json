@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:gurunsi",
+   "name_english": "Gurunsi",
+   "name_own_language": "Gurunsi",
+   "also_known_as": [
+    "Grusi (Kassena, Nankani, Lyela, Nuna, Sisala)"
+   ],
+   "language": "Gurunsi languages",
+   "religion_main": "Traditional religion, Christianity, Islam",
+   "history_short": "Related peoples of northern Ghana (Upper East) and south-central Burkina Faso, including the Kassena and Nankani of Navrongo and Pô.",
+   "food_philosophy": "Millet and sorghum porridges and TZ with leaf soups; pito beer (regional sources).",
+   "meal_customs": "Shared TZ with soup.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://ghanaculture.gov.gh/?p=16453",
+    "https://en.wikipedia.org/wiki/Gurunsi_people",
+    "https://www.ghanaweb.com/GhanaHomePage/food/index.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tuo-zaafi",
+   "name_english": "Tuo zaafi (TZ)",
+   "name_local": "tuo zaafi",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Stiff millet or maize porridge with green leaf soup; the popular dish of northern Ghana.",
+   "origin_claimed_by": [
+    "country:GH"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://ghanaculture.gov.gh/?p=16453",
+    "https://www.ghanaweb.com/GhanaHomePage/food/index.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pito",
+   "name_english": "Pito",
+   "name_local": "pito",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "everyday, gatherings",
+   "story": "Local millet or sorghum beer of northern Ghana.",
+   "origin_claimed_by": [
+    "country:GH"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.ghanaweb.com/GhanaHomePage/food/index.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tuo-zaafi",
+   "people_id": "people:gurunsi",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:pito",
+   "people_id": "people:gurunsi",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

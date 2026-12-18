@@ -1,0 +1,57 @@
+{
+ "peoples": [
+  {
+   "id": "people:yanomami",
+   "name_english": "Yanomami",
+   "name_own_language": "Yanomami",
+   "also_known_as": [
+    "Yanomamö"
+   ],
+   "language": "Yanomaman languages",
+   "religion_main": "Yanomami religion (shamanism)",
+   "history_short": "Indigenous people of the forests of the Brazil–Venezuela border, living in communal houses (shabono).",
+   "food_philosophy": "Garden plantains and bananas for most calories; cassava, palm fruit; men hunt, women gather; meat shared.",
+   "meal_customs": "Intercommunity reahu feasts at funeral rites.",
+   "festival_foods": [
+    "food shared at reahu funeral feasts"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yanomami",
+    "https://ehrafworldcultures.yale.edu/cultures/sq18/summary",
+    "https://ebsco.com/research-starters/social-sciences-and-humanities/yanomami"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:plantain-yanomami",
+   "name_english": "Cooked plantains",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Plantains and bananas grown beside the communal house, the bulk of the diet.",
+   "origin_claimed_by": [
+    "people:yanomami"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yanomami"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:plantain-yanomami",
+   "people_id": "people:yanomami",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

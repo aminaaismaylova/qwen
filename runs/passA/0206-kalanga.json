@@ -1,0 +1,77 @@
+{
+ "peoples": [
+  {
+   "id": "people:kalanga",
+   "name_english": "Kalanga",
+   "name_own_language": "BaKalanga",
+   "also_known_as": [],
+   "language": "Ikalanga",
+   "religion_main": "Christianity, Mwali traditions",
+   "history_short": "Bantu people of north-east Botswana and south-west Zimbabwe, related to the Shona.",
+   "food_philosophy": "Millet (zembgwe) as a prized grain; melon and grain dishes adopted by neighbours.",
+   "meal_customs": "Food art seen as central to Kalanga identity.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://journals.ub.bw/index.php/bnr/article/view/419",
+    "https://www.ijih.org/retrieve/volumeDtl/1212",
+    "https://en.wikipedia.org/wiki/Kalanga_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:hadza-lezembgwe",
+   "name_english": "Hadza lezembgwe (millet porridge)",
+   "name_local": "hadza lezembgwe",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday, ceremonies",
+   "story": "Millet porridge, the distinctive Kalanga staple.",
+   "origin_claimed_by": [
+    "people:kalanga"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://journals.ub.bw/index.php/bnr/article/view/419",
+    "https://www.ijih.org/retrieve/volumeDtl/1212"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:thopi",
+   "name_english": "Thopi",
+   "name_local": "thopi",
+   "name_local_script": null,
+   "category": "porridge",
+   "occasion": "harvest",
+   "story": "Melon cooked with pounded grain flour; Kalanga in origin, now also Tswana.",
+   "origin_claimed_by": [
+    "people:kalanga"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://journals.ub.bw/index.php/bnr/article/view/419"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:hadza-lezembgwe",
+   "people_id": "people:kalanga",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:thopi",
+   "people_id": "people:kalanga",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

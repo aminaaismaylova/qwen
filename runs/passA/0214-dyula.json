@@ -1,0 +1,37 @@
+{
+ "peoples": [
+  {
+   "id": "people:dyula",
+   "name_english": "Dyula",
+   "name_own_language": "Jula",
+   "also_known_as": [
+    "Dioula"
+   ],
+   "language": "Jula (Manding)",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Mande Muslim traders whose posts became towns such as Kong and Bobo-Dioulasso; Jula is a lingua franca of Côte d'Ivoire and Burkina Faso.",
+   "food_philosophy": "Northern Ivorian and Burkinabè cooking (no Dyula-specific sources found).",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
+    "https://minorityrights.org/communities/manding-dioula/",
+    "https://en.wikipedia.org/wiki/Ivorian_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:to",
+   "people_id": "people:dyula",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,110 @@
+{
+ "peoples": [
+  {
+   "id": "people:haudenosaunee",
+   "name_english": "Haudenosaunee",
+   "name_own_language": "Haudenosaunee",
+   "also_known_as": [
+    "Iroquois",
+    "Six Nations (Mohawk, Oneida, Onondaga, Cayuga, Seneca, Tuscarora)"
+   ],
+   "language": "Iroquoian languages",
+   "religion_main": "Longhouse religion, Christianity",
+   "history_short": "Confederacy of six nations of New York, Ontario and Quebec.",
+   "food_philosophy": "The Three Sisters (corn, beans, squash) as 'life givers'; white corn soups and breads.",
+   "meal_customs": "Boiled cornbread made by the bride's family and shared at weddings.",
+   "festival_foods": [
+    "corn soup at special occasions",
+    "cornbread at weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.cbc.ca/newsinteractives/features/kanatarokhonwe",
+    "https://festival.si.edu/blog/kanienkehaka-corn-culture",
+    "https://amp.cbc.ca/news/indigenous/corn-harvest-six-nations-haudenosaunee-1.7006385",
+    "https://mdpi.com/2304-8158/10/3/524"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:corn-soup",
+   "name_english": "Corn soup (Kanen'stóhare)",
+   "name_local": "kanen'stóhare",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "special occasions",
+   "story": "Hulled white corn and beans, sometimes with meat; family and community recipes differ.",
+   "origin_claimed_by": [
+    "people:haudenosaunee"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.cbc.ca/newsinteractives/features/kanatarokhonwe",
+    "https://festival.si.edu/blog/kanienkehaka-corn-culture",
+    "https://amp.cbc.ca/news/indigenous/corn-harvest-six-nations-haudenosaunee-1.7006385"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:boiled-cornbread",
+   "name_english": "Boiled cornbread (Kana'tarokhón:we)",
+   "name_local": "kana'tarokhón:we",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "weddings, everyday",
+   "story": "White corn and beans shaped into loaves and boiled.",
+   "origin_claimed_by": [
+    "people:haudenosaunee"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.cbc.ca/newsinteractives/features/kanatarokhonwe",
+    "https://mdpi.com/2304-8158/10/3/524"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:three-sisters",
+   "name_english": "Three Sisters (corn, beans, squash)",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "crop system",
+   "occasion": "harvest",
+   "story": "Corn, beans and squash planted together in a mound and cooked together.",
+   "origin_claimed_by": [
+    "people:haudenosaunee"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cbc.ca/news/indigenous/corn-harvest-six-nations-haudenosaunee-1.7006385",
+    "https://mdpi.com/2304-8158/10/3/524"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:corn-soup",
+   "people_id": "people:haudenosaunee",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:boiled-cornbread",
+   "people_id": "people:haudenosaunee",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:three-sisters",
+   "people_id": "people:haudenosaunee",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:rohingya",
+   "name_english": "Rohingya",
+   "name_own_language": "Ruáingga",
+   "also_known_as": [],
+   "language": "Rohingya (Ruáingga)",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Muslim people of northern Rakhine State (Myanmar), denied citizenship by the state; most displaced to camps in Bangladesh since 2017, with communities in Malaysia and Saudi Arabia.",
+   "food_philosophy": "Fresh, lightly spiced home cooking of rice, fish, greens and pulses; traditions strained by displacement and camp rations.",
+   "meal_customs": "Food rituals at weddings and religious festivals kept alive in the camps.",
+   "festival_foods": [
+    "sonar dail-or gusso at Eid al-Adha"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://lithub.com/on-the-myanmar-genocide-and-the-loss-of-rohingya-foodways",
+    "https://rohingyakhobor.com/traditional-rohingya-eid-ul-adha-food-part-2/",
+    "https://www.amnesty.org/en/wp-content/uploads/2021/07/ASA1342442021ENGLISH.pdf",
+    "https://www.emkp.org/stateless-rohingya-bangladesh-camp-food-recipes/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sonar-dail-gusso",
+   "name_english": "Sonar dail-or gusso",
+   "name_local": "sonar dail-or gusso",
+   "name_local_script": null,
+   "category": "curry",
+   "occasion": "Eid al-Adha",
+   "story": "Beef cooked with split chickpeas, eaten with luri fira bread or rice.",
+   "origin_claimed_by": [
+    "people:rohingya"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://rohingyakhobor.com/traditional-rohingya-eid-ul-adha-food-part-2/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rohingya-spinach-pulses",
+   "name_english": "Spinach with chilli paste and pulses",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Greens cooked with chilli paste and lentils, described as found in every Rohingya household.",
+   "origin_claimed_by": [
+    "people:rohingya"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.amnesty.org/en/wp-content/uploads/2021/07/ASA1342442021ENGLISH.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sonar-dail-gusso",
+   "people_id": "people:rohingya",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rohingya-spinach-pulses",
+   "people_id": "people:rohingya",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

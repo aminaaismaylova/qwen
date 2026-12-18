@@ -1,0 +1,84 @@
+{
+ "peoples": [
+  {
+   "id": "people:iban",
+   "name_english": "Iban",
+   "name_own_language": "Iban",
+   "also_known_as": [
+    "Sea Dayak"
+   ],
+   "language": "Iban",
+   "religion_main": "Christianity, Iban religion",
+   "history_short": "Largest Dayak people of Sarawak (Malaysia), with communities in Brunei and West Kalimantan; longhouse dwellers.",
+   "food_philosophy": "Rice, jungle ferns and shoots, river fish, pork and chicken cooked in bamboo; rice wine.",
+   "meal_customs": "Tuak brewed a month before Gawai and offered to guests.",
+   "festival_foods": [
+    "manok pansuh and tuak at Gawai Dayak (1 June)"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sarawakian_cuisine",
+    "https://en.wikipedia.org/wiki/Ayam_pansuh",
+    "https://en.wikipedia.org/wiki/Gawai_Dayak",
+    "https://www.thestar.com.my/metro/metro-news/2025/04/04/wide-array-of-authentic-iban-delicacies-at-sibus-new-dayak-food-court"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:manok-pansuh",
+   "name_english": "Manok pansuh",
+   "name_local": "manok pansuh",
+   "name_local_script": null,
+   "category": "chicken",
+   "occasion": "Gawai, festivals",
+   "story": "Chicken cooked in a bamboo tube with lemongrass, ginger and tapioca leaves.",
+   "origin_claimed_by": [
+    "people:iban",
+    "people:bidayuh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sarawakian_cuisine",
+    "https://en.wikipedia.org/wiki/Ayam_pansuh"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tuak",
+   "name_english": "Tuak",
+   "name_local": "tuak",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "Gawai",
+   "story": "Rice wine brewed by the Dayak; distilled as langkau.",
+   "origin_claimed_by": [
+    "people:iban"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sarawakian_cuisine",
+    "https://en.wikipedia.org/wiki/Gawai_Dayak"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:manok-pansuh",
+   "people_id": "people:iban",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tuak",
+   "people_id": "people:iban",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

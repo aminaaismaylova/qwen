@@ -1,0 +1,35 @@
+{
+ "peoples": [
+  {
+   "id": "people:ayoreo",
+   "name_english": "Ayoreo",
+   "name_own_language": "Ayoreode",
+   "also_known_as": [],
+   "language": "Ayoreo (Zamucoan)",
+   "religion_main": "Christianity, Ayoreo religion",
+   "history_short": "Formerly mobile foragers of the northern Chaco (Paraguay and Bolivia), settled by missions from the mid-20th century; some groups remain in voluntary isolation.",
+   "food_philosophy": "Wild foods equal to or more than crops; honey highly prized and shared; land clearing has pushed a shift to bought food.",
+   "meal_customs": "Honey mixed with water and shared with everyone present.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://ojs.ethnobiology.org/index.php/ebl/article/view/731",
+    "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/ayoreo",
+    "https://ehrafworldcultures.yale.edu/cultures/sk16"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:forest-honey",
+   "people_id": "people:ayoreo",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

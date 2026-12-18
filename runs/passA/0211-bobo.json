@@ -1,0 +1,42 @@
+{
+ "peoples": [
+  {
+   "id": "people:bobo",
+   "name_english": "Bobo",
+   "name_own_language": "Bobo",
+   "also_known_as": [
+    "Bwa (related)"
+   ],
+   "language": "Bobo (Konabéré)",
+   "religion_main": "Traditional religion (Dwo), Islam, Christianity",
+   "history_short": "Mande farming people of western Burkina Faso (around Bobo-Dioulasso) and Mali.",
+   "food_philosophy": "Red sorghum, pearl millet, yams and maize; millet beer at gatherings.",
+   "meal_customs": "Tô with sauce; dolo shared.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bobo_people",
+    "https://en.wikipedia.org/wiki/Burkinabe_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:to",
+   "people_id": "people:bobo",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:dolo",
+   "people_id": "people:bobo",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

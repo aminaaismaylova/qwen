@@ -1,0 +1,37 @@
+{
+ "peoples": [
+  {
+   "id": "people:lobi",
+   "name_english": "Lobi",
+   "name_own_language": "Lobi",
+   "also_known_as": [],
+   "language": "Lobiri (Miiwo)",
+   "religion_main": "Traditional religion, Christianity",
+   "history_short": "Farming people who moved from Ghana from about 1770 into southern Burkina Faso and north-east Côte d'Ivoire.",
+   "food_philosophy": "Sorghum, millet, maize and yams with vegetable soups; sorghum beer brewed by women, sold and used to call work parties.",
+   "meal_customs": "Women brew beer to gather men for collective farm work.",
+   "festival_foods": [
+    "grain abundance celebrated with dancing at season's end"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lobi_people",
+    "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/lobi-dagarti-peoples",
+    "https://minorityrights.org/communities/voltaic-peoples-senoufo-lobi/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:sorghum-beer",
+   "people_id": "people:lobi",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

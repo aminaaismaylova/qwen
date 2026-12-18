@@ -1,0 +1,52 @@
+{
+ "peoples": [
+  {
+   "id": "people:ngbaka",
+   "name_english": "Ngbaka",
+   "name_own_language": "Ngbaka",
+   "also_known_as": [],
+   "language": "Ngbaka (Ubangian)",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Ubangian people of the Lobaye forest (Central African Republic) and north-west DR Congo.",
+   "food_philosophy": "Plantains as main starch, with yams and taro; fish caught with traps and hoop-nets in creeks.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2021-05/010081775.pdf",
+    "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:plantain-ngbaka",
+   "name_english": "Boiled plantains",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Plantain, the Ngbaka staple starch, with sauce.",
+   "origin_claimed_by": [
+    "people:ngbaka"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2021-05/010081775.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:plantain-ngbaka",
+   "people_id": "people:ngbaka",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
