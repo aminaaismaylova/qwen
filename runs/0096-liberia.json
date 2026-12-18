@@ -1,0 +1,188 @@
+{
+ "countries": [
+  {
+   "id": "country:LR",
+   "name": "Liberia",
+   "region": "West Africa",
+   "staples": [
+    "rice",
+    "cassava (fufu, dumboy, leaves)",
+    "palm oil and palm butter",
+    "potato greens",
+    "plantain",
+    "fish (dried, smoked)",
+    "hot pepper"
+   ],
+   "key_flavours": [
+    "palm butter",
+    "hot pepper",
+    "bitter ball",
+    "smoked fish",
+    "country rice"
+   ],
+   "food_customs": "Rice is the essential food: a meal without rice is not a meal. Soups and stews (palm butter, cassava leaf, potato greens) are poured over rice and shared. Americo-Liberian families keep a creole table with Southern US touches (jollof, cornbread, sweet potato pie) at holidays; Muslim Mandingo and Vai observe Ramadan.",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/countries/liberia/summaries",
+    "https://minorityrights.org/country/liberia/",
+    "https://www.globalsecurity.org/military/world/liberia/people.htm",
+    "https://ehrafworldcultures.yale.edu/cultures/fd06/summary",
+    "https://www.wikiwand.com/en/articles/Demographics_of_Liberia"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:kpelle",
+   "country_id": "country:LR",
+   "region_in_country": "Central and western Liberia (Bong)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bassa",
+   "country_id": "country:LR",
+   "region_in_country": "Grand Bassa, Monrovia",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:grebo",
+   "country_id": "country:LR",
+   "region_in_country": "Maryland, Grand Kru",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gio",
+   "country_id": "country:LR",
+   "region_in_country": "Nimba",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mano",
+   "country_id": "country:LR",
+   "region_in_country": "Nimba",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kru",
+   "country_id": "country:LR",
+   "region_in_country": "Coast (Sinoe, Grand Kru, Monrovia)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:krahn",
+   "country_id": "country:LR",
+   "region_in_country": "Grand Gedeh",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:vai",
+   "country_id": "country:LR",
+   "region_in_country": "Grand Cape Mount",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mandingo",
+   "country_id": "country:LR",
+   "region_in_country": "Lofa, Nimba, Monrovia",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:americo-liberians",
+   "country_id": "country:LR",
+   "region_in_country": "Monrovia and coastal towns",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:LR",
+   "region_in_country": "Monrovia and commercial towns",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gola",
+   "country_id": "country:LR",
+   "region_in_country": "Western Liberia",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:kissi",
+   "country_id": "country:LR",
+   "region_in_country": "Lofa",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:lorma",
+   "country_id": "country:LR",
+   "region_in_country": "Lofa",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:grebo",
+   "reason": "indigenous people in Liberia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gio",
+   "reason": "indigenous people in Liberia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mano",
+   "reason": "indigenous people in Liberia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kru",
+   "reason": "indigenous people in Liberia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:krahn",
+   "reason": "indigenous people in Liberia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:vai",
+   "reason": "indigenous people in Liberia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mandingo",
+   "reason": "indigenous people in Liberia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:americo-liberians",
+   "reason": "minority people in Liberia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gola",
+   "reason": "indigenous people in Liberia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lorma",
+   "reason": "indigenous people in Liberia"
+  }
+ ]
+}

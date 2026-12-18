@@ -1,0 +1,70 @@
+{
+ "countries": [
+  {
+   "id": "country:LU",
+   "name": "Luxembourg",
+   "region": "Western Europe",
+   "staples": [
+    "pork",
+    "potatoes",
+    "beans",
+    "river fish",
+    "wheat",
+    "wine (Moselle Riesling)"
+   ],
+   "key_flavours": [
+    "smoked pork",
+    "Riesling",
+    "mustard",
+    "leek"
+   ],
+   "food_customs": "Judd mat Gaardebounen (smoked pork collar with broad beans) is the national dish; Gromperekichelcher (potato fritters) are a fair favourite. Shared table culture mixes Luxembourgish, French, German and a large Portuguese community whose cafés and food culture are part of everyday life.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portuguese_in_Luxembourg",
+    "https://statistiques.public.lu/en/publications/series/rp2011/2013/rp11-18-13.html",
+    "https://luxembourg.public.lu/en/society-and-culture/population/demographics.html",
+    "https://en.wikipedia.org/wiki/Luxembourg_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:luxembourgers",
+   "country_id": "country:LU",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:LU",
+   "region_in_country": "Whole country (since 1960s-70s; largest foreign community)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:italians",
+   "country_id": "country:LU",
+   "region_in_country": "Minett (south), Luxembourg City (since early 20th c.)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:cape-verdeans",
+   "country_id": "country:LU",
+   "region_in_country": "Luxembourg City and south",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:luxembourgers",
+   "reason": "majority people in Luxembourg"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "countries": [
+  {
+   "id": "country:KG",
+   "name": "Kyrgyzstan",
+   "region": "Central Asia",
+   "staples": [
+    "mutton and horse meat",
+    "dairy (kymyz, kurut, kaymak)",
+    "wheat (noodles, boorsok, nan)",
+    "rice (plov, south)"
+   ],
+   "key_flavours": [
+    "meat broth",
+    "fermented mare's milk",
+    "onion",
+    "cumin (south)",
+    "vinegar and chilli (Dungan dishes)"
+   ],
+   "food_customs": "Nomadic hospitality centres on the dasturkon spread with boorsok and tea; beshbarmak of boiled meat and noodles is served at celebrations, with the sheep's head honouring elders. Kymyz is drunk in summer pastures (jailoo). Nooruz brings sumolok. The south (Osh, Jalal-Abad) shares Uzbek plov and samsa traditions; Dungan and Uyghur noodle dishes such as ashlyan-fu and laghman are everyday foods.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Demographics_of_Kyrgyzstan",
+    "https://stat.gov.kg/en/opendata/category/312/",
+    "https://worldatlas.com/articles/ethnic-groups-of-kyrgyzstan.html",
+    "https://www.refworld.org/node/106111",
+    "https://globalvoices.org/2024/10/12/the-dungan-gastronomical-footprint-in-central-asia/",
+    "https://eurasianet.org/kyrgyzstan-eats-a-dungan-feast-in-naryn"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:kyrgyz",
+   "country_id": "country:KG",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:uzbeks",
+   "country_id": "country:KG",
+   "region_in_country": "South: Osh, Jalal-Abad, Batken",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:KG",
+   "region_in_country": "Bishkek and Chüy valley",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dungans",
+   "country_id": "country:KG",
+   "region_in_country": "Chüy valley, Issyk-Kul (Karakol)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:uyghurs",
+   "country_id": "country:KG",
+   "region_in_country": "Bishkek, Chüy, Osh",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tajiks",
+   "country_id": "country:KG",
+   "region_in_country": "Batken",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kazakhs",
+   "country_id": "country:KG",
+   "region_in_country": "Chüy and Talas",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turks-meskhetian",
+   "country_id": "country:KG",
+   "region_in_country": "Chüy and Jalal-Abad",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:koryo-saram",
+   "country_id": "country:KG",
+   "region_in_country": "Bishkek and Chüy (deported 1937)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tatars-volga",
+   "country_id": "country:KG",
+   "region_in_country": "Bishkek and towns",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": []
+}

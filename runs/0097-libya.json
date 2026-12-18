@@ -1,0 +1,93 @@
+{
+ "countries": [
+  {
+   "id": "country:LY",
+   "name": "Libya",
+   "region": "North Africa (Maghreb)",
+   "staples": [
+    "wheat and barley (bazeen, couscous, bread)",
+    "pasta (macaroni)",
+    "lamb and camel",
+    "dates",
+    "olive oil",
+    "fish (coast)"
+   ],
+   "key_flavours": [
+    "hararat spice mix",
+    "tomato and chilli",
+    "cumin",
+    "dried mint",
+    "fenugreek"
+   ],
+   "food_customs": "Bazeen (barley dough with stew) and couscous are shared from one dish at family gatherings; Italian-era pasta (mbakbka) is everyday food. Ramadan brings sharba Libiya and dates. Amazigh of the Nafusa Mountains, Tuareg and Tebu of the south keep distinct pastoral and oasis foodways.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Libyan_cuisine",
+    "https://en.wikipedia.org/wiki/Bazin_(bread)",
+    "https://minorityrights.org/country/libya/",
+    "https://minorityrights.org/communities/tebu/",
+    "https://minorityrights.org/communities/tuareg-3/",
+    "https://www.merip.org/2021/04/minorities-in-libya-marginalized-by-the-revolution.md"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:arabs-libyan",
+   "country_id": "country:LY",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:amazigh-nafusi",
+   "country_id": "country:LY",
+   "region_in_country": "Nafusa Mountains (Jebel Nefusa), Zuwara, Ghadames",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tuareg",
+   "country_id": "country:LY",
+   "region_in_country": "Ghat, Ubari (southwest Sahara)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:toubou",
+   "country_id": "country:LY",
+   "region_in_country": "Kufra, Murzuq, Sebha (south)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-libyan",
+   "country_id": "country:LY",
+   "region_in_country": "Historic community (no longer resident); heritage kept in diaspora",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-libyan",
+   "reason": "majority people in Libya",
+   "parent_id": "people:arabs"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:amazigh-nafusi",
+   "reason": "indigenous people in Libya",
+   "parent_id": "people:amazigh"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jews-libyan",
+   "reason": "diaspora people in Libya",
+   "parent_id": "people:jews"
+  }
+ ]
+}

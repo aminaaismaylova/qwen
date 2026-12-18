@@ -1,0 +1,100 @@
+{
+ "countries": [
+  {
+   "id": "country:LB",
+   "name": "Lebanon",
+   "region": "Western Asia (Levant)",
+   "staples": [
+    "wheat (bread, bulgur, freekeh)",
+    "olive oil",
+    "chickpeas and lentils",
+    "vegetables and greens",
+    "lamb",
+    "yogurt (laban, labneh)",
+    "fruit"
+   ],
+   "key_flavours": [
+    "lemon",
+    "garlic",
+    "parsley and mint",
+    "sumac",
+    "za'atar",
+    "pomegranate molasses",
+    "seven spice (baharat)",
+    "orange blossom and rose water"
+   ],
+   "food_customs": "Meals open with mezze shared at the table; kibbeh, tabbouleh and hummus are national pride, with regional specialties (Zahle mezze, Tripoli sweets, Mountain kibbeh). Food is shared across religious communities; Ramadan iftars, Easter ma'amoul and Eid sweets are exchanged between neighbours. Armenian and Palestinian communities brought their own cuisines into everyday Lebanese food.",
+   "sources": [
+    "https://today.lorientlejour.com/article/1413854/how-migration-has-changed-lebanons-food-scene-over-the-past-century-armenian-cuisine-part-1.html",
+    "https://today.lorientlejour.com/article/1413886/how-migration-transformed-lebanons-food-scene-over-the-past-century-palestinian-cuisine-part-2.html",
+    "https://soas.lau.edu.lb/news/2025/07/armenian-women-cuisine-and-resilience-cherishing-the-past-and-bu.php",
+    "https://merip.org/?p=7697",
+    "https://en.wikipedia.org/wiki/Lebanese_cuisine",
+    "https://minorityrights.org/communities/druze-2/",
+    "https://minorityrights.org/communities/alawites/",
+    "https://minorityrights.org/trends2022/lebanon/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:LB",
+   "region_in_country": "Whole country (all religious communities)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:druze",
+   "country_id": "country:LB",
+   "region_in_country": "Chouf, Aley, Hasbaya, Rashaya",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:armenians",
+   "country_id": "country:LB",
+   "region_in_country": "Bourj Hammoud, Anjar, Beirut, Zahle",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:palestinians",
+   "country_id": "country:LB",
+   "region_in_country": "Refugee camps and cities since 1948 (Ain al-Hilweh, Burj al-Barajneh, Nahr al-Bared, Rashidieh)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kurds",
+   "country_id": "country:LB",
+   "region_in_country": "Beirut (Lebanese Kurds, from early 20th c.)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:assyrians",
+   "country_id": "country:LB",
+   "region_in_country": "Beirut, Zahle",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:alawites",
+   "country_id": "country:LB",
+   "region_in_country": "Tripoli (Jabal Mohsen), Akkar",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:alawites",
+   "reason": "minority people in Lebanon"
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "countries": [
+  {
+   "id": "country:LA",
+   "name": "Laos",
+   "region": "Southeast Asia (Mainland)",
+   "staples": [
+    "glutinous (sticky) rice",
+    "river fish",
+    "fresh herbs and greens",
+    "bamboo shoots",
+    "mushrooms and forest foods",
+    "buffalo and pork"
+   ],
+   "key_flavours": [
+    "padaek (fermented fish)",
+    "chilli",
+    "lime",
+    "galangal and lemongrass",
+    "bitterness (bile, bitter herbs)",
+    "toasted rice powder"
+   ],
+   "food_customs": "Sticky rice, steamed and eaten by hand from a basket (tip khao), is the core of every meal, shared from a common tray with jeow dips, larb and soups. Monks receive alms of sticky rice each morning. Baci ceremonies, Boun Pi Mai (Lao New Year) and That Luang festival feature feasts; upland peoples (Khmu, Hmong, Akha and others) have their own rice, forest-food and festival traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Laos",
+    "https://webarchive.archive.unhcr.org/20221020045149mp_/https://www.refworld.org/country,,,,LAO,,4954ce2d23,0.html",
+    "https://www.rainforestcruises.com/guides/lao-people-and-ethnic-groups-of-laos",
+    "https://culturalatlas.sbs.com.au/lao-culture/lao-culture-core-concepts"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:lao",
+   "country_id": "country:LA",
+   "region_in_country": "Mekong lowlands (Lao Loum)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:khmu",
+   "country_id": "country:LA",
+   "region_in_country": "Northern Laos",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hmong",
+   "country_id": "country:LA",
+   "region_in_country": "Northern highlands (Xieng Khouang, Luang Prabang, Houaphanh)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tai-dam",
+   "country_id": "country:LA",
+   "region_in_country": "Houaphanh, Luang Namtha, Vientiane",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tai-daeng",
+   "country_id": "country:LA",
+   "region_in_country": "Houaphanh",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:akha",
+   "country_id": "country:LA",
+   "region_in_country": "Phongsaly, Luang Namtha",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yao",
+   "country_id": "country:LA",
+   "region_in_country": "Northern highlands (Iu Mien)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lahu",
+   "country_id": "country:LA",
+   "region_in_country": "Bokeo, Luang Namtha",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lue",
+   "country_id": "country:LA",
+   "region_in_country": "Luang Namtha, Oudomxay, Phongsaly (Tai Lue)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:katu",
+   "country_id": "country:LA",
+   "region_in_country": "Sekong, Salavan (southern uplands)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:vietnamese",
+   "country_id": "country:LA",
+   "region_in_country": "Vientiane, Pakse, Savannakhet (long-established Viet communities)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:khmu",
+   "reason": "indigenous people in Laos"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hmong",
+   "reason": "indigenous people in Laos"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tai-dam",
+   "reason": "indigenous people in Laos"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tai-daeng",
+   "reason": "indigenous people in Laos"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:akha",
+   "reason": "indigenous people in Laos"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lue",
+   "reason": "indigenous people in Laos"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:katu",
+   "reason": "indigenous people in Laos"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:vietnamese",
+   "reason": "diaspora people in Laos"
+  }
+ ]
+}

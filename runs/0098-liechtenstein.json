@@ -1,0 +1,80 @@
+{
+ "countries": [
+  {
+   "id": "country:LI",
+   "name": "Liechtenstein",
+   "region": "Western Europe (Alps)",
+   "staples": [
+    "cheese",
+    "potatoes",
+    "maize (Ribel)",
+    "wheat flour (Käsknöpfle)",
+    "dairy",
+    "pork and veal"
+   ],
+   "key_flavours": [
+    "mountain cheese",
+    "fried onions",
+    "apple sauce"
+   ],
+   "food_customs": "Käsknöpfle (cheese dumplings with fried onions) and Ribel (fried maize semolina) are the traditional dishes, shared with Vorarlberg and eastern Switzerland. About a third of residents are foreign nationals, mostly Swiss, Austrian and German.",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/countries/liechtenstein/",
+    "https://en.wikipedia.org/wiki/Liechtenstein_cuisine",
+    "https://eurydice.eacea.ec.europa.eu/eurypedia/liechtenstein/population-demographic-situation-languages-and-religions",
+    "https://webarchive.archive.unhcr.org/20160925210240oe_/http://www.refworld.org/docid/4954ce07c.html"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:liechtensteiners",
+   "country_id": "country:LI",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:walser",
+   "country_id": "country:LI",
+   "region_in_country": "Triesenberg",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:swiss",
+   "country_id": "country:LI",
+   "region_in_country": "Whole country",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:austrians",
+   "country_id": "country:LI",
+   "region_in_country": "Whole country",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:liechtensteiners",
+   "reason": "majority people in Liechtenstein",
+   "parent_id": "people:alemanni"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:walser",
+   "reason": "minority people in Liechtenstein"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:swiss",
+   "reason": "diaspora people in Liechtenstein"
+  }
+ ]
+}

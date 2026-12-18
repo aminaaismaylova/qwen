@@ -1140,3 +1140,79 @@ people:bidoon,country:KW,Jahra and Ahmadi (stateless residents; citizenship clai
 people:ajam-kuwaiti,country:KW,Kuwait City (Kuwaitis of Persian origin),minority,general_knowledge
 people:malayalis,country:KW,Whole country (Indian community since 1950s),diaspora,general_knowledge
 people:egyptians,country:KW,Whole country,diaspora,general_knowledge
+people:kyrgyz,country:KG,Whole country,majority,source
+people:uzbeks,country:KG,"South: Osh, Jalal-Abad, Batken",minority,source
+people:russians,country:KG,Bishkek and Chüy valley,minority,source
+people:dungans,country:KG,"Chüy valley, Issyk-Kul (Karakol)",minority,source
+people:uyghurs,country:KG,"Bishkek, Chüy, Osh",minority,source
+people:tajiks,country:KG,Batken,minority,source
+people:kazakhs,country:KG,Chüy and Talas,minority,source
+people:turks-meskhetian,country:KG,Chüy and Jalal-Abad,minority,source
+people:koryo-saram,country:KG,Bishkek and Chüy (deported 1937),minority,general_knowledge
+people:tatars-volga,country:KG,Bishkek and towns,minority,general_knowledge
+people:lao,country:LA,Mekong lowlands (Lao Loum),majority,source
+people:khmu,country:LA,Northern Laos,indigenous,source
+people:hmong,country:LA,"Northern highlands (Xieng Khouang, Luang Prabang, Houaphanh)",indigenous,source
+people:tai-dam,country:LA,"Houaphanh, Luang Namtha, Vientiane",indigenous,source
+people:tai-daeng,country:LA,Houaphanh,indigenous,source
+people:akha,country:LA,"Phongsaly, Luang Namtha",indigenous,source
+people:yao,country:LA,Northern highlands (Iu Mien),indigenous,source
+people:lahu,country:LA,"Bokeo, Luang Namtha",indigenous,source
+people:lue,country:LA,"Luang Namtha, Oudomxay, Phongsaly (Tai Lue)",indigenous,general_knowledge
+people:katu,country:LA,"Sekong, Salavan (southern uplands)",indigenous,general_knowledge
+people:vietnamese,country:LA,"Vientiane, Pakse, Savannakhet (long-established Viet communities)",diaspora,general_knowledge
+people:latvians,country:LV,Whole country,majority,source
+people:latgalians,country:LV,Latgale (east),minority,source
+people:livonians,country:LV,"Livonian Coast (Courland), Riga",indigenous,source
+people:russians,country:LV,"Riga, Daugavpils, Rēzekne, Latgale",minority,source
+people:russians-old-believers,country:LV,Latgale and Riga (Grebenshchikov community),minority,source
+people:belarusians,country:LV,"Riga, Latgale",minority,source
+people:ukrainians,country:LV,Riga,minority,source
+people:poles,country:LV,"Daugavpils, Latgale",minority,source
+people:roma,country:LV,Across Latvia,minority,general_knowledge
+people:lebanese,country:LB,Whole country (all religious communities),majority,source
+people:druze,country:LB,"Chouf, Aley, Hasbaya, Rashaya",minority,source
+people:armenians,country:LB,"Bourj Hammoud, Anjar, Beirut, Zahle",minority,source
+people:palestinians,country:LB,"Refugee camps and cities since 1948 (Ain al-Hilweh, Burj al-Barajneh, Nahr al-Bared, Rashidieh)",minority,source
+people:kurds,country:LB,"Beirut (Lebanese Kurds, from early 20th c.)",minority,source
+people:assyrians,country:LB,"Beirut, Zahle",minority,source
+people:alawites,country:LB,"Tripoli (Jabal Mohsen), Akkar",minority,source
+people:basotho,country:LS,Whole country,majority,source
+people:xhosa,country:LS,Quthing and Qacha's Nek (south),minority,general_knowledge
+people:baphuthi,country:LS,Quthing (south),minority,general_knowledge
+people:kpelle,country:LR,Central and western Liberia (Bong),majority,source
+people:bassa,country:LR,"Grand Bassa, Monrovia",majority,source
+people:grebo,country:LR,"Maryland, Grand Kru",indigenous,source
+people:gio,country:LR,Nimba,indigenous,source
+people:mano,country:LR,Nimba,indigenous,source
+people:kru,country:LR,"Coast (Sinoe, Grand Kru, Monrovia)",indigenous,source
+people:krahn,country:LR,Grand Gedeh,indigenous,source
+people:vai,country:LR,Grand Cape Mount,indigenous,source
+people:mandingo,country:LR,"Lofa, Nimba, Monrovia",indigenous,source
+people:americo-liberians,country:LR,Monrovia and coastal towns,minority,source
+people:lebanese,country:LR,Monrovia and commercial towns,diaspora,source
+people:gola,country:LR,Western Liberia,indigenous,general_knowledge
+people:kissi,country:LR,Lofa,indigenous,general_knowledge
+people:lorma,country:LR,Lofa,indigenous,general_knowledge
+people:arabs-libyan,country:LY,Whole country,majority,source
+people:amazigh-nafusi,country:LY,"Nafusa Mountains (Jebel Nefusa), Zuwara, Ghadames",indigenous,source
+people:tuareg,country:LY,"Ghat, Ubari (southwest Sahara)",indigenous,source
+people:toubou,country:LY,"Kufra, Murzuq, Sebha (south)",indigenous,source
+people:jews-libyan,country:LY,Historic community (no longer resident); heritage kept in diaspora,diaspora,general_knowledge
+people:liechtensteiners,country:LI,Whole country,majority,source
+people:walser,country:LI,Triesenberg,minority,source
+people:swiss,country:LI,Whole country,diaspora,source
+people:austrians,country:LI,Whole country,diaspora,source
+people:lithuanians,country:LT,Whole country,majority,source
+people:samogitians,country:LT,Samogitia (west),minority,general_knowledge
+people:poles,country:LT,"Vilnius region (Šalčininkai, Vilnius district)",minority,source
+people:russians,country:LT,"Vilnius, Klaipėda, Visaginas",minority,source
+people:belarusians,country:LT,Vilnius region,minority,source
+people:ukrainians,country:LT,"Vilnius, Klaipėda",minority,source
+people:tatars-lipka,country:LT,"Vilnius region, Kaunas, Nemėžis",minority,source
+people:karaim,country:LT,"Trakai, Vilnius",minority,source
+people:russians-old-believers,country:LT,Eastern Lithuania,minority,general_knowledge
+people:luxembourgers,country:LU,Whole country,majority,source
+people:portuguese,country:LU,Whole country (since 1960s-70s; largest foreign community),diaspora,source
+people:italians,country:LU,"Minett (south), Luxembourg City (since early 20th c.)",diaspora,general_knowledge
+people:cape-verdeans,country:LU,Luxembourg City and south,diaspora,general_knowledge

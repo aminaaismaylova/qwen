@@ -36,3 +36,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 12 | Indonesia | 29 | 4 | 14% |  |
 | 13 | Iran | 19 | 3 | 16% |  |
 | 14 | Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kazakhstan, Kenya, Kiribati, Kuwait | 107 | 17 | 16% |  |
+| 15 | Kyrgyzstan, Laos, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg | 76 | 16 | 21% | 36% before save; 11 links confirmed by follow-up searches |

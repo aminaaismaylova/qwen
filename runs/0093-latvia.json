@@ -1,0 +1,120 @@
+{
+ "countries": [
+  {
+   "id": "country:LV",
+   "name": "Latvia",
+   "region": "Northern Europe (Baltic)",
+   "staples": [
+    "rye bread",
+    "potatoes",
+    "pork",
+    "dairy (kefir, cottage cheese, sour cream)",
+    "grey peas",
+    "fish (herring, sprats)",
+    "berries and mushrooms"
+   ],
+   "key_flavours": [
+    "caraway",
+    "dill",
+    "smoked",
+    "sour (fermented, rye)",
+    "honey"
+   ],
+   "food_customs": "Midsummer Jāņi is the central food festival with caraway cheese (Jāņu siers), pīrāgi and beer; Christmas brings grey peas with bacon. Foraging for mushrooms and berries is a national pastime. Russian-speaking communities (about a quarter of residents) keep their own cooking; Latgale in the east has distinct traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Demographics_of_Latvia",
+    "https://stat.ee/sites/default/files/2020-08/2011 Population and Housing Censuses in Estonia%2C Latvia and Lithuania.pdf",
+    "https://www.migrationpolicy.org/article/latvia-looks-west-legacy-soviets-remains",
+    "https://en.wikipedia.org/wiki/Latvian_cuisine",
+    "https://en.wikipedia.org/wiki/Latgalians_(modern)",
+    "https://www.onlatvia.com/topics/culture/ethnicities-in-latvia"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:latvians",
+   "country_id": "country:LV",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:latgalians",
+   "country_id": "country:LV",
+   "region_in_country": "Latgale (east)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:livonians",
+   "country_id": "country:LV",
+   "region_in_country": "Livonian Coast (Courland), Riga",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:LV",
+   "region_in_country": "Riga, Daugavpils, Rēzekne, Latgale",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians-old-believers",
+   "country_id": "country:LV",
+   "region_in_country": "Latgale and Riga (Grebenshchikov community)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:belarusians",
+   "country_id": "country:LV",
+   "region_in_country": "Riga, Latgale",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:LV",
+   "region_in_country": "Riga",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:LV",
+   "region_in_country": "Daugavpils, Latgale",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:LV",
+   "region_in_country": "Across Latvia",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:latvians",
+   "reason": "majority people in Latvia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:latgalians",
+   "reason": "minority people in Latvia",
+   "parent_id": "people:latvians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:livonians",
+   "reason": "indigenous people in Latvia"
+  }
+ ]
+}

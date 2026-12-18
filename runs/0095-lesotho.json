@@ -1,0 +1,72 @@
+{
+ "countries": [
+  {
+   "id": "country:LS",
+   "name": "Lesotho",
+   "region": "Southern Africa",
+   "staples": [
+    "maize (papa)",
+    "sorghum",
+    "beans",
+    "wild and cultivated greens (moroho)",
+    "mutton and beef",
+    "milk (sour, maafi)"
+   ],
+   "key_flavours": [
+    "fermented sorghum sourness",
+    "onion",
+    "chilli"
+   ],
+   "food_customs": "Papa with moroho is the everyday meal, eaten once or twice daily. Joala (sorghum beer) and motoho (fermented sorghum porridge) mark gatherings, initiations and funerals, where livestock are slaughtered for shared feasts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Lesotho",
+    "https://reachtheworld.org/lets-talk-about-basotho-food-images-0",
+    "https://tasteatlas.com/papa",
+    "https://www.cia.gov/the-world-factbook/countries/lesotho/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:basotho",
+   "country_id": "country:LS",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:xhosa",
+   "country_id": "country:LS",
+   "region_in_country": "Quthing and Qacha's Nek (south)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:baphuthi",
+   "country_id": "country:LS",
+   "region_in_country": "Quthing (south)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:basotho",
+   "reason": "majority people in Lesotho"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:xhosa",
+   "reason": "minority people in Lesotho"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:baphuthi",
+   "reason": "minority people in Lesotho"
+  }
+ ]
+}

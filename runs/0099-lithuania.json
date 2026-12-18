@@ -1,0 +1,115 @@
+{
+ "countries": [
+  {
+   "id": "country:LT",
+   "name": "Lithuania",
+   "region": "Northern Europe (Baltic)",
+   "staples": [
+    "potatoes",
+    "rye bread",
+    "pork",
+    "dairy (curd cheese, sour cream, kefir)",
+    "beets",
+    "mushrooms and berries"
+   ],
+   "key_flavours": [
+    "dill",
+    "caraway",
+    "sour cream",
+    "smoked",
+    "fermented"
+   ],
+   "food_customs": "Potato dishes (cepelinai, kugelis) and cold beet soup (šaltibarščiai) are national favourites. Kūčios on Christmas Eve is a twelve-dish meatless supper. Poles of the Vilnius region, Russians, Belarusians, Lipka Tatars and Karaim (kibinai pastries of Trakai) have long-rooted food traditions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_minorities_in_Lithuania",
+    "https://www.bpb.de/themen/migration-integration/laenderprofile/english-version-country-profiles/northerneurope/58435/integration-of-foreigners-and-ethnic-minorities",
+    "https://en.wikipedia.org/wiki/Tatars_in_Lithuania",
+    "https://en.wikipedia.org/wiki/Lipka_Tatars",
+    "https://en.wikipedia.org/wiki/Lithuanian_cuisine",
+    "https://kpd.lrv.lt/en/news/karaim-community-in-lithuania-rich-history-cultural-heritage-and-safeguarded-traditions/",
+    "https://en.wikipedia.org/wiki/Kibinai"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:lithuanians",
+   "country_id": "country:LT",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:samogitians",
+   "country_id": "country:LT",
+   "region_in_country": "Samogitia (west)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:LT",
+   "region_in_country": "Vilnius region (Šalčininkai, Vilnius district)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians",
+   "country_id": "country:LT",
+   "region_in_country": "Vilnius, Klaipėda, Visaginas",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:belarusians",
+   "country_id": "country:LT",
+   "region_in_country": "Vilnius region",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:LT",
+   "region_in_country": "Vilnius, Klaipėda",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tatars-lipka",
+   "country_id": "country:LT",
+   "region_in_country": "Vilnius region, Kaunas, Nemėžis",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:karaim",
+   "country_id": "country:LT",
+   "region_in_country": "Trakai, Vilnius",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:russians-old-believers",
+   "country_id": "country:LT",
+   "region_in_country": "Eastern Lithuania",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:samogitians",
+   "reason": "minority people in Lithuania",
+   "parent_id": "people:lithuanians"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:karaim",
+   "reason": "minority people in Lithuania"
+  }
+ ]
+}
