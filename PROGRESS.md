@@ -32,6 +32,8 @@ One row per batch. Links = people_country rows for those countries (current valu
 - Morocco / Western Sahara: Sahrawis are linked under country:MA with region "Western Sahara (non-self-governing territory per UN; administered by Morocco, claimed by SADR)" and southern Morocco proper. There is no separate country row.
 - Myanmar: Rohingya are linked as indigenous with the note "citizenship and recognition denied by the state; most displaced to Bangladesh since 2017".
 - Montenegro: Montenegrins and Serbs are linked separately as self-identified groups with no shared parent.
+- Rwanda: one people:banyarwanda (all Kinyarwanda speakers) as majority, with no Hutu/Tutsi split, plus people:twa (Batwa) as indigenous.
+- Russia/Ukraine: Crimea and the Russian-occupied Ukrainian regions stay out of country:RU. Crimea's peoples are linked at country:UA with "Crimea (annexed by Russia in 2014; internationally recognised as part of Ukraine)".
 
 ## Batch log (continued)
 
@@ -51,3 +53,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 19 | Nigeria | 23 | 0 | 0% | 26% at save; 6 links confirmed by follow-up search (fix-07) |
 | 20 | Pakistan | 21 | 2 | 10% |  |
 | 21 | Netherlands, New Zealand, Nicaragua, Niger, North Korea, North Macedonia, Norway, Oman, Palau, Panama | 86 | 14 | 16% |  |
+| 22 | Papua New Guinea, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Kitts and Nevis | 89 | 13 | 15% |  |

@@ -1,0 +1,138 @@
+{
+ "countries": [
+  {
+   "id": "country:PL",
+   "name": "Poland",
+   "region": "Central Europe",
+   "staples": [
+    "rye and wheat bread",
+    "potatoes",
+    "cabbage (kapusta, bigos)",
+    "pork",
+    "beets",
+    "mushrooms and dairy (twaróg)"
+   ],
+   "key_flavours": [
+    "dill",
+    "marjoram",
+    "caraway",
+    "sourness (żurek, fermented cabbage, pickles)",
+    "smoked flavours"
+   ],
+   "food_customs": "Pierogi, bigos, żurek and rosół are everyday and festive foods; Wigilia (Christmas Eve) has twelve meatless dishes with carp and barszcz, and Easter baskets (święconka) are blessed in church. Regional cuisines are strong (Silesian kluski and roulade, Kashubian fish, Podhale oscypek). Minority traditions include Lipka Tatar pastries, Lemko and Ukrainian dishes and Jewish heritage foods.",
+   "sources": [
+    "https://notesfrompoland.com/2023/04/13/new-census-data-reveal-changes-in-polands-ethnic-and-linguistic-makeup/",
+    "https://en.wikipedia.org/wiki/2021_Polish_census",
+    "https://eurydice.eacea.ec.europa.eu/national-education-systems/poland/population-demographic-situation-languages-and-religions",
+    "https://rm.coe.int/5th-sr-poland-en/1680aa76b1",
+    "https://en.wikipedia.org/wiki/Polish_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:poles",
+   "country_id": "country:PL",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:silesians",
+   "country_id": "country:PL",
+   "region_in_country": "Upper Silesia (Silesian and Opole voivodeships)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kashubians",
+   "country_id": "country:PL",
+   "region_in_country": "Pomerania (around Gdańsk, Kartuzy, Kościerzyna)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans",
+   "country_id": "country:PL",
+   "region_in_country": "Opole Silesia",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:PL",
+   "region_in_country": "Warmia-Masuria, Podlasie, West Pomerania",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:belarusians",
+   "country_id": "country:PL",
+   "region_in_country": "Podlasie (Białystok, Hajnówka)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lemkos",
+   "country_id": "country:PL",
+   "region_in_country": "Lower Silesia, Lubusz and the Lemko region (Beskid Niski)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tatars-lipka",
+   "country_id": "country:PL",
+   "region_in_country": "Podlasie (Kruszyniany, Bohoniki)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:PL",
+   "region_in_country": "Across the country (Polska Roma, Bergitka Roma and others)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lithuanians",
+   "country_id": "country:PL",
+   "region_in_country": "Sejny and Puńsk (Podlasie)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:PL",
+   "region_in_country": "Warsaw, Kraków",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:vietnamese",
+   "country_id": "country:PL",
+   "region_in_country": "Warsaw (since the 1980s–90s)",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:silesians",
+   "reason": "indigenous people in Poland"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kashubians",
+   "reason": "indigenous people in Poland"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lemkos",
+   "reason": "minority people in Poland"
+  }
+ ]
+}

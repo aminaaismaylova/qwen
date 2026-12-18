@@ -1,0 +1,146 @@
+{
+ "countries": [
+  {
+   "id": "country:PE",
+   "name": "Peru",
+   "region": "South America (Andes)",
+   "staples": [
+    "potatoes (thousands of varieties)",
+    "maize",
+    "quinoa and kiwicha",
+    "fish and seafood",
+    "rice",
+    "cassava and plantain (Amazon)"
+   ],
+   "key_flavours": [
+    "ají amarillo and rocoto",
+    "lime",
+    "huacatay",
+    "soy and ginger (chifa, Nikkei)",
+    "cumin and garlic"
+   ],
+   "food_customs": "Peruvian food draws on Andean, coastal, Amazonian, Spanish, African, Chinese and Japanese traditions: ceviche on the coast, pachamanca and cuy in the Andes, juane and tacacho in the Amazon, lomo saltado and arroz chaufa from chifa, Nikkei tiradito. Pachamanca and Inti Raymi foods honour the earth; anticuchos and turrón de Doña Pepa are part of October's Señor de los Milagros.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2017_Peruvian_census",
+    "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1642/cap03_01.pdf",
+    "https://www.scmp.com/postmag/culture/article/3324460/meet-chinese-peruvian-families-behind-south-american-countrys-chifa-restaurants",
+    "https://www.theculturetrip.com/south-america/peru/articles/nikkei-the-japanese-peruvian-culinary-sensation",
+    "https://seasonedtraveller.com/stories/peruvian-food-fascinating-migrant-history",
+    "https://en.wikipedia.org/wiki/Peruvian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:peruvians-mestizo",
+   "country_id": "country:PE",
+   "region_in_country": "Whole country, esp. coast and cities",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:quechua",
+   "country_id": "country:PE",
+   "region_in_country": "Andean highlands (Cusco, Ayacucho, Apurímac, Huancavelica, Puno)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:aymara",
+   "country_id": "country:PE",
+   "region_in_country": "Puno (Lake Titicaca)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ashaninka",
+   "country_id": "country:PE",
+   "region_in_country": "Central Amazon (Junín, Pasco, Ucayali)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:awajun",
+   "country_id": "country:PE",
+   "region_in_country": "Amazonas and Cajamarca (Marañón)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:shipibo-conibo",
+   "country_id": "country:PE",
+   "region_in_country": "Ucayali river (Pucallpa) and Lima (Cantagallo)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tikuna",
+   "country_id": "country:PE",
+   "region_in_country": "Loreto (Amazon border area)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:afro-peruvians",
+   "country_id": "country:PE",
+   "region_in_country": "Coast: Lima, Chincha (El Carmen), Ica, Piura",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-peruvians",
+   "country_id": "country:PE",
+   "region_in_country": "Lima (Barrio Chino) and coast (tusán community)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nikkei-peruvians",
+   "country_id": "country:PE",
+   "region_in_country": "Lima (Nikkei community)",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:peruvians-mestizo",
+   "reason": "majority people in Peru",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ashaninka",
+   "reason": "indigenous people in Peru"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:awajun",
+   "reason": "indigenous people in Peru"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:shipibo-conibo",
+   "reason": "indigenous people in Peru"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-peruvians",
+   "reason": "minority people in Peru"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-peruvians",
+   "reason": "diaspora people in Peru"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nikkei-peruvians",
+   "reason": "diaspora people in Peru"
+  }
+ ]
+}

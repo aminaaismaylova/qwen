@@ -1,0 +1,209 @@
+{
+ "countries": [
+  {
+   "id": "country:PH",
+   "name": "Philippines",
+   "region": "South-East Asia",
+   "staples": [
+    "rice",
+    "fish and seafood",
+    "pork and chicken",
+    "coconut",
+    "vinegar",
+    "bananas and root crops"
+   ],
+   "key_flavours": [
+    "vinegar and soy (adobo)",
+    "patis and bagoong",
+    "calamansi",
+    "garlic",
+    "coconut milk (Bicol, Mindanao)",
+    "palapa and turmeric (Maranao)"
+   ],
+   "food_customs": "Rice is part of every meal and sharing food (salo-salo, boodle fights) is central to hospitality. Adobo, sinigang and lechon are shared nationally, with strong regional cuisines: Ilocano pinakbet, Kapampangan sisig, Bicolano laing, Cebuano lechon. Muslim Mindanao (Bangsamoro) follows halal traditions with palapa-spiced dishes. Fiestas, Christmas (Noche Buena) and Eid are key food occasions.",
+   "sources": [
+    "https://psa.gov.ph/statistics/population-and-housing/node/1684059978",
+    "https://psa.gov.ph/system/files/phcd/PR%20on%20Ethnicity.pdf",
+    "https://en.wikipedia.org/wiki/Demographics_of_the_Philippines",
+    "https://en.wikipedia.org/wiki/Filipino_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:tagalogs",
+   "country_id": "country:PH",
+   "region_in_country": "Metro Manila, Central and Southern Luzon",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cebuanos",
+   "country_id": "country:PH",
+   "region_in_country": "Cebu, Bohol, Negros Oriental, much of Mindanao",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ilocanos",
+   "country_id": "country:PH",
+   "region_in_country": "Ilocos, Cagayan Valley, northern Luzon",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hiligaynon",
+   "country_id": "country:PH",
+   "region_in_country": "Panay, Negros Occidental, Soccsksargen",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bicolanos",
+   "country_id": "country:PH",
+   "region_in_country": "Bicol Region",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:waray",
+   "country_id": "country:PH",
+   "region_in_country": "Samar and Leyte",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kapampangans",
+   "country_id": "country:PH",
+   "region_in_country": "Pampanga and Tarlac",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:pangasinenses",
+   "country_id": "country:PH",
+   "region_in_country": "Pangasinan",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maranao",
+   "country_id": "country:PH",
+   "region_in_country": "Lanao del Sur and Lanao del Norte (Bangsamoro)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:maguindanao",
+   "country_id": "country:PH",
+   "region_in_country": "Maguindanao provinces (Bangsamoro)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tausug",
+   "country_id": "country:PH",
+   "region_in_country": "Sulu archipelago and Zamboanga",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:igorot",
+   "country_id": "country:PH",
+   "region_in_country": "Cordillera (Ifugao, Kankanaey, Ibaloi, Bontoc and others)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lumad",
+   "country_id": "country:PH",
+   "region_in_country": "Mindanao uplands (non-Muslim Indigenous peoples of Mindanao)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:chinese-filipinos",
+   "country_id": "country:PH",
+   "region_in_country": "Manila (Binondo) and cities nationwide",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:tagalogs",
+   "reason": "majority people in Philippines"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:cebuanos",
+   "reason": "majority people in Philippines"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ilocanos",
+   "reason": "majority people in Philippines"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:hiligaynon",
+   "reason": "majority people in Philippines"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bicolanos",
+   "reason": "majority people in Philippines"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:waray",
+   "reason": "majority people in Philippines"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kapampangans",
+   "reason": "majority people in Philippines"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:pangasinenses",
+   "reason": "majority people in Philippines"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maranao",
+   "reason": "indigenous people in Philippines"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:maguindanao",
+   "reason": "indigenous people in Philippines"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tausug",
+   "reason": "indigenous people in Philippines"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:igorot",
+   "reason": "indigenous people in Philippines",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lumad",
+   "reason": "indigenous people in Philippines",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-filipinos",
+   "reason": "diaspora people in Philippines"
+  }
+ ]
+}

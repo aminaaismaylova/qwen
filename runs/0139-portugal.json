@@ -1,0 +1,116 @@
+{
+ "countries": [
+  {
+   "id": "country:PT",
+   "name": "Portugal",
+   "region": "Southern Europe (Iberia)",
+   "staples": [
+    "bacalhau (salt cod)",
+    "sardines and seafood",
+    "bread (broa, pão)",
+    "potatoes",
+    "olive oil",
+    "pork and enchidos"
+   ],
+   "key_flavours": [
+    "garlic",
+    "olive oil",
+    "coriander (Alentejo)",
+    "piri-piri",
+    "bay leaf",
+    "cinnamon (sweets)"
+   ],
+   "food_customs": "Bacalhau is cooked in hundreds of ways, central to Christmas Eve (consoada); sardines grill at the June Santos Populares. Convent sweets (pastéis de nata, ovos moles) come from monastic tradition. Regional cuisines differ (Minho caldo verde, Alentejo açorda, Trás-os-Montes alheira, a Jewish-origin sausage). Cape Verdean cachupa and Brazilian and Goan dishes are part of Lisbon's food life.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20230517222130mp_/https://www.refworld.org/country,,,COUNTRYPROF,PRT,,4954ce041c,0.html",
+    "https://portugaldecoded.substack.com/p/ethnic-minorities-face-greater-challenges",
+    "https://en.wikipedia.org/wiki/Immigration_to_Portugal",
+    "https://en.wikipedia.org/wiki/Portuguese_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:PT",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mirandese",
+   "country_id": "country:PT",
+   "region_in_country": "Miranda do Douro (Trás-os-Montes)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:PT",
+   "region_in_country": "Across the country, esp. Alentejo and Algarve (ciganos)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:cape-verdeans",
+   "country_id": "country:PT",
+   "region_in_country": "Lisbon metropolitan area (Amadora, Cova da Moura)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:angolans",
+   "country_id": "country:PT",
+   "region_in_country": "Lisbon metropolitan area",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:brazilians",
+   "country_id": "country:PT",
+   "region_in_country": "Lisbon, Porto and across the country",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:goans",
+   "country_id": "country:PT",
+   "region_in_country": "Lisbon",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:guineans-bissau",
+   "country_id": "country:PT",
+   "region_in_country": "Lisbon metropolitan area",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:mirandese",
+   "reason": "minority people in Portugal"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:angolans",
+   "reason": "diaspora people in Portugal",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:goans",
+   "reason": "diaspora people in Portugal"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:guineans-bissau",
+   "reason": "diaspora people in Portugal"
+  }
+ ]
+}

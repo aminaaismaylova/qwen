@@ -1553,3 +1553,92 @@ people:bribri,country:PA,Bocas del Toro (Sixaola),indigenous,source
 people:afro-antillean-panamanians,country:PA,"Colón, Bocas del Toro, Río Abajo (Panama City)",minority,source
 people:afro-colonial-panamanians,country:PA,"Darién, Colón coast (Congo tradition)",minority,general_knowledge
 people:chinese-panamanians,country:PA,"Panama City, Colón",diaspora,source
+people:png-highlanders,country:PG,"Highlands provinces (Western Highlands, Enga, Chimbu, Eastern and Southern Highlands, Hela, Jiwaka)",indigenous,source
+people:sepik-peoples,country:PG,East Sepik and Sandaun (Sepik river basin),indigenous,source
+people:motu-koita,country:PG,Port Moresby and Central Province (Hiri trade tradition),indigenous,source
+people:tolai,country:PG,"Gazelle Peninsula, East New Britain",indigenous,source
+people:bougainvilleans,country:PG,Autonomous Region of Bougainville,indigenous,source
+people:papuan-gulf-peoples,country:PG,Gulf Province,indigenous,general_knowledge
+people:trobriand-islanders,country:PG,"Trobriand Islands, Milne Bay",indigenous,general_knowledge
+people:manus-islanders,country:PG,Manus Province,indigenous,general_knowledge
+people:chinese-papua-new-guineans,country:PG,"Port Moresby, Lae (Chinatown), Rabaul, Mount Hagen",diaspora,source
+people:paraguayans,country:PY,"Whole country (mestizo, Guaraní-speaking majority)",majority,source
+people:guarani,country:PY,"Eastern Paraguay (Avá Guaraní, Mbyá, Paĩ Tavyterã communities)",indigenous,source
+people:enxet,country:PY,Presidente Hayes (Chaco),indigenous,source
+people:nivacle,country:PY,Boquerón and Presidente Hayes (Chaco),indigenous,source
+people:ayoreo,country:PY,"Northern Chaco (Alto Paraguay, Boquerón)",indigenous,source
+people:mennonites-low-german,country:PY,"Chaco colonies (Filadelfia, Loma Plata, Neuland) and eastern colonies",minority,source
+people:brazilians,country:PY,"Alto Paraná, Canindeyú, Itapúa (brasiguayos)",diaspora,source
+people:nikkei-paraguayans,country:PY,"Itapúa (La Paz, Pirapó) and Asunción",diaspora,source
+people:koreans,country:PY,Asunción,diaspora,source
+people:lebanese,country:PY,Ciudad del Este and Asunción,diaspora,source
+people:syrians,country:PY,Asunción,diaspora,general_knowledge
+people:peruvians-mestizo,country:PE,"Whole country, esp. coast and cities",majority,source
+people:quechua,country:PE,"Andean highlands (Cusco, Ayacucho, Apurímac, Huancavelica, Puno)",indigenous,source
+people:aymara,country:PE,Puno (Lake Titicaca),indigenous,source
+people:ashaninka,country:PE,"Central Amazon (Junín, Pasco, Ucayali)",indigenous,general_knowledge
+people:awajun,country:PE,Amazonas and Cajamarca (Marañón),indigenous,source
+people:shipibo-conibo,country:PE,Ucayali river (Pucallpa) and Lima (Cantagallo),indigenous,source
+people:tikuna,country:PE,Loreto (Amazon border area),indigenous,general_knowledge
+people:afro-peruvians,country:PE,"Coast: Lima, Chincha (El Carmen), Ica, Piura",minority,source
+people:chinese-peruvians,country:PE,Lima (Barrio Chino) and coast (tusán community),diaspora,source
+people:nikkei-peruvians,country:PE,Lima (Nikkei community),diaspora,source
+people:tagalogs,country:PH,"Metro Manila, Central and Southern Luzon",majority,source
+people:cebuanos,country:PH,"Cebu, Bohol, Negros Oriental, much of Mindanao",majority,source
+people:ilocanos,country:PH,"Ilocos, Cagayan Valley, northern Luzon",majority,source
+people:hiligaynon,country:PH,"Panay, Negros Occidental, Soccsksargen",majority,source
+people:bicolanos,country:PH,Bicol Region,majority,source
+people:waray,country:PH,Samar and Leyte,majority,source
+people:kapampangans,country:PH,Pampanga and Tarlac,majority,source
+people:pangasinenses,country:PH,Pangasinan,majority,source
+people:maranao,country:PH,Lanao del Sur and Lanao del Norte (Bangsamoro),indigenous,source
+people:maguindanao,country:PH,Maguindanao provinces (Bangsamoro),indigenous,source
+people:tausug,country:PH,Sulu archipelago and Zamboanga,indigenous,source
+people:igorot,country:PH,"Cordillera (Ifugao, Kankanaey, Ibaloi, Bontoc and others)",indigenous,source
+people:lumad,country:PH,Mindanao uplands (non-Muslim Indigenous peoples of Mindanao),indigenous,source
+people:chinese-filipinos,country:PH,Manila (Binondo) and cities nationwide,diaspora,source
+people:poles,country:PL,Whole country,majority,source
+people:silesians,country:PL,Upper Silesia (Silesian and Opole voivodeships),indigenous,source
+people:kashubians,country:PL,"Pomerania (around Gdańsk, Kartuzy, Kościerzyna)",indigenous,source
+people:germans,country:PL,Opole Silesia,minority,source
+people:ukrainians,country:PL,"Warmia-Masuria, Podlasie, West Pomerania",minority,source
+people:belarusians,country:PL,"Podlasie (Białystok, Hajnówka)",minority,source
+people:lemkos,country:PL,"Lower Silesia, Lubusz and the Lemko region (Beskid Niski)",minority,source
+people:tatars-lipka,country:PL,"Podlasie (Kruszyniany, Bohoniki)",minority,source
+people:roma,country:PL,"Across the country (Polska Roma, Bergitka Roma and others)",minority,source
+people:lithuanians,country:PL,Sejny and Puńsk (Podlasie),minority,source
+people:jews-ashkenazi,country:PL,"Warsaw, Kraków",minority,source
+people:vietnamese,country:PL,Warsaw (since the 1980s–90s),diaspora,general_knowledge
+people:portuguese,country:PT,Whole country,majority,source
+people:mirandese,country:PT,Miranda do Douro (Trás-os-Montes),minority,general_knowledge
+people:roma,country:PT,"Across the country, esp. Alentejo and Algarve (ciganos)",minority,source
+people:cape-verdeans,country:PT,"Lisbon metropolitan area (Amadora, Cova da Moura)",diaspora,source
+people:angolans,country:PT,Lisbon metropolitan area,diaspora,source
+people:brazilians,country:PT,"Lisbon, Porto and across the country",diaspora,source
+people:goans,country:PT,Lisbon,diaspora,general_knowledge
+people:guineans-bissau,country:PT,Lisbon metropolitan area,diaspora,source
+people:arabs-qatari,country:QA,Whole country (Bedouin and Hadar families),majority,source
+people:afro-arabs-gulf,country:QA,Doha and coastal towns,minority,source
+people:huwala,country:QA,Doha and coastal towns,minority,general_knowledge
+people:ajam-gulf,country:QA,Doha (Persian-origin Qataris),minority,general_knowledge
+people:malayalis,country:QA,Doha (since the 1970s oil era),diaspora,source
+people:baloch,country:QA,Doha,minority,general_knowledge
+people:romanians,country:RO,Whole country,majority,source
+people:hungarians,country:RO,"Transylvania (Cluj, Bihor, Mureș, Satu Mare)",minority,source
+people:szekelys,country:RO,"Harghita, Covasna, eastern Mureș (Székely Land)",minority,source
+people:csango,country:RO,Bacău county (Moldavia),minority,source
+people:roma,country:RO,Across the country,minority,source
+people:ukrainians,country:RO,"Maramureș, Suceava, Danube Delta",minority,source
+people:germans-transylvanian-saxon,country:RO,"Transylvania (Sibiu, Brașov, Mediaș)",minority,source
+people:germans-danube-swabian,country:RO,"Banat (Timiș, Arad) and Satu Mare",minority,source
+people:lipovans,country:RO,Danube Delta (Tulcea) and Dobruja,minority,source
+people:turks,country:RO,"Dobruja (Constanța, Tulcea)",minority,source
+people:tatars-crimean,country:RO,"Dobruja (Constanța, Medgidia)",minority,source
+people:serbs,country:RO,"Banat (Timiș, Caraș-Severin)",minority,source
+people:aromanians,country:RO,Dobruja,minority,general_knowledge
+people:banyarwanda,country:RW,Whole country (all Kinyarwanda speakers; no ethnic breakdown recorded by the state),majority,source
+people:twa,country:RW,Across the country (Batwa; recognised by the state as a 'historically marginalised people'),indigenous,source
+people:afro-kittitians-nevisians,country:KN,Whole federation,majority,source
+people:indo-kittitians,country:KN,St Kitts,minority,source
+people:portuguese-caribbean,country:KN,St Kitts (Madeiran-origin),minority,source
+people:lebanese,country:KN,Basseterre (merchant families),minority,source

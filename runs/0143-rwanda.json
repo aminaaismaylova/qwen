@@ -1,0 +1,50 @@
+{
+ "countries": [
+  {
+   "id": "country:RW",
+   "name": "Rwanda",
+   "region": "East Africa (Great Lakes)",
+   "staples": [
+    "beans",
+    "plantain (ibitoke) and banana",
+    "sweet potatoes and cassava",
+    "sorghum",
+    "milk",
+    "maize and peas"
+   ],
+   "key_flavours": [
+    "pili-pili (chilli)",
+    "onion and tomato",
+    "cassava leaves (isombe)",
+    "groundnut paste"
+   ],
+   "food_customs": "Beans, plantain, sweet potatoes and cassava leaves (isombe) are the everyday diet; milk has deep cultural value and sharing it is a sign of friendship. Brochettes and banana beer (urwagwa) and sorghum beer (ikigage) are shared at weddings, community meetings and Umuganura, the national harvest festival. Rwanda's official policy (Ndi Umunyarwanda) emphasises a single Rwandan identity.",
+   "sources": [
+    "https://minorityrights.org/communities/twa-2/",
+    "https://www.refworld.org/node/87220",
+    "https://www.ecoi.net/en/file/local/2126842/INT_CCPR_ICS_RWA_63027_E.pdf",
+    "https://en.wikipedia.org/wiki/Rwandan_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:banyarwanda",
+   "country_id": "country:RW",
+   "region_in_country": "Whole country (all Kinyarwanda speakers; no ethnic breakdown recorded by the state)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:twa",
+   "country_id": "country:RW",
+   "region_in_country": "Across the country (Batwa; recognised by the state as a 'historically marginalised people')",
+   "type": "indigenous",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": []
+}

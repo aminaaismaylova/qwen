@@ -1,0 +1,94 @@
+{
+ "countries": [
+  {
+   "id": "country:QA",
+   "name": "Qatar",
+   "region": "Western Asia (Arabian Peninsula)",
+   "staples": [
+    "rice",
+    "lamb and camel",
+    "dates",
+    "fish (hamour)",
+    "wheat (harees, regag)",
+    "dairy (laban)"
+   ],
+   "key_flavours": [
+    "bezar spice mix",
+    "loomi (dried lime)",
+    "saffron and cardamom",
+    "rosewater"
+   ],
+   "food_customs": "Machboos (spiced rice with meat or fish), harees and thareed are central, especially during Ramadan and Eid; Arabic coffee (gahwa) with dates is the core of hospitality in the majlis. Garangao in mid-Ramadan brings sweets and nuts for children. The large South Asian, Filipino and other resident communities have shaped everyday eating, though most are recent migrant workers.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Demographics_of_Qatar",
+    "https://webarchive.archive.unhcr.org/20230530210307oe_/https://www.refworld.org/docid/4954ce4a23.html",
+    "https://minorityrights.org/trends2022/qatar/",
+    "https://en.wikipedia.org/wiki/Qatari_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:arabs-qatari",
+   "country_id": "country:QA",
+   "region_in_country": "Whole country (Bedouin and Hadar families)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:afro-arabs-gulf",
+   "country_id": "country:QA",
+   "region_in_country": "Doha and coastal towns",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:huwala",
+   "country_id": "country:QA",
+   "region_in_country": "Doha and coastal towns",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:ajam-gulf",
+   "country_id": "country:QA",
+   "region_in_country": "Doha (Persian-origin Qataris)",
+   "type": "minority",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:malayalis",
+   "country_id": "country:QA",
+   "region_in_country": "Doha (since the 1970s oil era)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:baloch",
+   "country_id": "country:QA",
+   "region_in_country": "Doha",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:arabs-qatari",
+   "reason": "majority people in Qatar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-arabs-gulf",
+   "reason": "minority people in Qatar"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ajam-gulf",
+   "reason": "minority people in Qatar"
+  }
+ ]
+}

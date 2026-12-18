@@ -1,0 +1,80 @@
+{
+ "countries": [
+  {
+   "id": "country:KN",
+   "name": "Saint Kitts and Nevis",
+   "region": "Caribbean (Lesser Antilles)",
+   "staples": [
+    "rice and peas",
+    "saltfish",
+    "goat and seafood",
+    "breadfruit",
+    "coconut and sugar",
+    "sweet potato"
+   ],
+   "key_flavours": [
+    "Scotch bonnet",
+    "thyme and chives",
+    "coconut",
+    "lime"
+   ],
+   "food_customs": "Stewed saltfish with spicy plantains, coconut dumplings and breadfruit is the national dish; goat water (goat stew) is served at fêtes, Carnival (Christmas–New Year) and Culturama on Nevis. Sugar heritage shapes sweets and drinks.",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/countries/saint-kitts-and-nevis/summaries",
+    "https://en.wikipedia.org/wiki/Demographics_of_Saint_Kitts_and_Nevis",
+    "https://en.wikipedia.org/wiki/Culture_of_Saint_Kitts_and_Nevis",
+    "https://www.internationalcuisine.com/about-food-and-culture-of-the-saints/"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:afro-kittitians-nevisians",
+   "country_id": "country:KN",
+   "region_in_country": "Whole federation",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:indo-kittitians",
+   "country_id": "country:KN",
+   "region_in_country": "St Kitts",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:portuguese-caribbean",
+   "country_id": "country:KN",
+   "region_in_country": "St Kitts (Madeiran-origin)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:KN",
+   "region_in_country": "Basseterre (merchant families)",
+   "type": "minority",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:afro-kittitians-nevisians",
+   "reason": "majority people in Saint Kitts and Nevis"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:indo-kittitians",
+   "reason": "minority people in Saint Kitts and Nevis"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:portuguese-caribbean",
+   "reason": "minority people in Saint Kitts and Nevis"
+  }
+ ]
+}

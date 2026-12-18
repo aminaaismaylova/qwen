@@ -1,0 +1,149 @@
+{
+ "countries": [
+  {
+   "id": "country:RO",
+   "name": "Romania",
+   "region": "South-Eastern Europe",
+   "staples": [
+    "maize (mămăligă)",
+    "pork",
+    "wheat (bread, cozonac)",
+    "cabbage (sarmale)",
+    "dairy (brânză, smântână)",
+    "vegetables and plums (țuică)"
+   ],
+   "key_flavours": [
+    "dill and lovage",
+    "garlic (mujdei)",
+    "sour (borș)",
+    "smoked meat",
+    "paprika (Hungarian areas)"
+   ],
+   "food_customs": "Sarmale, mămăligă with brânză and smântână, ciorbă and mici are everyday and festive foods; the pig sacrifice (Ignat) and Christmas, Easter (lamb, cozonac, pască) and funeral pomană with coliva structure the food year. Hungarian (gulyás, kürtőskalács), Saxon and Swabian (German baking), Lipovan (Danube fish), Turkish and Tatar (Dobruja börek) traditions add strong regional layers.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Minorities_in_Romania",
+    "https://studia.reviste.ubbcluj.ro/index.php/subbgeographia/article/view/9437",
+    "https://eurydice.eacea.ec.europa.eu/national-education-systems/romania/population-demographic-situation-languages-and-religions",
+    "https://en.wikipedia.org/wiki/Romanian_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:romanians",
+   "country_id": "country:RO",
+   "region_in_country": "Whole country",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:hungarians",
+   "country_id": "country:RO",
+   "region_in_country": "Transylvania (Cluj, Bihor, Mureș, Satu Mare)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:szekelys",
+   "country_id": "country:RO",
+   "region_in_country": "Harghita, Covasna, eastern Mureș (Székely Land)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:csango",
+   "country_id": "country:RO",
+   "region_in_country": "Bacău county (Moldavia)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:roma",
+   "country_id": "country:RO",
+   "region_in_country": "Across the country",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:RO",
+   "region_in_country": "Maramureș, Suceava, Danube Delta",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans-transylvanian-saxon",
+   "country_id": "country:RO",
+   "region_in_country": "Transylvania (Sibiu, Brașov, Mediaș)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:germans-danube-swabian",
+   "country_id": "country:RO",
+   "region_in_country": "Banat (Timiș, Arad) and Satu Mare",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lipovans",
+   "country_id": "country:RO",
+   "region_in_country": "Danube Delta (Tulcea) and Dobruja",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:turks",
+   "country_id": "country:RO",
+   "region_in_country": "Dobruja (Constanța, Tulcea)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tatars-crimean",
+   "country_id": "country:RO",
+   "region_in_country": "Dobruja (Constanța, Medgidia)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:serbs",
+   "country_id": "country:RO",
+   "region_in_country": "Banat (Timiș, Caraș-Severin)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:aromanians",
+   "country_id": "country:RO",
+   "region_in_country": "Dobruja",
+   "type": "minority",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:szekelys",
+   "reason": "minority people in Romania"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:csango",
+   "reason": "minority people in Romania"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:germans-transylvanian-saxon",
+   "reason": "minority people in Romania"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:lipovans",
+   "reason": "minority people in Romania"
+  }
+ ]
+}

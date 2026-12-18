@@ -1,0 +1,151 @@
+{
+ "countries": [
+  {
+   "id": "country:PG",
+   "name": "Papua New Guinea",
+   "region": "Oceania (Melanesia)",
+   "staples": [
+    "sweet potato (kaukau)",
+    "sago (lowlands)",
+    "taro and yams",
+    "banana and plantain",
+    "pork",
+    "coconut and greens"
+   ],
+   "key_flavours": [
+    "coconut cream",
+    "smoke (earth oven)",
+    "ginger",
+    "greens (aibika, ferns)"
+   ],
+   "food_customs": "With over 800 languages and many more cultural groups, food is organised around gardens, sago swamps and the sea. The mumu (earth oven of pork or chicken, kaukau, taro and greens) is the centre of feasts, bride-price exchanges, funerals and village celebrations; giving and receiving pigs and garden produce marks status and obligation. Sago jelly is a near-daily food in the Sepik basin.",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20240419063243mp_/https://www.refworld.org/docid/4954ce47c.html",
+    "https://culturalatlas.sbs.com.au/articles/541da90d-0f8f-416d-a19e-b01ff7ebf5cb",
+    "https://en.wikipedia.org/wiki/Papua_New_Guinean_cuisine",
+    "https://en.wikipedia.org/wiki/Chinese_people_in_Papua_New_Guinea",
+    "https://researchonline.jcu.edu.au/53318/1/53318_Pue%20et%20al_2018_chapter.pdf"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:png-highlanders",
+   "country_id": "country:PG",
+   "region_in_country": "Highlands provinces (Western Highlands, Enga, Chimbu, Eastern and Southern Highlands, Hela, Jiwaka)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sepik-peoples",
+   "country_id": "country:PG",
+   "region_in_country": "East Sepik and Sandaun (Sepik river basin)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:motu-koita",
+   "country_id": "country:PG",
+   "region_in_country": "Port Moresby and Central Province (Hiri trade tradition)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tolai",
+   "country_id": "country:PG",
+   "region_in_country": "Gazelle Peninsula, East New Britain",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bougainvilleans",
+   "country_id": "country:PG",
+   "region_in_country": "Autonomous Region of Bougainville",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:papuan-gulf-peoples",
+   "country_id": "country:PG",
+   "region_in_country": "Gulf Province",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:trobriand-islanders",
+   "country_id": "country:PG",
+   "region_in_country": "Trobriand Islands, Milne Bay",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:manus-islanders",
+   "country_id": "country:PG",
+   "region_in_country": "Manus Province",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:chinese-papua-new-guineans",
+   "country_id": "country:PG",
+   "region_in_country": "Port Moresby, Lae (Chinatown), Rabaul, Mount Hagen",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:png-highlanders",
+   "reason": "indigenous people in Papua New Guinea",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sepik-peoples",
+   "reason": "indigenous people in Papua New Guinea",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:motu-koita",
+   "reason": "indigenous people in Papua New Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tolai",
+   "reason": "indigenous people in Papua New Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bougainvilleans",
+   "reason": "indigenous people in Papua New Guinea",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:papuan-gulf-peoples",
+   "reason": "indigenous people in Papua New Guinea",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:trobriand-islanders",
+   "reason": "indigenous people in Papua New Guinea"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:manus-islanders",
+   "reason": "indigenous people in Papua New Guinea",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-papua-new-guineans",
+   "reason": "diaspora people in Papua New Guinea"
+  }
+ ]
+}

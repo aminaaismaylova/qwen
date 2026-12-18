@@ -1,0 +1,141 @@
+{
+ "countries": [
+  {
+   "id": "country:PY",
+   "name": "Paraguay",
+   "region": "South America",
+   "staples": [
+    "cassava (mandi'o)",
+    "maize (chipa, sopa paraguaya)",
+    "beef (asado)",
+    "cheese and milk",
+    "yerba mate (tereré)"
+   ],
+   "key_flavours": [
+    "anise (chipa)",
+    "fat and cheese",
+    "yuyos (medicinal herbs in tereré)",
+    "onion"
+   ],
+   "food_customs": "Paraguay is bilingual (Spanish and Guaraní), and Guaraní food words and practices are part of national life: chipa, sopa paraguaya, mbejú and vori vori are everyday foods, tereré with yuyos is drunk all day, and asado gathers families on Sundays. Holy Week (Semana Santa) brings chipa baking in tatakuá clay ovens. Chaco Mennonite colonies have their own German food tradition.",
+   "sources": [
+    "https://minorityrights.org/country/paraguay/",
+    "https://webarchive.archive.unhcr.org/20240419054406mp_/https://www.refworld.org/docid/4954ce5423.html",
+    "https://un.arizona.edu/search-database/situation-indigenous-peoples-paraguay",
+    "https://en.wikipedia.org/wiki/Demographics_of_Paraguay",
+    "https://en.wikipedia.org/wiki/Paraguayan_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:paraguayans",
+   "country_id": "country:PY",
+   "region_in_country": "Whole country (mestizo, Guaraní-speaking majority)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:guarani",
+   "country_id": "country:PY",
+   "region_in_country": "Eastern Paraguay (Avá Guaraní, Mbyá, Paĩ Tavyterã communities)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:enxet",
+   "country_id": "country:PY",
+   "region_in_country": "Presidente Hayes (Chaco)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nivacle",
+   "country_id": "country:PY",
+   "region_in_country": "Boquerón and Presidente Hayes (Chaco)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ayoreo",
+   "country_id": "country:PY",
+   "region_in_country": "Northern Chaco (Alto Paraguay, Boquerón)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:mennonites-low-german",
+   "country_id": "country:PY",
+   "region_in_country": "Chaco colonies (Filadelfia, Loma Plata, Neuland) and eastern colonies",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:brazilians",
+   "country_id": "country:PY",
+   "region_in_country": "Alto Paraná, Canindeyú, Itapúa (brasiguayos)",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nikkei-paraguayans",
+   "country_id": "country:PY",
+   "region_in_country": "Itapúa (La Paz, Pirapó) and Asunción",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:koreans",
+   "country_id": "country:PY",
+   "region_in_country": "Asunción",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:PY",
+   "region_in_country": "Ciudad del Este and Asunción",
+   "type": "diaspora",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:syrians",
+   "country_id": "country:PY",
+   "region_in_country": "Asunción",
+   "type": "diaspora",
+   "basis": "general_knowledge"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:paraguayans",
+   "reason": "majority people in Paraguay",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:guarani",
+   "reason": "indigenous people in Paraguay",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:enxet",
+   "reason": "indigenous people in Paraguay"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nivacle",
+   "reason": "indigenous people in Paraguay"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nikkei-paraguayans",
+   "reason": "diaspora people in Paraguay"
+  }
+ ]
+}
