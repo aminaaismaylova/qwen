@@ -1,0 +1,299 @@
+{
+ "countries": [
+  {
+   "id": "country:NG",
+   "name": "Nigeria",
+   "region": "West Africa",
+   "staples": [
+    "yam (pounded yam, amala)",
+    "cassava (garri, fufu, starch)",
+    "rice (jollof)",
+    "millet and sorghum (tuwo, fura)",
+    "maize",
+    "beans and cowpeas (akara, moi moi)",
+    "plantain",
+    "palm oil",
+    "leafy vegetables (ugu, bitterleaf, waterleaf, ewedu)",
+    "fish (dried, smoked, fresh)",
+    "goat and beef"
+   ],
+   "key_flavours": [
+    "palm oil",
+    "chilli (ata rodo)",
+    "crayfish",
+    "iru / ogiri / dawadawa (fermented seeds)",
+    "suya spice (yaji)",
+    "ogbono and egusi thickeners",
+    "bitterleaf",
+    "uda and uziza"
+   ],
+   "food_customs": "Meals pair a 'swallow' (pounded yam, eba, amala, tuwo) with a soup eaten by hand; rice dishes like jollof dominate parties. Each people has signature soups: Yoruba ewedu-gbegiri, Igbo ofe onugbu, Efik-Ibibio edikang ikong and afang, Urhobo banga with starch, Hausa tuwo with miyan kuka. Owambe parties, weddings, the New Yam festival (Iri ji) and Sallah (Eid) are the great feasts; kola nut is offered to welcome guests.",
+   "sources": [
+    "https://www.cia.gov/the-world-factbook/about/archives/2024/static/6310ce1950f3092454836e945c7fc994/NI_Nigeria_atlas.pdf",
+    "https://webarchive.archive.unhcr.org/20240424232756mp_/https://www.refworld.org/docid/4954ce6719.html",
+    "https://webarchive.archive.unhcr.org/20161229094556mp_/http://www.refworld.org/type,COUNTRYREP,,,49749cd52d,0.html",
+    "https://minorityrights.org/country/Nigeria",
+    "https://en.wikipedia.org/wiki/Nigerian_cuisine",
+    "https://nico.gov.ng/cuisines-in-nigeria/",
+    "https://www.pulse.ng/story/10-best-foods-to-eat-from-10-regions-in-nigeria-2024080815090182220",
+    "https://artsandculture.google.com/story/6QUBPDixwYYcKA",
+    "https://guardian.ng/nigerian/what-is-the-food-culture-in-nigeria/",
+    "https://en.wikipedia.org/wiki/Ijaw_people",
+    "https://microdata.worldbank.org/catalog/3002/variable/F4/V495?name=HC1B"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:hausa",
+   "country_id": "country:NG",
+   "region_in_country": "North (Kano, Kaduna, Katsina, Sokoto, Zamfara, Jigawa)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:fulani",
+   "country_id": "country:NG",
+   "region_in_country": "North and Middle Belt (pastoral and settled)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:yoruba",
+   "country_id": "country:NG",
+   "region_in_country": "Southwest (Lagos, Oyo, Ogun, Osun, Ondo, Ekiti, Kwara)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:igbo",
+   "country_id": "country:NG",
+   "region_in_country": "Southeast (Anambra, Enugu, Imo, Abia, Ebonyi)",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ijaw",
+   "country_id": "country:NG",
+   "region_in_country": "Niger Delta (Bayelsa, Rivers, Delta)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kanuri",
+   "country_id": "country:NG",
+   "region_in_country": "Borno and Yobe (northeast)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ibibio",
+   "country_id": "country:NG",
+   "region_in_country": "Akwa Ibom",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:efik",
+   "country_id": "country:NG",
+   "region_in_country": "Calabar (Cross River)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:annang",
+   "country_id": "country:NG",
+   "region_in_country": "Akwa Ibom (northwest)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tiv",
+   "country_id": "country:NG",
+   "region_in_country": "Benue",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:edo",
+   "country_id": "country:NG",
+   "region_in_country": "Edo State (Benin City)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:urhobo",
+   "country_id": "country:NG",
+   "region_in_country": "Delta State",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:itsekiri",
+   "country_id": "country:NG",
+   "region_in_country": "Delta State (Warri)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:isoko",
+   "country_id": "country:NG",
+   "region_in_country": "Delta State",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:nupe",
+   "country_id": "country:NG",
+   "region_in_country": "Niger State (Bida)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:berom",
+   "country_id": "country:NG",
+   "region_in_country": "Plateau (Jos)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ogoni",
+   "country_id": "country:NG",
+   "region_in_country": "Rivers State (Tai, Eleme, Khana, Gokana)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:idoma",
+   "country_id": "country:NG",
+   "region_in_country": "Benue (south)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:igala",
+   "country_id": "country:NG",
+   "region_in_country": "Kogi (east)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:gbagyi",
+   "country_id": "country:NG",
+   "region_in_country": "FCT, Niger, Kaduna",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jukun",
+   "country_id": "country:NG",
+   "region_in_country": "Taraba",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:arabs-shuwa",
+   "country_id": "country:NG",
+   "region_in_country": "Borno",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:lebanese",
+   "country_id": "country:NG",
+   "region_in_country": "Lagos, Kano, Abuja",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:igbo",
+   "reason": "majority people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ijaw",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ibibio",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:efik",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:annang",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:tiv",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:edo",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:urhobo",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:itsekiri",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:isoko",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nupe",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:berom",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ogoni",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:idoma",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:igala",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gbagyi",
+   "reason": "indigenous people in Nigeria"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:jukun",
+   "reason": "indigenous people in Nigeria"
+  }
+ ]
+}

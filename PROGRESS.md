@@ -48,3 +48,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 16 | Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Mauritania, Mauritius, Micronesia | 76 | 16 | 21% |  |
 | 17 | Mexico | 41 | 9 | 22% |  |
 | 18 | Moldova, Monaco, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal | 90 | 9 | 10% |  |
+| 19 | Nigeria | 23 | 6 | 26% |  |
