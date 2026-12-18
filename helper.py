@@ -5,6 +5,8 @@ Commands:
   init               create tables and seed the queue (safe to re-run)
   next               show the next pending queue item + known IDs
   save <file.json>   validate and save a run's JSON, mark item done
+  save <file.json> --id N   same, but mark queue item N done (out of order)
+  plan [n]           next n normal COUNTRY items + big countries met on the way
   patch <file.json>  apply a correction file (same keys as save, plus
                      remove_people_country, remove_queue, set_needs_split)
                      without touching the current queue item
@@ -355,13 +357,45 @@ def print_report(report):
         print(f"  {k:15s} added {i:3d}  skipped (duplicate) {s:3d}")
 
 
-def cmd_save(path):
+BIG_COUNTRIES = {"India", "Indonesia", "Nigeria", "Russia", "United States",
+                 "Ethiopia", "Democratic Republic of the Congo", "Iran",
+                 "Pakistan", "Mexico"}
+
+
+def cmd_plan(n=10):
+    """Next batch: n normal COUNTRY items, then each big country met on the way."""
+    con = connect()
+    rows = con.execute("SELECT id, item FROM queue WHERE status='pending' AND "
+                       "mode='COUNTRY' ORDER BY id").fetchall()
+    normal, big = [], []
+    for qid, item in rows:
+        if len(normal) >= n:
+            break
+        (big if item in BIG_COUNTRIES else normal).append((qid, item))
+    print("NORMAL BATCH:")
+    for qid, item in normal:
+        print(f"  #{qid} {item}")
+    print("BIG (one batch each, after it):")
+    for qid, item in big:
+        print(f"  #{qid} {item}")
+
+
+def cmd_save(path, queue_id=None):
     data = load_json(path)
     con = connect()
-    current = con.execute("SELECT id, mode, item FROM queue WHERE status='pending' "
-                          "ORDER BY id LIMIT 1").fetchone()
+    if queue_id is not None:
+        current = con.execute("SELECT id, mode, item FROM queue WHERE status='pending' "
+                              "AND id=?", (queue_id,)).fetchone()
+    else:
+        current = con.execute("SELECT id, mode, item FROM queue WHERE status='pending' "
+                              "ORDER BY id LIMIT 1").fetchone()
     if not current:
         sys.exit("No pending queue item to mark done.")
+    if current[1] == "COUNTRY":
+        names = [c.get("name") for c in data.get("countries", [])]
+        if names and current[2] not in names:
+            sys.exit(f"File is for {names}, but queue item is {current[2]!r}. "
+                     "Use: save <file> --id <queue id>")
     check_or_exit(con, data)
     with con:
         report = write_rows(con, data)
@@ -488,6 +522,10 @@ def main():
         cmd_next()
     elif cmd == "save" and len(args) == 2:
         cmd_save(args[1])
+    elif cmd == "save" and len(args) == 4 and args[2] == "--id":
+        cmd_save(args[1], int(args[3]))
+    elif cmd == "plan":
+        cmd_plan(int(args[1]) if len(args) > 1 else 10)
     elif cmd == "patch" and len(args) == 2:
         cmd_patch(args[1])
     elif cmd == "unverified":

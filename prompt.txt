@@ -117,6 +117,10 @@ HIERARCHY
   A parent that is not yet queued is queued for you.
 - In PEOPLE mode, CHILDREN lists any children already
   known; do not repeat their dishes in the parent.
+- Never invent a shared parent for communities whose
+  shared identity is contested (e.g. Greek Cypriots and
+  Turkish Cypriots). Handle shared food with one dish
+  and a separate variant per community.
 
 UMBRELLA ENTRIES
 - An umbrella entry groups several peoples with
