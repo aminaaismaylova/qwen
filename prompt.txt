@@ -47,24 +47,25 @@ OUTPUT: ONLY valid JSON
    "also_known_as", "language", "religion_main",
    "history_short", "food_philosophy", "meal_customs",
    "festival_foods", "confidence", "sources",
-   "needs_split": true|false
+   "needs_split": true|false, "basis"
  }],
  "people_country": [{
    "people_id", "country_id", "region_in_country",
-   "type": "majority|minority|indigenous|diaspora"
+   "type": "majority|minority|indigenous|diaspora",
+   "basis"
  }],
  "dishes": [{
    "id", "name_english", "name_local",
    "name_local_script", "category", "occasion",
    "story", "origin_claimed_by": [people/country ids],
-   "confidence", "sources"
+   "confidence", "sources", "basis"
  }],
  "variants": [{
    "id", "dish_id", "people_id",
    "what_is_different",
    "ingredients": [{"item","qty","unit"}],
    "steps": [{"n","move","text","timer_sec"}],
-   "time_min", "difficulty_1to3", "diet_tags"
+   "time_min", "difficulty_1to3", "diet_tags", "basis"
  }],
  "new_queue": [{"mode","item","reason","needs_split"}]
 }
@@ -87,6 +88,15 @@ RULES
 - Quantities for 2 people, metric units.
 - If ITEM is already fully covered, return empty
   arrays and new_queue only.
+
+BASIS (on every peoples, people_country, dishes and
+variants row)
+- "source": backed by a search result found in this
+  run (listed in sources where the row has them).
+- "general_knowledge": from your own knowledge, not
+  confirmed by a search result. Allowed, but say so
+  honestly; these rows are reviewed later with
+  "helper.py unverified".
 
 UMBRELLA ENTRIES
 - An umbrella entry groups several peoples with

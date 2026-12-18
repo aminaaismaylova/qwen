@@ -8,6 +8,7 @@ Commands:
   patch <file.json>  apply a correction file (same keys as save, plus
                      remove_people_country, remove_queue, set_needs_split)
                      without touching the current queue item
+  unverified         list every row whose basis is general_knowledge
   export             export every table to CSV in ./export
   status             show done / pending counts
 """
@@ -29,6 +30,7 @@ MOVES = {"chop", "boil", "stir", "fry", "pour", "crack", "season", "serve",
          "stuff", "fold", "pound", "ferment"}
 PC_TYPES = {"majority", "minority", "indigenous", "diaspora"}
 CONFIDENCE = {"high", "medium", "low"}
+BASIS = {"source", "general_knowledge"}
 
 # table -> (columns, primary key columns). List/object fields are stored as JSON text.
 TABLES = {
@@ -37,15 +39,15 @@ TABLES = {
     "peoples": (["id", "name_english", "name_own_language", "also_known_as",
                  "language", "religion_main", "history_short",
                  "food_philosophy", "meal_customs", "festival_foods",
-                 "confidence", "sources", "needs_split"], ["id"]),
+                 "confidence", "sources", "needs_split", "basis"], ["id"]),
     "people_country": (["people_id", "country_id", "region_in_country",
-                        "type"], ["people_id", "country_id"]),
+                        "type", "basis"], ["people_id", "country_id"]),
     "dishes": (["id", "name_english", "name_local", "name_local_script",
                 "category", "occasion", "story", "origin_claimed_by",
-                "confidence", "sources"], ["id"]),
+                "confidence", "sources", "basis"], ["id"]),
     "variants": (["id", "dish_id", "people_id", "what_is_different",
                   "ingredients", "steps", "time_min", "difficulty_1to3",
-                  "diet_tags"], ["id"]),
+                  "diet_tags", "basis"], ["id"]),
 }
 
 ID_PATTERNS = {
@@ -128,7 +130,7 @@ def cmd_next():
     print("KNOWN_DISHES: " + json.dumps(known(con, "dishes")))
 
 
-PATCH_KEYS = ("remove_people_country", "remove_queue", "set_needs_split")
+PATCH_KEYS = ("remove_people_country", "remove_queue", "set_needs_split", "set_basis")
 
 
 def validate(data, known_dishes, extra_keys=()):
@@ -161,6 +163,8 @@ def validate(data, known_dishes, extra_keys=()):
             extra = set(row) - set(cols)
             if extra:
                 warnings.append(f"{where}: ignoring unknown fields {sorted(extra)}")
+            if "basis" in cols and row.get("basis") not in BASIS:
+                errors.append(f"{where}: basis must be source|general_knowledge")
             if "confidence" in cols and row.get("confidence") not in CONFIDENCE:
                 errors.append(f"{where}: confidence must be high|medium|low")
             if "sources" in cols:
@@ -327,6 +331,18 @@ def cmd_patch(path):
         for item in data.get("remove_queue", []):
             removed_q += con.execute(
                 "DELETE FROM queue WHERE item=? AND status='pending'", (item,)).rowcount
+        for b in data.get("set_basis", []):
+            if b.get("basis") not in BASIS:
+                sys.exit(f"bad basis in set_basis: {b}")
+            if b.get("table", "people_country") == "people_country":
+                n = con.execute("UPDATE people_country SET basis=? WHERE people_id=? "
+                                "AND country_id LIKE ?", (b["basis"], b["people_id"],
+                                b.get("country_id", "%"))).rowcount
+            else:
+                n = con.execute(f"UPDATE {b['table']} SET basis=? WHERE id=?",
+                                (b["basis"], b["id"])).rowcount
+            if not n:
+                print("WARN: set_basis matched nothing:", b)
         for pid in data.get("set_needs_split", []):
             set_split(con, pid)
             flagged += 1
@@ -334,6 +350,30 @@ def cmd_patch(path):
     print_report(report)
     print(f"  removed people_country {removed_pc}, removed pending queue items "
           f"{removed_q}, flagged needs_split {flagged}")
+
+
+def cmd_unverified():
+    con = connect()
+    total = 0
+    for table, (cols, pk) in TABLES.items():
+        if "basis" not in cols:
+            continue
+        rows = con.execute(f"SELECT {', '.join(pk)} FROM {table} WHERE "
+                           f"basis='general_knowledge' ORDER BY {', '.join(pk)}").fetchall()
+        if rows:
+            print(f"{table} ({len(rows)}):")
+            for r in rows:
+                if table == "people_country":
+                    reg = con.execute("SELECT region_in_country FROM people_country "
+                                      "WHERE people_id=? AND country_id=?", r).fetchone()[0]
+                    print(f"  {r[0]:32s} {r[1]:12s} {reg or ''}")
+                else:
+                    print("  " + " ".join(r))
+        total += len(rows)
+    missing = sum(con.execute(f"SELECT COUNT(*) FROM {t} WHERE basis IS NULL").fetchone()[0]
+                  for t, (c, _) in TABLES.items() if "basis" in c)
+    print(f"Total general_knowledge rows: {total}" +
+          (f"   (rows with no basis set: {missing})" if missing else ""))
 
 
 def cmd_export():
@@ -382,6 +422,8 @@ def main():
         cmd_save(args[1])
     elif cmd == "patch" and len(args) == 2:
         cmd_patch(args[1])
+    elif cmd == "unverified":
+        cmd_unverified()
     elif cmd == "export":
         cmd_export()
     elif cmd == "status":

@@ -1,0 +1,279 @@
+{
+ "set_basis": [
+  {
+   "people_id": "people:amazigh-zenati-gourara",
+   "country_id": "country:DZ",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:sahrawis",
+   "country_id": "country:DZ",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:catalans",
+   "country_id": "country:AD",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:nganguela",
+   "country_id": "country:AO",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:mesticos-angolan",
+   "country_id": "country:AO",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:AO",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:galicians",
+   "country_id": "country:AR",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:okinawans",
+   "country_id": "country:AR",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:basques",
+   "country_id": "country:AR",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:ukrainians",
+   "country_id": "country:AR",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:molokans",
+   "country_id": "country:AM",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:maltese",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:filipinos",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tamils",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:gujaratis",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:khmer",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:macedonians",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:croats",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:serbs",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:assyrians",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:japanese",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:sinhalese",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:maori",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:samoans",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tongans",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:indo-fijians",
+   "country_id": "country:AU",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:turks",
+   "country_id": "country:AT",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:serbs",
+   "country_id": "country:AT",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:AT",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:udi",
+   "country_id": "country:AZ",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:khinalugs",
+   "country_id": "country:AZ",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:turks-meskhetian",
+   "country_id": "country:AZ",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:malayalis",
+   "country_id": "country:BH",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:gujaratis",
+   "country_id": "country:BH",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:baloch",
+   "country_id": "country:BH",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:bengalis",
+   "country_id": "country:BH",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:filipinos",
+   "country_id": "country:BH",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tanchangya",
+   "country_id": "country:BD",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:mro",
+   "country_id": "country:BD",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:bawm",
+   "country_id": "country:BD",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:rakhine",
+   "country_id": "country:BD",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:hajong",
+   "country_id": "country:BD",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:rohingya",
+   "country_id": "country:BD",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:BY",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:tatars-lipka",
+   "country_id": "country:BY",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:lithuanians",
+   "country_id": "country:BY",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:roma-ruska",
+   "country_id": "country:BY",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:amazigh-riffian",
+   "country_id": "country:BE",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:greeks",
+   "country_id": "country:BE",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:portuguese",
+   "country_id": "country:BE",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:poles",
+   "country_id": "country:BE",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:jews-ashkenazi",
+   "country_id": "country:BE",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:dutch",
+   "country_id": "country:BE",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:agudas",
+   "country_id": "country:BJ",
+   "basis": "general_knowledge"
+  }
+ ]
+}
