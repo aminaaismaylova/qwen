@@ -985,3 +985,32 @@ people:bhil,country:IN,"Madhya Pradesh, Rajasthan, Gujarat, Maharashtra",indigen
 people:gond,country:IN,"Madhya Pradesh, Chhattisgarh, Maharashtra, Telangana",indigenous,source
 people:warli,country:IN,"Palghar (Maharashtra), Gujarat border",indigenous,source
 people:toda,country:IN,Nilgiri Hills (Tamil Nadu),indigenous,general_knowledge
+people:javanese,country:ID,"Central and East Java, Yogyakarta; transmigrant communities across the archipelago",majority,source
+people:sundanese,country:ID,"West Java, Banten",majority,source
+people:malays,country:ID,"Riau, Riau Islands, Jambi, South Sumatra (Palembang), West Kalimantan",indigenous,source
+people:palembang-malays,country:ID,Palembang (South Sumatra),indigenous,source
+people:batak,country:ID,North Sumatra (Lake Toba and highlands),indigenous,source
+people:madurese,country:ID,Madura and East Java,indigenous,source
+people:betawi,country:ID,Jakarta,indigenous,source
+people:minangkabau,country:ID,West Sumatra; rantau communities across Indonesia,indigenous,source
+people:bugis,country:ID,South Sulawesi,indigenous,source
+people:makassarese,country:ID,"South Sulawesi (Makassar, Gowa)",indigenous,source
+people:acehnese,country:ID,Aceh,indigenous,source
+people:balinese,country:ID,Bali,indigenous,source
+people:minahasans,country:ID,"North Sulawesi (Minahasa, Manado)",indigenous,source
+people:banjar,country:ID,South Kalimantan,indigenous,source
+people:dayak,country:ID,Interior Kalimantan,indigenous,source
+people:toraja,country:ID,Tana Toraja (South Sulawesi highlands),indigenous,general_knowledge
+people:sasak,country:ID,Lombok (West Nusa Tenggara),indigenous,source
+people:gorontalo,country:ID,Gorontalo (North Sulawesi),indigenous,source
+people:ambonese,country:ID,Ambon and central Maluku,indigenous,source
+people:papuans,country:ID,Papua region (Indonesian provinces of western New Guinea),indigenous,source
+people:dani,country:ID,"Baliem Valley, Papua highlands",indigenous,source
+people:kamoro,country:ID,"South coast near Timika, Papua",indigenous,source
+people:timorese-atoni,country:ID,West Timor (East Nusa Tenggara),indigenous,general_knowledge
+people:florenese,country:ID,Flores (East Nusa Tenggara),indigenous,source
+people:nias,country:ID,Nias island (North Sumatra),indigenous,general_knowledge
+people:mandar,country:ID,West Sulawesi,indigenous,general_knowledge
+people:chinese-indonesians,country:ID,"Jakarta, Medan, West Kalimantan (Pontianak, Singkawang), Riau Islands, Java towns; incl. Peranakan and totok communities",minority,source
+people:arab-indonesians,country:ID,"Kampung Arab quarters in Jakarta, Surabaya, Pekalongan, Palembang, Gresik (mostly Hadhrami descent)",minority,source
+people:tamils,country:ID,"Medan (Kampung Madras), North Sumatra",diaspora,source

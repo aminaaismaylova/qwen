@@ -30,3 +30,4 @@ One row per batch. Links = people_country rows for those countries (current valu
 | 9 | Ethiopia | 29 | 3 | 10% |  |
 | 10 | Grenada, Guatemala, Guinea, Guinea-Bissau, Guyana, Haiti, Honduras, Hungary, Iceland, Iraq | 78 | 6 | 8% |  |
 | 11 | India | 66 | 11 | 17% | 26% at save; 6 links confirmed by follow-up searches (fix-06) |
+| 12 | Indonesia | 29 | 4 | 14% |  |

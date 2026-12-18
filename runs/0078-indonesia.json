@@ -1,0 +1,402 @@
+{
+ "countries": [
+  {
+   "id": "country:ID",
+   "name": "Indonesia",
+   "region": "Southeast Asia (Maritime)",
+   "staples": [
+    "rice",
+    "sago (Maluku, Papua)",
+    "sweet potato (Papua highlands)",
+    "cassava",
+    "maize (NTT, Gorontalo)",
+    "coconut",
+    "fish and seafood",
+    "soybean (tempeh, tofu)",
+    "noodles"
+   ],
+   "key_flavours": [
+    "sambal (chilli)",
+    "spice pastes (bumbu)",
+    "coconut milk",
+    "palm sugar sweetness (Java)",
+    "shrimp paste (terasi)",
+    "lemongrass, galangal, turmeric",
+    "kecap manis (sweet soy)",
+    "andaliman pepper (Batak)"
+   ],
+   "food_customs": "Rice is the centre of a meal, with side dishes and sambal shared from the middle of the table. Muslim-majority regions keep halal food; Bali, Batak lands, Minahasa, Toraja, Papua and NTT have pork traditions. Communal feasts mark life events: Javanese slametan with tumpeng rice cone, Minangkabau baralek, Balinese temple offerings, Torajan funeral feasts. Iftar and Lebaran (ketupat, opor, rendang) are the biggest food occasions nationally.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Indonesia",
+    "https://en.wikipedia.org/wiki/List_of_ethnic_groups_in_Indonesia_by_population",
+    "https://en.wikipedia.org/wiki/List_of_Indonesian_dishes",
+    "https://kebudayaan.kemdikbud.go.id/ditwdb/a-wealth-of-taste-in-traditional-regional-cuisines-2",
+    "https://factsanddetails.com/indonesia/People_and_Life/sub6_2f/entry-10091.html",
+    "https://journalofethnicfoods.biomedcentral.com/articles/10.1186/s42779-019-0009-3/tables/1",
+    "https://www.wikiwand.com/en/Chinese_Indonesian_cuisine",
+    "https://en.wikipedia.org/wiki/Arab_Indonesian_cuisine",
+    "https://en.wikipedia.org/wiki/Kampung_Madras",
+    "https://en.wikipedia.org/wiki/Papeda_(food)",
+    "https://www.kompas.id/baca/english/2022/01/29/local-food-sustainability-under-threat",
+    "https://www.thejakartapost.com/news/2014/06/13/making-sago-komoro-style-cuisine.html",
+    "https://www.thejakartapost.com/news/2014/05/22/five-delicious-destinations-indonesia",
+    "https://en.wikipedia.org/wiki/Banjar_cuisine"
+   ]
+  }
+ ],
+ "peoples": [],
+ "people_country": [
+  {
+   "people_id": "people:javanese",
+   "country_id": "country:ID",
+   "region_in_country": "Central and East Java, Yogyakarta; transmigrant communities across the archipelago",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:sundanese",
+   "country_id": "country:ID",
+   "region_in_country": "West Java, Banten",
+   "type": "majority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:malays",
+   "country_id": "country:ID",
+   "region_in_country": "Riau, Riau Islands, Jambi, South Sumatra (Palembang), West Kalimantan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:palembang-malays",
+   "country_id": "country:ID",
+   "region_in_country": "Palembang (South Sumatra)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:batak",
+   "country_id": "country:ID",
+   "region_in_country": "North Sumatra (Lake Toba and highlands)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:madurese",
+   "country_id": "country:ID",
+   "region_in_country": "Madura and East Java",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:betawi",
+   "country_id": "country:ID",
+   "region_in_country": "Jakarta",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:minangkabau",
+   "country_id": "country:ID",
+   "region_in_country": "West Sumatra; rantau communities across Indonesia",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:bugis",
+   "country_id": "country:ID",
+   "region_in_country": "South Sulawesi",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:makassarese",
+   "country_id": "country:ID",
+   "region_in_country": "South Sulawesi (Makassar, Gowa)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:acehnese",
+   "country_id": "country:ID",
+   "region_in_country": "Aceh",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:balinese",
+   "country_id": "country:ID",
+   "region_in_country": "Bali",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:minahasans",
+   "country_id": "country:ID",
+   "region_in_country": "North Sulawesi (Minahasa, Manado)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:banjar",
+   "country_id": "country:ID",
+   "region_in_country": "South Kalimantan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dayak",
+   "country_id": "country:ID",
+   "region_in_country": "Interior Kalimantan",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:toraja",
+   "country_id": "country:ID",
+   "region_in_country": "Tana Toraja (South Sulawesi highlands)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:sasak",
+   "country_id": "country:ID",
+   "region_in_country": "Lombok (West Nusa Tenggara)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:gorontalo",
+   "country_id": "country:ID",
+   "region_in_country": "Gorontalo (North Sulawesi)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:ambonese",
+   "country_id": "country:ID",
+   "region_in_country": "Ambon and central Maluku",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:papuans",
+   "country_id": "country:ID",
+   "region_in_country": "Papua region (Indonesian provinces of western New Guinea)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:dani",
+   "country_id": "country:ID",
+   "region_in_country": "Baliem Valley, Papua highlands",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:kamoro",
+   "country_id": "country:ID",
+   "region_in_country": "South coast near Timika, Papua",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:timorese-atoni",
+   "country_id": "country:ID",
+   "region_in_country": "West Timor (East Nusa Tenggara)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:florenese",
+   "country_id": "country:ID",
+   "region_in_country": "Flores (East Nusa Tenggara)",
+   "type": "indigenous",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:nias",
+   "country_id": "country:ID",
+   "region_in_country": "Nias island (North Sumatra)",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:mandar",
+   "country_id": "country:ID",
+   "region_in_country": "West Sulawesi",
+   "type": "indigenous",
+   "basis": "general_knowledge"
+  },
+  {
+   "people_id": "people:chinese-indonesians",
+   "country_id": "country:ID",
+   "region_in_country": "Jakarta, Medan, West Kalimantan (Pontianak, Singkawang), Riau Islands, Java towns; incl. Peranakan and totok communities",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:arab-indonesians",
+   "country_id": "country:ID",
+   "region_in_country": "Kampung Arab quarters in Jakarta, Surabaya, Pekalongan, Palembang, Gresik (mostly Hadhrami descent)",
+   "type": "minority",
+   "basis": "source"
+  },
+  {
+   "people_id": "people:tamils",
+   "country_id": "country:ID",
+   "region_in_country": "Medan (Kampung Madras), North Sumatra",
+   "type": "diaspora",
+   "basis": "source"
+  }
+ ],
+ "dishes": [],
+ "variants": [],
+ "new_queue": [
+  {
+   "mode": "PEOPLE",
+   "item": "people:javanese",
+   "reason": "majority people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sundanese",
+   "reason": "majority people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:palembang-malays",
+   "reason": "indigenous people in Indonesia",
+   "parent_id": "people:malays"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:batak",
+   "reason": "indigenous people in Indonesia",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:madurese",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:betawi",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:minangkabau",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:bugis",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:makassarese",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:acehnese",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:balinese",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:minahasans",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:banjar",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dayak",
+   "reason": "indigenous people in Indonesia",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:toraja",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:sasak",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:gorontalo",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:ambonese",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:papuans",
+   "reason": "indigenous people in Indonesia",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:dani",
+   "reason": "indigenous people in Indonesia",
+   "parent_id": "people:papuans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:kamoro",
+   "reason": "indigenous people in Indonesia",
+   "parent_id": "people:papuans"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:timorese-atoni",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:florenese",
+   "reason": "indigenous people in Indonesia",
+   "needs_split": true
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:nias",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:mandar",
+   "reason": "indigenous people in Indonesia"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:chinese-indonesians",
+   "reason": "minority people in Indonesia",
+   "needs_split": true,
+   "parent_id": "people:han"
+  },
+  {
+   "mode": "PEOPLE",
+   "item": "people:arab-indonesians",
+   "reason": "minority people in Indonesia",
+   "parent_id": "people:arabs"
+  }
+ ]
+}
