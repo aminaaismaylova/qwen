@@ -1,0 +1,52 @@
+{
+ "peoples": [
+  {
+   "id": "people:udi",
+   "name_english": "Udi",
+   "name_own_language": "Udi",
+   "also_known_as": [],
+   "language": "Udi, Azerbaijani, Russian",
+   "religion_main": "Christianity (Albanian-Udi Church)",
+   "history_short": "Descendants of Caucasian Albania; Nij is the largest Udi village in the world.",
+   "food_philosophy": "Vineyards and gardens around Nij; old local grape varieties survive in a few vines.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.fondazioneslowfood.com/en/?p=97820",
+    "https://azertag.az/en/xeber/largest_village_in_gabala_district___nij-2041814"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:udi-grapes",
+   "name_english": "Udi community grapes",
+   "name_local": "",
+   "name_local_script": "",
+   "category": "fruit / wine",
+   "occasion": "harvest",
+   "story": "Old local grape varieties of Nij, some vines about 100 years old; a Slow Food Ark of Taste product.",
+   "origin_claimed_by": [
+    "people:udi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.fondazioneslowfood.com/en/?p=97820"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:udi-grapes",
+   "people_id": "people:udi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

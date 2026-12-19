@@ -1,0 +1,92 @@
+{
+ "peoples": [
+  {
+   "id": "people:welsh-patagonian",
+   "name_english": "Welsh Patagonians",
+   "name_own_language": "Cymry Patagonia / Galeses",
+   "also_known_as": [
+    "Welsh-Argentines"
+   ],
+   "language": "Spanish, Welsh",
+   "religion_main": "Christianity (Nonconformist chapels)",
+   "history_short": "Descendants of Welsh settlers who arrived in Chubut from 1865 (Gaiman, Trelew, Trevelin).",
+   "food_philosophy": "Afternoon Welsh tea with cakes and breads, served today in Gaiman and Trevelin tea houses.",
+   "meal_customs": "",
+   "festival_foods": [
+    "torta negra at weddings and Eisteddfod"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://core.ac.uk/download/217197735.pdf",
+    "https://www.redalyc.org/journal/1809/180978701006/180978701006.pdf",
+    "https://www.interpatagonia.com/cultura-galesa/index_i.html",
+    "https://nomadicsamuel.com/travel-blog/what-welsh-tea-and-welsh-cakes-in-patagonia-is-actually-like"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:welsh"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:torta-negra-galesa",
+   "name_english": "Welsh black cake",
+   "name_local": "Torta negra galesa",
+   "name_local_script": "",
+   "category": "cake",
+   "occasion": "tea, weddings",
+   "story": "Dense dark fruit cake with rum, which keeps for months.",
+   "origin_claimed_by": [
+    "people:welsh-patagonian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://core.ac.uk/download/217197735.pdf",
+    "https://www.redalyc.org/journal/1809/180978701006/180978701006.pdf",
+    "https://www.interpatagonia.com/cultura-galesa/index_i.html",
+    "https://nomadicsamuel.com/travel-blog/what-welsh-tea-and-welsh-cakes-in-patagonia-is-actually-like"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:te-gales",
+   "name_english": "Welsh tea",
+   "name_local": "Té galés",
+   "name_local_script": "",
+   "category": "meal",
+   "occasion": "afternoon",
+   "story": "Tea with scones, breads, jams and many cakes, a tourist tradition in Gaiman.",
+   "origin_claimed_by": [
+    "people:welsh-patagonian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.interpatagonia.com/cultura-galesa/index_i.html",
+    "https://nomadicsamuel.com/travel-blog/what-welsh-tea-and-welsh-cakes-in-patagonia-is-actually-like"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:torta-negra-galesa",
+   "people_id": "people:welsh-patagonian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:te-gales",
+   "people_id": "people:welsh-patagonian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:welsh-cakes",
+   "people_id": "people:welsh-patagonian",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

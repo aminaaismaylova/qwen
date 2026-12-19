@@ -1,0 +1,85 @@
+{
+ "peoples": [
+  {
+   "id": "people:marma",
+   "name_english": "Marma",
+   "name_own_language": "မရမာ Marma",
+   "also_known_as": [
+    "Mogh (older)"
+   ],
+   "language": "Marma (Arakanese Burmese), Bengali",
+   "religion_main": "Buddhism (Theravada)",
+   "history_short": "Second-largest Indigenous people of the Chittagong Hill Tracts, mainly in Bandarban and Rangamati.",
+   "food_philosophy": "Rice and boiled vegetables with nappi; bamboo shoot, chilli and tamarind.",
+   "meal_customs": "",
+   "festival_foods": [
+    "water festival (Sangrai) foods"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.banglapedia.org/index.php/Marma,_The",
+    "https://thefinancialexpress.com.bd/food/chakma-marma-garo-and-more-what-do-their-traditional-dishes-taste-like-and-where-can-you-try-them",
+    "https://www.dhakatribune.com/bangladesh/nation/197930/mundi-a-popular-ethnic-food-of-bandarban",
+    "https://journalofethnicfoods.biomedcentral.com/articles/10.1186/s42779-024-00231-9"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:nappi",
+   "name_english": "Nappi",
+   "name_local": "Nappi",
+   "name_local_script": "",
+   "category": "fermented paste",
+   "occasion": "daily",
+   "story": "Fermented fish or shrimp paste used to flavour hill-tract cooking.",
+   "origin_claimed_by": [
+    "people:marma",
+    "people:rakhine"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.banglapedia.org/index.php/Marma,_The",
+    "https://thefinancialexpress.com.bd/food/chakma-marma-garo-and-more-what-do-their-traditional-dishes-taste-like-and-where-can-you-try-them",
+    "https://journalofethnicfoods.biomedcentral.com/articles/10.1186/s42779-024-00231-9"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mundi",
+   "name_english": "Mundi",
+   "name_local": "Mundi",
+   "name_local_script": "",
+   "category": "noodles",
+   "occasion": "everyday",
+   "story": "Rice noodles in a light soup with nappi and toppings; popular across Bandarban.",
+   "origin_claimed_by": [
+    "people:marma"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.dhakatribune.com/bangladesh/nation/197930/mundi-a-popular-ethnic-food-of-bandarban",
+    "https://thefinancialexpress.com.bd/food/chakma-marma-garo-and-more-what-do-their-traditional-dishes-taste-like-and-where-can-you-try-them"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:nappi",
+   "people_id": "people:marma",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mundi",
+   "people_id": "people:marma",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

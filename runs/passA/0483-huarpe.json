@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:huarpe",
+   "name_english": "Huarpe",
+   "name_own_language": "Huarpe",
+   "also_known_as": [
+    "Warpe"
+   ],
+   "language": "Spanish (Allentiac and Millcayac revival)",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Indigenous people of Cuyo (San Juan, Mendoza, San Luis), historically around the Guanacache lagoons.",
+   "food_philosophy": "Lagoon fishing, goat herding and dry-land gathering; dishes passed down in families despite loss of water to diversion.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://ri.conicet.gov.ar/handle/11336/126262",
+    "https://www.redalyc.org/journal/4695/469566079002/469566079002.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

@@ -1,0 +1,34 @@
+{
+ "peoples": [
+  {
+   "id": "people:tanchangya",
+   "name_english": "Tanchangya",
+   "name_own_language": "Tongchongya",
+   "also_known_as": [],
+   "language": "Tanchangya, Bengali",
+   "religion_main": "Buddhism (Theravada)",
+   "history_short": "Indigenous people of the Chittagong Hill Tracts (Rangamati, Bandarban), historically jhum farmers.",
+   "food_philosophy": "Rice with fish, chicken, goat, duck or pork; nappi and dried fish are favourites.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tanchangya_people",
+    "https://sindhcourier.com/?p=54797"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:nappi",
+   "people_id": "people:tanchangya",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

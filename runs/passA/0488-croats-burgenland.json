@@ -1,0 +1,31 @@
+{
+ "peoples": [
+  {
+   "id": "people:croats-burgenland",
+   "name_english": "Burgenland Croats",
+   "name_own_language": "Gradišćanski Hrvati",
+   "also_known_as": [],
+   "language": "Burgenland Croatian, German",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Croats settled in western Hungary (today Burgenland) in the 16th century; a recognised minority in Austria.",
+   "food_philosophy": "Austrian–Pannonian cooking with Croatian touches, game and festive baking.",
+   "meal_customs": "The Stinatz wedding (UNESCO Austria inventory) has its own food customs.",
+   "festival_foods": [
+    "wedding baking"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burgenland_Croats",
+    "https://www.tasteofadriatic.com/post/gregorits-inn-the-heart-of-burgenland-cuisine",
+    "https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/article/stinatzer-hochzeit-stinjacka-svadba"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:croats"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

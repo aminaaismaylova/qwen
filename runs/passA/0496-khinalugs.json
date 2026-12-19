@@ -1,0 +1,24 @@
+{
+ "peoples": [
+  {
+   "id": "people:khinalugs",
+   "name_english": "Khinalugs",
+   "name_own_language": "Kätš xalq",
+   "also_known_as": [],
+   "language": "Khinalug, Azerbaijani",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "People of the high mountain village of Khinalug (Quba district), with their own language.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [],
+   "needs_split": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

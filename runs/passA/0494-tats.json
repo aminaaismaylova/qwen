@@ -1,0 +1,24 @@
+{
+ "peoples": [
+  {
+   "id": "people:tats",
+   "name_english": "Tats",
+   "name_own_language": "Tati",
+   "also_known_as": [],
+   "language": "Tat, Azerbaijani",
+   "religion_main": "Islam (Shia)",
+   "history_short": "Iranian-speaking people of Absheron, Quba, Shamakhi and Ismayilli (e.g. Lahij); Mountain Jews (Juhuro) have their own card.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [],
+   "needs_split": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

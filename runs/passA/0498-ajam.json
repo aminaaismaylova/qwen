@@ -1,0 +1,64 @@
+{
+ "peoples": [
+  {
+   "id": "people:ajam",
+   "name_english": "Ajam of Bahrain",
+   "name_own_language": "عجم البحرين ʿAjam al-Baḥrayn",
+   "also_known_as": [],
+   "language": "Persian (Achomi), Arabic",
+   "religion_main": "Islam (Shia)",
+   "history_short": "Bahrainis of Persian origin, settled for generations around Manama.",
+   "food_philosophy": "Known for bread-making; foods similar to Persian cuisine.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ajam_of_Bahrain",
+    "https://en.wikipedia.org/wiki/Bahraini_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pishoo",
+   "name_english": "Pishoo",
+   "name_local": "Pishoo",
+   "name_local_script": "",
+   "category": "dessert",
+   "occasion": "sweet",
+   "story": "Jelly of rose water (golab) and agar agar.",
+   "origin_claimed_by": [
+    "people:ajam"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ajam_of_Bahrain"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mahyawa",
+   "people_id": "people:ajam",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khubz-irani",
+   "people_id": "people:ajam",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pishoo",
+   "people_id": "people:ajam",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

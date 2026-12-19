@@ -1,0 +1,65 @@
+{
+ "peoples": [
+  {
+   "id": "people:thais",
+   "name_english": "Thais",
+   "name_own_language": "คนไทย khon thai",
+   "also_known_as": [],
+   "language": "Thai and regional languages",
+   "religion_main": "Buddhism (Theravada)",
+   "history_short": "Tai peoples of Thailand; regional cuisines (central, northern, southern) are separate cards.",
+   "food_philosophy": "Rice at the centre; dishes balance sweet, sour, salty and spicy and are shared, never eaten alone.",
+   "meal_customs": "Shared dishes eaten with rice; jasmine rice in the centre and south, sticky rice in the north and north-east.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/article/about-thai-food/c1p49c42o",
+    "https://www.timeout.com/bangkok/restaurants/khao-hom-mali-the-backbone-of-thai-cuisine",
+    "https://www.tatnews.org/2017/04/sharing-giving-thai-food-culture/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:tom-yum",
+   "people_id": "people:thais",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:som-tam",
+   "people_id": "people:thais",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khao-niao",
+   "people_id": "people:thais",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:massaman",
+   "people_id": "people:thais",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:phat-kaphrao",
+   "people_id": "people:thais",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kaeng-khiao-wan",
+   "people_id": "people:thais",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

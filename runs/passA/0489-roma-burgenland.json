@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:roma-burgenland",
+   "name_english": "Burgenland Roma",
+   "name_own_language": "Roma",
+   "also_known_as": [],
+   "language": "Romani (Roman), German",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Roma settled in Burgenland since the 15th–18th centuries; a recognised minority in Austria since 1993.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burgenland_Roma"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:roma"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

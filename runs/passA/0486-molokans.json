@@ -1,0 +1,43 @@
+{
+ "peoples": [
+  {
+   "id": "people:molokans",
+   "name_english": "Molokans",
+   "name_own_language": "Молокане Molokane",
+   "also_known_as": [],
+   "language": "Russian",
+   "religion_main": "Spiritual Christianity (Molokan)",
+   "history_short": "Russian Spiritual Christians exiled to the Caucasus in the 19th century; villages remain in Armenia.",
+   "food_philosophy": "No pork, alcohol or tobacco; garden vegetables, cabbage and dairy.",
+   "meal_customs": "Holidays bring borscht and noodles, with tea from the samovar.",
+   "festival_foods": [
+    "borscht and noodles on holidays"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.rferl.org/a/armenia-russian-molokans-society/26907858.html",
+    "https://jam-news.net/molokans-in-armenia-20-years-ago-and-now/",
+    "https://eurasianet.org/armenia-lessons-for-a-molokan"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:borscht",
+   "people_id": "people:molokans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sauerkraut",
+   "people_id": "people:molokans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

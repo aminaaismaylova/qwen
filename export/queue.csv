@@ -255,39 +255,39 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 450,PEOPLE,people:diaguita,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
 451,PEOPLE,people:qom,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
 452,PEOPLE,people:kolla,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
-453,PEOPLE,people:wichi,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0,
+453,PEOPLE,people:wichi,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
 454,PEOPLE,people:quechua,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
 455,PEOPLE,people:mocovi,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0,
-456,PEOPLE,people:huarpe,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0,
-457,PEOPLE,people:tehuelche,Indigenous people of Patagonia,pending,2026-12-18T09:15:23+00:00,0,
+456,PEOPLE,people:huarpe,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
+457,PEOPLE,people:tehuelche,Indigenous people of Patagonia,done,2026-12-18T09:15:23+00:00,0,
 458,PEOPLE,people:italians,major diaspora in Argentina,pending,2026-12-18T09:15:23+00:00,1,
 459,PEOPLE,people:galicians,major Spanish-origin diaspora in Argentina,done,2026-12-18T09:15:23+00:00,0,
 460,PEOPLE,people:germans-volga,Volga German colonies in Argentina,done,2026-12-18T09:15:23+00:00,0,people:germans
-461,PEOPLE,people:welsh-patagonian,Welsh settlement in Chubut,pending,2026-12-18T09:15:23+00:00,0,people:welsh
+461,PEOPLE,people:welsh-patagonian,Welsh settlement in Chubut,done,2026-12-18T09:15:23+00:00,0,people:welsh
 462,PEOPLE,people:jews-ashkenazi,largest Jewish community in Latin America,done,2026-12-18T09:15:23+00:00,0,people:jews
 463,PEOPLE,people:armenians,Armenian community in Argentina,done,2026-12-18T09:15:23+00:00,0,
 464,PEOPLE,people:paraguayans,large Paraguayan community in Argentina,pending,2026-12-18T09:15:23+00:00,1,
 465,PEOPLE,people:yazidis,largest minority of Armenia,done,2026-12-18T09:15:23+00:00,0,
 466,PEOPLE,people:russians,minority in Armenia,done,2026-12-18T09:15:23+00:00,0,
-467,PEOPLE,people:molokans,Russian Spiritual Christian villages in Armenia,pending,2026-12-18T09:15:23+00:00,0,
+467,PEOPLE,people:molokans,Russian Spiritual Christian villages in Armenia,done,2026-12-18T09:15:23+00:00,0,
 468,PEOPLE,people:assyrians,Assyrian villages in Armenia,done,2026-12-18T09:15:23+00:00,0,
 469,PEOPLE,people:kurds-kurmanji,Kurdish minority in Armenia,done,2026-12-18T09:15:23+00:00,0,people:kurds
 470,PEOPLE,people:ukrainians,minority in Armenia,done,2026-12-18T09:15:23+00:00,0,
 471,PEOPLE,people:greeks-pontic,Pontic Greek community in Armenia,done,2026-12-18T09:15:23+00:00,0,people:greeks
 472,PEOPLE,people:aboriginal-australians,Indigenous peoples of Australia (umbrella; split into nations later if sources allow),pending,2026-12-18T09:15:23+00:00,1,
-473,PEOPLE,people:torres-strait-islanders,Indigenous people of the Torres Strait,pending,2026-12-18T09:15:23+00:00,0,
+473,PEOPLE,people:torres-strait-islanders,Indigenous people of the Torres Strait,done,2026-12-18T09:15:23+00:00,0,
 474,PEOPLE,people:anglo-australians,majority population of Australia,pending,2026-12-18T09:15:23+00:00,1,
 475,PEOPLE,people:han-cantonese,Chinese diaspora in Australia,done,2026-12-18T09:15:23+00:00,0,people:han
 476,PEOPLE,people:punjabis,Punjabi community in Australia,done,2026-12-18T09:15:23+00:00,0,
 477,PEOPLE,people:kinh,Vietnamese community in Australia,done,2026-12-18T09:15:23+00:00,0,
 478,PEOPLE,people:maltese,Maltese community in Australia,done,2026-12-18T09:15:23+00:00,0,
 480,PEOPLE,people:austrians,majority people of Austria,done,2026-12-18T09:15:23+00:00,0,
-481,PEOPLE,people:croats-burgenland,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00,0,people:croats
+481,PEOPLE,people:croats-burgenland,recognised ethnic group of Austria,done,2026-12-18T09:15:23+00:00,0,people:croats
 482,PEOPLE,people:slovenes,recognised ethnic group of Austria,done,2026-12-18T09:15:23+00:00,0,
 483,PEOPLE,people:hungarians,recognised ethnic group of Austria,done,2026-12-18T09:15:23+00:00,0,
 484,PEOPLE,people:czechs,recognised ethnic group of Austria,done,2026-12-18T09:15:23+00:00,0,
 485,PEOPLE,people:slovaks,recognised ethnic group of Austria,done,2026-12-18T09:15:23+00:00,0,
-486,PEOPLE,people:roma-burgenland,recognised ethnic group of Austria,pending,2026-12-18T09:15:23+00:00,0,people:roma
+486,PEOPLE,people:roma-burgenland,recognised ethnic group of Austria,done,2026-12-18T09:15:23+00:00,0,people:roma
 487,PEOPLE,people:yenish,"Yenish community (Tyrol, Vorarlberg)",done,2026-12-18T09:15:23+00:00,0,
 488,PEOPLE,people:germans,largest foreign group in Austria,done,2026-12-18T09:15:23+00:00,0,
 489,PEOPLE,people:turks,long-standing diaspora in Austria,done,2026-12-18T09:15:23+00:00,0,
@@ -297,7 +297,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 691,PEOPLE,people:lao,Lao diaspora (Australia),done,2026-12-18T09:20:44+00:00,0,
 692,PEOPLE,people:khmer,Khmer diaspora (Australia),done,2026-12-18T09:20:44+00:00,0,
 694,PEOPLE,people:koreans,"Korean diaspora (Australia, Argentina)",done,2026-12-18T09:20:44+00:00,0,
-695,PEOPLE,people:thais,Thai diaspora (Australia),pending,2026-12-18T09:20:44+00:00,0,
+695,PEOPLE,people:thais,Thai diaspora (Australia),done,2026-12-18T09:20:44+00:00,0,
 696,PEOPLE,people:japanese,Japanese diaspora (Australia),done,2026-12-18T09:20:44+00:00,0,
 697,PEOPLE,people:sinhalese,Sinhalese diaspora (Australia),done,2026-12-18T09:20:44+00:00,0,
 698,PEOPLE,people:maori,Maori diaspora (Australia),done,2026-12-18T09:20:44+00:00,0,
@@ -307,18 +307,18 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 702,PEOPLE,people:filipinos,Filipino diaspora (Australia); many regional cuisines,pending,2026-12-18T09:20:44+00:00,1,
 703,PEOPLE,people:bolivians,"Bolivian diaspora (Argentina): Quechua, Aymara and mestizo origins",pending,2026-12-18T09:20:44+00:00,1,
 704,PEOPLE,people:peruvians,Peruvian diaspora (Argentina),pending,2026-12-18T09:20:44+00:00,1,
-705,PEOPLE,people:han-taiwanese,Taiwanese diaspora (Argentina),pending,2026-12-18T09:20:44+00:00,0,people:han
+705,PEOPLE,people:han-taiwanese,Taiwanese diaspora (Argentina),done,2026-12-18T09:20:44+00:00,0,people:han
 706,PEOPLE,people:okinawans,Okinawan-origin Japanese-Argentines,done,2026-12-18T09:20:44+00:00,0,
 707,PEOPLE,people:basques,Basque diaspora (Argentina),done,2026-12-18T09:20:44+00:00,0,
 708,PEOPLE,people:azerbaijanis,majority people of Azerbaijan,done,2026-12-18T09:23:29+00:00,0,
 709,PEOPLE,people:lezgins,largest minority of Azerbaijan,done,2026-12-18T09:23:29+00:00,0,
 710,PEOPLE,people:talysh,Indigenous people of south-east Azerbaijan,done,2026-12-18T09:23:29+00:00,0,
 711,PEOPLE,people:avars,Avar communities of north-west Azerbaijan,done,2026-12-18T09:23:29+00:00,0,
-712,PEOPLE,people:tsakhurs,Indigenous people of north-west Azerbaijan,pending,2026-12-18T09:23:29+00:00,0,
+712,PEOPLE,people:tsakhurs,Indigenous people of north-west Azerbaijan,done,2026-12-18T09:23:29+00:00,0,
 713,PEOPLE,people:georgians-ingiloy,Ingiloy Georgians of Azerbaijan,pending,2026-12-18T09:23:29+00:00,0,people:georgians
 714,PEOPLE,people:jews-mountain,Mountain Jews of Quba,done,2026-12-18T09:23:29+00:00,0,people:jews
 715,PEOPLE,people:tats,Tat people of Azerbaijan,pending,2026-12-18T09:23:29+00:00,0,
-716,PEOPLE,people:udi,Udi people of Azerbaijan,pending,2026-12-18T09:23:29+00:00,0,
+716,PEOPLE,people:udi,Udi people of Azerbaijan,done,2026-12-18T09:23:29+00:00,0,
 717,PEOPLE,people:khinalugs,Khinalug people of the Shahdag area,pending,2026-12-18T09:23:29+00:00,0,
 718,PEOPLE,people:turks-meskhetian,Meskhetian Turks in Azerbaijan,done,2026-12-18T09:23:29+00:00,0,people:turks
 719,PEOPLE,people:afro-bahamians,majority people of the Bahamas,done,2026-12-18T09:23:29+00:00,0,
@@ -326,14 +326,14 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 721,PEOPLE,people:haitians,Haitian community in the Bahamas,done,2026-12-18T09:23:29+00:00,0,
 722,PEOPLE,people:baharna,Indigenous Shia Arab people of Bahrain,done,2026-12-18T09:23:29+00:00,0,
 723,PEOPLE,people:arabs-bahraini,Sunni Arab Bahrainis,done,2026-12-18T09:23:29+00:00,0,people:arabs
-724,PEOPLE,people:ajam,Persian-origin Ajam of Bahrain,pending,2026-12-18T09:23:29+00:00,0,
+724,PEOPLE,people:ajam,Persian-origin Ajam of Bahrain,done,2026-12-18T09:23:29+00:00,0,
 725,PEOPLE,people:huwala,Huwala of Bahrain,done,2026-12-18T09:23:29+00:00,0,
 726,PEOPLE,people:malayalis,Malayali diaspora (Bahrain),done,2026-12-18T09:23:29+00:00,0,
 727,PEOPLE,people:bengalis,"Bengali people (Bangladesh, India) and diaspora",pending,2026-12-18T09:23:29+00:00,1,
 729,PEOPLE,people:chakma,largest Indigenous people of Bangladesh,done,2026-12-18T09:23:29+00:00,0,
-730,PEOPLE,people:marma,Indigenous people of the CHT,pending,2026-12-18T09:23:29+00:00,0,
+730,PEOPLE,people:marma,Indigenous people of the CHT,done,2026-12-18T09:23:29+00:00,0,
 731,PEOPLE,people:tripuri,Indigenous people of the CHT and Sylhet,done,2026-12-18T09:23:29+00:00,0,
-732,PEOPLE,people:tanchangya,Indigenous people of the CHT,pending,2026-12-18T09:23:29+00:00,0,
+732,PEOPLE,people:tanchangya,Indigenous people of the CHT,done,2026-12-18T09:23:29+00:00,0,
 733,PEOPLE,people:mro,Indigenous people of the CHT,pending,2026-12-18T09:23:29+00:00,0,
 734,PEOPLE,people:bawm,Indigenous people of the CHT,pending,2026-12-18T09:23:29+00:00,0,
 735,PEOPLE,people:rakhine,Rakhine community of coastal Bangladesh,done,2026-12-18T09:23:29+00:00,0,

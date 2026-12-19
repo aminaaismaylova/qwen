@@ -1,0 +1,70 @@
+{
+ "peoples": [
+  {
+   "id": "people:han-taiwanese",
+   "name_english": "Han Taiwanese (diaspora)",
+   "name_own_language": "台灣人 Táiwān rén",
+   "also_known_as": [],
+   "language": "Mandarin, Taiwanese Hokkien, Hakka, Spanish",
+   "religion_main": "Buddhism, Taoism, folk religion, Christianity",
+   "history_short": "Taiwanese migrants and descendants abroad, e.g. in Buenos Aires since the 1980s; Hoklo and Hakka have their own cards.",
+   "food_philosophy": "Night-market snacks, noodle soups and dumplings.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Taiwanese_cuisine",
+    "https://en.wikipedia.org/wiki/Taiwanese_beef_noodle_soup",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-taiwan",
+    "https://creators.vice.com/en/article/wn3z34/how-buenos-aires-grew-a-chinatown-from-a-shed"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:han"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:taiwanese-beef-noodle-soup",
+   "name_english": "Taiwanese beef noodle soup",
+   "name_local": "Niúròu miàn",
+   "name_local_script": "牛肉麵",
+   "category": "noodles",
+   "occasion": "everyday",
+   "story": "Braised beef and noodles in soup, shaped by post-1949 mainland arrivals.",
+   "origin_claimed_by": [
+    "people:han-taiwanese",
+    "people:waishengren",
+    "country:TW"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Taiwanese_beef_noodle_soup",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-taiwan"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:taiwanese-beef-noodle-soup",
+   "people_id": "people:han-taiwanese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:xiaolongbao",
+   "people_id": "people:han-taiwanese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lu-rou-fan",
+   "people_id": "people:han-taiwanese",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,25 @@
+{
+ "peoples": [
+  {
+   "id": "people:georgians-ingiloy",
+   "name_english": "Ingiloy",
+   "name_own_language": "ინგილოები ingiloebi",
+   "also_known_as": [],
+   "language": "Georgian (Ingilo dialect), Azerbaijani",
+   "religion_main": "Christianity (Orthodox), Islam",
+   "history_short": "Georgians of the Qakh, Zaqatala and Balakan districts; most identify as Georgian.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [],
+   "needs_split": false,
+   "basis": "general_knowledge",
+   "parent_id": "people:georgians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

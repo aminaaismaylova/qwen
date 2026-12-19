@@ -1,0 +1,24 @@
+{
+ "peoples": [
+  {
+   "id": "people:white-bahamians",
+   "name_english": "White Bahamians",
+   "name_own_language": "",
+   "also_known_as": [],
+   "language": "English, Bahamian English",
+   "religion_main": "Christianity (Protestant)",
+   "history_short": "Bahamians of mainly Loyalist and Eleutheran Adventurer descent, in Abaco, Eleuthera and Spanish Wells.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [],
+   "needs_split": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

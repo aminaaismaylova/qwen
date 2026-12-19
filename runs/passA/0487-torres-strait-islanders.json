@@ -1,0 +1,106 @@
+{
+ "peoples": [
+  {
+   "id": "people:torres-strait-islanders",
+   "name_english": "Torres Strait Islanders",
+   "name_own_language": "Zenadth Kes peoples",
+   "also_known_as": [],
+   "language": "Kala Lagaw Ya, Meriam Mir, Yumplatok, English",
+   "religion_main": "Christianity, Ailan Kastom",
+   "history_short": "Melanesian peoples of the islands between Cape York and Papua New Guinea.",
+   "food_philosophy": "Sea and garden food shared in community: fish, turtle and dugong under traditional rules, taro, yam and coconut.",
+   "meal_customs": "Feasts are cooked in the kup murri earth oven.",
+   "festival_foods": [
+    "kup murri at feasts"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/article/nornie-bero-torres-strait-cuisine/9y2mwxxk9",
+    "https://www.sbs.com.au/food/article/five-dishes-to-try-on-thursday-island/c86ri7lj4",
+    "https://www.tsra.gov.au/the-tsra/programs/environmental-management/dugong-and-turtle-management-project/",
+    "https://www.olivemagazine.com/guides/cook-like-a-local-torres-strait/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kup-murri",
+   "name_english": "Kup murri",
+   "name_local": "Kup mauri",
+   "name_local_script": "",
+   "category": "earth oven",
+   "occasion": "feasts",
+   "story": "Meat and root vegetables wrapped and cooked in an earth oven with hot stones.",
+   "origin_claimed_by": [
+    "people:torres-strait-islanders"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/article/nornie-bero-torres-strait-cuisine/9y2mwxxk9",
+    "https://www.sbs.com.au/food/article/five-dishes-to-try-on-thursday-island/c86ri7lj4",
+    "https://www.olivemagazine.com/guides/cook-like-a-local-torres-strait/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sop-sop",
+   "name_english": "Sop sop",
+   "name_local": "Sop sop",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "communal meals",
+   "story": "Pumpkin, taro and other root vegetables cooked in coconut milk.",
+   "origin_claimed_by": [
+    "people:torres-strait-islanders"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/article/nornie-bero-torres-strait-cuisine/9y2mwxxk9",
+    "https://www.sbs.com.au/food/article/five-dishes-to-try-on-thursday-island/c86ri7lj4"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:namas",
+   "name_english": "Namas",
+   "name_local": "Namas",
+   "name_local_script": "",
+   "category": "raw fish",
+   "occasion": "everyday",
+   "story": "Raw fish cured in lime/vinegar with coconut, linked to Japanese pearl divers.",
+   "origin_claimed_by": [
+    "people:torres-strait-islanders"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/article/five-dishes-to-try-on-thursday-island/c86ri7lj4",
+    "https://www.olivemagazine.com/guides/cook-like-a-local-torres-strait/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kup-murri",
+   "people_id": "people:torres-strait-islanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sop-sop",
+   "people_id": "people:torres-strait-islanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:namas",
+   "people_id": "people:torres-strait-islanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

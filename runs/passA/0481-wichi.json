@@ -1,0 +1,89 @@
+{
+ "peoples": [
+  {
+   "id": "people:wichi",
+   "name_english": "Wichí",
+   "name_own_language": "Wichí / Wichí lhamtés",
+   "also_known_as": [
+    "Mataco (older, considered pejorative)"
+   ],
+   "language": "Wichí lhamtés, Spanish",
+   "religion_main": "Christianity (Anglican, evangelical), traditional beliefs",
+   "history_short": "Indigenous people of the Gran Chaco in Salta, Formosa and Chaco, along the Pilcomayo and Bermejo rivers; also in Bolivia.",
+   "food_philosophy": "Food follows the forest and river calendar: algarroba pods, chañar and mistol fruit, honey and fish from the Pilcomayo.",
+   "meal_customs": "The algarroba harvest is a time of gathering and brewing; fishing season brings sábalo.",
+   "festival_foods": [
+    "aloja at the algarroba season"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://journalofethnicfoods.biomedcentral.com/track/pdf/10.1186/s42779-019-0028-0",
+    "https://www.argentina.gob.ar/noticias/wichi-lahak-el-calendario-cultural-para-rescatar-y-revalorizar-saberes-ancestrales",
+    "https://www.argentina.gob.ar/sites/default/files/2020/09/recetario_alimentos_que_nos_dan_vida.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:aloja-algarroba",
+   "name_english": "Aloja",
+   "name_local": "Aloja",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "algarroba season, gatherings",
+   "story": "Lightly fermented drink of algarroba pods, left 24–48 hours.",
+   "origin_claimed_by": [
+    "people:wichi",
+    "country:AR"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://journalofethnicfoods.biomedcentral.com/track/pdf/10.1186/s42779-019-0028-0",
+    "https://www.argentina.gob.ar/noticias/wichi-lahak-el-calendario-cultural-para-rescatar-y-revalorizar-saberes-ancestrales"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sabalo-chaco",
+   "name_english": "Pilcomayo sábalo",
+   "name_local": "Wahát (fish)",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "fishing season",
+   "story": "Sábalo fish from the Pilcomayo, roasted or boiled; central in the fishing season.",
+   "origin_claimed_by": [
+    "people:wichi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://journalofethnicfoods.biomedcentral.com/track/pdf/10.1186/s42779-019-0028-0",
+    "https://www.argentina.gob.ar/sites/default/files/2020/09/recetario_alimentos_que_nos_dan_vida.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:aloja-algarroba",
+   "people_id": "people:wichi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:algarroba-pods",
+   "people_id": "people:wichi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sabalo-chaco",
+   "people_id": "people:wichi",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
