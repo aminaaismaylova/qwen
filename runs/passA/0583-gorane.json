@@ -1,0 +1,44 @@
+{
+ "peoples": [
+  {
+   "id": "people:gorane",
+   "name_english": "Gorane (Daza)",
+   "name_own_language": "Dazagada",
+   "also_known_as": [
+    "Daza"
+   ],
+   "language": "Dazaga, Chadian Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Daza branch of the Toubou in Borkou, Ennedi and Kanem, Chad.",
+   "food_philosophy": "Camel milk (young herders live on it alone for months), millet mush, oasis dates; no cheese is made.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.lemangeur-ocha.com/content/uploads/2012/06/S2_BAROIN-ang1.pdf",
+    "https://en.wikipedia.org/wiki/Toubou_people",
+    "https://countrystudies.us/chad/23.htm"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:toubou"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:camel-milk",
+   "people_id": "people:gorane",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dates-toubou",
+   "people_id": "people:gorane",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

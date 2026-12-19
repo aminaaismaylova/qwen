@@ -1,0 +1,53 @@
+{
+ "peoples": [
+  {
+   "id": "people:tujia",
+   "name_english": "Tujia",
+   "name_own_language": "Bifzivkar / 土家族",
+   "also_known_as": [],
+   "language": "Tujia, Mandarin",
+   "religion_main": "Folk religion",
+   "history_short": "People of the Wuling mountains (Hunan, Hubei, Chongqing, Guizhou), e.g. Zhangjiajie.",
+   "food_philosophy": "Sour, spicy, smoky: sour soup, pickles, pickled fish and cured meat.",
+   "meal_customs": "Steamed pork belly at banquets and weddings.",
+   "festival_foods": [
+    "steamed pork belly at weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://enghunan.gov.cn/hneng/Tourism/TourHunan/Zhangjiajie_1/Dining_12/202509/t20250925_33979435.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tujia-cured-meat",
+   "name_english": "Tujia cured meat",
+   "name_local": "Làròu",
+   "name_local_script": "腊肉",
+   "category": "cured meat",
+   "occasion": "winter, guests",
+   "story": "Pork salted and smoked over the hearth.",
+   "origin_claimed_by": [
+    "people:tujia"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://enghunan.gov.cn/hneng/Tourism/TourHunan/Zhangjiajie_1/Dining_12/202509/t20250925_33979435.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tujia-cured-meat",
+   "people_id": "people:tujia",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

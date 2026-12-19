@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:yi",
+   "name_english": "Yi",
+   "name_own_language": "ꆈꌠ Nuosu / 彝族",
+   "also_known_as": [],
+   "language": "Yi (Nuosu and others), Mandarin",
+   "religion_main": "Bimo folk religion, Buddhism",
+   "history_short": "Tibeto-Burman peoples of Sichuan, Yunnan and Guizhou.",
+   "food_philosophy": "Buckwheat, maize and potatoes; meat cooked in large joints.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://yunnanexploration.com/category/yunnan-food/ethnic-minority-food"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

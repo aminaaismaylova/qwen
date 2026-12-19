@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:kawesqar",
+   "name_english": "Kawésqar",
+   "name_own_language": "Kawésqar",
+   "also_known_as": [
+    "Alacalufe"
+   ],
+   "language": "Kawésqar, Spanish",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Canoe people of the western Patagonian channels; about 400 live in Puerto Edén, Punta Arenas and other towns.",
+   "food_philosophy": "Sea lions and shellfish (dived for by women), fish, birds and otters: a diet high in meat and fat.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://chileprecolombino.cl/en/pueblos-originarios/kawashkar/economia/",
+    "https://precolombino.cl/wp/culturas-americanas/pueblos-originarios-de-chile/kawashkar/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

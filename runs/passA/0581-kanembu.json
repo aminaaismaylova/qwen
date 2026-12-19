@@ -1,0 +1,56 @@
+{
+ "peoples": [
+  {
+   "id": "people:kanembu",
+   "name_english": "Kanembu",
+   "name_own_language": "Kanembu",
+   "also_known_as": [],
+   "language": "Kanembu, Chadian Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "People of Kanem and the north-eastern shore of Lake Chad, heirs of the Kanem empire.",
+   "food_philosophy": "Millet with sauces; dihé algae gathered by women from the wadis.",
+   "meal_customs": "Men may not enter the water during the dihé harvest.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.fao.org/docrep/pdf/010/y5118e/y5118e09a.pdf",
+    "https://news.un.org/en/story/2010/07/346222-nutrient-rich-algae-can-boost-chadian-womens-incomes-and-tackle-malnutrition-un",
+    "https://face2faceafrica.com/article/a-look-at-dihe-the-chadian-superfood-used-to-fight-malnutrition/amp"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dihe",
+   "name_english": "Dihé sauce",
+   "name_local": "Dihé",
+   "name_local_script": "",
+   "category": "sauce",
+   "occasion": "daily",
+   "story": "Spirulina gathered from Lake Chad wadis, sun-dried into cakes and crumbled into a bitter sauce.",
+   "origin_claimed_by": [
+    "people:kanembu",
+    "country:TD"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.fao.org/docrep/pdf/010/y5118e/y5118e09a.pdf",
+    "https://news.un.org/en/story/2010/07/346222-nutrient-rich-algae-can-boost-chadian-womens-incomes-and-tackle-malnutrition-un",
+    "https://face2faceafrica.com/article/a-look-at-dihe-the-chadian-superfood-used-to-fight-malnutrition/amp"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dihe",
+   "people_id": "people:kanembu",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

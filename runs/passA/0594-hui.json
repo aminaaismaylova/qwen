@@ -1,0 +1,54 @@
+{
+ "peoples": [
+  {
+   "id": "people:hui",
+   "name_english": "Hui",
+   "name_own_language": "回族 Huízú",
+   "also_known_as": [],
+   "language": "Mandarin",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Chinese-speaking Muslims across China, concentrated in Ningxia, Gansu and Qinghai.",
+   "food_philosophy": "Halal cooking of beef and mutton, hand-pulled noodles and breads.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Islamic_cuisine",
+    "https://www.travelchinaguide.com/cityguides/gansu/lanzhou/dining.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:lanzhou-beef-noodles",
+   "name_english": "Lanzhou beef noodles",
+   "name_local": "Lánzhōu niúròu lāmiàn",
+   "name_local_script": "兰州牛肉拉面",
+   "category": "noodles",
+   "occasion": "daily",
+   "story": "Hand-pulled noodles in clear beef broth with radish, chilli oil and coriander; credited to Hui cook Ma Baozi (1919).",
+   "origin_claimed_by": [
+    "people:hui",
+    "country:CN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Islamic_cuisine",
+    "https://www.travelchinaguide.com/cityguides/gansu/lanzhou/dining.htm"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:lanzhou-beef-noodles",
+   "people_id": "people:hui",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

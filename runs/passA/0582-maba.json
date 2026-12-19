@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:maba",
+   "name_english": "Maba",
+   "name_own_language": "Bora Mabang",
+   "also_known_as": [
+    "Bargo",
+    "Wadai"
+   ],
+   "language": "Maba, Chadian Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Founders of the Ouaddaï sultanate, in the mountains of eastern Chad (Abéché) and Sudan.",
+   "food_philosophy": "Semi-sedentary: rainy-season millet farming and dry-season herding.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maba_people",
+    "https://www.joshuaproject.net/index.php/people_groups/13180/CD"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

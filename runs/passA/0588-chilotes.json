@@ -1,0 +1,105 @@
+{
+ "peoples": [
+  {
+   "id": "people:chilotes",
+   "name_english": "Chilotes",
+   "name_own_language": "Chilotes",
+   "also_known_as": [],
+   "language": "Spanish (Chilote)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the Chiloé archipelago, of Huilliche, Chono and Spanish descent.",
+   "food_philosophy": "Earth ovens, shellfish and many native potato varieties.",
+   "meal_customs": "Curanto is cooked for gatherings.",
+   "festival_foods": [
+    "curanto at gatherings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Chilo%C3%A9",
+    "https://en.wikipedia.org/wiki/Curanto",
+    "https://www.marcachile.cl/en/cocina-chilena/milcaos-y-chapaleles/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:chileans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:curanto",
+   "name_english": "Curanto",
+   "name_local": "Curanto",
+   "name_local_script": "",
+   "category": "earth oven",
+   "occasion": "gatherings",
+   "story": "Shellfish, meat, potatoes, milcao and chapaleles cooked on hot stones under pangue leaves and turf.",
+   "origin_claimed_by": [
+    "people:chilotes",
+    "country:CL"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Chilo%C3%A9",
+    "https://en.wikipedia.org/wiki/Curanto"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:milcao",
+   "name_english": "Milcao",
+   "name_local": "Milcao",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "everyday, curanto",
+   "story": "Pancake of grated raw and mashed potato.",
+   "origin_claimed_by": [
+    "people:chilotes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.marcachile.cl/en/cocina-chilena/milcaos-y-chapaleles/",
+    "https://en.wikipedia.org/wiki/Cuisine_of_Chilo%C3%A9"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chapalele",
+   "name_english": "Chapalele",
+   "name_local": "Chapalele",
+   "name_local_script": "",
+   "category": "dumpling",
+   "occasion": "curanto",
+   "story": "Boiled dumpling of potato and flour.",
+   "origin_claimed_by": [
+    "people:chilotes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.marcachile.cl/en/cocina-chilena/milcaos-y-chapaleles/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:curanto",
+   "people_id": "people:chilotes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:milcao",
+   "people_id": "people:chilotes",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chapalele",
+   "people_id": "people:chilotes",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

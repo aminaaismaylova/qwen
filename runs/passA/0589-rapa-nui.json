@@ -1,0 +1,63 @@
+{
+ "peoples": [
+  {
+   "id": "people:rapa-nui",
+   "name_english": "Rapa Nui",
+   "name_own_language": "Rapa Nui",
+   "also_known_as": [],
+   "language": "Rapa Nui, Spanish",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Polynesian people of Rapa Nui (Easter Island), Chile.",
+   "food_philosophy": "Fish, sweet potato, taro and banana; earth-oven feasts.",
+   "meal_customs": "Umu pae is cooked at celebrations such as Tapati Rapa Nui.",
+   "festival_foods": [
+    "umu at Tapati"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pascuense_cuisine",
+    "https://imaginarapanui.com/en/easter-island-food/",
+    "https://gochile.cl/en/articles/6-typical-foods-of-rapa-nui-easter-island.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:umu-pae",
+   "name_english": "Umu pae",
+   "name_local": "Umu pae",
+   "name_local_script": "",
+   "category": "earth oven",
+   "occasion": "Tapati, celebrations",
+   "story": "Meat, fish, sweet potato and banana wrapped in banana leaves on hot stones under earth.",
+   "origin_claimed_by": [
+    "people:rapa-nui"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pascuense_cuisine",
+    "https://imaginarapanui.com/en/easter-island-food/",
+    "https://gochile.cl/en/articles/6-typical-foods-of-rapa-nui-easter-island.htm"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:umu",
+   "people_id": "people:rapa-nui",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:umu-pae",
+   "people_id": "people:rapa-nui",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

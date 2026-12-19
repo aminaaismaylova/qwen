@@ -1,0 +1,61 @@
+{
+ "peoples": [
+  {
+   "id": "people:atacameno",
+   "name_english": "Atacameño",
+   "name_own_language": "Lickanantay",
+   "also_known_as": [
+    "Likanantai"
+   ],
+   "language": "Spanish (Kunza revival)",
+   "religion_main": "Christianity (Catholic), traditional beliefs",
+   "history_short": "Oasis people of the Atacama desert (San Pedro de Atacama), Chile.",
+   "food_philosophy": "Oasis farming of potatoes, quinoa and maize, llama herding; chañar and algarrobo fruit for flour and drinks.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://precolombino.cl/wp/en/culturas-americanas/pueblos-originarios-de-chile/atacameno/",
+    "https://aldianews.com/culture/heritage-and-history/herbalist-atacama"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:chanar-arrope",
+   "name_english": "Chañar",
+   "name_local": "Chañar",
+   "name_local_script": "",
+   "category": "fruit",
+   "occasion": "stored, desserts",
+   "story": "Fruit of the chañar tree, stored on roofs and made into flour, syrup and drinks.",
+   "origin_claimed_by": [
+    "people:atacameno"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://precolombino.cl/wp/en/culturas-americanas/pueblos-originarios-de-chile/atacameno/",
+    "https://aldianews.com/culture/heritage-and-history/herbalist-atacama"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:chanar-arrope",
+   "people_id": "people:atacameno",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:algarroba-pods",
+   "people_id": "people:atacameno",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

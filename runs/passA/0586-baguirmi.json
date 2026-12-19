@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:baguirmi",
+   "name_english": "Barma",
+   "name_own_language": "Barma",
+   "also_known_as": [
+    "Bagirmi"
+   ],
+   "language": "Tar Barma, Chadian Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "People who founded and ruled the Bagirmi sultanate (south-east of Lake Chad).",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://101lasttribes.com/tribes/bagirmi.html",
+    "https://countrystudies.us/chad/19.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:musgum",
+   "name_english": "Musgum",
+   "name_own_language": "Mulwi",
+   "also_known_as": [],
+   "language": "Musgu (Chadic), French",
+   "religion_main": "Traditional religion, Islam",
+   "history_short": "Chadic people of the Logone floodplain (Mayo-Danay, Cameroon, and Chad), known for shell-shaped earth houses.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Musgum_people",
+    "https://en.wikipedia.org/wiki/Musgum_mud_hut"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

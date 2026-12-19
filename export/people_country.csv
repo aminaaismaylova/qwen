@@ -414,7 +414,6 @@ people:masalit,country:TD,"Ouaddaï, Sila",minority,source
 people:gorane,country:TD,"Borkou, Ennedi (Daza)",minority,source
 people:toubou,country:TD,Tibesti (Teda),indigenous,source
 people:zaghawa,country:TD,"Ennedi, Wadi Fira",minority,source
-people:masa,country:TD,Mayo-Kebbi,minority,source
 people:musgum,country:TD,"Mayo-Kebbi, Logone",minority,source
 people:hadjerai,country:TD,Guéra mountains,minority,source
 people:fulani,country:TD,scattered pastoralists,minority,source
@@ -2199,3 +2198,4 @@ people:armenians,country:US,"Glendale and Los Angeles, Boston area, Fresno",dias
 people:haitians,country:US,Miami and New York,diaspora,general_knowledge
 people:hmong,country:US,"Minnesota, Wisconsin, California (since 1975)",diaspora,source
 people:barundi,country:BI,"nationwide; all Kirundi speakers (shared food tradition, no ethnic split recorded)",majority,source
+people:massa,country:TD,Mayo-Kebbi (Logone valley),minority,source

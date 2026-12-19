@@ -1,0 +1,56 @@
+{
+ "peoples": [
+  {
+   "id": "people:miao",
+   "name_english": "Miao",
+   "name_own_language": "Hmub / 苗族",
+   "also_known_as": [
+    "Hmong (in part)"
+   ],
+   "language": "Hmongic languages, Mandarin",
+   "religion_main": "Folk religion, Christianity",
+   "history_short": "Hmongic peoples of Guizhou, Hunan, Yunnan and Guangxi.",
+   "food_philosophy": "Sour broths from fermented rice and wild tomatoes; pickled fish and meat.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Guizhou_cuisine",
+    "https://govt.chinadaily.com.cn/a/201902/25/WS5bbfeef1498ebfcd07beeceb.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sour-fish-soup",
+   "name_english": "Fish in sour soup",
+   "name_local": "Suāntāng yú",
+   "name_local_script": "酸汤鱼",
+   "category": "soup",
+   "occasion": "everyday, guests",
+   "story": "Fish cooked in sour broth fermented from rice, rice wine, wild tomato and chilli.",
+   "origin_claimed_by": [
+    "people:miao",
+    "country:CN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Guizhou_cuisine",
+    "https://govt.chinadaily.com.cn/a/201902/25/WS5bbfeef1498ebfcd07beeceb.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sour-fish-soup",
+   "people_id": "people:miao",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

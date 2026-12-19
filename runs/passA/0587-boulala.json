@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:boulala",
+   "name_english": "Bilala",
+   "name_own_language": "Bilala",
+   "also_known_as": [
+    "Boulala",
+    "Bulala"
+   ],
+   "language": "Bilala, Chadian Arabic",
+   "religion_main": "Islam",
+   "history_short": "People around Lake Fitri (Batha), who intermarry and share dispute institutions with the Kouka and Medogo.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://countrystudies.us/chad/19.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

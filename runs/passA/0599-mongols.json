@@ -1,0 +1,41 @@
+{
+ "peoples": [
+  {
+   "id": "people:mongols",
+   "name_english": "Mongols",
+   "name_own_language": "Монголчууд Mongolchuud",
+   "also_known_as": [],
+   "language": "Mongolian, Mandarin",
+   "religion_main": "Tibetan Buddhism, shamanism",
+   "history_short": "Mongolic peoples of Mongolia, Inner Mongolia (China) and Russia; Khalkha and others have their own cards.",
+   "food_philosophy": "Meat and dairy of the herds: boiled mutton, milk tea, butter and fermented mare's milk.",
+   "meal_customs": "Roast lamb for honoured guests and celebrations.",
+   "festival_foods": [
+    "roast lamb for guests"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://chinadiscovery.com/chinese-food/ethnic-food-drinks.html"
+   ],
+   "needs_split": true,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:salted-milk-tea",
+   "people_id": "people:mongols",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kumis",
+   "people_id": "people:mongols",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,77 @@
+{
+ "peoples": [
+  {
+   "id": "people:manchus",
+   "name_english": "Manchus",
+   "name_own_language": "ᠮᠠᠨᠵᡠ Manju",
+   "also_known_as": [],
+   "language": "Mandarin (Manchu nearly extinct)",
+   "religion_main": "Shamanism, Buddhism",
+   "history_short": "Tungusic people of north-east China, rulers of the Qing dynasty.",
+   "food_philosophy": "More wheat-based than Han cooking; millet, soybean, sour cabbage and pork.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Manchu_cuisine",
+    "https://www.atlantis-press.com/article/126009399.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sachima",
+   "name_english": "Sachima",
+   "name_local": "Sacima / shāqímǎ",
+   "name_local_script": "沙琪玛",
+   "category": "sweet",
+   "occasion": "snack",
+   "story": "Fried strips of dough bound with syrup and cut into blocks (Manchu sacimbi, 'cut').",
+   "origin_claimed_by": [
+    "people:manchus"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Manchu_cuisine",
+    "https://www.atlantis-press.com/article/126009399.pdf"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:suancai-bairou",
+   "name_english": "Sour cabbage with boiled pork",
+   "name_local": "Suāncài báiròu",
+   "name_local_script": "酸菜白肉",
+   "category": "stew",
+   "occasion": "winter",
+   "story": "Fermented cabbage simmered with sliced fatty pork.",
+   "origin_claimed_by": [
+    "people:manchus",
+    "country:CN"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Manchu_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sachima",
+   "people_id": "people:manchus",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:suancai-bairou",
+   "people_id": "people:manchus",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

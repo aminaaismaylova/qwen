@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:hadjerai",
+   "name_english": "Hadjerai",
+   "name_own_language": "Hadjarai",
+   "also_known_as": [],
+   "language": "Several Chadic languages (Dangaléat, Migaama…), Chadian Arabic",
+   "religion_main": "Islam, traditional religion",
+   "history_short": "Collective name ('of the mountains') for distinct peoples of the Guéra massifs, each on its own mountain block.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hadjarai"
+   ],
+   "needs_split": true,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

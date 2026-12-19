@@ -1,0 +1,53 @@
+{
+ "peoples": [
+  {
+   "id": "people:zhuang",
+   "name_english": "Zhuang",
+   "name_own_language": "Bouxcuengh",
+   "also_known_as": [],
+   "language": "Zhuang, Mandarin",
+   "religion_main": "Moism (folk religion), Buddhism",
+   "history_short": "Largest minority of China, mainly in Guangxi.",
+   "food_philosophy": "Glutinous rice dyed with plants for festivals.",
+   "meal_customs": "Five-colour sticky rice at Qingming and the Third of March Song Festival.",
+   "festival_foods": [
+    "five-colour rice at Sanyuesan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://covid-19.chinadaily.com.cn/food/2011-04/07/content_15730508.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:five-colour-sticky-rice",
+   "name_english": "Five-colour sticky rice",
+   "name_local": "Haeuxnaengj haj saek / wǔsè nuòmǐfàn",
+   "name_local_script": "五色糯米饭",
+   "category": "rice",
+   "occasion": "Qingming, Song Festival",
+   "story": "Glutinous rice dyed with maple leaves, daylily flowers and other plants, steamed.",
+   "origin_claimed_by": [
+    "people:zhuang"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://covid-19.chinadaily.com.cn/food/2011-04/07/content_15730508.htm"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:five-colour-sticky-rice",
+   "people_id": "people:zhuang",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

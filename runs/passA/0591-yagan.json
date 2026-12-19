@@ -1,0 +1,28 @@
+{
+ "peoples": [
+  {
+   "id": "people:yagan",
+   "name_english": "Yagán",
+   "name_own_language": "Yagán / Yámana",
+   "also_known_as": [
+    "Yahgan"
+   ],
+   "language": "Spanish (Yagán nearly extinct)",
+   "religion_main": "Christianity",
+   "history_short": "Canoe people of the Beagle Channel and Cape Horn (Villa Ukika, Navarino Island).",
+   "food_philosophy": "Men hunted sea lions, women dove for shellfish; stranded whale meat, berries and fungi.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yahgan_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}
