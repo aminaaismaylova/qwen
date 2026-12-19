@@ -1,0 +1,154 @@
+{
+ "peoples": [
+  {
+   "id": "people:tagalogs",
+   "name_english": "Tagalogs",
+   "name_own_language": "Tagalog",
+   "also_known_as": [],
+   "language": "Tagalog (Filipino)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of central and southern Luzon, including Manila. Their language is the base of Filipino.",
+   "food_philosophy": "Vinegar, sourness and garlic. Tagalog cooking is the base of mainstream Filipino food.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.tatlerasia.com/dining/food/must-try-dishes-in-ph-provinces",
+    "https://amp.cnn.com/cnn/travel/article/50-delicious-philippines-dishes",
+    "https://theculturetrip.com/asia/philippines/articles/the-21-best-dishes-in-the-philippines",
+    "https://www.chefspencil.com/15-most-popular-filipino-dishes/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:adobo",
+   "name_english": "Adobo",
+   "name_local": "Adobo",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Meat braised in vinegar, garlic and often soy. Bulacan's is white and sour; Batangas' is yellow with annatto.",
+   "origin_claimed_by": [
+    "country:PH"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tatlerasia.com/dining/food/must-try-dishes-in-ph-provinces",
+    "https://amp.cnn.com/cnn/travel/article/50-delicious-philippines-dishes",
+    "https://theculturetrip.com/asia/philippines/articles/the-21-best-dishes-in-the-philippines",
+    "https://www.chefspencil.com/15-most-popular-filipino-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sinigang",
+   "name_english": "Sinigang",
+   "name_local": "Sinigang",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Sour tamarind soup with many variants.",
+   "origin_claimed_by": [
+    "people:tagalogs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/article/50-delicious-philippines-dishes",
+    "https://theculturetrip.com/asia/philippines/articles/the-21-best-dishes-in-the-philippines",
+    "https://www.chefspencil.com/15-most-popular-filipino-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kare-kare",
+   "name_english": "Kare-kare",
+   "name_local": "Kare-kare",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "festive",
+   "story": "Oxtail in peanut sauce with bagoong.",
+   "origin_claimed_by": [
+    "people:tagalogs",
+    "people:kapampangans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://amp.cnn.com/cnn/travel/article/50-delicious-philippines-dishes",
+    "https://theculturetrip.com/asia/philippines/articles/the-21-best-dishes-in-the-philippines"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bulalo",
+   "name_english": "Bulalo",
+   "name_local": "Bulalo",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Beef shank and marrow-bone soup, a Batangas and Cavite specialty.",
+   "origin_claimed_by": [
+    "people:tagalogs"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tatlerasia.com/dining/food/must-try-dishes-in-ph-provinces",
+    "https://amp.cnn.com/cnn/travel/article/50-delicious-philippines-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lomi-batangas",
+   "name_english": "Batangas lomi",
+   "name_local": "Lomi",
+   "name_local_script": "",
+   "category": "noodles",
+   "occasion": "everyday",
+   "story": "Thick egg noodles in a thick soup.",
+   "origin_claimed_by": [
+    "people:tagalogs"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.tatlerasia.com/dining/food/must-try-dishes-in-ph-provinces"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:adobo",
+   "people_id": "people:tagalogs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sinigang",
+   "people_id": "people:tagalogs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kare-kare",
+   "people_id": "people:tagalogs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bulalo",
+   "people_id": "people:tagalogs",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lomi-batangas",
+   "people_id": "people:tagalogs",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

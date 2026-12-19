@@ -1,0 +1,66 @@
+{
+ "peoples": [
+  {
+   "id": "people:zarma",
+   "name_english": "Zarma",
+   "name_own_language": "Zarmaarey",
+   "also_known_as": [
+    "Djerma"
+   ],
+   "language": "Zarma, French",
+   "religion_main": "Islam",
+   "history_short": "People of south-western Niger around Niamey, closely related to the Songhai.",
+   "food_philosophy": "Pearl millet (haïni) is the staple, with sauces; millet balls are eaten in milk.",
+   "meal_customs": "Dambou is cooked for weddings and naming ceremonies.",
+   "festival_foods": [
+    "dambou at weddings and naming"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Niger",
+    "https://en.wikipedia.org/wiki/Dambou",
+    "https://en.wikipedia.org/wiki/Fura_(food)",
+    "https://en.wikipedia.org/wiki/Zarma_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:fura",
+   "name_english": "Fura",
+   "name_local": "Doonu",
+   "name_local_script": "",
+   "category": "drink-food",
+   "occasion": "daily",
+   "story": "Millet dough balls broken into fermented milk (nono).",
+   "origin_claimed_by": [
+    "people:zarma",
+    "people:hausa",
+    "people:fulani"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fura_(food)"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dambou",
+   "people_id": "people:zarma",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fura",
+   "people_id": "people:zarma",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

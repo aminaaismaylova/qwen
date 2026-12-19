@@ -1,0 +1,153 @@
+{
+ "peoples": [
+  {
+   "id": "people:cebuanos",
+   "name_english": "Cebuanos",
+   "name_own_language": "Sugbuanon / Bisaya",
+   "also_known_as": [],
+   "language": "Cebuano",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Visayan people of Cebu, Bohol, Negros Oriental and much of Mindanao.",
+   "food_philosophy": "Pork, seafood, rice and coconut; grilling and roasting.",
+   "meal_customs": "",
+   "festival_foods": [
+    "lechon at fiestas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/article/culinary-postcard-cebu-city-philippines/nlatuu12d",
+    "https://www.abs-cbn.com/ancx/food-drink/features/11/03/19/in-search-of-old-school-cebu-lechon-and-why-cebuanos-still-cant-get-enough-of-it",
+    "https://sethlui.com/top-cebu-foods-philippines/",
+    "https://www.airasia.com/blog/philippines/cebu/cebu-city-food-to-try/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:lechon-cebu",
+   "name_english": "Cebu lechon",
+   "name_local": "Lechon",
+   "name_local_script": "",
+   "category": "roast",
+   "occasion": "fiestas",
+   "story": "Whole pig stuffed with herbs and roasted over charcoal; eaten without sauce.",
+   "origin_claimed_by": [
+    "people:cebuanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/article/culinary-postcard-cebu-city-philippines/nlatuu12d",
+    "https://www.abs-cbn.com/ancx/food-drink/features/11/03/19/in-search-of-old-school-cebu-lechon-and-why-cebuanos-still-cant-get-enough-of-it",
+    "https://sethlui.com/top-cebu-foods-philippines/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:puso",
+   "name_english": "Hanging rice",
+   "name_local": "Puso",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Rice cooked in woven coconut-leaf pouches; once offered for good harvests.",
+   "origin_claimed_by": [
+    "people:cebuanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://sethlui.com/top-cebu-foods-philippines/",
+    "https://www.airasia.com/blog/philippines/cebu/cebu-city-food-to-try/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sutukil",
+   "name_english": "Sutukil",
+   "name_local": "Sutukil",
+   "name_local_script": "",
+   "category": "seafood",
+   "occasion": "eating out",
+   "story": "Live seafood grilled, stewed and served as kinilaw.",
+   "origin_claimed_by": [
+    "people:cebuanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://sethlui.com/top-cebu-foods-philippines/",
+    "https://www.airasia.com/blog/philippines/cebu/cebu-city-food-to-try/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:danggit",
+   "name_english": "Dried rabbitfish",
+   "name_local": "Danggit",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "breakfast",
+   "story": "Fried crisp with garlic rice and eggs.",
+   "origin_claimed_by": [
+    "people:cebuanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://sethlui.com/top-cebu-foods-philippines/",
+    "https://www.airasia.com/blog/philippines/cebu/cebu-city-food-to-try/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tuslob-buwa",
+   "name_english": "Tuslob buwa",
+   "name_local": "Tuslob buwa",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "everyday",
+   "story": "Pork-brain and liver dip eaten with puso.",
+   "origin_claimed_by": [
+    "people:cebuanos"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.airasia.com/blog/philippines/cebu/cebu-city-food-to-try/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:lechon-cebu",
+   "people_id": "people:cebuanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:puso",
+   "people_id": "people:cebuanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sutukil",
+   "people_id": "people:cebuanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:danggit",
+   "people_id": "people:cebuanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tuslob-buwa",
+   "people_id": "people:cebuanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

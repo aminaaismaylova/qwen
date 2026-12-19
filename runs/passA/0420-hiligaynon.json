@@ -1,0 +1,126 @@
+{
+ "peoples": [
+  {
+   "id": "people:hiligaynon",
+   "name_english": "Hiligaynon",
+   "name_own_language": "Ilonggo",
+   "also_known_as": [],
+   "language": "Hiligaynon",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Visayan people of Panay (Iloilo) and Negros Occidental. Iloilo is a UNESCO Creative City of Gastronomy.",
+   "food_philosophy": "Soups sour with batwan, noodle soups and grilled chicken.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.rappler.com/life-and-style/travel/75181-eat-dishes-iloilo-food-list/",
+    "https://newsinfo.inquirer.net/2035028/iloilos-batchoy-tradition-vs-innovation",
+    "https://verafiles.org/articles/kaon-ta-eating-iloilo",
+    "https://mb.com.ph/2022/6/8/iloilo-bites-delicious-ilonggo-dishes-to-try-on-your-next-visit"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:la-paz-batchoy",
+   "name_english": "La Paz batchoy",
+   "name_local": "Batchoy",
+   "name_local_script": "",
+   "category": "noodles",
+   "occasion": "everyday",
+   "story": "Noodle soup with pork innards and chicharon, from La Paz Market (1930s).",
+   "origin_claimed_by": [
+    "people:hiligaynon"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.rappler.com/life-and-style/travel/75181-eat-dishes-iloilo-food-list/",
+    "https://newsinfo.inquirer.net/2035028/iloilos-batchoy-tradition-vs-innovation"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kbl",
+   "name_english": "KBL",
+   "name_local": "Kadyos, baboy, langka",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Pork, pigeon peas and jackfruit soured with batwan.",
+   "origin_claimed_by": [
+    "people:hiligaynon"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://verafiles.org/articles/kaon-ta-eating-iloilo",
+    "https://mb.com.ph/2022/6/8/iloilo-bites-delicious-ilonggo-dishes-to-try-on-your-next-visit"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chicken-inasal",
+   "name_english": "Chicken inasal",
+   "name_local": "Inasal",
+   "name_local_script": "",
+   "category": "grill",
+   "occasion": "everyday",
+   "story": "Chicken marinated in calamansi, vinegar and annatto, then grilled.",
+   "origin_claimed_by": [
+    "people:hiligaynon"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://verafiles.org/articles/kaon-ta-eating-iloilo",
+    "https://mb.com.ph/2022/6/8/iloilo-bites-delicious-ilonggo-dishes-to-try-on-your-next-visit"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pancit-molo",
+   "name_english": "Pancit molo",
+   "name_local": "Pancit molo",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Wonton soup of Molo district.",
+   "origin_claimed_by": [
+    "people:hiligaynon"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.rappler.com/life-and-style/travel/75181-eat-dishes-iloilo-food-list/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:la-paz-batchoy",
+   "people_id": "people:hiligaynon",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kbl",
+   "people_id": "people:hiligaynon",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chicken-inasal",
+   "people_id": "people:hiligaynon",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pancit-molo",
+   "people_id": "people:hiligaynon",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

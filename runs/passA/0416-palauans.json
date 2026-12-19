@@ -1,0 +1,126 @@
+{
+ "peoples": [
+  {
+   "id": "people:palauans",
+   "name_english": "Palauans",
+   "name_own_language": "Belauans",
+   "also_known_as": [],
+   "language": "Palauan, English",
+   "religion_main": "Christianity, Modekngei",
+   "history_short": "Micronesian people of Palau.",
+   "food_philosophy": "Taro, harvested by women, and fish caught by men. Japanese, Filipino and American food has been added.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.worldtravelguide.net/guides/oceania/pacific-islands-of-micronesia/palau/food-and-drink",
+    "https://www.internationalcuisine.com/about-food-and-culture-of-palau/",
+    "https://pristineparadisepalau.com/a-taste-of-palau/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:demok",
+   "name_english": "Taro leaf soup",
+   "name_local": "Demok",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Taro leaves simmered in coconut milk.",
+   "origin_claimed_by": [
+    "people:palauans"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.internationalcuisine.com/about-food-and-culture-of-palau/",
+    "https://pristineparadisepalau.com/a-taste-of-palau/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fruit-bat-soup",
+   "name_english": "Fruit bat soup",
+   "name_local": "",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "delicacy",
+   "story": "Flying fox in coconut milk with ginger. Less eaten now due to conservation.",
+   "origin_claimed_by": [
+    "people:palauans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.worldtravelguide.net/guides/oceania/pacific-islands-of-micronesia/palau/food-and-drink",
+    "https://www.internationalcuisine.com/about-food-and-culture-of-palau/",
+    "https://pristineparadisepalau.com/a-taste-of-palau/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ulkoy",
+   "name_english": "Ulkoy",
+   "name_local": "Ulkoy",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "everyday",
+   "story": "Fritters of shrimp and squash.",
+   "origin_claimed_by": [
+    "people:palauans",
+    "country:PH"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.worldtravelguide.net/guides/oceania/pacific-islands-of-micronesia/palau/food-and-drink"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tinola",
+   "name_english": "Tinola",
+   "name_local": "Tinola",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Chicken soup with green papaya and ginger, brought from the Philippines.",
+   "origin_claimed_by": [
+    "country:PH"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.worldtravelguide.net/guides/oceania/pacific-islands-of-micronesia/palau/food-and-drink"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:demok",
+   "people_id": "people:palauans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fruit-bat-soup",
+   "people_id": "people:palauans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ulkoy",
+   "people_id": "people:palauans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tinola",
+   "people_id": "people:palauans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

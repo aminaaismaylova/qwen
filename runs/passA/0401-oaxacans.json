@@ -1,0 +1,133 @@
+{
+ "peoples": [
+  {
+   "id": "people:oaxacans",
+   "name_english": "Oaxacans",
+   "name_own_language": "Oaxaqueños",
+   "also_known_as": [],
+   "language": "Spanish; also Zapotec, Mixtec and other Indigenous languages",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the state of Oaxaca in southern Mexico, where many Indigenous peoples and mestizo traditions meet.",
+   "food_philosophy": "Called the 'land of seven moles'. Chocolate, Oaxaca cheese, mezcal and chapulines (grasshoppers) are signature ingredients.",
+   "meal_customs": "",
+   "festival_foods": [
+    "mole negro at weddings and Day of the Dead"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oaxacan_cuisine",
+    "https://mexiconewsdaily.com/food/state-by-plate-oaxaca-food/",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-oaxca",
+    "https://www.willflyforfood.net/food-in-oaxaca"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:mexicans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mole-negro",
+   "name_english": "Black mole",
+   "name_local": "Mole negro",
+   "name_local_script": "",
+   "category": "sauce",
+   "occasion": "festive",
+   "story": "The most complex of Oaxaca's moles, with about 30 ingredients, simmered for hours and served over chicken or turkey.",
+   "origin_claimed_by": [
+    "people:oaxacans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oaxacan_cuisine",
+    "https://mexiconewsdaily.com/food/state-by-plate-oaxaca-food/",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-oaxca",
+    "https://www.willflyforfood.net/food-in-oaxaca"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tlayuda",
+   "name_english": "Tlayuda",
+   "name_local": "Tlayuda",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "everyday",
+   "story": "Large toasted tortilla spread with asiento (pork fat) and refried beans. The name comes from Nahuatl.",
+   "origin_claimed_by": [
+    "people:oaxacans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oaxacan_cuisine",
+    "https://mexiconewsdaily.com/food/state-by-plate-oaxaca-food/",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-oaxca",
+    "https://www.willflyforfood.net/food-in-oaxaca"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tejate",
+   "name_english": "Tejate",
+   "name_local": "Tejate",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "everyday",
+   "story": "A thick, frothy pre-Hispanic drink of maize, cacao, mamey seed and flor de cacao, once considered a complete meal.",
+   "origin_claimed_by": [
+    "people:oaxacans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oaxacan_cuisine",
+    "https://www.willflyforfood.net/food-in-oaxaca"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chapulines",
+   "name_english": "Chapulines",
+   "name_local": "Chapulines",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "everyday",
+   "story": "Toasted grasshoppers.",
+   "origin_claimed_by": [
+    "people:oaxacans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oaxacan_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mole-negro",
+   "people_id": "people:oaxacans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tlayuda",
+   "people_id": "people:oaxacans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tejate",
+   "people_id": "people:oaxacans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chapulines",
+   "people_id": "people:oaxacans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,88 @@
+{
+ "peoples": [
+  {
+   "id": "people:bamar",
+   "name_english": "Bamar",
+   "name_own_language": "ဗမာ Bama",
+   "also_known_as": [
+    "Burmans"
+   ],
+   "language": "Burmese",
+   "religion_main": "Buddhism (Theravada)",
+   "history_short": "The majority people of Myanmar, centred on the Irrawaddy valley.",
+   "food_philosophy": "Rice with curries, soups and salads (thoke); fermented fish and tea.",
+   "meal_customs": "Lahpet is offered to guests and at ceremonies.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burmese_cuisine",
+    "https://en.wikipedia.org/wiki/Mohinga",
+    "https://www.greatbritishchefs.com/features/burmese-food-cuisine-introduction",
+    "https://www.foodrepublic.com/2017/02/22/burmese-food-primer/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:lahpet-thoke",
+   "name_english": "Tea leaf salad",
+   "name_local": "Lahpet thoke",
+   "name_local_script": "လက်ဖက်သုပ်",
+   "category": "salad",
+   "occasion": "guests, ceremonies",
+   "story": "Fermented tea leaves with fried beans, nuts and garlic.",
+   "origin_claimed_by": [
+    "country:MM"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burmese_cuisine",
+    "https://www.greatbritishchefs.com/features/burmese-food-cuisine-introduction",
+    "https://www.foodrepublic.com/2017/02/22/burmese-food-primer/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ohn-no-khao-swe",
+   "name_english": "Coconut chicken noodles",
+   "name_local": "Ohn no khao swè",
+   "name_local_script": "အုန်းနို့ခေါက်ဆွဲ",
+   "category": "noodles",
+   "occasion": "breakfast",
+   "story": "Wheat noodles in a coconut-milk chicken broth.",
+   "origin_claimed_by": [
+    "people:bamar"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burmese_cuisine",
+    "https://www.foodrepublic.com/2017/02/22/burmese-food-primer/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mohinga",
+   "people_id": "people:bamar",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lahpet-thoke",
+   "people_id": "people:bamar",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ohn-no-khao-swe",
+   "people_id": "people:bamar",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

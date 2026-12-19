@@ -1,0 +1,180 @@
+{
+ "peoples": [
+  {
+   "id": "people:ilocanos",
+   "name_english": "Ilocanos",
+   "name_own_language": "Ilokano",
+   "also_known_as": [],
+   "language": "Ilocano",
+   "religion_main": "Christianity (Catholic, Aglipayan)",
+   "history_short": "People of the Ilocos coast of north-west Luzon; known for frugality and resourcefulness.",
+   "food_philosophy": "Vegetables with bagoong, sugarcane vinegar (sukang Iloko) and crisp pork.",
+   "meal_customs": "",
+   "festival_foods": [
+    "Vigan longganisa festival"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://gmanetwork.com/lifestyle/travel/106397/19-must-try-ilocano-foods/story",
+    "https://news2.abs-cbn.com/ancx/food-drink/restaurants/08/23/23/theres-more-to-ilocano-food-than-pinakbet-and-bagnet",
+    "https://www.gmanetwork.com/news/lifestyle/food/298128/taste-of-the-north-ilocano-cuisine-beyond-bagnet-and-pinakbet/story",
+    "https://klook.com/en-AU/blog/what-to-eat-ilocos"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pinakbet",
+   "name_english": "Pinakbet",
+   "name_local": "Pinakbet",
+   "name_local_script": "",
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Bitter gourd, beans, eggplant and squash with fermented fish sauce.",
+   "origin_claimed_by": [
+    "people:ilocanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://gmanetwork.com/lifestyle/travel/106397/19-must-try-ilocano-foods/story",
+    "https://news2.abs-cbn.com/ancx/food-drink/restaurants/08/23/23/theres-more-to-ilocano-food-than-pinakbet-and-bagnet",
+    "https://www.gmanetwork.com/news/lifestyle/food/298128/taste-of-the-north-ilocano-cuisine-beyond-bagnet-and-pinakbet/story",
+    "https://klook.com/en-AU/blog/what-to-eat-ilocos"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bagnet",
+   "name_english": "Bagnet",
+   "name_local": "Bagnet",
+   "name_local_script": "",
+   "category": "pork",
+   "occasion": "everyday",
+   "story": "Double-fried crisp pork belly.",
+   "origin_claimed_by": [
+    "people:ilocanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://gmanetwork.com/lifestyle/travel/106397/19-must-try-ilocano-foods/story",
+    "https://news2.abs-cbn.com/ancx/food-drink/restaurants/08/23/23/theres-more-to-ilocano-food-than-pinakbet-and-bagnet",
+    "https://www.gmanetwork.com/news/lifestyle/food/298128/taste-of-the-north-ilocano-cuisine-beyond-bagnet-and-pinakbet/story",
+    "https://klook.com/en-AU/blog/what-to-eat-ilocos"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:vigan-empanada",
+   "name_english": "Vigan empanada",
+   "name_local": "Empanada",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "everyday",
+   "story": "Rice-flour pastry fried crisp, with sukang Iloko.",
+   "origin_claimed_by": [
+    "people:ilocanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://gmanetwork.com/lifestyle/travel/106397/19-must-try-ilocano-foods/story",
+    "https://news2.abs-cbn.com/ancx/food-drink/restaurants/08/23/23/theres-more-to-ilocano-food-than-pinakbet-and-bagnet"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dinengdeng",
+   "name_english": "Dinengdeng",
+   "name_local": "Dinengdeng / inabraw",
+   "name_local_script": "",
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Light vegetable broth with bagoong.",
+   "origin_claimed_by": [
+    "people:ilocanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://gmanetwork.com/lifestyle/travel/106397/19-must-try-ilocano-foods/story",
+    "https://www.gmanetwork.com/news/lifestyle/food/298128/taste-of-the-north-ilocano-cuisine-beyond-bagnet-and-pinakbet/story"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:vigan-longganisa",
+   "name_english": "Vigan longganisa",
+   "name_local": "Longganisa",
+   "name_local_script": "",
+   "category": "sausage",
+   "occasion": "everyday",
+   "story": "Garlicky pork sausage.",
+   "origin_claimed_by": [
+    "people:ilocanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://gmanetwork.com/lifestyle/travel/106397/19-must-try-ilocano-foods/story",
+    "https://klook.com/en-AU/blog/what-to-eat-ilocos"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sukang-iloko",
+   "name_english": "Sukang Iloko",
+   "name_local": "Sukang Iloko",
+   "name_local_script": "",
+   "category": "condiment",
+   "occasion": "daily",
+   "story": "Fermented sugarcane vinegar.",
+   "origin_claimed_by": [
+    "people:ilocanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://gmanetwork.com/lifestyle/travel/106397/19-must-try-ilocano-foods/story"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pinakbet",
+   "people_id": "people:ilocanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bagnet",
+   "people_id": "people:ilocanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:vigan-empanada",
+   "people_id": "people:ilocanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dinengdeng",
+   "people_id": "people:ilocanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:vigan-longganisa",
+   "people_id": "people:ilocanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sukang-iloko",
+   "people_id": "people:ilocanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

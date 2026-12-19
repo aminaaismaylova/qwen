@@ -1,0 +1,137 @@
+{
+ "peoples": [
+  {
+   "id": "people:khalkha",
+   "name_english": "Khalkha Mongols",
+   "name_own_language": "Халх Khalkh",
+   "also_known_as": [],
+   "language": "Mongolian (Khalkha)",
+   "religion_main": "Buddhism (Tibetan), shamanism",
+   "history_short": "The largest Mongol group, the majority of Mongolia. Many are still pastoral herders.",
+   "food_philosophy": "Meat, dairy and animal fat for a cold climate. White foods (dairy) are sacred.",
+   "meal_customs": "Buuz are made in hundreds for Tsagaan Sar; khuushuur is eaten at Naadam.",
+   "festival_foods": [
+    "buuz at Tsagaan Sar",
+    "khuushuur at Naadam"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mongolian_cuisine",
+    "https://en.wikipedia.org/wiki/Buuz",
+    "https://www.nationalgeographic.com/travel/article/what-i-learnt-about-mongolia-by-eating-with-its-nomadic-families",
+    "https://www.willflyforfood.net/food-in-mongolia/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:mongols"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:khuushuur",
+   "name_english": "Khuushuur",
+   "name_local": "Хуушуур",
+   "name_local_script": "",
+   "category": "pastry",
+   "occasion": "Naadam",
+   "story": "Fried crescent meat pastries.",
+   "origin_claimed_by": [
+    "people:mongols"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mongolian_cuisine",
+    "https://www.willflyforfood.net/food-in-mongolia/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:boodog",
+   "name_english": "Boodog",
+   "name_local": "Боодог",
+   "name_local_script": "",
+   "category": "roast",
+   "occasion": "festive",
+   "story": "Goat or marmot cooked inside its own skin with hot stones.",
+   "origin_claimed_by": [
+    "people:mongols"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mongolian_cuisine",
+    "https://www.willflyforfood.net/food-in-mongolia/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:khorkhog",
+   "name_english": "Khorkhog",
+   "name_local": "Хорхог",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "rural feasts",
+   "story": "Mutton cooked in a sealed pot with hot stones.",
+   "origin_claimed_by": [
+    "people:mongols"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mongolian_cuisine",
+    "https://www.willflyforfood.net/food-in-mongolia/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:airag",
+   "name_english": "Airag",
+   "name_local": "Айраг",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "summer, Naadam",
+   "story": "Fermented mare's milk.",
+   "origin_claimed_by": [
+    "people:mongols"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mongolian_cuisine",
+    "https://www.willflyforfood.net/food-in-mongolia/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:buuza",
+   "people_id": "people:khalkha",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khuushuur",
+   "people_id": "people:khalkha",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:boodog",
+   "people_id": "people:khalkha",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khorkhog",
+   "people_id": "people:khalkha",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:airag",
+   "people_id": "people:khalkha",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,86 @@
+{
+ "peoples": [
+  {
+   "id": "people:saraikis",
+   "name_english": "Saraikis",
+   "name_own_language": "سرائیکی Saraiki",
+   "also_known_as": [],
+   "language": "Saraiki, Urdu",
+   "religion_main": "Islam (Sunni, Sufi tradition)",
+   "history_short": "People of southern Punjab and nearby areas of Pakistan, around Multan, Bahawalpur and Dera Ghazi Khan.",
+   "food_philosophy": "Sweets of Multan, grilled meats and breads.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saraiki_cuisine",
+    "https://en.wikipedia.org/wiki/Saraiki_culture",
+    "https://www.dawn.com/news/amp/1156561",
+    "https://artsandculture.google.com/story/3gVx-TrV_Za6Kg"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sohan-halwa",
+   "name_english": "Sohan halwa",
+   "name_local": "Sohan halwa",
+   "name_local_script": "سوہن حلوہ",
+   "category": "sweet",
+   "occasion": "guests, gifts",
+   "story": "Multan's famous halwa. Some producers trace the recipe to Delhi.",
+   "origin_claimed_by": [
+    "people:saraikis",
+    "country:IN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saraiki_cuisine",
+    "https://www.dawn.com/news/amp/1156561",
+    "https://artsandculture.google.com/story/3gVx-TrV_Za6Kg"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:multani-chaamp",
+   "name_english": "Multani lamb chops",
+   "name_local": "Multani chaamp",
+   "name_local_script": "",
+   "category": "grill",
+   "occasion": "everyday",
+   "story": "Spiced lamb chops grilled over charcoal.",
+   "origin_claimed_by": [
+    "people:saraikis"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saraiki_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sohan-halwa",
+   "people_id": "people:saraikis",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:multani-chaamp",
+   "people_id": "people:saraikis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sajji",
+   "people_id": "people:saraikis",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

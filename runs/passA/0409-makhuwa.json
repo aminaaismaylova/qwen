@@ -1,0 +1,63 @@
+{
+ "peoples": [
+  {
+   "id": "people:makhuwa",
+   "name_english": "Makhuwa",
+   "name_own_language": "Amakhuwa",
+   "also_known_as": [
+    "Makua",
+    "Macua"
+   ],
+   "language": "Emakhuwa, Portuguese",
+   "religion_main": "Islam (coast), Christianity, traditional religion",
+   "history_short": "The largest people of Mozambique, living in Nampula, Cabo Delgado, Niassa and Zambezia.",
+   "food_philosophy": "Sorghum, maize and cassava. Colonial-era cotton growing pushed cassava ahead of sorghum.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mozambican_cuisine",
+    "https://en.wikipedia.org/wiki/Matapa",
+    "https://www.janestudies.org/wp-content/uploads/2019/05/NES_no232018_3_INAGAKI.pdf",
+    "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_4/sci_hum/30812.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:xima",
+   "name_english": "Xima",
+   "name_local": "Xima",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Stiff porridge of maize or cassava flour.",
+   "origin_claimed_by": [
+    "country:MZ"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mozambican_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:xima",
+   "people_id": "people:makhuwa",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:matapa",
+   "people_id": "people:makhuwa",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,196 @@
+{
+ "peoples": [
+  {
+   "id": "people:igbo",
+   "name_english": "Igbo",
+   "name_own_language": "Ndị Igbo",
+   "also_known_as": [],
+   "language": "Igbo, English",
+   "religion_main": "Christianity",
+   "history_short": "One of Nigeria's largest peoples, in the south-east.",
+   "food_philosophy": "Soups are the core of the meal, eaten with swallows such as pounded yam and fufu.",
+   "meal_customs": "The New Yam Festival (Iri Ji) begins the harvest; old yams are finished first.",
+   "festival_foods": [
+    "new yam at Iri Ji"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Igbo_cuisine",
+    "https://en.wikipedia.org/wiki/New_Yam_Festival_of_the_Igbo",
+    "https://www.legit.ng/1164659-types-igbo-culture-food.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ofe-onugbu",
+   "name_english": "Bitterleaf soup",
+   "name_local": "Ofe onugbu",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Soup of bitterleaf, thickened with cocoyam, especially in Anambra and Enugu.",
+   "origin_claimed_by": [
+    "people:igbo"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Igbo_cuisine",
+    "https://www.legit.ng/1164659-types-igbo-culture-food.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ofe-oha",
+   "name_english": "Oha soup",
+   "name_local": "Ofe oha",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Soup of oha tree leaves, popular in Enugu.",
+   "origin_claimed_by": [
+    "people:igbo"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Igbo_cuisine",
+    "https://www.legit.ng/1164659-types-igbo-culture-food.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:egusi-soup",
+   "name_english": "Egusi soup",
+   "name_local": "Ofe egwusi",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Melon seed soup.",
+   "origin_claimed_by": [
+    "country:NG"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Igbo_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ofe-nsala",
+   "name_english": "White soup",
+   "name_local": "Ofe nsala",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Pepper soup without palm oil.",
+   "origin_claimed_by": [
+    "people:igbo"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Igbo_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:abacha",
+   "name_english": "Abacha",
+   "name_local": "Abacha",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "everyday",
+   "story": "Listed among Igbo dishes.",
+   "origin_claimed_by": [
+    "people:igbo"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Igbo_cuisine",
+    "https://www.legit.ng/1164659-types-igbo-culture-food.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:nkwobi",
+   "name_english": "Nkwobi",
+   "name_local": "Nkwobi",
+   "name_local_script": "",
+   "category": "meat",
+   "occasion": "restaurants",
+   "story": "Listed among iconic Igbo dishes.",
+   "origin_claimed_by": [
+    "people:igbo"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.legit.ng/1164659-types-igbo-culture-food.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:new-yam",
+   "name_english": "New yam dishes",
+   "name_local": "Ji ọhụrụ",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "Iri Ji",
+   "story": "Only yam dishes are served on the day of the new yam festival.",
+   "origin_claimed_by": [
+    "people:igbo"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/New_Yam_Festival_of_the_Igbo"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ofe-onugbu",
+   "people_id": "people:igbo",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ofe-oha",
+   "people_id": "people:igbo",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:egusi-soup",
+   "people_id": "people:igbo",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ofe-nsala",
+   "people_id": "people:igbo",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:abacha",
+   "people_id": "people:igbo",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:nkwobi",
+   "people_id": "people:igbo",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:new-yam",
+   "people_id": "people:igbo",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

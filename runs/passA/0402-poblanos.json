@@ -1,0 +1,133 @@
+{
+ "peoples": [
+  {
+   "id": "people:poblanos",
+   "name_english": "Poblanos",
+   "name_own_language": "Poblanos",
+   "also_known_as": [],
+   "language": "Spanish; also Nahuatl and Totonac",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the state of Puebla in central Mexico. Colonial convent kitchens there are tied to some of Mexico's most famous dishes.",
+   "food_philosophy": "Moles and seasonal dishes with Spanish and Indigenous roots.",
+   "meal_customs": "",
+   "festival_foods": [
+    "chiles en nogada in August and September"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.mexicodesconocido.com.mx/puebla-como-destino-gastronomico.html",
+    "https://www.willflyforfood.net/food-in-puebla/",
+    "https://matadornetwork.com/pulse/9-foods-try-puebla-mexico",
+    "https://www.gob.mx/cms/uploads/attachment/file/640323/PLATILLO_SABIO_SABORES_DE_PUEBLA.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:mexicans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mole-poblano",
+   "name_english": "Mole poblano",
+   "name_local": "Mole poblano",
+   "name_local_script": "",
+   "category": "sauce",
+   "occasion": "festive",
+   "story": "Puebla's signature dish, said to come from the colonial convents: chiles, nuts, seeds and spices.",
+   "origin_claimed_by": [
+    "people:poblanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.mexicodesconocido.com.mx/puebla-como-destino-gastronomico.html",
+    "https://www.willflyforfood.net/food-in-puebla/",
+    "https://matadornetwork.com/pulse/9-foods-try-puebla-mexico",
+    "https://www.gob.mx/cms/uploads/attachment/file/640323/PLATILLO_SABIO_SABORES_DE_PUEBLA.pdf"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chiles-en-nogada",
+   "name_english": "Chiles en nogada",
+   "name_local": "Chiles en nogada",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "August and September",
+   "story": "Stuffed poblano chiles in walnut sauce with pomegranate, in the colours of the Mexican flag.",
+   "origin_claimed_by": [
+    "people:poblanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.mexicodesconocido.com.mx/puebla-como-destino-gastronomico.html",
+    "https://www.willflyforfood.net/food-in-puebla/",
+    "https://matadornetwork.com/pulse/9-foods-try-puebla-mexico"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cemita",
+   "name_english": "Cemita",
+   "name_local": "Cemita",
+   "name_local_script": "",
+   "category": "sandwich",
+   "occasion": "everyday",
+   "story": "Sandwich on a sesame roll, said by many to need pápalo herb.",
+   "origin_claimed_by": [
+    "people:poblanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://matadornetwork.com/pulse/9-foods-try-puebla-mexico",
+    "https://www.gob.mx/cms/uploads/attachment/file/640323/PLATILLO_SABIO_SABORES_DE_PUEBLA.pdf"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chalupas-poblanas",
+   "name_english": "Chalupas",
+   "name_local": "Chalupas",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "everyday",
+   "story": "Small fried tortillas topped with salsa.",
+   "origin_claimed_by": [
+    "people:poblanos"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.willflyforfood.net/food-in-puebla/",
+    "https://matadornetwork.com/pulse/9-foods-try-puebla-mexico"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mole-poblano",
+   "people_id": "people:poblanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chiles-en-nogada",
+   "people_id": "people:poblanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cemita",
+   "people_id": "people:poblanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chalupas-poblanas",
+   "people_id": "people:poblanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

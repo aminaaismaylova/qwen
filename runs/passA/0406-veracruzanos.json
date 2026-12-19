@@ -1,0 +1,105 @@
+{
+ "peoples": [
+  {
+   "id": "people:veracruzanos",
+   "name_english": "Veracruzanos",
+   "name_own_language": "Veracruzanos / Jarochos",
+   "also_known_as": [],
+   "language": "Spanish; also Nahuatl, Totonac and Huastec",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the Gulf state of Veracruz, Mexico's first colonial port. Indigenous, Spanish and Afro-Mexican influences meet here.",
+   "food_philosophy": "Gulf seafood, tomato with olives and capers, vanilla and corn.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Veracruz",
+    "https://en.wikipedia.org/wiki/Huachinango_a_la_veracruzana",
+    "https://www.gob.mx/cms/uploads/attachment/file/690897/PLATILLO_SABIO_PICADAS_JAROCHAS_.pdf",
+    "https://grupoanimal.mx/gastronomia/comida-de-veracruz-ingredientes-platillos-tipicos"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:mexicans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:huachinango-veracruzana",
+   "name_english": "Veracruz-style red snapper",
+   "name_local": "Huachinango a la veracruzana",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Snapper in tomato, olive and chilli sauce, from colonial-era cooking.",
+   "origin_claimed_by": [
+    "people:veracruzanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Veracruz",
+    "https://en.wikipedia.org/wiki/Huachinango_a_la_veracruzana"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:picadas",
+   "name_english": "Picadas",
+   "name_local": "Picadas",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "breakfast",
+   "story": "Thick small tortillas with pinched edges, topped with salsa and cheese.",
+   "origin_claimed_by": [
+    "people:veracruzanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.gob.mx/cms/uploads/attachment/file/690897/PLATILLO_SABIO_PICADAS_JAROCHAS_.pdf",
+    "https://grupoanimal.mx/gastronomia/comida-de-veracruz-ingredientes-platillos-tipicos"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:zacahuil",
+   "name_english": "Zacahuil",
+   "name_local": "Zacahuil",
+   "name_local_script": "",
+   "category": "tamal",
+   "occasion": "festive",
+   "story": "Giant Huasteca tamal of up to several metres, baked in a wood oven.",
+   "origin_claimed_by": [
+    "people:veracruzanos",
+    "country:MX"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Veracruz",
+    "https://grupoanimal.mx/gastronomia/comida-de-veracruz-ingredientes-platillos-tipicos"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:huachinango-veracruzana",
+   "people_id": "people:veracruzanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:picadas",
+   "people_id": "people:veracruzanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zacahuil",
+   "people_id": "people:veracruzanos",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

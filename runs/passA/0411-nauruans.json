@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:nauruans",
+   "name_english": "Nauruans",
+   "name_own_language": "Naoero",
+   "also_known_as": [],
+   "language": "Nauruan, English",
+   "religion_main": "Christianity",
+   "history_short": "Micronesian people of Nauru, a single raised coral island.",
+   "food_philosophy": "Reef fish, coconut and noddy birds. Imported food has largely replaced them.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nauruan_cuisine",
+    "https://www.internationalcuisine.com/about-food-and-culture-of-nauru/",
+    "https://www.remitly.com/blog/en-au/food/national-dish-of-nauru"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:coconut-fish",
+   "name_english": "Coconut fish",
+   "name_local": "",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "national dish",
+   "story": "Raw fish in coconut milk with seasoning.",
+   "origin_claimed_by": [
+    "people:nauruans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nauruan_cuisine",
+    "https://www.internationalcuisine.com/about-food-and-culture-of-nauru/",
+    "https://www.remitly.com/blog/en-au/food/national-dish-of-nauru"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:noddy-bird",
+   "name_english": "Roast noddy bird",
+   "name_local": "",
+   "name_local_script": "",
+   "category": "meat",
+   "occasion": "family gatherings",
+   "story": "Seabirds caught with nets and roasted over fire.",
+   "origin_claimed_by": [
+    "people:nauruans"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nauruan_cuisine",
+    "https://www.internationalcuisine.com/about-food-and-culture-of-nauru/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:coconut-fish",
+   "people_id": "people:nauruans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:noddy-bird",
+   "people_id": "people:nauruans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,154 @@
+{
+ "peoples": [
+  {
+   "id": "people:jaliscans",
+   "name_english": "Jaliscans",
+   "name_own_language": "Jaliscienses / Tapatíos",
+   "also_known_as": [],
+   "language": "Spanish",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the state of Jalisco in western Mexico.",
+   "food_philosophy": "Pork and goat stews, birote bread and agave spirits.",
+   "meal_customs": "",
+   "festival_foods": [
+    "pozole as a dish of celebration"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mexiconewsdaily.com/lifestyle/food/state-by-plate-jalisco-food-and-its-torta-ahogada-and-tequila/",
+    "https://mexconnect.com/?p=2105",
+    "https://www.mexicodesconocido.com.mx/platillos-tapatios.html",
+    "https://artsandculture.google.com/story/fgVBCVSHCEAibg"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:mexicans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:torta-ahogada",
+   "name_english": "Drowned sandwich",
+   "name_local": "Torta ahogada",
+   "name_local_script": "",
+   "category": "sandwich",
+   "occasion": "everyday",
+   "story": "Birote roll filled with carnitas and drowned in sauce. Said to be invented in 1920s Guadalajara.",
+   "origin_claimed_by": [
+    "people:jaliscans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mexiconewsdaily.com/lifestyle/food/state-by-plate-jalisco-food-and-its-torta-ahogada-and-tequila/",
+    "https://www.mexicodesconocido.com.mx/platillos-tapatios.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:birria",
+   "name_english": "Birria",
+   "name_local": "Birria",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "festive, hangover cure",
+   "story": "Spiced stew of goat, lamb or beef, linked to Cocula.",
+   "origin_claimed_by": [
+    "people:jaliscans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mexiconewsdaily.com/lifestyle/food/state-by-plate-jalisco-food-and-its-torta-ahogada-and-tequila/",
+    "https://mexconnect.com/?p=2105",
+    "https://www.mexicodesconocido.com.mx/platillos-tapatios.html",
+    "https://artsandculture.google.com/story/fgVBCVSHCEAibg"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pozole",
+   "name_english": "Pozole",
+   "name_local": "Pozole",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "celebrations",
+   "story": "Hominy stew in red, green and white styles. Jalisco's is red and made with pork.",
+   "origin_claimed_by": [
+    "country:MX"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mexiconewsdaily.com/lifestyle/food/state-by-plate-jalisco-food-and-its-torta-ahogada-and-tequila/",
+    "https://artsandculture.google.com/story/fgVBCVSHCEAibg"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tequila",
+   "name_english": "Tequila",
+   "name_local": "Tequila",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "celebrations",
+   "story": "Spirit of blue agave from the town of Tequila.",
+   "origin_claimed_by": [
+    "people:jaliscans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mexiconewsdaily.com/lifestyle/food/state-by-plate-jalisco-food-and-its-torta-ahogada-and-tequila/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tejuino",
+   "name_english": "Tejuino",
+   "name_local": "Tejuino",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "everyday",
+   "story": "Fermented maize drink.",
+   "origin_claimed_by": [
+    "people:jaliscans"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://mexconnect.com/?p=2105"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:torta-ahogada",
+   "people_id": "people:jaliscans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:birria",
+   "people_id": "people:jaliscans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pozole",
+   "people_id": "people:jaliscans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tequila",
+   "people_id": "people:jaliscans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tejuino",
+   "people_id": "people:jaliscans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

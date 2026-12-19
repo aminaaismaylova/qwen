@@ -1,0 +1,155 @@
+{
+ "peoples": [
+  {
+   "id": "people:michoacanos",
+   "name_english": "Michoacanos",
+   "name_own_language": "Michoacanos",
+   "also_known_as": [],
+   "language": "Spanish; also Purépecha",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the state of Michoacán in western Mexico. The traditional cuisine of Michoacán anchors Mexico's UNESCO listing.",
+   "food_philosophy": "Purépecha and mestizo cooking: copper-pot carnitas and fresh- and dried-corn tamales.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://mexiconewsdaily.com/mexico-living/primer-getting-acquainted-with-michoacans-traditional-cuisine/",
+    "https://www.willflyforfood.net/food-in-michoacan/",
+    "https://mexiconewsdaily.com/lifestyle/food/state-by-plate-carnitas-michoacan/",
+    "https://www.mexicodesconocido.com.mx/ruta-del-sabor-gastronomia-michoacana.html"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:mexicans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:carnitas",
+   "name_english": "Carnitas",
+   "name_local": "Carnitas",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "weekends",
+   "story": "Pork slow-cooked in copper pots from Santa Clara del Cobre. Quiroga is credited as its birthplace.",
+   "origin_claimed_by": [
+    "people:michoacanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mexiconewsdaily.com/mexico-living/primer-getting-acquainted-with-michoacans-traditional-cuisine/",
+    "https://www.willflyforfood.net/food-in-michoacan/",
+    "https://mexiconewsdaily.com/lifestyle/food/state-by-plate-carnitas-michoacan/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:corundas",
+   "name_english": "Corundas",
+   "name_local": "Corundas",
+   "name_local_script": "",
+   "category": "tamal",
+   "occasion": "everyday",
+   "story": "Triangular tamales wrapped in corn leaves, plain or filled.",
+   "origin_claimed_by": [
+    "people:michoacanos",
+    "people:purepecha"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mexiconewsdaily.com/mexico-living/primer-getting-acquainted-with-michoacans-traditional-cuisine/",
+    "https://www.willflyforfood.net/food-in-michoacan/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:uchepos",
+   "name_english": "Uchepos",
+   "name_local": "Uchepos",
+   "name_local_script": "",
+   "category": "tamal",
+   "occasion": "everyday",
+   "story": "Tamales of fresh corn, often sweet.",
+   "origin_claimed_by": [
+    "people:michoacanos",
+    "people:purepecha"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mexiconewsdaily.com/mexico-living/primer-getting-acquainted-with-michoacans-traditional-cuisine/",
+    "https://www.willflyforfood.net/food-in-michoacan/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sopa-tarasca",
+   "name_english": "Tarascan soup",
+   "name_local": "Sopa tarasca",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Bean and pasilla soup with tortilla strips and cheese, named for the Purépecha.",
+   "origin_claimed_by": [
+    "people:michoacanos"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://mexiconewsdaily.com/mexico-living/primer-getting-acquainted-with-michoacans-traditional-cuisine/",
+    "https://www.willflyforfood.net/food-in-michoacan/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:churipo",
+   "name_english": "Churipo",
+   "name_local": "Churipo",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "festive",
+   "story": "Meat stew often served with corundas.",
+   "origin_claimed_by": [
+    "people:purepecha",
+    "people:michoacanos"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://mexiconewsdaily.com/mexico-living/primer-getting-acquainted-with-michoacans-traditional-cuisine/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:carnitas",
+   "people_id": "people:michoacanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:corundas",
+   "people_id": "people:michoacanos",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:uchepos",
+   "people_id": "people:michoacanos",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sopa-tarasca",
+   "people_id": "people:michoacanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:churipo",
+   "people_id": "people:michoacanos",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

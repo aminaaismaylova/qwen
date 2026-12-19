@@ -1,0 +1,91 @@
+{
+ "peoples": [
+  {
+   "id": "people:muhajirs",
+   "name_english": "Muhajirs",
+   "name_own_language": "مہاجر Muhājir",
+   "also_known_as": [
+    "Urdu-speaking Pakistanis"
+   ],
+   "language": "Urdu",
+   "religion_main": "Islam",
+   "history_short": "Self-identified community of Urdu-speaking Muslims who migrated from India at and after Partition (1947), and their descendants. Most live in Karachi and Hyderabad (Sindh).",
+   "food_philosophy": "Mughal and princely-state cooking from Delhi, Lucknow and Hyderabad Deccan, which became the base of Karachi's food.",
+   "meal_customs": "",
+   "festival_foods": [
+    "haleem in Muharram and Ramadan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Muhajir_cuisine",
+    "https://en.wikipedia.org/wiki/Cuisine_of_Karachi",
+    "https://newlinesmag.com/reportage/in-karachi-street-food-tells-a-story-of-division-and-unity/",
+    "https://www.dawn.com/news/1205421"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:nihari",
+   "name_english": "Nihari",
+   "name_local": "Nihari",
+   "name_local_script": "نہاری",
+   "category": "stew",
+   "occasion": "breakfast, everyday",
+   "story": "Slow-cooked beef stew brought from Delhi, now seen as typical of Karachi.",
+   "origin_claimed_by": [
+    "people:muhajirs",
+    "country:IN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Karachi",
+    "https://newlinesmag.com/reportage/in-karachi-street-food-tells-a-story-of-division-and-unity/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:haleem",
+   "name_english": "Haleem",
+   "name_local": "Haleem",
+   "name_local_script": "حلیم",
+   "category": "stew",
+   "occasion": "Muharram, Ramadan",
+   "story": "Slow-cooked wheat, lentils and meat. The Hyderabadi style dominates in Karachi.",
+   "origin_claimed_by": [
+    "country:IN",
+    "country:PK"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.dawn.com/news/1205421",
+    "https://en.wikipedia.org/wiki/Muhajir_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:nihari",
+   "people_id": "people:muhajirs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:haleem",
+   "people_id": "people:muhajirs",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:biryani",
+   "people_id": "people:muhajirs",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

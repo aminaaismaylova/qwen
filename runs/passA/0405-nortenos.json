@@ -1,0 +1,129 @@
+{
+ "peoples": [
+  {
+   "id": "people:nortenos",
+   "name_english": "Norteños",
+   "name_own_language": "Norteños",
+   "also_known_as": [],
+   "language": "Spanish",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of northern Mexico (Nuevo León, Chihuahua, Sonora, Coahuila and nearby states), shaped by cattle and goat ranching.",
+   "food_philosophy": "Beef, kid goat and wheat flour tortillas. Carne asada is a social ritual.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://mexconnect.com/?p=3684",
+    "https://mexiconewsdaily.com/lifestyle/food/chihuahua-cheese-beef/",
+    "https://theculturetrip.com/north-america/mexico/articles/menu-of-the-day-northern-mexico",
+    "https://traveler.marriott.com/monterrey/monterrey-mexican-food/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:mexicans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:carne-asada",
+   "name_english": "Carne asada",
+   "name_local": "Carne asada",
+   "name_local_script": "",
+   "category": "grill",
+   "occasion": "gatherings",
+   "story": "Grilled beef as a social ritual.",
+   "origin_claimed_by": [
+    "people:nortenos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mexconnect.com/?p=3684",
+    "https://mexiconewsdaily.com/lifestyle/food/chihuahua-cheese-beef/",
+    "https://theculturetrip.com/north-america/mexico/articles/menu-of-the-day-northern-mexico",
+    "https://traveler.marriott.com/monterrey/monterrey-mexican-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:machaca",
+   "name_english": "Machaca",
+   "name_local": "Machaca",
+   "name_local_script": "",
+   "category": "meat",
+   "occasion": "breakfast",
+   "story": "Dried salted beef, shredded and cooked with eggs or pico de gallo.",
+   "origin_claimed_by": [
+    "people:nortenos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mexconnect.com/?p=3684",
+    "https://mexiconewsdaily.com/lifestyle/food/chihuahua-cheese-beef/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cabrito",
+   "name_english": "Roast kid goat",
+   "name_local": "Cabrito al pastor",
+   "name_local_script": "",
+   "category": "roast",
+   "occasion": "festive",
+   "story": "Whole kid goat spit-roasted over embers, especially in Monterrey.",
+   "origin_claimed_by": [
+    "people:nortenos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mexconnect.com/?p=3684",
+    "https://traveler.marriott.com/monterrey/monterrey-mexican-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tortilla-harina",
+   "name_english": "Flour tortillas",
+   "name_local": "Tortillas de harina",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Large, thin wheat tortillas, typical of the north.",
+   "origin_claimed_by": [
+    "people:nortenos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://mexconnect.com/?p=3684"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:carne-asada",
+   "people_id": "people:nortenos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:machaca",
+   "people_id": "people:nortenos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cabrito",
+   "people_id": "people:nortenos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tortilla-harina",
+   "people_id": "people:nortenos",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

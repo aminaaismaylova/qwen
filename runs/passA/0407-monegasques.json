@@ -1,0 +1,130 @@
+{
+ "peoples": [
+  {
+   "id": "people:monegasques",
+   "name_english": "Monégasques",
+   "name_own_language": "Monegaschi / Monégasques",
+   "also_known_as": [],
+   "language": "Monégasque, French",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Citizens of Monaco of Monégasque descent, a minority in their own principality.",
+   "food_philosophy": "Mediterranean food between Provence and Liguria: chard, olive oil, chickpeas and salt cod.",
+   "meal_customs": "Barbagiuan is eaten on National Day (19 November).",
+   "festival_foods": [
+    "barbagiuan on National Day",
+    "fougasse in the national colours"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mon%C3%A9gasque_cuisine",
+    "https://www.france.fr/en/article/monaco-food-and-drinks-specialties/",
+    "https://hellomonaco.com/leisure-entertainment/restaurants-bars-cafes/fine-dining-the-delights-of-monegasque-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:barbagiuan",
+   "name_english": "Barbagiuan",
+   "name_local": "Barbagiuan",
+   "name_local_script": "",
+   "category": "pastry",
+   "occasion": "National Day",
+   "story": "Fried pastry filled with chard and ricotta, often called the national dish.",
+   "origin_claimed_by": [
+    "people:monegasques"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mon%C3%A9gasque_cuisine",
+    "https://www.france.fr/en/article/monaco-food-and-drinks-specialties/",
+    "https://hellomonaco.com/leisure-entertainment/restaurants-bars-cafes/fine-dining-the-delights-of-monegasque-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:socca",
+   "name_english": "Socca",
+   "name_local": "Socca",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "everyday",
+   "story": "Chickpea-flour pancake from the Nice area.",
+   "origin_claimed_by": [
+    "country:FR",
+    "people:monegasques"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.france.fr/en/article/monaco-food-and-drinks-specialties/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:stocafi",
+   "name_english": "Stocafi",
+   "name_local": "Stocafi",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Dried cod stewed with tomato, wine, olives and potatoes.",
+   "origin_claimed_by": [
+    "people:monegasques"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mon%C3%A9gasque_cuisine",
+    "https://www.france.fr/en/article/monaco-food-and-drinks-specialties/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fougasse-monegasque",
+   "name_english": "Monégasque fougasse",
+   "name_local": "Fougasse",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "festive",
+   "story": "Sweet bread with orange, nuts and aniseed, decorated in red and white.",
+   "origin_claimed_by": [
+    "people:monegasques"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.france.fr/en/article/monaco-food-and-drinks-specialties/",
+    "https://hellomonaco.com/leisure-entertainment/restaurants-bars-cafes/fine-dining-the-delights-of-monegasque-cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:barbagiuan",
+   "people_id": "people:monegasques",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:socca",
+   "people_id": "people:monegasques",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:stocafi",
+   "people_id": "people:monegasques",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fougasse-monegasque",
+   "people_id": "people:monegasques",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
