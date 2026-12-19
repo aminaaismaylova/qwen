@@ -1,0 +1,28 @@
+{
+ "peoples": [
+  {
+   "id": "people:tu",
+   "name_english": "Tu",
+   "name_own_language": "Monguor / 土族",
+   "also_known_as": [
+    "Monguor"
+   ],
+   "language": "Monguor (Mongolic), Mandarin",
+   "religion_main": "Tibetan Buddhism, Taoism, animism",
+   "history_short": "Mongolic people of Huzhu and other counties of Qinghai and Gansu.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://travelchinaguide.com/intro/nationality/56list.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

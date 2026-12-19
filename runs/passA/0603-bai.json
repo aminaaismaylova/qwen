@@ -1,0 +1,103 @@
+{
+ "peoples": [
+  {
+   "id": "people:bai",
+   "name_english": "Bai",
+   "name_own_language": "Baipzix / 白族",
+   "also_known_as": [],
+   "language": "Bai, Mandarin",
+   "religion_main": "Buddhism, Benzhu folk religion",
+   "history_short": "People of Dali, Yunnan.",
+   "food_philosophy": "Dairy (milk fan), raw-meat dishes with garlic, rice cakes; tea ceremony for guests.",
+   "meal_customs": "Three-course tea (bitter, sweet, aftertaste) honours guests; national intangible heritage 2014.",
+   "festival_foods": [
+    "three-course tea"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Three-course_tea_(Bai_people)",
+    "https://en.chinaculture.org/library/2008-01/29/content_29139.htm",
+    "https://www.yunnanexploration.com/?p=9953"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:three-course-tea",
+   "name_english": "Three-course tea",
+   "name_local": "Sāndào chá",
+   "name_local_script": "三道茶",
+   "category": "tea ceremony",
+   "occasion": "guests",
+   "story": "Bitter tea, sweet tea and aftertaste tea served in turn.",
+   "origin_claimed_by": [
+    "people:bai"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Three-course_tea_(Bai_people)"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rushan",
+   "name_english": "Milk fan",
+   "name_local": "Rǔshàn",
+   "name_local_script": "乳扇",
+   "category": "dairy",
+   "occasion": "snack",
+   "story": "Sheets of solid dairy, fried as chips or used as filling.",
+   "origin_claimed_by": [
+    "people:bai"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.chinaculture.org/library/2008-01/29/content_29139.htm",
+    "https://www.yunnanexploration.com/?p=9953"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:erkuai",
+   "name_english": "Erkuai",
+   "name_local": "Ěrkuài",
+   "name_local_script": "饵块",
+   "category": "rice cake",
+   "occasion": "snack",
+   "story": "Compressed rice cakes, grilled or stir-fried.",
+   "origin_claimed_by": [
+    "people:bai",
+    "country:CN"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.chinaculture.org/library/2008-01/29/content_29139.htm"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:three-course-tea",
+   "people_id": "people:bai",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rushan",
+   "people_id": "people:bai",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:erkuai",
+   "people_id": "people:bai",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

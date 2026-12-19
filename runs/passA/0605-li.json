@@ -1,0 +1,56 @@
+{
+ "peoples": [
+  {
+   "id": "people:li",
+   "name_english": "Li",
+   "name_own_language": "Hlai / 黎族",
+   "also_known_as": [],
+   "language": "Hlai, Mandarin",
+   "religion_main": "Animism, ancestor worship",
+   "history_short": "Indigenous people of Hainan island.",
+   "food_philosophy": "Rice, maize and sweet potato; Shanlan upland rice; hunted game.",
+   "meal_customs": "Bamboo-tube rice welcomes relatives when the upland rice ripens.",
+   "festival_foods": [
+    "bamboo rice at harvest"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://news.cgtn.com/news/2026-05-30/Bamboo-tube-rice-A-taste-of-Li-heritage-in-Hainan-1Nzec9F03jG/p.html",
+    "https://www.travelchinaguide.com/intro/nationality/li"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bamboo-tube-rice",
+   "name_english": "Bamboo-tube rice",
+   "name_local": "Zhútǒng fàn",
+   "name_local_script": "竹筒饭",
+   "category": "rice",
+   "occasion": "harvest, guests",
+   "story": "Rice (with meat) sealed in fresh bamboo with banana leaf and roasted over charcoal.",
+   "origin_claimed_by": [
+    "people:li",
+    "people:dai",
+    "country:CN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://news.cgtn.com/news/2026-05-30/Bamboo-tube-rice-A-taste-of-Li-heritage-in-Hainan-1Nzec9F03jG/p.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bamboo-tube-rice",
+   "people_id": "people:li",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

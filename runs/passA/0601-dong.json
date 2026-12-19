@@ -1,0 +1,63 @@
+{
+ "peoples": [
+  {
+   "id": "people:dong",
+   "name_english": "Dong",
+   "name_own_language": "Gaeml / 侗族",
+   "also_known_as": [
+    "Kam"
+   ],
+   "language": "Kam, Mandarin",
+   "religion_main": "Folk religion",
+   "history_short": "Kam-Sui people of Guizhou, Hunan and Guangxi, known for drum towers and wind-and-rain bridges.",
+   "food_philosophy": "Sour flavours: sour fish, duck and pork kept for months; oil tea with snacks.",
+   "meal_customs": "Oil tea is offered to guests.",
+   "festival_foods": [
+    "oil tea for guests"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.chinahighlights.com/guilin/food/oil-tea.htm",
+    "https://www.asiaculturaltravel.co.uk/dong-oil-tea/",
+    "https://www.discoverchinatours.com/travel-guide/sanjiang/feature-food.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dong-sour-fish",
+   "name_english": "Dong sour (fermented) fish",
+   "name_local": "Sōnyú",
+   "name_local_script": "酸鱼",
+   "category": "preserved fish",
+   "occasion": "festive, guests",
+   "story": "Fish packed with rice and spices in airtight jars for six months or more.",
+   "origin_claimed_by": [
+    "people:dong"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.discoverchinatours.com/travel-guide/sanjiang/feature-food.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:oil-tea",
+   "people_id": "people:dong",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dong-sour-fish",
+   "people_id": "people:dong",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

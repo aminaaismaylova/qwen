@@ -1,0 +1,54 @@
+{
+ "peoples": [
+  {
+   "id": "people:naxi",
+   "name_english": "Naxi",
+   "name_own_language": "Naqxi / 纳西族",
+   "also_known_as": [],
+   "language": "Naxi, Mandarin",
+   "religion_main": "Dongba religion, Buddhism",
+   "history_short": "People of Lijiang, Yunnan, with the Dongba pictographic script.",
+   "food_philosophy": "",
+   "meal_customs": "The 'Three Waves of Water' banquet: tea and desserts, then cold dishes, then hot food.",
+   "festival_foods": [
+    "Three Waves of Water banquet"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://covid-19.chinadaily.com.cn/m/yunnan/cultureindustry/2016-11/23/content_27471153.htm",
+    "https://matadornetwork.com/read/naxi-cuisine-chinese-food"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:naxi-three-waves-banquet",
+   "name_english": "Three Waves of Water banquet",
+   "name_local": "Sāndiéshuǐ",
+   "name_local_script": "三叠水",
+   "category": "banquet",
+   "occasion": "guests, festivals",
+   "story": "Banquet in three courses: tea and sweets, cold dishes, hot dishes.",
+   "origin_claimed_by": [
+    "people:naxi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://covid-19.chinadaily.com.cn/m/yunnan/cultureindustry/2016-11/23/content_27471153.htm"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:naxi-three-waves-banquet",
+   "people_id": "people:naxi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

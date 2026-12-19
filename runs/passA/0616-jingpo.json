@@ -1,0 +1,80 @@
+{
+ "peoples": [
+  {
+   "id": "people:jingpo",
+   "name_english": "Jingpo",
+   "name_own_language": "Jinghpaw / 景颇族",
+   "also_known_as": [
+    "Kachin"
+   ],
+   "language": "Jingpho, Zaiwa, Mandarin",
+   "religion_main": "Animism, Christianity",
+   "history_short": "People of Dehong, Yunnan; the Kachin of Myanmar are kin.",
+   "food_philosophy": "Pounded herbs and dried meat in bamboo; rice wrapped in leaves; the green-leaf banquet.",
+   "meal_customs": "The green-leaf feast at Munao Zongge festival.",
+   "festival_foods": [
+    "green-leaf banquet"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://news.cgtn.com/news/3149444f35677a6333566d54/index.html",
+    "https://www.travelchinaguide.com/intro/cuisine_drink/cuisine/minority.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:chongcai",
+   "name_english": "Chongcai",
+   "name_local": "Chōngcài",
+   "name_local_script": "舂菜",
+   "category": "pounded dish",
+   "occasion": "everyday",
+   "story": "Herbs, dried meat and wild spices pounded in a bamboo tube.",
+   "origin_claimed_by": [
+    "people:jingpo"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.travelchinaguide.com/intro/cuisine_drink/cuisine/minority.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:green-leaf-banquet",
+   "name_english": "Green-leaf banquet",
+   "name_local": "Lǜyè yàn",
+   "name_local_script": "绿叶宴",
+   "category": "feast",
+   "occasion": "festivals",
+   "story": "Rice and dishes served on fresh leaves.",
+   "origin_claimed_by": [
+    "people:jingpo"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://news.cgtn.com/news/3149444f35677a6333566d54/index.html",
+    "https://www.travelchinaguide.com/intro/cuisine_drink/cuisine/minority.htm"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:chongcai",
+   "people_id": "people:jingpo",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:green-leaf-banquet",
+   "people_id": "people:jingpo",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:daur",
+   "name_english": "Daur",
+   "name_own_language": "Dagur / 达斡尔族",
+   "also_known_as": [],
+   "language": "Daur (Mongolic), Mandarin",
+   "religion_main": "Shamanism",
+   "history_short": "Mongolic people of Morin Dawa (Inner Mongolia) and Heilongjiang.",
+   "food_philosophy": "Grain, dairy and meat: milk tea, rice with yogurt, milk porridge, milk curd; oats, millet, buckwheat.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.travelchinaguide.com/intro/nationality/daur",
+    "https://factsanddetails.com/china/cat5/sub88/entry-4351.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

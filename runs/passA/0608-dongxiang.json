@@ -1,0 +1,57 @@
+{
+ "peoples": [
+  {
+   "id": "people:dongxiang",
+   "name_english": "Dongxiang",
+   "name_own_language": "Santa / 东乡族",
+   "also_known_as": [],
+   "language": "Santa (Mongolic), Mandarin",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Mongolic-speaking Muslims of Linxia, Gansu.",
+   "food_philosophy": "Halal mutton; a sheep is slaughtered for festivals and guests.",
+   "meal_customs": "",
+   "festival_foods": [
+    "hand-grabbed mutton for guests"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.travelchinaguide.com/intro/nationality/dongxiang/index.htm",
+    "https://artsandculture.google.com/story/AgVhbuIuDU5gZQ",
+    "https://wentchina.com/boiled-mutton/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:hand-grabbed-mutton",
+   "name_english": "Hand-grabbed mutton",
+   "name_local": "Shǒuzhuā yángròu",
+   "name_local_script": "手抓羊肉",
+   "category": "meat",
+   "occasion": "guests, festivals",
+   "story": "Bone-in mutton boiled and cut into finger-wide strips, eaten by hand from a shared plate.",
+   "origin_claimed_by": [
+    "people:dongxiang",
+    "country:CN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://artsandculture.google.com/story/AgVhbuIuDU5gZQ",
+    "https://wentchina.com/boiled-mutton/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:hand-grabbed-mutton",
+   "people_id": "people:dongxiang",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

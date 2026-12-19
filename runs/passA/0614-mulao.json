@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:mulao",
+   "name_english": "Mulao",
+   "name_own_language": "Mulam / 仫佬族",
+   "also_known_as": [],
+   "language": "Mulam, Mandarin",
+   "religion_main": "Folk religion",
+   "history_short": "Small Kam-Sui people of Luocheng, Guangxi.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.stats.gov.cn/sj/ndsj/2010/html/B0111e.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

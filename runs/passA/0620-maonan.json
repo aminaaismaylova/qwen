@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:maonan",
+   "name_english": "Maonan",
+   "name_own_language": "Maonan / 毛南族",
+   "also_known_as": [],
+   "language": "Maonan, Mandarin",
+   "religion_main": "Folk religion",
+   "history_short": "People of Huanjiang, Guangxi; farmers and craftspeople.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://travelchinaguide.com/intro/nationality/56list.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

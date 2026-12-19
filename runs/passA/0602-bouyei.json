@@ -1,0 +1,35 @@
+{
+ "peoples": [
+  {
+   "id": "people:bouyei",
+   "name_english": "Bouyei",
+   "name_own_language": "Buxqyaix / 布依族",
+   "also_known_as": [
+    "Buyi"
+   ],
+   "language": "Bouyei, Mandarin",
+   "religion_main": "Folk religion",
+   "history_short": "Tai people of south-west Guizhou.",
+   "food_philosophy": "Fish in sour soup and spring rolls are popular.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.flavorandfortune.com/ffdataaccess/article.php?ID=624"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:sour-fish-soup",
+   "people_id": "people:bouyei",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

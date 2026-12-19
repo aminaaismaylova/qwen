@@ -1,0 +1,54 @@
+{
+ "peoples": [
+  {
+   "id": "people:blang",
+   "name_english": "Blang",
+   "name_own_language": "Blang / 布朗族",
+   "also_known_as": [
+    "Bulang"
+   ],
+   "language": "Blang, Mandarin",
+   "religion_main": "Theravada Buddhism, animism",
+   "history_short": "Mon-Khmer people of the tea mountains of Xishuangbanna and Lincang.",
+   "food_philosophy": "Sour flavours; tea is a drink, a spice and a vegetable.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.flavorandfortune.com/ffdataaccess/article.php?ID=1453",
+    "https://www.researchsquare.com/article/rs-10466611/v1"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:blang-sour-tea",
+   "name_english": "Blang sour tea",
+   "name_local": "Suān chá",
+   "name_local_script": "酸茶",
+   "category": "fermented tea",
+   "occasion": "snack, relish",
+   "story": "Tea leaves eaten as a sour relish or vegetable (preparation details unconfirmed).",
+   "origin_claimed_by": [
+    "people:blang"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.flavorandfortune.com/ffdataaccess/article.php?ID=1453"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:blang-sour-tea",
+   "people_id": "people:blang",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

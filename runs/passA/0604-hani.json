@@ -1,0 +1,57 @@
+{
+ "peoples": [
+  {
+   "id": "people:hani",
+   "name_english": "Hani",
+   "name_own_language": "Haqniq / 哈尼族",
+   "also_known_as": [
+    "Akha (related)"
+   ],
+   "language": "Hani, Mandarin",
+   "religion_main": "Animism, ancestor worship",
+   "history_short": "Builders of the Honghe rice terraces, southern Yunnan.",
+   "food_philosophy": "Terrace rice and shared feasting.",
+   "meal_customs": "The Long Street Banquet opens the farming year with thousands of tables (Lüchun).",
+   "festival_foods": [
+    "Long Street Banquet"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.people.cn/n3/2023/1120/c90000-20099571.html",
+    "https://www.theworldofchinese.com/2024/12/worlds-longest-celebration-experiencing-luchuns-long-street-banquet/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:long-street-banquet",
+   "name_english": "Long Street Banquet",
+   "name_local": "Chángjiē yàn",
+   "name_local_script": "长街宴",
+   "category": "feast",
+   "occasion": "farming new year",
+   "story": "Each household brings dishes to tables set end to end through the village street.",
+   "origin_claimed_by": [
+    "people:hani"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.people.cn/n3/2023/1120/c90000-20099571.html",
+    "https://www.theworldofchinese.com/2024/12/worlds-longest-celebration-experiencing-luchuns-long-street-banquet/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:long-street-banquet",
+   "people_id": "people:hani",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

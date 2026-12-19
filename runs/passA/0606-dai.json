@@ -1,0 +1,83 @@
+{
+ "peoples": [
+  {
+   "id": "people:dai",
+   "name_english": "Dai",
+   "name_own_language": "Tai Lue / 傣族",
+   "also_known_as": [],
+   "language": "Tai Lü, Tai Nüa, Mandarin",
+   "religion_main": "Theravada Buddhism",
+   "history_short": "Tai peoples of Xishuangbanna and Dehong, Yunnan.",
+   "food_philosophy": "Sour, spicy and herbal: lemongrass, sour bamboo shoot, sticky rice.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.chinaexpeditiontours.com/china-guide/eating-in-xishuangbanna",
+    "https://www.kcrw.com/culture/shows/good-food/disappearing-saffron-edible-gardens-and-regional-chinese-food/cooking-south-of-the-clouds",
+    "https://globaltimes.cn/page/202312/1303206.shtml?id=11"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pineapple-rice",
+   "name_english": "Pineapple rice",
+   "name_local": "Bōluó fàn",
+   "name_local_script": "菠萝饭",
+   "category": "rice",
+   "occasion": "festive",
+   "story": "Sticky rice with fruit steamed in a hollowed pineapple.",
+   "origin_claimed_by": [
+    "people:dai"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.kcrw.com/culture/shows/good-food/disappearing-saffron-edible-gardens-and-regional-chinese-food/cooking-south-of-the-clouds",
+    "https://theworldofchinese.com/2015/07/pineapple-rice"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lemongrass-grilled-fish",
+   "name_english": "Lemongrass grilled fish",
+   "name_local": "Xiāngmáo cǎo kǎoyú",
+   "name_local_script": "香茅草烤鱼",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Seasoned fish wrapped in lemongrass and grilled over charcoal.",
+   "origin_claimed_by": [
+    "people:dai"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.chinaexpeditiontours.com/china-guide/eating-in-xishuangbanna"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pineapple-rice",
+   "people_id": "people:dai",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lemongrass-grilled-fish",
+   "people_id": "people:dai",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bamboo-tube-rice",
+   "people_id": "people:dai",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,34 @@
+{
+ "peoples": [
+  {
+   "id": "people:salar",
+   "name_english": "Salar",
+   "name_own_language": "Salır / 撒拉族",
+   "also_known_as": [],
+   "language": "Salar (Turkic), Mandarin",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Turkic Muslims of Xunhua Salar Autonomous County, Qinghai.",
+   "food_philosophy": "Family banquets with covered-bowl tea, fried sanzi, oil cakes, buns and hand-grabbed mutton.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://nz.trip.com/restaurant/china/xunhua/detail/rest-140604223",
+    "https://en.wikipedia.org/wiki/Qinghai_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:hand-grabbed-mutton",
+   "people_id": "people:salar",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
