@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:lhotshampa",
+   "name_english": "Lhotshampa",
+   "name_own_language": "ल्होत्साम्पा Lhotshampa",
+   "also_known_as": [
+    "Bhutanese of Nepali descent"
+   ],
+   "language": "Nepali, Dzongkha",
+   "religion_main": "Hinduism, Buddhism",
+   "history_short": "Bhutanese of Nepali descent in southern Bhutan, traditionally settled farmers.",
+   "food_philosophy": "Food influenced by Nepali and Indian cooking.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.drukasia.com/blog/bhutan-ethnicity/",
+    "https://factsanddetails.com/south-asia/Bhutan/People_Bhutan/entry-7905.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

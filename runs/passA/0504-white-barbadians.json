@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:white-barbadians",
+   "name_english": "White Barbadians",
+   "name_own_language": "Bajans / 'Redlegs' (contested name)",
+   "also_known_as": [],
+   "language": "English, Bajan",
+   "religion_main": "Christianity (Anglican)",
+   "history_short": "Barbadians of European descent; the 'Redlegs' of St John descend largely from Irish and other indentured servants and prisoners.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Redleg",
+    "https://historyireland.com/?p=22607"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

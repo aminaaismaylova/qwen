@@ -1,0 +1,28 @@
+{
+ "peoples": [
+  {
+   "id": "people:bawm",
+   "name_english": "Bawm",
+   "name_own_language": "Bawm",
+   "also_known_as": [
+    "Bom"
+   ],
+   "language": "Bawm (Kuki-Chin), Bengali",
+   "religion_main": "Christianity",
+   "history_short": "Kuki-Chin people of about 70 villages in Ruma, Thanchi, Rowangchhari and Bandarban Sadar.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bawm_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

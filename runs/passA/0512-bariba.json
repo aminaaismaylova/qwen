@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:bariba",
+   "name_english": "Bariba",
+   "name_own_language": "Baatonu (sg.), Baatombu (pl.)",
+   "also_known_as": [],
+   "language": "Baatonum, French",
+   "religion_main": "Islam, traditional religion, Christianity",
+   "history_short": "People of north-east Benin around Nikki, the traditional capital, also in Nigeria.",
+   "food_philosophy": "",
+   "meal_customs": "The Gaani festival, presided over by the Emperor of Nikki, celebrates victory and joy with horse riding.",
+   "festival_foods": [
+    "Gaani festival"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bariba_people",
+    "https://www.afrik.com/la-gaani-fete-identitaire-des-baatombus-au-benin"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

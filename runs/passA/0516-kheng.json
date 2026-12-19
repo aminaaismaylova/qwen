@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:kheng",
+   "name_english": "Kheng",
+   "name_own_language": "Khengpa",
+   "also_known_as": [],
+   "language": "Khengkha, Dzongkha",
+   "religion_main": "Buddhism",
+   "history_short": "People of Zhemgang and central Bhutan; farmers of rice and maize with livestock, trading pasture with Bumthang.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.drukasia.com/blog/bhutan-ethnicity/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

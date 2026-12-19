@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:mro",
+   "name_english": "Mro",
+   "name_own_language": "Mru / Mrucha",
+   "also_known_as": [
+    "Murung"
+   ],
+   "language": "Mru, Bengali",
+   "religion_main": "Buddhism, Krama, Christianity, traditional beliefs",
+   "history_short": "Indigenous people of the Chittagong Hill Tracts, mainly in Bandarban, also in Myanmar.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mru_people",
+    "https://en.wikipedia.org/wiki/Tribal_people_in_Chittagong_Hill_Tracts"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

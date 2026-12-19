@@ -1,0 +1,57 @@
+{
+ "peoples": [
+  {
+   "id": "people:indo-belizeans",
+   "name_english": "East Indian Belizeans",
+   "name_own_language": "East Indians",
+   "also_known_as": [
+    "Indo-Belizeans"
+   ],
+   "language": "English, Kriol, Spanish",
+   "religion_main": "Christianity; Hinduism (later Sindhi arrivals)",
+   "history_short": "Descendants of indentured workers who came from 1838 (mainly 1844–1917), in Toledo (Forest Home, Mafredi) and Corozal.",
+   "food_philosophy": "Curry is the strongest surviving link to India, now part of everyday Belizean food.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indo-Belizeans",
+    "https://www.belizehub.com/?p=23401",
+    "https://caribbeanlifestyle.com/?p=5342"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tacari-curry-bz",
+   "name_english": "East Indian curry (tacari)",
+   "name_local": "Tacari",
+   "name_local_script": "",
+   "category": "curry",
+   "occasion": "everyday",
+   "story": "Meat curried with tacari seasoning (ginger and curry), eaten with roti and dhal.",
+   "origin_claimed_by": [
+    "people:indo-belizeans"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indo-Belizeans",
+    "https://www.belizehub.com/?p=23401",
+    "https://caribbeanlifestyle.com/?p=5342"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tacari-curry-bz",
+   "people_id": "people:indo-belizeans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,85 @@
+{
+ "peoples": [
+  {
+   "id": "people:agudas",
+   "name_english": "Agudás",
+   "name_own_language": "Agudá / Brésiliens",
+   "also_known_as": [
+    "Afro-Brazilian returnees"
+   ],
+   "language": "French, Gbe languages (formerly Portuguese)",
+   "religion_main": "Christianity (Catholic), Islam",
+   "history_short": "Descendants of Afro-Brazilian returnees and Brazilian traders in Ouidah, Porto-Novo and Lagos.",
+   "food_philosophy": "Brazilian-derived dishes kept alive at family gatherings.",
+   "meal_customs": "Sunday family lunch with feijoada or kousidou; the Bonfim festival in Porto-Novo each January.",
+   "festival_foods": [
+    "feijoada at Sunday lunch",
+    "Nossa Senhora do Bonfim"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://core.ac.uk/download/224089309.pdf",
+    "https://journals.openedition.org/civilisations/pdf/5248",
+    "https://aladaainternacional.com/wp-content/uploads/Agudas-os-brasileiros-do-Benin-.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:feijoada",
+   "name_english": "Feijoada",
+   "name_local": "Feijoada",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "Sunday, gatherings",
+   "story": "Black bean stew with pork and beef.",
+   "origin_claimed_by": [
+    "people:brazilians",
+    "country:BR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://core.ac.uk/download/224089309.pdf",
+    "https://journals.openedition.org/civilisations/pdf/5248"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kousidou",
+   "name_english": "Kousidou",
+   "name_local": "Kousidou",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "Sunday, gatherings",
+   "story": "Agudá form of the Brazilian/Portuguese cozido of boiled meats and vegetables.",
+   "origin_claimed_by": [
+    "people:agudas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://core.ac.uk/download/224089309.pdf",
+    "https://journals.openedition.org/civilisations/pdf/5248",
+    "https://aladaainternacional.com/wp-content/uploads/Agudas-os-brasileiros-do-Benin-.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:feijoada",
+   "people_id": "people:agudas",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kousidou",
+   "people_id": "people:agudas",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,37 @@
+{
+ "peoples": [
+  {
+   "id": "people:betammaribe",
+   "name_english": "Betammaribe",
+   "name_own_language": "Batammariba",
+   "also_known_as": [
+    "Somba",
+    "Tammari"
+   ],
+   "language": "Ditammari, French",
+   "religion_main": "Traditional religion, Christianity",
+   "history_short": "People of the Atakora mountains of Benin and the Koutammakou of Togo, known for the tata fortified houses.",
+   "food_philosophy": "Millet and sorghum; local millet beer shared at evening gatherings.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://kumakonda.com/?p=18743",
+    "https://en.wikipedia.org/wiki/Choukachou"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:tchoukoutou",
+   "people_id": "people:betammaribe",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

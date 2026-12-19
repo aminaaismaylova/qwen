@@ -1,0 +1,88 @@
+{
+ "peoples": [
+  {
+   "id": "people:chiquitano",
+   "name_english": "Chiquitano",
+   "name_own_language": "Monkox",
+   "also_known_as": [
+    "Chiquitanos"
+   ],
+   "language": "Bésɨro, Spanish",
+   "religion_main": "Christianity (Catholic), traditional beliefs",
+   "history_short": "Indigenous people of the Chiquitania lowlands, Santa Cruz department, Bolivia (also Brazil).",
+   "food_philosophy": "Forest and field: maize, yuca, forest nuts; maize chicha at communal work (minga).",
+   "meal_customs": "Communal work is repaid with chicha and food.",
+   "festival_foods": [
+    "chicha at minga and fiestas"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www2.hu-berlin.de/ifeeojs/index.php/blaetter/article/view/1129",
+    "https://www.fan-bo.org/wp-content/uploads/2025/11/Del-Bosque-Chiquitano-a-la-Mesa.pdf",
+    "https://www.fan-bo.org/wp-content/uploads/2026/08/Almendra-Chiquitana_PatrimonioAlimentario_compressed.pdf",
+    "https://www.secretflying.com/guides/santa-cruz-bolivia/food/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:almendra-chiquitana",
+   "name_english": "Chiquitano almond",
+   "name_local": "Almendra chiquitana",
+   "name_local_script": "",
+   "category": "nut",
+   "occasion": "snack, baking",
+   "story": "Forest nut (Dipteryx alata) gathered in the Chiquitano forest; listed as food heritage.",
+   "origin_claimed_by": [
+    "people:chiquitano"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.fan-bo.org/wp-content/uploads/2026/08/Almendra-Chiquitana_PatrimonioAlimentario_compressed.pdf"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cunape",
+   "name_english": "Cuñapé",
+   "name_local": "Cuñapé",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "snack",
+   "story": "Yuca-starch cheese bread of Santa Cruz.",
+   "origin_claimed_by": [
+    "people:chiquitano",
+    "country:BO"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.secretflying.com/guides/santa-cruz-bolivia/food/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:chicha-de-maiz",
+   "people_id": "people:chiquitano",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:almendra-chiquitana",
+   "people_id": "people:chiquitano",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cunape",
+   "people_id": "people:chiquitano",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

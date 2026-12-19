@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:dendi",
+   "name_english": "Dendi",
+   "name_own_language": "Dendi",
+   "also_known_as": [],
+   "language": "Dendi (Songhay), French",
+   "religion_main": "Islam",
+   "history_short": "Songhay-speaking people of the Niger valley (Malanville, Kandi) in Benin, Niger and Nigeria; Dendi is a trade language of northern Benin.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dendi_people",
+    "https://en.wikipedia.org/wiki/Dendi_language"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

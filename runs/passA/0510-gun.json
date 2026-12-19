@@ -1,0 +1,43 @@
+{
+ "peoples": [
+  {
+   "id": "people:gun",
+   "name_english": "Gun",
+   "name_own_language": "Gun / Goun",
+   "also_known_as": [
+    "Egun"
+   ],
+   "language": "Gun (Gbe), French",
+   "religion_main": "Vodun, Christianity, Islam",
+   "history_short": "Gbe people of Porto-Novo, Ouémé and the coastal lagoons of Benin, also in Nigeria.",
+   "food_philosophy": "Southern coastal maize cooking shared with the Fon: fermented corn doughs and red maize pudding.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Benin",
+    "https://en.wikipedia.org/wiki/Amiwo",
+    "https://www.joshuaproject.net/index.php/people_groups/11993/BN"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:amiwo",
+   "people_id": "people:gun",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:akassa",
+   "people_id": "people:gun",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

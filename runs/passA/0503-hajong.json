@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:hajong",
+   "name_english": "Hajong",
+   "name_own_language": "Hajong",
+   "also_known_as": [],
+   "language": "Hajong, Bengali",
+   "religion_main": "Hinduism",
+   "history_short": "People of the Garo Hills foothills in Mymensingh, Netrokona and Sherpur (Bangladesh) and Meghalaya and Assam (India).",
+   "food_philosophy": "Forest- and homestead-based food knowledge: gathering, hunting and garden produce alongside rice.",
+   "meal_customs": "Women make special cakes on the last day of Poush and Chaitra.",
+   "festival_foods": [
+    "cakes at the end of Poush and Chaitra"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.banglapedia.org/index.php/Hajongs",
+    "https://koreascience.kr/article/JAKO200922350101719.page?lang=en",
+    "https://en.wikipedia.org/wiki/Hajong_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

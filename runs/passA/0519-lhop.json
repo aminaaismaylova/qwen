@@ -1,0 +1,38 @@
+{
+ "peoples": [
+  {
+   "id": "people:lhop",
+   "name_english": "Lhop",
+   "name_own_language": "Lhop",
+   "also_known_as": [
+    "Doya",
+    "Lhokpu"
+   ],
+   "language": "Lhokpu, Dzongkha",
+   "religion_main": "Animism, Buddhism, Hinduism",
+   "history_short": "Indigenous people of Samtse, south-west Bhutan, formerly hunter-gatherers.",
+   "food_philosophy": "Cereals, roots and meat, mostly boiled; maize and buckwheat; more meat than vegetables.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lhop_people",
+    "https://www.dailybhutan.com/article/lhops-of-bhutan-on-of-the-country-s-aboriginal-communities",
+    "https://www.bbs.bt/lhops-add-ema-datshi-and-kewa-datshi-to-their-menu"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:ema-datshi",
+   "people_id": "people:lhop",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:adja",
+   "name_english": "Adja",
+   "name_own_language": "Ajagbe",
+   "also_known_as": [
+    "Aja"
+   ],
+   "language": "Aja (Gbe), French",
+   "religion_main": "Vodun, Christianity",
+   "history_short": "Gbe people of Mono and Couffo (Benin) and south-east Togo, tracing origin to Tado.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aja_people",
+    "https://ehrafworldcultures.yale.edu/cultures/fa18/summary"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

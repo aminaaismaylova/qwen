@@ -1,0 +1,52 @@
+{
+ "peoples": [
+  {
+   "id": "people:brokpa",
+   "name_english": "Brokpa",
+   "name_own_language": "Brokpa",
+   "also_known_as": [],
+   "language": "Brokpa (Merak-Sakteng), Dzongkha",
+   "religion_main": "Buddhism",
+   "history_short": "Semi-nomadic yak herders of Merak and Sakteng, eastern Bhutan.",
+   "food_philosophy": "Yak meat and dairy; meat preserved raw for the herding year.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.culturalsurvival.org/node/9429",
+    "https://dailybhutan.com/article/tribes-of-bhutan-the-brokpas"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:satchu",
+   "name_english": "Satchu",
+   "name_local": "Satchu",
+   "name_local_script": "",
+   "category": "meat",
+   "occasion": "everyday",
+   "story": "Preserved raw meat, cooked as a curry with garlic, chilli, ginger and salt, or deep-fried.",
+   "origin_claimed_by": [
+    "people:brokpa"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.culturalsurvival.org/node/9429"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:satchu",
+   "people_id": "people:brokpa",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

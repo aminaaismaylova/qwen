@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:mina",
+   "name_english": "Gen-Mina",
+   "name_own_language": "Gɛn / Mina",
+   "also_known_as": [],
+   "language": "Gen (Gbe), French",
+   "religion_main": "Vodun, Christianity",
+   "history_short": "Coastal Gbe people of Aného and Glidji (Togo), descended from Ga migrants, also in Benin.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.joshuaproject.net/index.php/people_groups/19053/BN",
+    "https://www.101lasttribes.com/tribes/mina.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

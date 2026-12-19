@@ -1,0 +1,83 @@
+{
+ "peoples": [
+  {
+   "id": "people:maya-mopan",
+   "name_english": "Mopan Maya",
+   "name_own_language": "Mopan",
+   "also_known_as": [],
+   "language": "Mopan, English, Spanish",
+   "religion_main": "Christianity, Maya traditions",
+   "history_short": "Maya people of Toledo and Cayo districts of Belize and Petén, Guatemala.",
+   "food_philosophy": "Maize, beans, squash and forest produce; corn tortillas from the comal with every meal.",
+   "meal_customs": "All Souls Day offerings to ancestors include ix'pasha.",
+   "festival_foods": [
+    "ix'pasha on All Souls Day"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/preserving-maya-culture-through-food-belize",
+    "https://en.wikipedia.org/wiki/Belizean_cuisine",
+    "https://www.greentraveller.co.uk/post/where-food-culture-meets-community-tourism"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:maya"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:caldo-maya",
+   "name_english": "Maya caldo",
+   "name_local": "Caldo",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "daily",
+   "story": "Chicken or game broth tinted with recado and herbs, eaten with corn tortillas.",
+   "origin_claimed_by": [
+    "people:maya-mopan",
+    "people:maya-qeqchi",
+    "country:BZ"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/preserving-maya-culture-through-food-belize",
+    "https://en.wikipedia.org/wiki/Belizean_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ixpasha",
+   "name_english": "Ix'pasha",
+   "name_local": "Ix'pasha",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "All Souls Day",
+   "story": "Black-corn drink with allspice offered to ancestors.",
+   "origin_claimed_by": [
+    "people:maya-mopan",
+    "people:maya"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.greentraveller.co.uk/post/where-food-culture-meets-community-tourism"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:caldo-maya",
+   "people_id": "people:maya-mopan",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ixpasha",
+   "people_id": "people:maya-mopan",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
