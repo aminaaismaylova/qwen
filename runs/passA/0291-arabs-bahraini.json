@@ -1,0 +1,50 @@
+{
+ "peoples": [
+  {
+   "id": "people:arabs-bahraini",
+   "name_english": "Bahraini Arabs",
+   "name_own_language": "Baḥārna and ʿArab (Bahrainis)",
+   "also_known_as": [],
+   "language": "Gulf and Bahrani Arabic",
+   "religion_main": "Islam (Shia and Sunni)",
+   "history_short": "Arab citizens of Bahrain, including Sunni Arab tribes and the Shia Baharna (linked separately).",
+   "food_philosophy": "Rice with dried lime, fish from the Gulf, dates, sweet-savoury breakfast dishes.",
+   "meal_customs": "Balaleet for breakfast and in Ramadan.",
+   "festival_foods": [
+    "balaleet and harees in Ramadan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bahraini_cuisine",
+    "https://www.nationalgeographic.com/travel/article/bahrain-middle-easts-smallest-state-best-food",
+    "https://almatar.com/blog/traditional-food-in-bahrain-a-taste-of-culture/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:arabs"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:machboos",
+   "people_id": "people:arabs-bahraini",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:muhammar",
+   "people_id": "people:arabs-bahraini",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:balaleet",
+   "people_id": "people:arabs-bahraini",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

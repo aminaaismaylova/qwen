@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-antiguans-barbudans",
+   "name_english": "Antiguans and Barbudans",
+   "name_own_language": "Antiguans and Barbudans",
+   "also_known_as": [],
+   "language": "English, Antiguan Creole",
+   "religion_main": "Christianity (Anglican, Moravian)",
+   "history_short": "Majority population of Antigua and Barbuda, mainly descendants of enslaved Africans.",
+   "food_philosophy": "Cornmeal, salted fish and meat, okra and greens; Sunday fungee and pepperpot.",
+   "meal_customs": "Fungee and pepperpot on weekends; saltfish and fungee for breakfast.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antigua_and_Barbuda_cuisine",
+    "https://www.cruisecritic.com/articles/multicultural-antigua-cuisine",
+    "https://visitantiguabarbuda.com/traditional-cuisine-of-antigua-and-barbuda"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:fungee-and-pepperpot",
+   "name_english": "Fungee and pepperpot",
+   "name_local": "fungee and pepperpot",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "Sundays",
+   "story": "Cornmeal-okra fungee with a stew of greens, okra, aubergine and salted meat.",
+   "origin_claimed_by": [
+    "people:afro-antiguans-barbudans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antigua_and_Barbuda_cuisine",
+    "https://www.cruisecritic.com/articles/multicultural-antigua-cuisine",
+    "https://visitantiguabarbuda.com/traditional-cuisine-of-antigua-and-barbuda"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ducana",
+   "name_english": "Ducana",
+   "name_local": "ducana",
+   "name_local_script": null,
+   "category": "dumpling",
+   "occasion": "everyday",
+   "story": "Sweet potato and coconut dumpling boiled in a leaf, eaten with saltfish.",
+   "origin_claimed_by": [
+    "people:afro-antiguans-barbudans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antigua_and_Barbuda_cuisine",
+    "https://visitantiguabarbuda.com/traditional-cuisine-of-antigua-and-barbuda"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:fungee-and-pepperpot",
+   "people_id": "people:afro-antiguans-barbudans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ducana",
+   "people_id": "people:afro-antiguans-barbudans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

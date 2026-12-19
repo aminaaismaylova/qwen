@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:gilbertese",
+   "name_english": "Gilbertese",
+   "name_own_language": "I-Kiribati",
+   "also_known_as": [],
+   "language": "Gilbertese (Kiribati)",
+   "religion_main": "Christianity",
+   "history_short": "I-Kiribati communities resettled in the Solomon Islands (1950s–60s) and long settled on Nui (Tuvalu).",
+   "food_philosophy": "Swamp taro (babai), coconut and fish; earth-oven cooking.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://istrc.net/images/Documents/Symposiums/Seventh/7th_symposium_proceedings_0010.pdf",
+    "https://foreignfork.com/buatoro/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:i-kiribati"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:babai",
+   "name_english": "Babai (giant swamp taro)",
+   "name_local": "te babai",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "feasts",
+   "story": "Giant swamp taro grown in pits, ready after 18–24 months; the prized staple of Kiribati.",
+   "origin_claimed_by": [
+    "people:i-kiribati"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://istrc.net/images/Documents/Symposiums/Seventh/7th_symposium_proceedings_0010.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:buatoro",
+   "people_id": "people:gilbertese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:babai",
+   "people_id": "people:gilbertese",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

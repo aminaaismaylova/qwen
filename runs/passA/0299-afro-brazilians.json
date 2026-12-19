@@ -1,0 +1,108 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-brazilians",
+   "name_english": "Afro-Brazilians",
+   "name_own_language": "Afro-brasileiros",
+   "also_known_as": [
+    "Pretos e pardos"
+   ],
+   "language": "Portuguese",
+   "religion_main": "Christianity, Candomblé, Umbanda",
+   "history_short": "Brazilians of African descent, the majority of Brazil's population, with deep roots in Bahia.",
+   "food_philosophy": "Palm oil (dendê), coconut, okra, shrimp and black-eyed peas; foods offered to the orixás.",
+   "meal_customs": "Sacred foods for the orixás in Candomblé, sold on the street by baianas.",
+   "festival_foods": [
+    "caruru for Saints Cosmas and Damian (27 September)"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.wilsoncenter.org/blog-post/acaraje-is-a-central-element-of-afro-brazilian-culture",
+    "https://explorepartsunknown.com/brazil/a-guide-to-comida-baiana-in-brazils-african-heartland/",
+    "https://theculturetrip.com/south-america/brazil/articles/menu-of-the-day-food-from-bahia-in-brazil"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:acaraje",
+   "name_english": "Acarajé",
+   "name_local": "acarajé",
+   "name_local_script": null,
+   "category": "fritter",
+   "occasion": "street food, offerings",
+   "story": "Black-eyed pea fritters fried in dendê, filled with vatapá and shrimp; offering to Iansã, Brazilian heritage since 2005.",
+   "origin_claimed_by": [
+    "people:afro-brazilians",
+    "people:yoruba"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.wilsoncenter.org/blog-post/acaraje-is-a-central-element-of-afro-brazilian-culture",
+    "https://explorepartsunknown.com/brazil/a-guide-to-comida-baiana-in-brazils-african-heartland/",
+    "https://theculturetrip.com/south-america/brazil/articles/menu-of-the-day-food-from-bahia-in-brazil"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:vatapa",
+   "name_english": "Vatapá",
+   "name_local": "vatapá",
+   "name_local_script": null,
+   "category": "paste",
+   "occasion": "everyday, offerings",
+   "story": "Creamy paste of bread, shrimp, coconut milk, peanuts and dendê.",
+   "origin_claimed_by": [
+    "people:afro-brazilians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://explorepartsunknown.com/brazil/a-guide-to-comida-baiana-in-brazils-african-heartland/",
+    "https://theculturetrip.com/south-america/brazil/articles/menu-of-the-day-food-from-bahia-in-brazil"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:caruru",
+   "name_english": "Caruru",
+   "name_local": "caruru",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "offerings, festivals",
+   "story": "Okra and dried shrimp stew with dendê, central to Candomblé rites.",
+   "origin_claimed_by": [
+    "people:afro-brazilians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://explorepartsunknown.com/brazil/a-guide-to-comida-baiana-in-brazils-african-heartland/",
+    "https://theculturetrip.com/south-america/brazil/articles/menu-of-the-day-food-from-bahia-in-brazil"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:acaraje",
+   "people_id": "people:afro-brazilians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:vatapa",
+   "people_id": "people:afro-brazilians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:caruru",
+   "people_id": "people:afro-brazilians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

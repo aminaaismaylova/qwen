@@ -1,0 +1,82 @@
+{
+ "peoples": [
+  {
+   "id": "people:andorrans",
+   "name_english": "Andorrans",
+   "name_own_language": "Andorrans",
+   "also_known_as": [],
+   "language": "Catalan",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Citizens of the Pyrenean co-principality of Andorra, Catalan in language and culture.",
+   "food_philosophy": "Mountain Catalan cooking with French touches: stews, cabbage and potato, mushrooms, trout, cured meats.",
+   "meal_customs": "Escudella at winter festivals and Christmas.",
+   "festival_foods": [
+    "escudella at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://visitandorra.com/en/eating/andorran-gastronomy/",
+    "https://theculturetrip.com/andorra/articles/the-10-most-traditional-dishes-from-andorra",
+    "https://blog.remitly.com/lifestyle-culture/trinxat-a-taste-of-the-pyrenees-in-andorra-nationaldishes"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:escudella",
+   "name_english": "Escudella",
+   "name_local": "escudella",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "winter, festivals",
+   "story": "Meat and vegetable stew with pasta, rice and chickpeas.",
+   "origin_claimed_by": [
+    "people:andorrans",
+    "people:catalans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://visitandorra.com/en/eating/andorran-gastronomy/",
+    "https://theculturetrip.com/andorra/articles/the-10-most-traditional-dishes-from-andorra"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:trinxat",
+   "name_english": "Trinxat",
+   "name_local": "trinxat",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "winter",
+   "story": "Cabbage and potato mashed and fried with bacon.",
+   "origin_claimed_by": [
+    "people:andorrans",
+    "people:catalans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/andorra/articles/the-10-most-traditional-dishes-from-andorra",
+    "https://blog.remitly.com/lifestyle-culture/trinxat-a-taste-of-the-pyrenees-in-andorra-nationaldishes"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:escudella",
+   "people_id": "people:andorrans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:trinxat",
+   "people_id": "people:andorrans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:ovimbundu",
+   "name_english": "Ovimbundu",
+   "name_own_language": "Ovimbundu",
+   "also_known_as": [],
+   "language": "Umbundu",
+   "religion_main": "Christianity",
+   "history_short": "Largest people of Angola, from the Benguela/Bié plateau; historically caravan traders.",
+   "food_philosophy": "Maize and cassava porridges with stews; soured milk with maize pirão in the south.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://ehrafworldcultures.yale.edu/cultures/fp13/summary",
+    "https://en.wikipedia.org/wiki/Angolan_cuisine",
+    "https://www.afrik.com/funge-ou-pirao"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kissangua",
+   "name_english": "Kissangua",
+   "name_local": "kissangua",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "everyday",
+   "story": "Fermented maize drink originating with the Ovimbundu of the south.",
+   "origin_claimed_by": [
+    "people:ovimbundu"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angolan_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:funje",
+   "people_id": "people:ovimbundu",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kissangua",
+   "people_id": "people:ovimbundu",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

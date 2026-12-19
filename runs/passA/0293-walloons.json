@@ -1,0 +1,124 @@
+{
+ "peoples": [
+  {
+   "id": "people:walloons",
+   "name_english": "Walloons",
+   "name_own_language": "Wallons / Walons",
+   "also_known_as": [],
+   "language": "French, Walloon",
+   "religion_main": "Christianity (Catholic), secular",
+   "history_short": "French-speaking people of southern Belgium (Wallonia).",
+   "food_philosophy": "Hearty Ardennes food: meatballs, potatoes, game, ham, beer and waffles.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.wallonia.be/en/node/12647",
+    "https://en.wikipedia.org/wiki/Boulets_%C3%A0_la_Li%C3%A9geoise",
+    "https://visitwallonia.com/en-gb/3/where-to-go-in-wallonia/destinations/liege/a-taste-of-liege"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:boulets-liegeois",
+   "name_english": "Boulets à la liégeoise",
+   "name_local": "boulets à la liégeoise",
+   "name_local_script": null,
+   "category": "meat",
+   "occasion": "everyday",
+   "story": "Pork and beef meatballs in a sweet-sour sauce of Liège syrup.",
+   "origin_claimed_by": [
+    "people:walloons"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.wallonia.be/en/node/12647",
+    "https://en.wikipedia.org/wiki/Boulets_%C3%A0_la_Li%C3%A9geoise"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gaufre-de-liege",
+   "name_english": "Liège waffle",
+   "name_local": "gaufre de Liège",
+   "name_local_script": null,
+   "category": "sweet",
+   "occasion": "snack",
+   "story": "Dense yeast waffle with caramelised pearl sugar.",
+   "origin_claimed_by": [
+    "people:walloons"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.wallonia.be/en/node/12647",
+    "https://visitwallonia.com/en-gb/3/where-to-go-in-wallonia/destinations/liege/a-taste-of-liege"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:salade-liegeoise",
+   "name_english": "Salade liégeoise",
+   "name_local": "salade liégeoise",
+   "name_local_script": null,
+   "category": "salad",
+   "occasion": "everyday",
+   "story": "Warm salad of green beans, potatoes, bacon and vinegar.",
+   "origin_claimed_by": [
+    "people:walloons"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.wallonia.be/en/node/12647"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tarte-al-djote",
+   "name_english": "Tarte al djote",
+   "name_local": "tarte al djote",
+   "name_local_script": null,
+   "category": "tart",
+   "occasion": "festive",
+   "story": "Nivelles tart of cheese and chard.",
+   "origin_claimed_by": [
+    "people:walloons"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.wallonia.be/en/node/12647"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:boulets-liegeois",
+   "people_id": "people:walloons",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gaufre-de-liege",
+   "people_id": "people:walloons",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:salade-liegeoise",
+   "people_id": "people:walloons",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tarte-al-djote",
+   "people_id": "people:walloons",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

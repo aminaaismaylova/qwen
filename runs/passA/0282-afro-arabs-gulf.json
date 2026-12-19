@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-arabs-gulf",
+   "name_english": "Afro-Arabs of the Gulf",
+   "name_own_language": "",
+   "also_known_as": [
+    "Zunûj (descendants)"
+   ],
+   "language": "Gulf Arabic (Swahili words in songs)",
+   "religion_main": "Islam",
+   "history_short": "Descendants of East Africans brought to the Gulf, many identifying as Arab; kept the leiwah and other music-and-possession traditions.",
+   "food_philosophy": "Part of Gulf cooking (no community-specific dishes found).",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Afro-Arabs",
+    "https://en.wikipedia.org/wiki/Liwa_(music)",
+    "https://africarxiv.ubuntunet.net/handle/1/8668"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

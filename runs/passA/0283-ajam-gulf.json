@@ -1,0 +1,87 @@
+{
+ "peoples": [
+  {
+   "id": "people:ajam-gulf",
+   "name_english": "Ajam of the Gulf",
+   "name_own_language": "ʿAjam",
+   "also_known_as": [
+    "Persian Gulf Ajam"
+   ],
+   "language": "Arabic, Persian (Achomi, Larestani)",
+   "religion_main": "Islam (Shia and Sunni)",
+   "history_short": "Gulf citizens of Iranian descent, long settled in Bahrain, Kuwait, Qatar and the UAE.",
+   "food_philosophy": "South Iranian coastal food carried across the Gulf: fermented fish sauce, Iranian breads, herb stews.",
+   "meal_customs": "Iranian bread from Ajam bakers on Gulf tables.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ajam_of_Kuwait",
+    "https://en.wikipedia.org/wiki/Ajam_of_Bahrain",
+    "https://www.timesofisrael.com/iranian-bread-a-permanent-guest-at-kuwaiti-tables/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:khubz-irani",
+   "name_english": "Khubz irani",
+   "name_local": "خبز ايراني",
+   "name_local_script": "خبز ايراني",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Large sesame-topped flatbread baked in a tanour oven by Ajam bakers.",
+   "origin_claimed_by": [
+    "people:ajam-gulf",
+    "country:IR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ajam_of_Kuwait",
+    "https://www.timesofisrael.com/iranian-bread-a-permanent-guest-at-kuwaiti-tables/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:marag-sabzi",
+   "name_english": "Marag sabzi",
+   "name_local": "مرق سبزي",
+   "name_local_script": "مرق سبزي",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Herb and meat stew of Iranian origin.",
+   "origin_claimed_by": [
+    "people:ajam-gulf",
+    "country:IR"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ajam_of_Kuwait"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mahyawa",
+   "people_id": "people:ajam-gulf",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khubz-irani",
+   "people_id": "people:ajam-gulf",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:marag-sabzi",
+   "people_id": "people:ajam-gulf",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

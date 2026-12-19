@@ -1,0 +1,78 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-barbadians",
+   "name_english": "Barbadians (Bajans)",
+   "name_own_language": "Bajans",
+   "also_known_as": [],
+   "language": "English, Bajan Creole",
+   "religion_main": "Christianity (Anglican)",
+   "history_short": "Majority population of Barbados, mainly of African descent.",
+   "food_philosophy": "Cornmeal and okra, flying fish, pickled pork and sweet potato.",
+   "meal_customs": "Cou-cou on Fridays; pudding and souse on Saturdays.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cou-cou",
+    "https://en.wikipedia.org/wiki/Barbadian_cuisine",
+    "https://barbados.org/barbados-recipes-cou-cou.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cou-cou-flying-fish",
+   "name_english": "Cou-cou and flying fish",
+   "name_local": "cou-cou and flying fish",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "Fridays",
+   "story": "Cornmeal and okra stirred with a cou-cou stick, with steamed flying fish in Creole sauce.",
+   "origin_claimed_by": [
+    "people:afro-barbadians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cou-cou",
+    "https://en.wikipedia.org/wiki/Barbadian_cuisine",
+    "https://barbados.org/barbados-recipes-cou-cou.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pudding-and-souse",
+   "name_english": "Pudding and souse",
+   "name_local": "pudding and souse",
+   "name_local_script": null,
+   "category": "pork",
+   "occasion": "Saturdays",
+   "story": "Pickled pork with steamed spiced sweet-potato pudding.",
+   "origin_claimed_by": [
+    "people:afro-barbadians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barbadian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cou-cou-flying-fish",
+   "people_id": "people:afro-barbadians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pudding-and-souse",
+   "people_id": "people:afro-barbadians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

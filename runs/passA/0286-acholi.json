@@ -1,0 +1,102 @@
+{
+ "peoples": [
+  {
+   "id": "people:acholi",
+   "name_english": "Acholi",
+   "name_own_language": "Acholi",
+   "also_known_as": [],
+   "language": "Acholi (Luo)",
+   "religion_main": "Christianity",
+   "history_short": "Luo people of northern Uganda (Gulu, Kitgum) and southern South Sudan.",
+   "food_philosophy": "Millet bread with greens in groundnut sauce, smoked meat and fish, pigeon-pea sauce.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.newvision.co.ug/news/1129332",
+    "https://invisiblechildren.com/blog/2012/08/29/acholi-cooking-lesson-with-doreen/",
+    "https://en.wikipedia.org/wiki/Dek_Ngor",
+    "https://amunafoods.com/malakwang/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kwon-kal",
+   "name_english": "Kwon kal (millet bread)",
+   "name_local": "kwon kal",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Stiff millet bread, the Acholi staple.",
+   "origin_claimed_by": [
+    "people:acholi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.newvision.co.ug/news/1129332",
+    "https://invisiblechildren.com/blog/2012/08/29/acholi-cooking-lesson-with-doreen/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:malakwang",
+   "name_english": "Malakwang",
+   "name_local": "malakwang",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Sour hibiscus-type greens cooked in groundnut paste.",
+   "origin_claimed_by": [
+    "people:acholi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://invisiblechildren.com/blog/2012/08/29/acholi-cooking-lesson-with-doreen/",
+    "https://amunafoods.com/malakwang/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dek-ngor",
+   "name_english": "Dek ngor",
+   "name_local": "dek ngor",
+   "name_local_script": null,
+   "category": "sauce",
+   "occasion": "everyday",
+   "story": "Pigeon pea sauce eaten with millet bread or sweet potatoes.",
+   "origin_claimed_by": [
+    "people:acholi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dek_Ngor"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kwon-kal",
+   "people_id": "people:acholi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:malakwang",
+   "people_id": "people:acholi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dek-ngor",
+   "people_id": "people:acholi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

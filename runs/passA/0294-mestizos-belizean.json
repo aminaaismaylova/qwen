@@ -1,0 +1,109 @@
+{
+ "peoples": [
+  {
+   "id": "people:mestizos-belizean",
+   "name_english": "Belizean Mestizos",
+   "name_own_language": "Mestizos",
+   "also_known_as": [],
+   "language": "Spanish, English, Kriol",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Largest group in Belize, of Spanish and Maya descent, concentrated in Corozal, Orange Walk and Cayo; many descend from refugees of Yucatán's Caste War.",
+   "food_philosophy": "Yucatecan-related maize cooking: escabeche, relleno, tamales, salbutes, panades.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belizean_cuisine",
+    "https://www.travelbelize.org/cuisine/",
+    "https://www.frommers.com/destinations/belize/food--drink"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:escabeche-belizean",
+   "name_english": "Escabeche (onion soup)",
+   "name_local": "escabeche",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Chicken and onion soup sharpened with lime and vinegar.",
+   "origin_claimed_by": [
+    "people:mestizos-belizean"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belizean_cuisine",
+    "https://www.travelbelize.org/cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:salbutes",
+   "name_english": "Salbutes",
+   "name_local": "salbutes",
+   "name_local_script": null,
+   "category": "tortilla dish",
+   "occasion": "snack",
+   "story": "Puffy fried tortillas topped with chicken, cabbage and tomato.",
+   "origin_claimed_by": [
+    "people:mestizos-belizean",
+    "people:maya-yucatec"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belizean_cuisine",
+    "https://www.travelbelize.org/cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:panades",
+   "name_english": "Panades",
+   "name_local": "panades",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "snack",
+   "story": "Fried maize turnovers with fish or beans and pickled onion sauce.",
+   "origin_claimed_by": [
+    "people:mestizos-belizean"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belizean_cuisine",
+    "https://www.travelbelize.org/cuisine/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:relleno-negro",
+   "people_id": "people:mestizos-belizean",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:escabeche-belizean",
+   "people_id": "people:mestizos-belizean",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:salbutes",
+   "people_id": "people:mestizos-belizean",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:panades",
+   "people_id": "people:mestizos-belizean",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

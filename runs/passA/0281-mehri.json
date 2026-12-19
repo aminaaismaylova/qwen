@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:mehri",
+   "name_english": "Mehri",
+   "name_own_language": "Mehri / Mahra",
+   "also_known_as": [
+    "Mahra"
+   ],
+   "language": "Mehri (Modern South Arabian), Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Modern South Arabian-speaking people of al-Mahra (Yemen) and Dhofar (Oman); the Mahra Sultanate ended in 1967.",
+   "food_philosophy": "Coastal fishing and desert camel herding; customs and foods shared with Dhofar (no dish-level sources found).",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://dice.missouri.edu/assets/docs/afro-asiatic/Mahra.pdf",
+    "https://sanaacenter.org/publications/analysis/7606",
+    "https://mattreichel.com/portfolio/life-in-a-fishing-village-on-the-mehri-coast"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

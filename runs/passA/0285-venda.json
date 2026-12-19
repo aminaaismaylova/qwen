@@ -1,0 +1,108 @@
+{
+ "peoples": [
+  {
+   "id": "people:venda",
+   "name_english": "Vhavenda",
+   "name_own_language": "Vhavenda",
+   "also_known_as": [
+    "Venda"
+   ],
+   "language": "Tshivenda",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Bantu people of Limpopo (South Africa) and southern Zimbabwe.",
+   "food_philosophy": "Maize porridge with stews and dried greens; mopane worms; marula beer.",
+   "meal_customs": "Composite dishes mixing traditional foods.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.sa-venues.com/cuisine-african-venda.php",
+    "https://businessreport.co.za/lifestyle/style-beauty/fashion/2024-09-27-exploring-the-ceremonies-cuisine-at-the-heart-of-venda-culture-heritage-month",
+    "https://www.timeslive.co.za/sunday-times/lifestyle/food/2020-10-28-this-venda-dish-is-a-must-for-my-homecoming-menu-says-miss-sa-shudufhadzo-musida/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:vhuswa",
+   "name_english": "Vhuswa",
+   "name_local": "vhuswa",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Maize porridge, soft or stiff, eaten with tshisevho stews or vegetables.",
+   "origin_claimed_by": [
+    "people:venda"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sa-venues.com/cuisine-african-venda.php",
+    "https://businessreport.co.za/lifestyle/style-beauty/fashion/2024-09-27-exploring-the-ceremonies-cuisine-at-the-heart-of-venda-culture-heritage-month"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tshidzimba",
+   "name_english": "Tshidzimba",
+   "name_local": "tshidzimba",
+   "name_local_script": null,
+   "category": "grain",
+   "occasion": "everyday",
+   "story": "Samp or maize cooked with beans or groundnuts.",
+   "origin_claimed_by": [
+    "people:venda"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.sa-venues.com/cuisine-african-venda.php"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mukusule",
+   "name_english": "Mukusule",
+   "name_local": "mukusule",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "winter",
+   "story": "Sun-dried leafy vegetables, cooked with groundnuts.",
+   "origin_claimed_by": [
+    "people:venda"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://businessreport.co.za/lifestyle/style-beauty/fashion/2024-09-27-exploring-the-ceremonies-cuisine-at-the-heart-of-venda-culture-heritage-month"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:vhuswa",
+   "people_id": "people:venda",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mopane-worms",
+   "people_id": "people:venda",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tshidzimba",
+   "people_id": "people:venda",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mukusule",
+   "people_id": "people:venda",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

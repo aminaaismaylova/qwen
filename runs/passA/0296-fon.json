@@ -1,0 +1,77 @@
+{
+ "peoples": [
+  {
+   "id": "people:fon",
+   "name_english": "Fon",
+   "name_own_language": "Fɔngbe people",
+   "also_known_as": [],
+   "language": "Fon (Gbe)",
+   "religion_main": "Vodun, Christianity",
+   "history_short": "Gbe people of southern Benin, founders of the Kingdom of Dahomey around 1600.",
+   "food_philosophy": "Maize doughs, palm oil, tomato and fish; fermented maize.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Benin_cuisine",
+    "https://en.wikipedia.org/wiki/Amiwo",
+    "https://www.untourism.int/africa/african-gastronomy/benin"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:amiwo",
+   "name_english": "Amiwo (djèwo)",
+   "name_local": "djèwo",
+   "name_local_script": null,
+   "category": "maize",
+   "occasion": "everyday, festive",
+   "story": "Red maize paste cooked in tomato, onion and palm oil, with chicken.",
+   "origin_claimed_by": [
+    "people:fon"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amiwo",
+    "https://www.untourism.int/africa/african-gastronomy/benin"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:akassa",
+   "name_english": "Akassa",
+   "name_local": "akassa",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Fermented maize pudding with a tangy taste, eaten with fish stew.",
+   "origin_claimed_by": [
+    "country:BJ"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Benin_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:amiwo",
+   "people_id": "people:fon",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:akassa",
+   "people_id": "people:fon",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

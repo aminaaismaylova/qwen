@@ -1,0 +1,104 @@
+{
+ "peoples": [
+  {
+   "id": "people:kriols-belizean",
+   "name_english": "Belizean Kriols",
+   "name_own_language": "Kriols",
+   "also_known_as": [
+    "Belizean Creoles"
+   ],
+   "language": "Belizean Kriol, English",
+   "religion_main": "Christianity",
+   "history_short": "Descendants of enslaved Africans and British settlers, centred on Belize City.",
+   "food_philosophy": "Coconut rice and beans with stew chicken; one-pot bile up; cowfoot soup.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belizean_cuisine",
+    "https://travelbelize.org/wp-content/uploads/2024/07/Belize_Cuisine.pdf",
+    "https://www.remitly.com/blog/lifestyle-culture/rice-and-beans/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:rice-and-beans-belize",
+   "name_english": "Rice and beans with stew chicken",
+   "name_local": "rice and beans",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "Sundays, everyday",
+   "story": "Red kidney beans and rice cooked in coconut milk, with recado-stewed chicken and potato salad.",
+   "origin_claimed_by": [
+    "people:kriols-belizean"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belizean_cuisine",
+    "https://travelbelize.org/wp-content/uploads/2024/07/Belize_Cuisine.pdf",
+    "https://www.remitly.com/blog/lifestyle-culture/rice-and-beans/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bile-up",
+   "name_english": "Bile up (boil up)",
+   "name_local": "bile up",
+   "name_local_script": null,
+   "category": "one-pot",
+   "occasion": "everyday",
+   "story": "Fish or pig tail boiled with eggs, cassava, plantain, yam and sweet potato, with tomato sauce.",
+   "origin_claimed_by": [
+    "people:kriols-belizean"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belizean_cuisine",
+    "https://travelbelize.org/wp-content/uploads/2024/07/Belize_Cuisine.pdf"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cowfoot-soup",
+   "name_english": "Cowfoot soup",
+   "name_local": "cowfoot soup",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "weekend",
+   "story": "Cow's foot boiled soft with vegetables and okra.",
+   "origin_claimed_by": [
+    "people:kriols-belizean"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belizean_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:rice-and-beans-belize",
+   "people_id": "people:kriols-belizean",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bile-up",
+   "people_id": "people:kriols-belizean",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cowfoot-soup",
+   "people_id": "people:kriols-belizean",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

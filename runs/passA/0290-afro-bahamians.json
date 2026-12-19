@@ -1,0 +1,126 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-bahamians",
+   "name_english": "Bahamians",
+   "name_own_language": "Bahamians",
+   "also_known_as": [],
+   "language": "English, Bahamian Creole",
+   "religion_main": "Christianity (Baptist, Anglican)",
+   "history_short": "Majority population of the Bahamas, mainly of African descent.",
+   "food_philosophy": "Conch, fish, pigeon peas and rice; Southern US and Caribbean influences.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-the-bahamas",
+    "https://matadornetwork.com/read/traditional-bahamian-dishes/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:conch-salad",
+   "name_english": "Conch salad",
+   "name_local": "conch salad",
+   "name_local_script": null,
+   "category": "seafood",
+   "occasion": "everyday",
+   "story": "Raw conch diced with onion, tomato, peppers and citrus.",
+   "origin_claimed_by": [
+    "people:afro-bahamians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-the-bahamas"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:peas-n-rice",
+   "name_english": "Peas 'n' rice",
+   "name_local": "peas n' rice",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "Rice with pigeon peas, salt pork, tomato and thyme.",
+   "origin_claimed_by": [
+    "people:afro-bahamians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+    "https://matadornetwork.com/read/traditional-bahamian-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:guava-duff",
+   "name_english": "Guava duff",
+   "name_local": "guava duff",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "festive",
+   "story": "Guava rolled in dough and boiled, with butter-rum sauce.",
+   "origin_claimed_by": [
+    "people:afro-bahamians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-the-bahamas",
+    "https://matadornetwork.com/read/traditional-bahamian-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:souse-bahamian",
+   "name_english": "Souse",
+   "name_local": "souse",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "weekend breakfast",
+   "story": "Lime-sharp stew of chicken wings or sheep tongue with vegetables.",
+   "origin_claimed_by": [
+    "people:afro-bahamians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://matadornetwork.com/read/traditional-bahamian-dishes/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:conch-salad",
+   "people_id": "people:afro-bahamians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:peas-n-rice",
+   "people_id": "people:afro-bahamians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:guava-duff",
+   "people_id": "people:afro-bahamians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:souse-bahamian",
+   "people_id": "people:afro-bahamians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

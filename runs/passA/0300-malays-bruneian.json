@@ -1,0 +1,103 @@
+{
+ "peoples": [
+  {
+   "id": "people:malays-bruneian",
+   "name_english": "Bruneian Malays",
+   "name_own_language": "Melayu Brunei",
+   "also_known_as": [],
+   "language": "Brunei Malay",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Malay majority of Brunei, a Malay Islamic monarchy.",
+   "food_philosophy": "Sago, rice, fish and sambal; halal Malay cooking.",
+   "meal_customs": "Ambuyat eaten communally from a shared bowl with bamboo prongs (candas).",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bruneian_cuisine",
+    "https://www.freemalaysiatoday.com/category/2019/08/05/6-must-try-dishes-in-brunei-for-the-adventurous/",
+    "https://assets.atlasobscura.com/foods/ambuyat-linut"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:malays"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ambuyat",
+   "name_english": "Ambuyat",
+   "name_local": "ambuyat",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "communal meals",
+   "story": "Sticky sago starch twirled on bamboo prongs and dipped in sour cacah sauces.",
+   "origin_claimed_by": [
+    "people:malays-bruneian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bruneian_cuisine",
+    "https://www.freemalaysiatoday.com/category/2019/08/05/6-must-try-dishes-in-brunei-for-the-adventurous/",
+    "https://assets.atlasobscura.com/foods/ambuyat-linut"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:nasi-katok",
+   "name_english": "Nasi katok",
+   "name_local": "nasi katok",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "Rice, fried chicken and sambal; Brunei's cheap late-night meal.",
+   "origin_claimed_by": [
+    "people:malays-bruneian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bruneian_cuisine",
+    "https://www.freemalaysiatoday.com/category/2019/08/05/6-must-try-dishes-in-brunei-for-the-adventurous/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kelupis",
+   "name_english": "Kelupis",
+   "name_local": "kelupis",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "weddings",
+   "story": "Glutinous rice steamed in nyirik leaves.",
+   "origin_claimed_by": [
+    "people:malays-bruneian"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bruneian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ambuyat",
+   "people_id": "people:malays-bruneian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:nasi-katok",
+   "people_id": "people:malays-bruneian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kelupis",
+   "people_id": "people:malays-bruneian",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

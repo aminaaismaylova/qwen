@@ -1,0 +1,77 @@
+{
+ "peoples": [
+  {
+   "id": "people:ngalop",
+   "name_english": "Ngalop",
+   "name_own_language": "Ngalop",
+   "also_known_as": [],
+   "language": "Dzongkha",
+   "religion_main": "Buddhism (Drukpa Kagyu)",
+   "history_short": "People of western and central Bhutan, of Tibetan origin; their language Dzongkha is the national language.",
+   "food_philosophy": "Chillies treated as a vegetable, cheese, red rice, buckwheat in Bumthang, dried meat.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bhutanese_cuisine",
+    "https://en.wikipedia.org/wiki/Ema_datshi",
+    "https://bhutan.travel/journal/editorial/the-diverse-and-delicious-food-of-bhutan"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ema-datshi",
+   "name_english": "Ema datshi",
+   "name_local": "ཨེ་མ་དར་ཚིལ་",
+   "name_local_script": "ཨེ་མ་དར་ཚིལ་",
+   "category": "stew",
+   "occasion": "every meal",
+   "story": "Chillies stewed with cheese; the national dish.",
+   "origin_claimed_by": [
+    "country:BT"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bhutanese_cuisine",
+    "https://en.wikipedia.org/wiki/Ema_datshi"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bhutanese-red-rice",
+   "name_english": "Bhutanese red rice",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Medium-grain red rice of the high valleys.",
+   "origin_claimed_by": [
+    "country:BT"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bhutanese_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ema-datshi",
+   "people_id": "people:ngalop",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bhutanese-red-rice",
+   "people_id": "people:ngalop",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

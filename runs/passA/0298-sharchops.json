@@ -1,0 +1,83 @@
+{
+ "peoples": [
+  {
+   "id": "people:sharchops",
+   "name_english": "Sharchops",
+   "name_own_language": "Sharchop",
+   "also_known_as": [],
+   "language": "Tshangla (Sharchopkha)",
+   "religion_main": "Buddhism (Nyingma)",
+   "history_short": "'Easterners' of eastern Bhutan, of mixed Tibetan, South-East Asian and South Asian descent.",
+   "food_philosophy": "Maize as the staple in the east: kharang grits, beaten maize, strong zoedoe cheese.",
+   "meal_customs": "Puffed rice or pounded maize with butter tea.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sharchops",
+    "https://www.health.tas.gov.au/sites/default/files/2021-12/Bhutan_traditional_foods_DoHTasmania2004.pdf",
+    "https://dailybhutan.com/article/amazing-stories-from-the-eastern-part-of-bhutan"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kharang",
+   "name_english": "Kharang",
+   "name_local": "kharang",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Coarsely ground maize cooked alone or with rice.",
+   "origin_claimed_by": [
+    "people:sharchops"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.health.tas.gov.au/sites/default/files/2021-12/Bhutan_traditional_foods_DoHTasmania2004.pdf",
+    "https://dailybhutan.com/article/amazing-stories-from-the-eastern-part-of-bhutan"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:zaw",
+   "name_english": "Zaw",
+   "name_local": "zaw",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "with tea",
+   "story": "Parched puffed rice eaten with butter tea, sugar and butter.",
+   "origin_claimed_by": [
+    "country:BT"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.health.tas.gov.au/sites/default/files/2021-12/Bhutan_traditional_foods_DoHTasmania2004.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kharang",
+   "people_id": "people:sharchops",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zaw",
+   "people_id": "people:sharchops",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ema-datshi",
+   "people_id": "people:sharchops",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
