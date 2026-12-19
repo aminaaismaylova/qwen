@@ -1,0 +1,34 @@
+{
+ "peoples": [
+  {
+   "id": "people:belait",
+   "name_english": "Belait",
+   "name_own_language": "Belait",
+   "also_known_as": [],
+   "language": "Belait, Malay",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Indigenous people of Belait district, Brunei; one of the seven recognised groups.",
+   "food_philosophy": "Sago was important in the district's trade and food.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://historyrise.com/preserving-bruneis-indigenous-culture-and-languages/",
+    "https://bruneiresources.blogspot.com/2009/05/1000-year-old-brunei-food_25.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:ambuyat",
+   "people_id": "people:belait",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

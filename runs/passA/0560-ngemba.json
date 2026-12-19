@@ -1,0 +1,55 @@
+{
+ "peoples": [
+  {
+   "id": "people:ngemba",
+   "name_english": "Ngemba",
+   "name_own_language": "Ngemba",
+   "also_known_as": [],
+   "language": "Ngemba, English, Pidgin",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Grassfields people around Bamenda, north-west Cameroon.",
+   "food_philosophy": "Pounded cocoyam with yellow soup is central to weddings and funerals.",
+   "meal_customs": "",
+   "festival_foods": [
+    "achu at weddings and funerals"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cameroonian_cuisine",
+    "https://www.chefspencil.com/most-popular-foods-in-cameroon/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:achu",
+   "name_english": "Achu",
+   "name_local": "Achu",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "weddings, funerals",
+   "story": "Pounded cocoyam mound served with yellow palm-oil soup.",
+   "origin_claimed_by": [
+    "people:ngemba"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cameroonian_cuisine",
+    "https://www.chefspencil.com/most-popular-foods-in-cameroon/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:achu",
+   "people_id": "people:ngemba",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,36 @@
+{
+ "peoples": [
+  {
+   "id": "people:bisaya",
+   "name_english": "Bisaya (Borneo)",
+   "name_own_language": "Bisaya",
+   "also_known_as": [],
+   "language": "Bisaya, Malay",
+   "religion_main": "Traditional beliefs, Islam, Christianity",
+   "history_short": "Indigenous people of Brunei (Tutong, Belait) and Sarawak (Limbang).",
+   "food_philosophy": "Sago starch is whisked into ambuyat, obligatory at weddings and festive days.",
+   "meal_customs": "",
+   "festival_foods": [
+    "ambuyat at weddings"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ambuyat",
+    "https://ikanmas.in/?p=1785"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:ambuyat",
+   "people_id": "people:bisaya",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

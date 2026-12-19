@@ -1,0 +1,35 @@
+{
+ "peoples": [
+  {
+   "id": "people:kreung",
+   "name_english": "Kreung",
+   "name_own_language": "Krung",
+   "also_known_as": [],
+   "language": "Kreung, Khmer",
+   "religion_main": "Animism",
+   "history_short": "Highland people of Ratanakiri, Cambodia, a subgroup of the Brao.",
+   "food_philosophy": "Rice wine with a 'buh' starter.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Khmer_Loeu",
+    "https://en.wikipedia.org/wiki/Sra_peang",
+    "https://kyoto-seas.org/pdf/49/2/490202.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:sra-peang",
+   "people_id": "people:kreung",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

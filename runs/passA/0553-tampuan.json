@@ -1,0 +1,61 @@
+{
+ "peoples": [
+  {
+   "id": "people:tampuan",
+   "name_english": "Tampuan",
+   "name_own_language": "Tampuan",
+   "also_known_as": [],
+   "language": "Tampuan, Khmer",
+   "religion_main": "Animism",
+   "history_short": "Highland people of Ratanakiri, Cambodia.",
+   "food_philosophy": "Rice wine is the main drink.",
+   "meal_customs": "",
+   "festival_foods": [
+    "jar rice wine at rituals"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Khmer_Loeu",
+    "https://en.wikipedia.org/wiki/Sra_peang",
+    "https://kyoto-seas.org/pdf/49/2/490202.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sra-peang",
+   "name_english": "Jar rice wine",
+   "name_local": "Sra peang",
+   "name_local_script": "ស្រាពាង",
+   "category": "drink",
+   "occasion": "rituals, alliances",
+   "story": "Rice fermented with leaf or husk starter in earthen jars for months, drunk through long bamboo straws.",
+   "origin_claimed_by": [
+    "people:bunong",
+    "people:brao",
+    "people:kreung",
+    "people:tampuan",
+    "people:jarai",
+    "country:KH"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sra_peang",
+    "https://kyoto-seas.org/pdf/49/2/490202.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sra-peang",
+   "people_id": "people:tampuan",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

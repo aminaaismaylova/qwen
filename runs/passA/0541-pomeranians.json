@@ -1,0 +1,56 @@
+{
+ "peoples": [
+  {
+   "id": "people:pomeranians",
+   "name_english": "Pomeranian Brazilians",
+   "name_own_language": "Pomeranos / Pomerische Lüüd",
+   "also_known_as": [],
+   "language": "Pomeranian (East Low German), Portuguese",
+   "religion_main": "Christianity (Lutheran)",
+   "history_short": "Descendants of Pomeranian immigrants from 1857, centred on Santa Maria de Jetibá, Espírito Santo.",
+   "food_philosophy": "Food is a central marker of identity, in rituals and daily life; elders guard the recipes.",
+   "meal_customs": "Pomeranian afternoon coffee with breads, cakes and sausage; the Pommerfest.",
+   "festival_foods": [
+    "Pommerfest",
+    "wedding feasts"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://locus.ufv.br/items/b91120c4-2e32-4c7d-89c2-6124155de762",
+    "https://tribunaonline.com.br/cacadoresdedestinos/santa-maria-de-jetiba/brote-bolo-ladrao-e-linguica-delicias-do-cafe-pomerano-312029",
+    "https://www.tudogostoso.com.br/noticias/pommerfest-festa-da-cultura-pomerana-no-espirito-santo-a9437.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:brote",
+   "name_english": "Brote",
+   "name_local": "Brote",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "café pomerano",
+   "story": "Bread of the Pomeranian coffee table, with bolo ladrão and linguiça.",
+   "origin_claimed_by": [
+    "people:pomeranians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://tribunaonline.com.br/cacadoresdedestinos/santa-maria-de-jetiba/brote-bolo-ladrao-e-linguica-delicias-do-cafe-pomerano-312029"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:brote",
+   "people_id": "people:pomeranians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

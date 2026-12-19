@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:bissa",
+   "name_english": "Bissa",
+   "name_own_language": "Bisa",
+   "also_known_as": [],
+   "language": "Bissa (Mande), French",
+   "religion_main": "Islam, Christianity, traditional religion",
+   "history_short": "Mande people of south-central Burkina Faso, north-east Ghana and northern Togo.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bissa_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

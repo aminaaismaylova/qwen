@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:kedayan",
+   "name_english": "Kedayan",
+   "name_own_language": "Kedayan",
+   "also_known_as": [],
+   "language": "Kedayan Malay, Malay",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "One of Brunei's seven officially recognised indigenous groups; traditionally rice farmers.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://historyrise.com/preserving-bruneis-indigenous-culture-and-languages/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

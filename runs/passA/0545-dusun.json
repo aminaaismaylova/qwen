@@ -1,0 +1,61 @@
+{
+ "peoples": [
+  {
+   "id": "people:dusun",
+   "name_english": "Dusun (Brunei)",
+   "name_own_language": "Dusun",
+   "also_known_as": [],
+   "language": "Dusun, Malay",
+   "religion_main": "Traditional beliefs, Islam, Christianity",
+   "history_short": "Indigenous people of Tutong and Belait, Brunei, related to the Kadazan-Dusun of Sabah.",
+   "food_philosophy": "Sago and rice; ambuyat is said to have roots in the Dusun community.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://historyrise.com/preserving-bruneis-indigenous-culture-and-languages/",
+    "https://anakbrunei.org/ambuyat-and-beyond-exploring-bruneian-cuisine",
+    "https://en.wikipedia.org/wiki/Ambuyat"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:kadazan-dusun"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:hinava",
+   "name_english": "Hinava",
+   "name_local": "Hinava",
+   "name_local_script": "",
+   "category": "salad",
+   "occasion": "festive",
+   "story": "Raw fish cured in lime with chilli, ginger and shallot.",
+   "origin_claimed_by": [
+    "people:dusun",
+    "people:kadazan-dusun"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://anakbrunei.org/ambuyat-and-beyond-exploring-bruneian-cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ambuyat",
+   "people_id": "people:dusun",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hinava",
+   "people_id": "people:dusun",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

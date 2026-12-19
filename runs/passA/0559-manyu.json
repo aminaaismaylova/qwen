@@ -1,0 +1,56 @@
+{
+ "peoples": [
+  {
+   "id": "people:manyu",
+   "name_english": "Manyu peoples",
+   "name_own_language": "Bayangi, Ejagham, Kenyang",
+   "also_known_as": [
+    "Banyangi"
+   ],
+   "language": "Kenyang, Ejagham, English, Pidgin",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Peoples of Manyu division in south-west Cameroon (Mamfe), including the Bayangi.",
+   "food_philosophy": "Forest greens with palm oil and smoked fish, eaten with water-fufu.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eru_(soup)",
+    "https://en.wikibooks.org/wiki/Cookbook:Eru_And_Water_Fufu",
+    "https://en.wikipedia.org/wiki/Cameroonian_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:eru",
+   "name_english": "Eru",
+   "name_local": "Eru",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "festive, everyday",
+   "story": "Shredded eru (okok) leaves with waterleaf, palm oil and smoked fish or cow skin; eaten with water-fufu or garri.",
+   "origin_claimed_by": [
+    "people:manyu"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eru_(soup)",
+    "https://en.wikibooks.org/wiki/Cookbook:Eru_And_Water_Fufu"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:eru",
+   "people_id": "people:manyu",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

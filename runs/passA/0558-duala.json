@@ -1,0 +1,57 @@
+{
+ "peoples": [
+  {
+   "id": "people:duala",
+   "name_english": "Duala",
+   "name_own_language": "Duálá",
+   "also_known_as": [
+    "Sawa"
+   ],
+   "language": "Duala, French",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Coastal people of Douala and the Wouri estuary, Cameroon.",
+   "food_philosophy": "Coastal cooking of bitter leaves, groundnuts, crayfish and shrimp, with miondo and plantain.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cameroonian_cuisine",
+    "https://en.wikipedia.org/wiki/Ndol%C3%A9",
+    "https://africa.com/lifestyle/ndole-cameroonian-national-dish"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ndole",
+   "name_english": "Ndolé",
+   "name_local": "Ndolé",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "festive, national dish",
+   "story": "Bitter-leaf and groundnut stew with crayfish, beef or shrimp; eaten with miondo or plantain.",
+   "origin_claimed_by": [
+    "people:duala",
+    "country:CM"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ndol%C3%A9",
+    "https://africa.com/lifestyle/ndole-cameroonian-national-dish"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ndole",
+   "people_id": "people:duala",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

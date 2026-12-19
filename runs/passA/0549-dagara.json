@@ -1,0 +1,28 @@
+{
+ "peoples": [
+  {
+   "id": "people:dagara",
+   "name_english": "Dagara",
+   "name_own_language": "Dagaaba",
+   "also_known_as": [
+    "Dagarti"
+   ],
+   "language": "Dagaare, French",
+   "religion_main": "Traditional religion, Christianity",
+   "history_short": "Dagaare-speaking people of south-west Burkina Faso, north-west Ghana and Côte d'Ivoire.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dagaaba"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

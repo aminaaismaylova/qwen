@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:rade",
+   "name_english": "Rade (Cambodia)",
+   "name_own_language": "Êđê",
+   "also_known_as": [
+    "Rhade"
+   ],
+   "language": "Rade, Khmer",
+   "religion_main": "Animism, Christianity",
+   "history_short": "Austronesian people of the Cambodian–Vietnamese highlands; most Êđê live in Vietnam.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Khmer_Loeu"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:ede"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

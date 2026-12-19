@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:karakachans",
+   "name_english": "Karakachans",
+   "name_own_language": "Каракачани / Σαρακατσάνοι",
+   "also_known_as": [
+    "Sarakatsani"
+   ],
+   "language": "Greek, Bulgarian",
+   "religion_main": "Christianity (Orthodox)",
+   "history_short": "Sarakatsani transhumant shepherds of Bulgaria; the Bulgarian name is Karakachani.",
+   "food_philosophy": "Nomadic stock-breeding foods (dairy, meat) traded on markets.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.ceeol.com/search/article-detail?id=244842"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:sarakatsani"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

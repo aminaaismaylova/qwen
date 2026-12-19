@@ -1,0 +1,40 @@
+{
+ "peoples": [
+  {
+   "id": "people:bunong",
+   "name_english": "Bunong",
+   "name_own_language": "Bunong",
+   "also_known_as": [
+    "Phnong",
+    "Mnong"
+   ],
+   "language": "Bunong, Khmer",
+   "religion_main": "Animism, Christianity",
+   "history_short": "Largest highland people of Mondulkiri, Cambodia, also in Vietnam.",
+   "food_philosophy": "Jar wine remains a marker of indigenous identity in Bunong households, tied to sacrifice and alliance.",
+   "meal_customs": "",
+   "festival_foods": [
+    "jar rice wine at sacrifices"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Khmer_Loeu",
+    "https://en.wikipedia.org/wiki/Sra_peang",
+    "https://kyoto-seas.org/pdf/49/2/490202.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:sra-peang",
+   "people_id": "people:bunong",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

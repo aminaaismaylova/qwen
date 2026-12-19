@@ -1,0 +1,52 @@
+{
+ "peoples": [
+  {
+   "id": "people:penan",
+   "name_english": "Penan",
+   "name_own_language": "Penan",
+   "also_known_as": [],
+   "language": "Penan, Malay",
+   "religion_main": "Traditional beliefs, Christianity",
+   "history_short": "Formerly nomadic forest people of Sarawak and Brunei.",
+   "food_philosophy": "Sago from wild palms is the staple; all game and forest products are shared equally.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://factsanddetails.com/indonesia/Minorities_and_Regions/sub6_3f/entry-9802.html",
+    "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers17-07/010040017.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:penan-sago",
+   "name_english": "Penan sago",
+   "name_local": "",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Wild sago pith trampled with water, strained through a rattan mat and dried into flour.",
+   "origin_claimed_by": [
+    "people:penan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://factsanddetails.com/indonesia/Minorities_and_Regions/sub6_3f/entry-9802.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:penan-sago",
+   "people_id": "people:penan",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

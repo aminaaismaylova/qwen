@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:kuy",
+   "name_english": "Kuy",
+   "name_own_language": "Kuy",
+   "also_known_as": [
+    "Kui",
+    "Suoy"
+   ],
+   "language": "Kuy, Khmer",
+   "religion_main": "Buddhism, animism",
+   "history_short": "Austroasiatic people of northern Cambodia, also in Thailand and Laos; mostly wet-rice farmers.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Khmer_Loeu",
+    "https://kyoto-seas.org/pdf/49/2/490202.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}
