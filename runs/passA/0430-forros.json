@@ -1,0 +1,104 @@
+{
+ "peoples": [
+  {
+   "id": "people:forros",
+   "name_english": "Forros",
+   "name_own_language": "Forros / Santomenses",
+   "also_known_as": [],
+   "language": "Forro (Santome) Creole, Portuguese",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Creole people of São Tomé, descended from freed Africans and Portuguese settlers; the predominant social group of the islands.",
+   "food_philosophy": "Fish, breadfruit, banana, palm oil and hot pepper.",
+   "meal_customs": "Calulu is shared near churches at religious festivals.",
+   "festival_foods": [
+    "calulu at religious festivals"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "https://en.wikipedia.org/wiki/Calulu",
+    "https://www.untourism.int/africa/african-gastronomy/sao-tome-and-principe"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:calulu",
+   "name_english": "Calulu",
+   "name_local": "Calulu",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "national dish, festivals",
+   "story": "Smoked fish or meat stewed for hours with palm oil, okra and herbs.",
+   "origin_claimed_by": [
+    "country:ST",
+    "country:AO"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+    "https://en.wikipedia.org/wiki/Calulu",
+    "https://www.untourism.int/africa/african-gastronomy/sao-tome-and-principe"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:blu-blu",
+   "name_english": "Blu blu",
+   "name_local": "Blu blu",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Mashed banana or breadfruit.",
+   "origin_claimed_by": [
+    "country:ST"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:barriga-de-peixe",
+   "name_english": "Fish belly",
+   "name_local": "Barriga de peixe",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Grilled or stewed fish belly with breadfruit.",
+   "origin_claimed_by": [
+    "country:ST"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:calulu",
+   "people_id": "people:forros",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:blu-blu",
+   "people_id": "people:forros",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:barriga-de-peixe",
+   "people_id": "people:forros",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

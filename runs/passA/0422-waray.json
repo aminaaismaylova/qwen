@@ -1,0 +1,123 @@
+{
+ "peoples": [
+  {
+   "id": "people:waray",
+   "name_english": "Waray",
+   "name_own_language": "Winaray / Waray-Waray",
+   "also_known_as": [],
+   "language": "Waray",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Visayan people of Samar, Leyte and Biliran in the Eastern Visayas.",
+   "food_philosophy": "Coconut, rice and seafood; sweets of glutinous rice and taro.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moron_(food)",
+    "https://en.wikipedia.org/wiki/Binagol",
+    "https://en.wikipedia.org/wiki/Waray_people",
+    "https://lifestyle.inquirer.net/?p=310148"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:moron",
+   "name_english": "Moron",
+   "name_local": "Moron",
+   "name_local_script": "",
+   "category": "sweet",
+   "occasion": "pasalubong",
+   "story": "Glutinous rice cake with coconut milk and chocolate, wrapped in banana leaf.",
+   "origin_claimed_by": [
+    "people:waray"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moron_(food)"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:binagol",
+   "name_english": "Binagol",
+   "name_local": "Binagol",
+   "name_local_script": "",
+   "category": "sweet",
+   "occasion": "everyday",
+   "story": "Giant taro, coconut milk and egg, steamed in a coconut shell.",
+   "origin_claimed_by": [
+    "people:waray"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Binagol"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kinilaw",
+   "name_english": "Kinilaw",
+   "name_local": "Kinilaw",
+   "name_local_script": "",
+   "category": "seafood",
+   "occasion": "everyday",
+   "story": "Raw fish in vinegar and citrus.",
+   "origin_claimed_by": [
+    "country:PH"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Waray_people"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:quisio",
+   "name_english": "Quisio",
+   "name_local": "Quisio",
+   "name_local_script": "",
+   "category": "cheese",
+   "occasion": "everyday",
+   "story": "Salty white carabao-milk cheese of Samar.",
+   "origin_claimed_by": [
+    "people:waray"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://lifestyle.inquirer.net/?p=310148"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:moron",
+   "people_id": "people:waray",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:binagol",
+   "people_id": "people:waray",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kinilaw",
+   "people_id": "people:waray",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:quisio",
+   "people_id": "people:waray",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

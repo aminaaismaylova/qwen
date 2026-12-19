@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:temne",
+   "name_english": "Temne",
+   "name_own_language": "Atemne",
+   "also_known_as": [],
+   "language": "Temne, Krio, English",
+   "religion_main": "Islam",
+   "history_short": "Largest people of northern and central Sierra Leone.",
+   "food_philosophy": "Rice with leaf stews (plasas) and groundnut stew.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sierra_Leonean_cuisine",
+    "https://www.peacecorps.gov/educators-and-students/educators/resources/cuisine-and-etiquette/cuisine-and-etiquette-sierra-leone/",
+    "https://www.nationalgeographic.com/travel/article/taste-of-sierra-leone-food-maria-bradford"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:groundnut-stew-sl",
+   "name_english": "Groundnut stew",
+   "name_local": "Groundnut soup",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Peanut-paste stew with meat or fish, eaten with rice.",
+   "origin_claimed_by": [
+    "country:SL"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sierra_Leonean_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cassava-leaf-stew",
+   "people_id": "people:temne",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:groundnut-stew-sl",
+   "people_id": "people:temne",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

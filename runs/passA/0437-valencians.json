@@ -1,0 +1,154 @@
+{
+ "peoples": [
+  {
+   "id": "people:valencians",
+   "name_english": "Valencians",
+   "name_own_language": "Valencians",
+   "also_known_as": [],
+   "language": "Valencian, Spanish",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the Valencian Community; self-identification varies between a distinct Valencian identity and a Catalan one.",
+   "food_philosophy": "Rice of the Albufera, citrus, tiger nuts and seafood.",
+   "meal_customs": "",
+   "festival_foods": [
+    "paella for Sunday family meals"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Valencian_cuisine",
+    "https://www.visitvalencia.com/va/que-fer-valencia/gastronomia/que-menjar-valencia",
+    "https://www.nationalgeographic.com/travel/article/taste-of-valencia-paella-fideua"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:paella-valenciana",
+   "name_english": "Paella valenciana",
+   "name_local": "Paella valenciana",
+   "name_local_script": "",
+   "category": "rice",
+   "occasion": "Sunday",
+   "story": "Rice with rabbit, chicken, garrofó beans and saffron.",
+   "origin_claimed_by": [
+    "people:valencians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Valencian_cuisine",
+    "https://www.visitvalencia.com/va/que-fer-valencia/gastronomia/que-menjar-valencia",
+    "https://www.nationalgeographic.com/travel/article/taste-of-valencia-paella-fideua"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fideua",
+   "name_english": "Fideuà",
+   "name_local": "Fideuà",
+   "name_local_script": "",
+   "category": "noodles",
+   "occasion": "everyday",
+   "story": "Seafood noodles cooked like paella, from Gandia.",
+   "origin_claimed_by": [
+    "people:valencians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Valencian_cuisine",
+    "https://www.visitvalencia.com/va/que-fer-valencia/gastronomia/que-menjar-valencia",
+    "https://www.nationalgeographic.com/travel/article/taste-of-valencia-paella-fideua"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:orxata",
+   "name_english": "Tiger-nut milk",
+   "name_local": "Orxata",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "summer",
+   "story": "Cold drink of ground tiger nuts.",
+   "origin_claimed_by": [
+    "people:valencians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Valencian_cuisine",
+    "https://www.visitvalencia.com/va/que-fer-valencia/gastronomia/que-menjar-valencia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:arros-negre",
+   "name_english": "Black rice",
+   "name_local": "Arròs negre",
+   "name_local_script": "",
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "Rice with squid and its ink.",
+   "origin_claimed_by": [
+    "people:valencians",
+    "people:catalans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Valencian_cuisine",
+    "https://www.visitvalencia.com/va/que-fer-valencia/gastronomia/que-menjar-valencia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:all-i-pebre",
+   "name_english": "All i pebre",
+   "name_local": "All i pebre",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Eel, potato, garlic and paprika stew of the Albufera.",
+   "origin_claimed_by": [
+    "people:valencians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Valencian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:paella-valenciana",
+   "people_id": "people:valencians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fideua",
+   "people_id": "people:valencians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:orxata",
+   "people_id": "people:valencians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:arros-negre",
+   "people_id": "people:valencians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:all-i-pebre",
+   "people_id": "people:valencians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

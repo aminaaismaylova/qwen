@@ -1,0 +1,107 @@
+{
+ "peoples": [
+  {
+   "id": "people:sammarinese",
+   "name_english": "Sammarinese",
+   "name_own_language": "Sammarinesi",
+   "also_known_as": [],
+   "language": "Italian, Romagnol",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Citizens of San Marino, the Apennine microstate on Mount Titano.",
+   "food_philosophy": "Romagnol food: pasta, flatbreads and rich desserts.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sammarinese_cuisine",
+    "https://en.wikipedia.org/wiki/Torta_Tre_Monti",
+    "https://worldtravelguide.net/guides/europe/san-marino/food-and-drink"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:torta-tre-monti",
+   "name_english": "Three-mountain cake",
+   "name_local": "Torta Tre Monti",
+   "name_local_script": "",
+   "category": "cake",
+   "occasion": "gifts",
+   "story": "Wafer layers with hazelnut cream, named for Titano's three towers.",
+   "origin_claimed_by": [
+    "people:sammarinese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sammarinese_cuisine",
+    "https://en.wikipedia.org/wiki/Torta_Tre_Monti"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:nidi-di-rondine",
+   "name_english": "Swallows' nests",
+   "name_local": "Nidi di rondine",
+   "name_local_script": "",
+   "category": "pasta",
+   "occasion": "Sundays",
+   "story": "Rolled baked pasta with ham, cheese and tomato.",
+   "origin_claimed_by": [
+    "people:sammarinese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sammarinese_cuisine",
+    "https://worldtravelguide.net/guides/europe/san-marino/food-and-drink"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cacciatello",
+   "name_english": "Cacciatello",
+   "name_local": "Cacciatello",
+   "name_local_script": "",
+   "category": "dessert",
+   "occasion": "everyday",
+   "story": "Milk, sugar and egg dessert like crème caramel.",
+   "origin_claimed_by": [
+    "people:sammarinese"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sammarinese_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:torta-tre-monti",
+   "people_id": "people:sammarinese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:nidi-di-rondine",
+   "people_id": "people:sammarinese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cacciatello",
+   "people_id": "people:sammarinese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:piadina",
+   "people_id": "people:sammarinese",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

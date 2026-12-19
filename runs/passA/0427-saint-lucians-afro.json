@@ -1,0 +1,109 @@
+{
+ "peoples": [
+  {
+   "id": "people:saint-lucians-afro",
+   "name_english": "Saint Lucians",
+   "name_own_language": "Sent Lisyen",
+   "also_known_as": [],
+   "language": "English, Kwéyòl",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Saint Lucia, mainly of African descent with a French-Creole heritage.",
+   "food_philosophy": "Green bananas (figs), saltfish, provisions and cocoa.",
+   "meal_customs": "",
+   "festival_foods": [
+    "accras at Easter"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saint_Lucian_cuisine",
+    "https://stlucia.org/en/blog/culinary/green-fig-and-saltfish-the-taste-that-helps-you-understand-saint-lucia/",
+    "https://www.sandals.com/blog/saint-lucia-food-drinks/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:green-fig-saltfish",
+   "name_english": "Green fig and saltfish",
+   "name_local": "Fig vèt épi lanmowi",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "national dish",
+   "story": "Boiled green bananas sautéed with saltfish and spices.",
+   "origin_claimed_by": [
+    "people:saint-lucians-afro"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saint_Lucian_cuisine",
+    "https://stlucia.org/en/blog/culinary/green-fig-and-saltfish-the-taste-that-helps-you-understand-saint-lucia/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bouyon-lc",
+   "name_english": "Bouyon",
+   "name_local": "Bouyon",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Thick one-pot soup of red beans, meat, provisions and dumplings.",
+   "origin_claimed_by": [
+    "people:saint-lucians-afro"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saint_Lucian_cuisine",
+    "https://www.sandals.com/blog/saint-lucia-food-drinks/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cocoa-tea",
+   "name_english": "Cocoa tea",
+   "name_local": "Tée kako",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "breakfast",
+   "story": "Spiced hot cocoa from local cacao.",
+   "origin_claimed_by": [
+    "people:saint-lucians-afro"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saint_Lucian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:green-fig-saltfish",
+   "people_id": "people:saint-lucians-afro",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bouyon-lc",
+   "people_id": "people:saint-lucians-afro",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:accras",
+   "people_id": "people:saint-lucians-afro",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cocoa-tea",
+   "people_id": "people:saint-lucians-afro",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

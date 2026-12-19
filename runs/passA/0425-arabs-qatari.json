@@ -1,0 +1,100 @@
+{
+ "peoples": [
+  {
+   "id": "people:arabs-qatari",
+   "name_english": "Qataris",
+   "name_own_language": "القطريون al-Qaṭariyyūn",
+   "also_known_as": [],
+   "language": "Gulf Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Arab citizens of Qatar, from Bedouin and pearling coastal traditions.",
+   "food_philosophy": "Spiced rice with dried lime, slow-cooked wheat dishes and dates.",
+   "meal_customs": "",
+   "festival_foods": [
+    "harees at weddings and Ramadan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Qatari_cuisine",
+    "https://visitqatar.com/intl-en/about-qatar/cuisine",
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-machbus-fascinating-facts-qatar/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:arabs"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:luqaimat",
+   "name_english": "Luqaimat",
+   "name_local": "Luqaimat",
+   "name_local_script": "لقيمات",
+   "category": "sweet",
+   "occasion": "Ramadan, guests",
+   "story": "Crisp golden dumplings in date syrup.",
+   "origin_claimed_by": [
+    "country:QA",
+    "country:AE",
+    "country:BH"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Qatari_cuisine",
+    "https://visitqatar.com/intl-en/about-qatar/cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:saloona",
+   "name_english": "Saloona",
+   "name_local": "Salūna",
+   "name_local_script": "صالونة",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Gulf vegetable and meat stew.",
+   "origin_claimed_by": [
+    "country:QA"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://visitqatar.com/intl-en/about-qatar/cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:machboos",
+   "people_id": "people:arabs-qatari",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:harees",
+   "people_id": "people:arabs-qatari",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:balaleet",
+   "people_id": "people:arabs-qatari",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:luqaimat",
+   "people_id": "people:arabs-qatari",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:saloona",
+   "people_id": "people:arabs-qatari",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

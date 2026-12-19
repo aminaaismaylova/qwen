@@ -1,0 +1,80 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-vincentians",
+   "name_english": "Vincentians",
+   "name_own_language": "Vincentians / Vincies",
+   "also_known_as": [],
+   "language": "English, Vincentian Creole",
+   "religion_main": "Christianity",
+   "history_short": "People of Saint Vincent and the Grenadines, mainly of African descent.",
+   "food_philosophy": "Breadfruit (brought in 1793), fish and arrowroot.",
+   "meal_customs": "A breadfruit festival is held each August.",
+   "festival_foods": [
+    "breadfruit festival"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.dbenational.org/recipes/roasted-breadfruit-and-fried-jackfish",
+    "https://www.searchlight.vc/news/2018/01/26/breadfruit-adding-value-to-the-nation-for-225-years/",
+    "https://www.chefspencil.com/most-popular-foods-in-saint-vincent-and-the-grenadines/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:roasted-breadfruit-jackfish",
+   "name_english": "Roasted breadfruit and fried jackfish",
+   "name_local": "",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "national dish",
+   "story": "Breadfruit charred over fire with fried jackfish.",
+   "origin_claimed_by": [
+    "people:afro-vincentians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.dbenational.org/recipes/roasted-breadfruit-and-fried-jackfish",
+    "https://www.searchlight.vc/news/2018/01/26/breadfruit-adding-value-to-the-nation-for-225-years/",
+    "https://www.chefspencil.com/most-popular-foods-in-saint-vincent-and-the-grenadines/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:madungo",
+   "name_english": "Madungo bakes",
+   "name_local": "Madungo",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Fried bread of arrowroot with nutmeg and coconut.",
+   "origin_claimed_by": [
+    "people:afro-vincentians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.chefspencil.com/most-popular-foods-in-saint-vincent-and-the-grenadines/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:roasted-breadfruit-jackfish",
+   "people_id": "people:afro-vincentians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:madungo",
+   "people_id": "people:afro-vincentians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

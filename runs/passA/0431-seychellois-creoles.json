@@ -1,0 +1,128 @@
+{
+ "peoples": [
+  {
+   "id": "people:seychellois-creoles",
+   "name_english": "Seychellois Creoles",
+   "name_own_language": "Seselwa",
+   "also_known_as": [],
+   "language": "Seychellois Creole, English, French",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the Seychelles, with African, French, Indian and Chinese ancestry.",
+   "food_philosophy": "Fish, octopus, breadfruit, coconut and spice.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seychellois_cuisine",
+    "https://www.untourism.int/africa/african-gastronomy/seychelles",
+    "https://www.findingtheuniverse.com/2017/05/traditional-creole-food-of-seychelles.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kari-zourit",
+   "name_english": "Octopus curry",
+   "name_local": "Kari koko zourit",
+   "name_local_script": "",
+   "category": "curry",
+   "occasion": "seasonal",
+   "story": "Octopus in coconut-milk curry.",
+   "origin_claimed_by": [
+    "people:seychellois-creoles"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seychellois_cuisine",
+    "https://www.untourism.int/africa/african-gastronomy/seychelles",
+    "https://www.findingtheuniverse.com/2017/05/traditional-creole-food-of-seychelles.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ladob",
+   "name_english": "Ladob",
+   "name_local": "Ladob",
+   "name_local_script": "",
+   "category": "dessert or main",
+   "occasion": "everyday",
+   "story": "Plantain, breadfruit or cassava in coconut milk, sweet or savoury.",
+   "origin_claimed_by": [
+    "people:seychellois-creoles"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seychellois_cuisine",
+    "https://www.untourism.int/africa/african-gastronomy/seychelles",
+    "https://www.findingtheuniverse.com/2017/05/traditional-creole-food-of-seychelles.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:satini-reken",
+   "name_english": "Shark chutney",
+   "name_local": "Satini reken",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Mashed boiled shark with bilimbi, lime and onion.",
+   "origin_claimed_by": [
+    "people:seychellois-creoles"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seychellois_cuisine",
+    "https://www.untourism.int/africa/african-gastronomy/seychelles",
+    "https://www.findingtheuniverse.com/2017/05/traditional-creole-food-of-seychelles.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kari-sousouri",
+   "name_english": "Fruit bat curry",
+   "name_local": "Kari sousouri",
+   "name_local_script": "",
+   "category": "curry",
+   "occasion": "delicacy",
+   "story": "Fruit bat marinated in wine and vinegar, then curried.",
+   "origin_claimed_by": [
+    "people:seychellois-creoles"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.findingtheuniverse.com/2017/05/traditional-creole-food-of-seychelles.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kari-zourit",
+   "people_id": "people:seychellois-creoles",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ladob",
+   "people_id": "people:seychellois-creoles",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:satini-reken",
+   "people_id": "people:seychellois-creoles",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kari-sousouri",
+   "people_id": "people:seychellois-creoles",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

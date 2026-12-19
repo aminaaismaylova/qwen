@@ -1,0 +1,129 @@
+{
+ "peoples": [
+  {
+   "id": "people:swiss-german",
+   "name_english": "German-speaking Swiss",
+   "name_own_language": "Deutschschweizer",
+   "also_known_as": [],
+   "language": "Swiss German",
+   "religion_main": "Christianity (Protestant, Catholic)",
+   "history_short": "German-speaking majority of Switzerland.",
+   "food_philosophy": "Potatoes, dairy, cheese and pasta of the Alps.",
+   "meal_customs": "",
+   "festival_foods": [
+    "Läckerli at Christmas in Basel"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myswitzerland.com/en/planning/about-switzerland/custom-and-tradition/typical-food",
+    "https://en.wikipedia.org/wiki/Swiss_cuisine",
+    "https://www.expatica.com/ch/living/lifestyle/how-to-negotiate-a-dinner-party-106033"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:swiss"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:rosti",
+   "name_english": "Rösti",
+   "name_local": "Rösti",
+   "name_local_script": "",
+   "category": "potato",
+   "occasion": "breakfast, side",
+   "story": "Fried grated potato cake, from farmhands' breakfasts.",
+   "origin_claimed_by": [
+    "people:swiss-german"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myswitzerland.com/en/planning/about-switzerland/custom-and-tradition/typical-food",
+    "https://en.wikipedia.org/wiki/Swiss_cuisine",
+    "https://www.expatica.com/ch/living/lifestyle/how-to-negotiate-a-dinner-party-106033"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:zurcher-geschnetzeltes",
+   "name_english": "Zurich-style veal",
+   "name_local": "Zürcher Geschnetzeltes",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Veal in cream, white wine and mushroom sauce.",
+   "origin_claimed_by": [
+    "people:swiss-german"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myswitzerland.com/en/planning/about-switzerland/custom-and-tradition/typical-food",
+    "https://en.wikipedia.org/wiki/Swiss_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:alplermagronen",
+   "name_english": "Alpine herdsman's macaroni",
+   "name_local": "Älplermagronen",
+   "name_local_script": "",
+   "category": "pasta",
+   "occasion": "everyday",
+   "story": "Macaroni, potato, cheese and cream with fried onions.",
+   "origin_claimed_by": [
+    "people:swiss-german"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myswitzerland.com/en/planning/about-switzerland/custom-and-tradition/typical-food",
+    "https://www.expatica.com/ch/living/lifestyle/how-to-negotiate-a-dinner-party-106033"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:basler-lackerli",
+   "name_english": "Basel Läckerli",
+   "name_local": "Basler Läckerli",
+   "name_local_script": "",
+   "category": "biscuit",
+   "occasion": "Christmas",
+   "story": "Spiced honey-almond biscuits with candied peel and kirsch.",
+   "origin_claimed_by": [
+    "people:swiss-german"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myswitzerland.com/en/planning/about-switzerland/custom-and-tradition/typical-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:rosti",
+   "people_id": "people:swiss-german",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zurcher-geschnetzeltes",
+   "people_id": "people:swiss-german",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:alplermagronen",
+   "people_id": "people:swiss-german",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:basler-lackerli",
+   "people_id": "people:swiss-german",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

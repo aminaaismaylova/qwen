@@ -1,0 +1,129 @@
+{
+ "peoples": [
+  {
+   "id": "people:pangasinenses",
+   "name_english": "Pangasinenses",
+   "name_own_language": "Pangasinan",
+   "also_known_as": [],
+   "language": "Pangasinan",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Pangasinan on the Lingayen Gulf in north-central Luzon.",
+   "food_philosophy": "Milkfish, fermented fish (bagoong) and rice cakes.",
+   "meal_customs": "",
+   "festival_foods": [
+    "Calasiao Puto Festival in December",
+    "Lingayen Bagoong Festival"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.taraletsanywhere.com/best-pangasinan-food",
+    "https://newsinfo.inquirer.net/?p=640246",
+    "https://en.wikivoyage.org/wiki/Calasiao,_Pangasinan",
+    "https://www.pressreader.com/philippines/manila-times/20240316/281728389497118"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bangus-dagupan",
+   "name_english": "Dagupan milkfish",
+   "name_local": "Bangus",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Milkfish of the Lingayen Gulf.",
+   "origin_claimed_by": [
+    "people:pangasinenses"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.taraletsanywhere.com/best-pangasinan-food",
+    "https://newsinfo.inquirer.net/?p=640246"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bagoong-lingayen",
+   "name_english": "Lingayen bagoong",
+   "name_local": "Bagoong",
+   "name_local_script": "",
+   "category": "condiment",
+   "occasion": "daily",
+   "story": "Fermented fish, monamon (anchovy) included.",
+   "origin_claimed_by": [
+    "people:pangasinenses"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.taraletsanywhere.com/best-pangasinan-food",
+    "https://www.pressreader.com/philippines/manila-times/20240316/281728389497118"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:puto-calasiao",
+   "name_english": "Calasiao puto",
+   "name_local": "Puto",
+   "name_local_script": "",
+   "category": "sweet",
+   "occasion": "everyday",
+   "story": "Small rice cakes fermented in earthen jars.",
+   "origin_claimed_by": [
+    "people:pangasinenses"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.taraletsanywhere.com/best-pangasinan-food",
+    "https://en.wikivoyage.org/wiki/Calasiao,_Pangasinan"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tupig",
+   "name_english": "Tupig",
+   "name_local": "Tupig",
+   "name_local_script": "",
+   "category": "sweet",
+   "occasion": "pasalubong",
+   "story": "Glutinous rice and coconut roasted in banana leaf.",
+   "origin_claimed_by": [
+    "people:pangasinenses"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.taraletsanywhere.com/best-pangasinan-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bangus-dagupan",
+   "people_id": "people:pangasinenses",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bagoong-lingayen",
+   "people_id": "people:pangasinenses",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:puto-calasiao",
+   "people_id": "people:pangasinenses",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tupig",
+   "people_id": "people:pangasinenses",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

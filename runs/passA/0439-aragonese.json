@@ -1,0 +1,126 @@
+{
+ "peoples": [
+  {
+   "id": "people:aragonese",
+   "name_english": "Aragonese",
+   "name_own_language": "Aragoneses",
+   "also_known_as": [],
+   "language": "Spanish; also Aragonese and Catalan",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Aragon in north-east Spain.",
+   "food_philosophy": "Lamb, pork, peppers and garden vegetables of the Ebro valley.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aragonese_cuisine",
+    "https://www.spain.info/en/gastronomy/aragon-cuisine/",
+    "https://zaragoza.es/sede/portal/turismo/post/al-chilindron"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ternasco",
+   "name_english": "Ternasco de Aragón",
+   "name_local": "Ternasco",
+   "name_local_script": "",
+   "category": "roast",
+   "occasion": "festive",
+   "story": "Young lamb (PGI), often roasted.",
+   "origin_claimed_by": [
+    "people:aragonese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aragonese_cuisine",
+    "https://www.spain.info/en/gastronomy/aragon-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chilindron",
+   "name_english": "Chilindrón",
+   "name_local": "Al chilindrón",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Chicken or lamb with pepper, tomato and onion, shared with Navarre.",
+   "origin_claimed_by": [
+    "people:aragonese",
+    "country:ES"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.spain.info/en/gastronomy/aragon-cuisine/",
+    "https://zaragoza.es/sede/portal/turismo/post/al-chilindron"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:migas-aragonesas",
+   "name_english": "Aragonese migas",
+   "name_local": "Migas",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Shepherd's fried breadcrumbs with chorizo, eaten with grapes.",
+   "origin_claimed_by": [
+    "people:aragonese"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aragonese_cuisine",
+    "https://zaragoza.es/sede/portal/turismo/post/al-chilindron"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:borrajas",
+   "name_english": "Borage",
+   "name_local": "Borrajas",
+   "name_local_script": "",
+   "category": "vegetable",
+   "occasion": "everyday",
+   "story": "Borage boiled with potatoes.",
+   "origin_claimed_by": [
+    "people:aragonese"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aragonese_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ternasco",
+   "people_id": "people:aragonese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chilindron",
+   "people_id": "people:aragonese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:migas-aragonesas",
+   "people_id": "people:aragonese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:borrajas",
+   "people_id": "people:aragonese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,151 @@
+{
+ "peoples": [
+  {
+   "id": "people:zulu",
+   "name_english": "Zulu",
+   "name_own_language": "amaZulu",
+   "also_known_as": [],
+   "language": "isiZulu",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "The largest people of South Africa, centred on KwaZulu-Natal.",
+   "food_philosophy": "Maize, sorghum, fermented milk and beer; meat is shared by age and gender.",
+   "meal_customs": "Umqombothi is brewed for weddings and ceremonies.",
+   "festival_foods": [
+    "umqombothi at weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://southafrica.net/gl/en/travel/article/zulu-cuisine-the-dishes-and-traditions",
+    "https://www.ehow.com/info_7881401_list-traditional-zulu-foods.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:uphuthu",
+   "name_english": "Uphuthu",
+   "name_local": "Uphuthu",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Crumbly maize porridge, often eaten cold with amasi.",
+   "origin_claimed_by": [
+    "people:zulu"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://southafrica.net/gl/en/travel/article/zulu-cuisine-the-dishes-and-traditions",
+    "https://www.ehow.com/info_7881401_list-traditional-zulu-foods.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:amasi",
+   "name_english": "Amasi",
+   "name_local": "Amasi",
+   "name_local_script": "",
+   "category": "dairy",
+   "occasion": "daily",
+   "story": "Fermented milk stored in a calabash.",
+   "origin_claimed_by": [
+    "people:zulu",
+    "people:xhosa",
+    "country:ZW"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://southafrica.net/gl/en/travel/article/zulu-cuisine-the-dishes-and-traditions",
+    "https://www.ehow.com/info_7881401_list-traditional-zulu-foods.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:umqombothi",
+   "name_english": "Umqombothi",
+   "name_local": "Umqombothi",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "ceremonies",
+   "story": "Maize and sorghum beer brewed in ukhamba pots.",
+   "origin_claimed_by": [
+    "people:zulu",
+    "people:xhosa"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://southafrica.net/gl/en/travel/article/zulu-cuisine-the-dishes-and-traditions"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:isijingi",
+   "name_english": "Isijingi",
+   "name_local": "Isijingi",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Pumpkin and maize meal.",
+   "origin_claimed_by": [
+    "people:zulu"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://southafrica.net/gl/en/travel/article/zulu-cuisine-the-dishes-and-traditions"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:amadumbe",
+   "name_english": "Amadumbe",
+   "name_local": "Amadumbe",
+   "name_local_script": "",
+   "category": "vegetable",
+   "occasion": "everyday",
+   "story": "Taro, a secondary starch.",
+   "origin_claimed_by": [
+    "people:zulu"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://southafrica.net/gl/en/travel/article/zulu-cuisine-the-dishes-and-traditions"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:uphuthu",
+   "people_id": "people:zulu",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:amasi",
+   "people_id": "people:zulu",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:umqombothi",
+   "people_id": "people:zulu",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:isijingi",
+   "people_id": "people:zulu",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:amadumbe",
+   "people_id": "people:zulu",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

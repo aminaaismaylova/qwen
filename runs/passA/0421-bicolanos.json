@@ -1,0 +1,105 @@
+{
+ "peoples": [
+  {
+   "id": "people:bicolanos",
+   "name_english": "Bicolanos",
+   "name_own_language": "Bikolano",
+   "also_known_as": [],
+   "language": "Bikol languages",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the Bicol peninsula in south-east Luzon.",
+   "food_philosophy": "Coconut milk (gata), native chilli (siling labuyo) and shrimp paste in almost every dish.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bicol_express",
+    "https://en.wikipedia.org/wiki/Laing_(food)",
+    "https://rappler.com/life-and-style/food-drinks/best-of-bicol-must-try-dishes-delicacies",
+    "https://lifestyle.inquirer.net/86664/5-iconic-bicolano-dishes-bicol-food-festival-ymagcamit-20200917/amp"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bicol-express",
+   "name_english": "Bicol express",
+   "name_local": "Sinilihan",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Pork with shrimp paste and green chilli in coconut milk.",
+   "origin_claimed_by": [
+    "people:bicolanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bicol_express",
+    "https://rappler.com/life-and-style/food-drinks/best-of-bicol-must-try-dishes-delicacies",
+    "https://lifestyle.inquirer.net/86664/5-iconic-bicolano-dishes-bicol-food-festival-ymagcamit-20200917/amp"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:laing",
+   "name_english": "Laing",
+   "name_local": "Pinangat / laing",
+   "name_local_script": "",
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Dried taro leaves in coconut milk with chilli; called pinangat in Bicol.",
+   "origin_claimed_by": [
+    "people:bicolanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Laing_(food)",
+    "https://rappler.com/life-and-style/food-drinks/best-of-bicol-must-try-dishes-delicacies",
+    "https://lifestyle.inquirer.net/86664/5-iconic-bicolano-dishes-bicol-food-festival-ymagcamit-20200917/amp"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pinangat",
+   "name_english": "Pinangat",
+   "name_local": "Pinangat",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Taro-leaf pouches of pork or fish steamed in coconut milk.",
+   "origin_claimed_by": [
+    "people:bicolanos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://rappler.com/life-and-style/food-drinks/best-of-bicol-must-try-dishes-delicacies",
+    "https://lifestyle.inquirer.net/86664/5-iconic-bicolano-dishes-bicol-food-festival-ymagcamit-20200917/amp"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bicol-express",
+   "people_id": "people:bicolanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:laing",
+   "people_id": "people:bicolanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pinangat",
+   "people_id": "people:bicolanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

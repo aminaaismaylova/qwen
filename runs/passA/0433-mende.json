@@ -1,0 +1,65 @@
+{
+ "peoples": [
+  {
+   "id": "people:mende",
+   "name_english": "Mende",
+   "name_own_language": "Mɛndɛ",
+   "also_known_as": [],
+   "language": "Mende, Krio, English",
+   "religion_main": "Islam, Christianity",
+   "history_short": "Large people of southern and eastern Sierra Leone and western Liberia.",
+   "food_philosophy": "Rice is the meal, with leaf plasas.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sierra_Leonean_cuisine",
+    "https://www.peacecorps.gov/educators-and-students/educators/resources/cuisine-and-etiquette/cuisine-and-etiquette-sierra-leone/",
+    "https://www.nationalgeographic.com/travel/article/taste-of-sierra-leone-food-maria-bradford"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:yebe",
+   "name_english": "Yebe",
+   "name_local": "Yebe",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Stew of Mende origin.",
+   "origin_claimed_by": [
+    "people:mende"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sierra_Leonean_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cassava-leaf-stew",
+   "people_id": "people:mende",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:groundnut-stew-sl",
+   "people_id": "people:mende",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:yebe",
+   "people_id": "people:mende",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

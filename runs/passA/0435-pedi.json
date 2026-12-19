@@ -1,0 +1,96 @@
+{
+ "peoples": [
+  {
+   "id": "people:pedi",
+   "name_english": "Bapedi",
+   "name_own_language": "Bapedi",
+   "also_known_as": [
+    "Northern Sotho"
+   ],
+   "language": "Sepedi",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Sotho-Tswana people of Limpopo, South Africa.",
+   "food_philosophy": "Sorghum porridge, dried greens and mopane worms; cooked on firewood in three-legged pots.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://southafrica.net/za/en/travel/article/bapedi-history-traditions-culture-and-food",
+    "https://www.krugerpark.co.za/africa_pedi.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bogobe-ba-mabele",
+   "name_english": "Sorghum porridge",
+   "name_local": "Bogobe ba mabele",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Sorghum porridge with milk (maswi).",
+   "origin_claimed_by": [
+    "people:pedi",
+    "people:tswana"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.krugerpark.co.za/africa_pedi.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:thophi",
+   "name_english": "Thophi",
+   "name_local": "Thophi",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Maize meal with lerotse melon.",
+   "origin_claimed_by": [
+    "people:pedi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://southafrica.net/za/en/travel/article/bapedi-history-traditions-culture-and-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mopane-worms",
+   "people_id": "people:pedi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:morogo",
+   "people_id": "people:pedi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bogobe-ba-mabele",
+   "people_id": "people:pedi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dikgobe",
+   "people_id": "people:pedi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:thophi",
+   "people_id": "people:pedi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

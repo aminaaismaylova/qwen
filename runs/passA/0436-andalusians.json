@@ -1,0 +1,130 @@
+{
+ "peoples": [
+  {
+   "id": "people:andalusians",
+   "name_english": "Andalusians",
+   "name_own_language": "Andaluces",
+   "also_known_as": [],
+   "language": "Spanish (Andalusian)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Andalusia in southern Spain, with strong Al-Andalus heritage in food.",
+   "food_philosophy": "Olive oil, cold soups, frying and cured ham; sweets of Arab origin.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andalusian_cuisine",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/05/30/843435-the-8-typical-dishes-of-andalusian-cuisine",
+    "https://en.andalucia.org/blog/post/typical-andalusian-cuisine-which-should-always-be-included-in-your-meal/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:castilians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:gazpacho",
+   "name_english": "Gazpacho",
+   "name_local": "Gazpacho",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "summer",
+   "story": "Cold blended tomato, pepper, bread and olive oil.",
+   "origin_claimed_by": [
+    "people:andalusians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andalusian_cuisine",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/05/30/843435-the-8-typical-dishes-of-andalusian-cuisine",
+    "https://en.andalucia.org/blog/post/typical-andalusian-cuisine-which-should-always-be-included-in-your-meal/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:salmorejo",
+   "name_english": "Salmorejo",
+   "name_local": "Salmorejo",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "summer",
+   "story": "Thick cold tomato-bread cream of Córdoba with ham and egg.",
+   "origin_claimed_by": [
+    "people:andalusians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/05/30/843435-the-8-typical-dishes-of-andalusian-cuisine",
+    "https://en.andalucia.org/blog/post/typical-andalusian-cuisine-which-should-always-be-included-in-your-meal/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pescaito-frito",
+   "name_english": "Fried fish",
+   "name_local": "Pescaíto frito",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Fried anchovies, squid and hake of the coast.",
+   "origin_claimed_by": [
+    "people:andalusians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/05/30/843435-the-8-typical-dishes-of-andalusian-cuisine",
+    "https://en.andalucia.org/blog/post/typical-andalusian-cuisine-which-should-always-be-included-in-your-meal/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:jamon-iberico",
+   "name_english": "Iberian ham",
+   "name_local": "Jamón ibérico",
+   "name_local_script": "",
+   "category": "charcuterie",
+   "occasion": "festive",
+   "story": "Cured ham of black Iberian pigs (Jabugo).",
+   "origin_claimed_by": [
+    "people:andalusians",
+    "country:ES",
+    "country:PT"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/05/30/843435-the-8-typical-dishes-of-andalusian-cuisine",
+    "https://en.andalucia.org/blog/post/typical-andalusian-cuisine-which-should-always-be-included-in-your-meal/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:gazpacho",
+   "people_id": "people:andalusians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:salmorejo",
+   "people_id": "people:andalusians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pescaito-frito",
+   "people_id": "people:andalusians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:jamon-iberico",
+   "people_id": "people:andalusians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,151 @@
+{
+ "peoples": [
+  {
+   "id": "people:balearic-islanders",
+   "name_english": "Balearic Islanders",
+   "name_own_language": "Illencs",
+   "also_known_as": [],
+   "language": "Catalan (Balearic dialects), Spanish",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Mallorca, Menorca, Ibiza and Formentera.",
+   "food_philosophy": "Vegetables, pork of the black Balearic pig, and seafood.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Balearic_cuisine",
+    "https://www.spain.info/en/gastronomy/balearic-islands-cuisine/",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/08/13/844719-typical-balearic-islands-dishes-this-is-the-archipelago-s-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ensaimada",
+   "name_english": "Ensaïmada",
+   "name_local": "Ensaïmada",
+   "name_local_script": "",
+   "category": "pastry",
+   "occasion": "breakfast, festive",
+   "story": "Spiral pastry made with pork lard (PGI).",
+   "origin_claimed_by": [
+    "people:balearic-islanders"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Balearic_cuisine",
+    "https://www.spain.info/en/gastronomy/balearic-islands-cuisine/",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/08/13/844719-typical-balearic-islands-dishes-this-is-the-archipelago-s-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sobrassada",
+   "name_english": "Sobrassada",
+   "name_local": "Sobrassada",
+   "name_local_script": "",
+   "category": "charcuterie",
+   "occasion": "everyday",
+   "story": "Soft cured paprika sausage of black pig (PGI).",
+   "origin_claimed_by": [
+    "people:balearic-islanders"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Balearic_cuisine",
+    "https://www.spain.info/en/gastronomy/balearic-islands-cuisine/",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/08/13/844719-typical-balearic-islands-dishes-this-is-the-archipelago-s-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tumbet",
+   "name_english": "Tumbet",
+   "name_local": "Tumbet",
+   "name_local_script": "",
+   "category": "vegetables",
+   "occasion": "summer",
+   "story": "Layered fried potato, aubergine and pepper with tomato sauce.",
+   "origin_claimed_by": [
+    "people:balearic-islanders"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Balearic_cuisine",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/08/13/844719-typical-balearic-islands-dishes-this-is-the-archipelago-s-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:frit-mallorqui",
+   "name_english": "Frit mallorquí",
+   "name_local": "Frit mallorquí",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "festive",
+   "story": "Fried lamb or offal with potatoes and fennel.",
+   "origin_claimed_by": [
+    "people:balearic-islanders"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Balearic_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:caldereta-langosta",
+   "name_english": "Menorcan lobster stew",
+   "name_local": "Caldereta de llagosta",
+   "name_local_script": "",
+   "category": "seafood",
+   "occasion": "spring, summer",
+   "story": "Menorcan spiny lobster stew.",
+   "origin_claimed_by": [
+    "people:balearic-islanders"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.spain.info/en/gastronomy/balearic-islands-cuisine/",
+    "https://www.idealista.com/en/news/lifestyle-in-spain/2025/08/13/844719-typical-balearic-islands-dishes-this-is-the-archipelago-s-cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ensaimada",
+   "people_id": "people:balearic-islanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sobrassada",
+   "people_id": "people:balearic-islanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tumbet",
+   "people_id": "people:balearic-islanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:frit-mallorqui",
+   "people_id": "people:balearic-islanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:caldereta-langosta",
+   "people_id": "people:balearic-islanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

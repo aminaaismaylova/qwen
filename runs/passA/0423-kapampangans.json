@@ -1,0 +1,107 @@
+{
+ "peoples": [
+  {
+   "id": "people:kapampangans",
+   "name_english": "Kapampangans",
+   "name_own_language": "Kapampangan",
+   "also_known_as": [],
+   "language": "Kapampangan",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Pampanga in central Luzon. They call their province the 'culinary heartland' of the Philippines.",
+   "food_philosophy": "Rich, inventive cooking shaped by the Pampanga river and colonial trade.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kapampangan_cuisine",
+    "https://www.rappler.com/life-and-style/food-drinks/exploring-culinary-heritage-pampanga/",
+    "https://www.bworldonline.com/?p=364489"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sisig",
+   "name_english": "Sisig",
+   "name_local": "Sisig",
+   "name_local_script": "",
+   "category": "pork",
+   "occasion": "pulutan",
+   "story": "Chopped pig's face and ears, grilled and seasoned.",
+   "origin_claimed_by": [
+    "people:kapampangans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kapampangan_cuisine",
+    "https://www.rappler.com/life-and-style/food-drinks/exploring-culinary-heritage-pampanga/",
+    "https://www.bworldonline.com/?p=364489"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tocino",
+   "name_english": "Tocino",
+   "name_local": "Tocino",
+   "name_local_script": "",
+   "category": "pork",
+   "occasion": "breakfast",
+   "story": "Sweet cured pork.",
+   "origin_claimed_by": [
+    "people:kapampangans"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kapampangan_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bringhe",
+   "name_english": "Bringhe",
+   "name_local": "Bringhe",
+   "name_local_script": "",
+   "category": "rice",
+   "occasion": "fiestas",
+   "story": "Glutinous rice with coconut milk and turmeric, the local take on paella.",
+   "origin_claimed_by": [
+    "people:kapampangans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kapampangan_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sisig",
+   "people_id": "people:kapampangans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tocino",
+   "people_id": "people:kapampangans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bringhe",
+   "people_id": "people:kapampangans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kare-kare",
+   "people_id": "people:kapampangans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

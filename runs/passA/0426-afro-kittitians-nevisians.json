@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-kittitians-nevisians",
+   "name_english": "Kittitians and Nevisians",
+   "name_own_language": "Kittitians / Nevisians",
+   "also_known_as": [],
+   "language": "English, Saint Kitts Creole",
+   "religion_main": "Christianity",
+   "history_short": "People of St Kitts and Nevis, mainly of African descent.",
+   "food_philosophy": "Saltfish, breadfruit, plantain and coconut.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.gov.kn/skn-national-symbols/",
+    "https://www.caribbeannationalweekly.com/cuisine/recipe-national-dish-st-kitts-nevis/",
+    "https://www.remitly.com/blog/food/saint-kitts-and-nevis-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kn-national-dish",
+   "name_english": "St Kitts national dish",
+   "name_local": "Stewed saltfish, spicy plantains, seasoned breadfruit, coconut dumplings",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "national dish",
+   "story": "Official national dish since a 2003 contest.",
+   "origin_claimed_by": [
+    "people:afro-kittitians-nevisians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.gov.kn/skn-national-symbols/",
+    "https://www.caribbeannationalweekly.com/cuisine/recipe-national-dish-st-kitts-nevis/",
+    "https://www.remitly.com/blog/food/saint-kitts-and-nevis-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:goat-water",
+   "name_english": "Goat water",
+   "name_local": "Goat water",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "festive",
+   "story": "Goat stew made with water rather than stock; the former national dish.",
+   "origin_claimed_by": [
+    "people:afro-kittitians-nevisians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.caribbeannationalweekly.com/cuisine/recipe-national-dish-st-kitts-nevis/",
+    "https://www.remitly.com/blog/food/saint-kitts-and-nevis-cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kn-national-dish",
+   "people_id": "people:afro-kittitians-nevisians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:goat-water",
+   "people_id": "people:afro-kittitians-nevisians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
