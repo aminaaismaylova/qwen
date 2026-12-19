@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:sena",
+   "name_english": "Sena",
+   "name_own_language": "Sena",
+   "also_known_as": [],
+   "language": "Sena",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Bantu people of the Lower Zambezi (Sofala, Zambezia, Tete in Mozambique) and the Lower Shire (Chikwawa, Nsanje in Malawi).",
+   "food_philosophy": "Farming, fishing and livestock in flood-prone river lands (no dish-level sources found).",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sena_people",
+    "https://joshuaproject.net/people_groups/14849"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

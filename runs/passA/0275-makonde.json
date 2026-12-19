@@ -1,0 +1,55 @@
+{
+ "peoples": [
+  {
+   "id": "people:makonde",
+   "name_english": "Makonde",
+   "name_own_language": "Makonde",
+   "also_known_as": [],
+   "language": "Chimakonde",
+   "religion_main": "Christianity, Islam, traditional religion",
+   "history_short": "Bantu people of the Mueda plateau (Mozambique) and south-east Tanzania, known for carving.",
+   "food_philosophy": "Cassava as the staple and traditional food.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://ethnobiology.org/experiences-cassava-and-development-coastal-tanzanian-village",
+    "https://en.wikipedia.org/wiki/Makonde_people",
+    "https://encyclopedia.com/food/encyclopedias-almanacs-transcripts-and-maps/east-africa"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ugali",
+   "name_english": "Ugali",
+   "name_local": "ugali",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Stiff porridge of maize, cassava, sorghum or millet flour, rolled by hand and dipped in stew.",
+   "origin_claimed_by": [
+    "country:TZ",
+    "country:KE"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://ethnobiology.org/experiences-cassava-and-development-coastal-tanzanian-village",
+    "https://encyclopedia.com/food/encyclopedias-almanacs-transcripts-and-maps/east-africa"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ugali",
+   "people_id": "people:makonde",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:alawites",
+   "name_english": "Alawites",
+   "name_own_language": "ʿAlawiyyūn",
+   "also_known_as": [
+    "Nusayris (older exonym)"
+   ],
+   "language": "Arabic",
+   "religion_main": "Alawism (Shia-derived)",
+   "history_short": "Religious community of the Syrian coastal mountains (Latakia, Tartus) with a minority in northern Lebanon.",
+   "food_philosophy": "Coastal Syrian cooking of olive oil, fish, citrus and herbs (no Alawite-specific dishes found).",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alawites",
+    "https://www.chefadora.com/cuisines/syrian-coastal",
+    "https://foodandnutrition.org/from-the-magazine/my-global-table-syria/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

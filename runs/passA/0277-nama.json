@@ -1,0 +1,54 @@
+{
+ "peoples": [
+  {
+   "id": "people:nama",
+   "name_english": "Nama",
+   "name_own_language": "Nama / Khoekhoen",
+   "also_known_as": [],
+   "language": "Khoekhoegowab",
+   "religion_main": "Christianity",
+   "history_short": "Khoekhoe people of southern Namibia and the Northern Cape (South Africa); the Topnaar (ǂAonin) of the Kuiseb are a Nama clan.",
+   "food_philosophy": "Herding with wild desert foods; !nara melon the staple of the Topnaar.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://neweralive.na/?p=318835",
+    "https://en.wikipedia.org/wiki/Nama_people",
+    "https://gondwana-collection.com/blog/uses-of-the-nara-plant-in-namibia"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:nara-melon",
+   "name_english": "!Nara melon",
+   "name_local": "!nara",
+   "name_local_script": null,
+   "category": "wild fruit",
+   "occasion": "harvest season",
+   "story": "Desert melon peeled and boiled for hours; the oil-rich seeds eaten or pressed.",
+   "origin_claimed_by": [
+    "people:nama"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://neweralive.na/?p=318835",
+    "https://gondwana-collection.com/blog/uses-of-the-nara-plant-in-namibia"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:nara-melon",
+   "people_id": "people:nama",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

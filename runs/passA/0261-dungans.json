@@ -1,0 +1,67 @@
+{
+ "peoples": [
+  {
+   "id": "people:dungans",
+   "name_english": "Dungans",
+   "name_own_language": "Huizu / Lao Huihui",
+   "also_known_as": [
+    "Hui of Central Asia"
+   ],
+   "language": "Dungan (Gansu-Shaanxi Mandarin, Cyrillic script)",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Descendants of Hui Muslims who fled north-west China to Russian Central Asia in the 1870s; villages in Kyrgyzstan and Kazakhstan.",
+   "food_philosophy": "Hand-made noodles and many fresh vegetables, unusual in meat-heavy Central Asia; halal.",
+   "meal_customs": "Wedding feasts for hundreds, with pilaf cooked in street cauldrons.",
+   "festival_foods": [
+    "orze and pilaf at weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://globalvoices.org/2024/10/12/the-dungan-gastronomical-footprint-in-central-asia/",
+    "https://eurasianet.org/kyrgyzstan-eats-a-dungan-feast-in-naryn",
+    "https://en.wikipedia.org/wiki/Kyrgyz_cuisine",
+    "https://www.rferl.org/a/kazakhstan-dungan-wedding/29477524.html"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:hui"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ashlyamfu",
+   "name_english": "Ashlyamfu",
+   "name_local": "ашлямфу",
+   "name_local_script": "ашлямфу",
+   "category": "noodles",
+   "occasion": "everyday, weddings",
+   "story": "Cold noodles with starch jelly, egg and vinegar-chilli sauce; Kyrgyzstan's Karakol speciality.",
+   "origin_claimed_by": [
+    "people:dungans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://globalvoices.org/2024/10/12/the-dungan-gastronomical-footprint-in-central-asia/",
+    "https://eurasianet.org/kyrgyzstan-eats-a-dungan-feast-in-naryn",
+    "https://en.wikipedia.org/wiki/Kyrgyz_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ashlyamfu",
+   "people_id": "people:dungans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lagman",
+   "people_id": "people:dungans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

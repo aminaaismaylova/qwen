@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:tuvans",
+   "name_english": "Tuvans",
+   "name_own_language": "Тыва (Tyva)",
+   "also_known_as": [],
+   "language": "Tuvan (Turkic)",
+   "religion_main": "Buddhism, shamanism",
+   "history_short": "Turkic herders of the Republic of Tuva (Russia) and western Mongolia.",
+   "food_philosophy": "Herders' foods: mutton, dried horse meat, milk tea and fermented milks.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.youngpioneertours.com/best-of-tuvan-cuisine/",
+    "https://en.wikipedia.org/wiki/Tuvans"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:suttug-shai",
+   "name_english": "Milk tea",
+   "name_local": "сүттүг шай",
+   "name_local_script": "сүттүг шай",
+   "category": "drink",
+   "occasion": "daily",
+   "story": "Tea boiled with milk, butter and salt.",
+   "origin_claimed_by": [
+    "people:tuvans",
+    "people:mongols"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.youngpioneertours.com/best-of-tuvan-cuisine/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:suttug-shai",
+   "people_id": "people:tuvans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kumis",
+   "people_id": "people:tuvans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,37 @@
+{
+ "peoples": [
+  {
+   "id": "people:ngoni",
+   "name_english": "Ngoni",
+   "name_own_language": "Angoni",
+   "also_known_as": [],
+   "language": "Ngoni (now mostly Chewa, Tumbuka, Nyanja)",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Descendants of Nguni groups who moved north from Zululand in the 1820s–30s, living in eastern Zambia, Malawi and Tanzania.",
+   "food_philosophy": "Maize, cattle and meat; harvest first fruits blessed before eating.",
+   "meal_customs": "First fruits tasted by the Paramount Chief at the N'cwala ceremony.",
+   "festival_foods": [
+    "N'cwala first-fruits ceremony (February)"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://zambia.travel/ncwala.html",
+    "https://www.musicinafrica.net/node/4394",
+    "https://www.travelbeginsat40.com/event/ncwala-ngoni-first-fruits-ceremony-zambia"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:nshima",
+   "people_id": "people:ngoni",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

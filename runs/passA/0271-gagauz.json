@@ -1,0 +1,86 @@
+{
+ "peoples": [
+  {
+   "id": "people:gagauz",
+   "name_english": "Gagauz",
+   "name_own_language": "Gagauzlar",
+   "also_known_as": [],
+   "language": "Gagauz (Turkic)",
+   "religion_main": "Christianity (Orthodox)",
+   "history_short": "Orthodox Turkic-speaking people of southern Moldova (Gagauzia autonomy) and Ukraine's Budjak.",
+   "food_philosophy": "Nomadic-heritage meat and dairy with farmland grains; red pepper paste, red wine.",
+   "meal_customs": "Bread baking tied to family rituals; fasting dishes of sauerkraut with bulgur.",
+   "festival_foods": [
+    "kaurma and bulgur at weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gagauz_cuisine",
+    "https://moldovalive.md/?p=30191",
+    "https://vice.com/en/article/the-moldovian-winery-that-serves-the-nearly-forgotten-food-of-gagauzia"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kaurma",
+   "name_english": "Kaurma",
+   "name_local": "kaurma",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "festive",
+   "story": "Slow-cooked lamb stew, eaten hot or cold with sheep cheese.",
+   "origin_claimed_by": [
+    "people:gagauz"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gagauz_cuisine",
+    "https://moldovalive.md/?p=30191"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gozleme",
+   "name_english": "Gözleme",
+   "name_local": "gözleme",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "everyday",
+   "story": "Thin dough filled with cheese or apple and pan-cooked.",
+   "origin_claimed_by": [
+    "people:turks",
+    "people:gagauz"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gagauz_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kaurma",
+   "people_id": "people:gagauz",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sarma",
+   "people_id": "people:gagauz",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gozleme",
+   "people_id": "people:gagauz",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

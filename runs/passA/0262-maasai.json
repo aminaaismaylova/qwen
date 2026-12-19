@@ -1,0 +1,55 @@
+{
+ "peoples": [
+  {
+   "id": "people:maasai",
+   "name_english": "Maasai",
+   "name_own_language": "Ilmaasai",
+   "also_known_as": [],
+   "language": "Maa",
+   "religion_main": "Traditional religion (Enkai), Christianity",
+   "history_short": "Nilotic herders of southern Kenya and northern Tanzania.",
+   "food_philosophy": "Cattle-centred: milk as the staple, blood in dry seasons, meat at feasts; now maize, beans and ugali make up much of the diet.",
+   "meal_customs": "Blood both ordinary and sacred food; meat eaten in large amounts at ceremonies.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.mcgill.ca/cine/resources/data/maasai",
+    "https://cdn.unisg.it/assets/fontefrancescolekanaya_2018_Meanings-and-taboos-in-traditional-gastronomy-of-Maasai-communities-in-Kajiado-County-Kenya.pdf",
+    "https://www.fao.org/4/i0370e/i0370e12.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:milk-and-blood",
+   "name_english": "Milk mixed with blood",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "dry season, ceremonies",
+   "story": "Fresh cattle blood mixed into milk when milk runs short.",
+   "origin_claimed_by": [
+    "people:maasai"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.mcgill.ca/cine/resources/data/maasai",
+    "https://cdn.unisg.it/assets/fontefrancescolekanaya_2018_Meanings-and-taboos-in-traditional-gastronomy-of-Maasai-communities-in-Kajiado-County-Kenya.pdf",
+    "https://www.fao.org/4/i0370e/i0370e12.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:milk-and-blood",
+   "people_id": "people:maasai",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

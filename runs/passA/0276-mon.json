@@ -1,0 +1,57 @@
+{
+ "peoples": [
+  {
+   "id": "people:mon",
+   "name_english": "Mon",
+   "name_own_language": "Mon",
+   "also_known_as": [],
+   "language": "Mon (Austroasiatic)",
+   "religion_main": "Buddhism (Theravada)",
+   "history_short": "Early civilisation of lower Myanmar (Mon State) with long-settled communities in central Thailand.",
+   "food_philosophy": "Fresh, non-oily food with sour, spicy and salty flavours; dried gandaria fruit.",
+   "meal_customs": "Khao chae offered to monks and deities.",
+   "festival_foods": [
+    "khao chae (Thingyan rice) at Songkran"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Khao_chae",
+    "https://www.bangkokpost.com/life/social-and-lifestyle/2100475/mons-delicacy",
+    "https://www.irrawaddy.com/lifestyle/food/pao-mon-mon-kitchen.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:khao-chae",
+   "name_english": "Khao chae",
+   "name_local": "ข้าวแช่ / သင်္ကြန်ထမင်း",
+   "name_local_script": "ข้าวแช่",
+   "category": "rice",
+   "occasion": "Songkran / Thingyan",
+   "story": "Rice in chilled jasmine-scented water with side dishes; a Mon offering dish adopted at the Thai court.",
+   "origin_claimed_by": [
+    "people:mon",
+    "country:TH"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Khao_chae",
+    "https://www.bangkokpost.com/life/social-and-lifestyle/2100475/mons-delicacy"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:khao-chae",
+   "people_id": "people:mon",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,100 @@
+{
+ "peoples": [
+  {
+   "id": "people:javanese-surinamese",
+   "name_english": "Javanese Surinamese",
+   "name_own_language": "Wong Jawa Suriname",
+   "also_known_as": [],
+   "language": "Surinamese Javanese, Dutch, Sranan",
+   "religion_main": "Islam, Christianity, kejawen",
+   "history_short": "Descendants of Javanese contract workers brought to Suriname 1890–1939; large community in the Netherlands.",
+   "food_philosophy": "Javanese home cooking kept alive in warungs in Paramaribo and the Netherlands.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.thejakartapost.com/news/2010/09/29/a-taste-java-a-faraway-land.html",
+    "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/best-surinamese-restaurants-in-amsterdam",
+    "https://www.chefspencil.com/top-25-foods-in-suriname-most-popular-dishes-in-suriname/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:saoto",
+   "name_english": "Saoto soup",
+   "name_local": "saoto",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Spiced chicken broth with bean sprouts, egg, potato sticks and sambal.",
+   "origin_claimed_by": [
+    "people:javanese-surinamese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/best-surinamese-restaurants-in-amsterdam",
+    "https://www.chefspencil.com/top-25-foods-in-suriname-most-popular-dishes-in-suriname/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bami-surinamese",
+   "name_english": "Bami (Surinamese)",
+   "name_local": "bami",
+   "name_local_script": null,
+   "category": "noodles",
+   "occasion": "everyday",
+   "story": "Spicy fried noodles, often with Javanese chicken.",
+   "origin_claimed_by": [
+    "country:SR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.chefspencil.com/top-25-foods-in-suriname-most-popular-dishes-in-suriname/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pecel",
+   "name_english": "Pecel",
+   "name_local": "pecel",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Blanched vegetables with peanut sauce.",
+   "origin_claimed_by": [
+    "people:javanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.thejakartapost.com/news/2010/09/29/a-taste-java-a-faraway-land.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:saoto",
+   "people_id": "people:javanese-surinamese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bami-surinamese",
+   "people_id": "people:javanese-surinamese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pecel",
+   "people_id": "people:javanese-surinamese",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,35 @@
+{
+ "peoples": [
+  {
+   "id": "people:ndau",
+   "name_english": "Ndau",
+   "name_own_language": "VaNdau",
+   "also_known_as": [],
+   "language": "Ndau",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Shona-related people of Chipinge and Chimanimani (Zimbabwe) and central Mozambique.",
+   "food_philosophy": "Farming foods served communally; meals at gatherings on fresh banana leaves (mahwauro) as a mark of equality.",
+   "meal_customs": "Tripe, soup, maize and vegetables served on banana leaves at communal events.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.dandc.eu/en/article/custom-mahwauro-practice-serving-meals-fresh-banana-leaves-reminder-possibility-equal",
+    "https://en.wikipedia.org/wiki/Ndau_people"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:shona"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:sadza",
+   "people_id": "people:ndau",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

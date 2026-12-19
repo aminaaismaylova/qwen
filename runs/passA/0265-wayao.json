@@ -1,0 +1,43 @@
+{
+ "peoples": [
+  {
+   "id": "people:wayao",
+   "name_english": "Yao (East Africa)",
+   "name_own_language": "WaYao",
+   "also_known_as": [
+    "Ajawa"
+   ],
+   "language": "Chiyao",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Bantu people south of Lake Malawi (Mangochi), in Niassa (Mozambique) and southern Tanzania; long-time traders, mostly Muslim since the 19th century.",
+   "food_philosophy": "Nsima with fish from the lake and vegetables; many avoid scaleless catfish.",
+   "meal_customs": "Nsima eaten communally from one plate.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://ich.unesco.org/doc/src/38029-EN.pdf",
+    "https://en.wikipedia.org/wiki/Yao_people_(East_Africa)",
+    "https://joshuaproject.net/people_groups/15988/MI"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:nshima",
+   "people_id": "people:wayao",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ndiwo",
+   "people_id": "people:wayao",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

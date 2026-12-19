@@ -1,0 +1,45 @@
+{
+ "peoples": [
+  {
+   "id": "people:lozi",
+   "name_english": "Lozi",
+   "name_own_language": "Malozi / Aluyi",
+   "also_known_as": [
+    "Barotse"
+   ],
+   "language": "Silozi",
+   "religion_main": "Christianity",
+   "history_short": "People of the Barotse floodplain of the Upper Zambezi (Western Zambia) and the Zambezi region of Namibia; Litunga kingship.",
+   "food_philosophy": "Maize porridge (buhobe) with Zambezi bream or soured milk; fish eaten far above the national average.",
+   "meal_customs": "Kuomboka: the king's barge moves from the flooding plain to higher ground.",
+   "festival_foods": [
+    "Kuomboka (March–April)"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lozi_people",
+    "https://theculturetrip.com/africa/zambia/articles/an-introduction-to-zambias-lozi-people",
+    "https://en.wikipedia.org/wiki/Barotse_Floodplain"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:nshima",
+   "people_id": "people:lozi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mabisi",
+   "people_id": "people:lozi",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

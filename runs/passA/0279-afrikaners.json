@@ -1,0 +1,176 @@
+{
+ "peoples": [
+  {
+   "id": "people:afrikaners",
+   "name_english": "Afrikaners",
+   "name_own_language": "Afrikaners",
+   "also_known_as": [
+    "Boere"
+   ],
+   "language": "Afrikaans",
+   "religion_main": "Christianity (Reformed)",
+   "history_short": "Afrikaans-speaking descendants of Dutch, German and French settlers at the Cape from 1652; in South Africa and Namibia.",
+   "food_philosophy": "Farm and trekker food: slow-cooked meat, dried meat, sausages and baking, with Cape Malay spicing.",
+   "meal_customs": "Braai and potjie over the fire with family.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.sa-venues.com/cuisine-afrikaans.php",
+    "https://en.wikipedia.org/wiki/South_African_cuisine",
+    "https://en.wikipedia.org/wiki/Potjiekos",
+    "https://www.remitly.com/blog/food/afrikaner-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:potjiekos",
+   "name_english": "Potjiekos",
+   "name_local": "potjiekos",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "gatherings",
+   "story": "Meat and vegetables layered and slow-cooked in a three-legged iron pot over coals.",
+   "origin_claimed_by": [
+    "people:afrikaners"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Potjiekos",
+    "https://www.sa-venues.com/cuisine-afrikaans.php"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bobotie",
+   "name_english": "Bobotie",
+   "name_local": "bobotie",
+   "name_local_script": null,
+   "category": "baked mince",
+   "occasion": "Sunday lunch",
+   "story": "Spiced mince with raisins under an egg custard.",
+   "origin_claimed_by": [
+    "people:cape-malays",
+    "people:afrikaners"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/South_African_cuisine",
+    "https://www.sa-venues.com/cuisine-afrikaans.php"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:koeksister",
+   "name_english": "Koeksister",
+   "name_local": "koeksister",
+   "name_local_script": null,
+   "category": "sweet",
+   "occasion": "teatime",
+   "story": "Plaited dough fried and dipped in cold syrup.",
+   "origin_claimed_by": [
+    "people:afrikaners"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sa-venues.com/cuisine-afrikaans.php",
+    "https://en.wikipedia.org/wiki/South_African_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:biltong",
+   "name_english": "Biltong",
+   "name_local": "biltong",
+   "name_local_script": null,
+   "category": "dried meat",
+   "occasion": "everyday",
+   "story": "Meat cured with vinegar, salt, pepper and coriander and air-dried.",
+   "origin_claimed_by": [
+    "people:afrikaners"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/South_African_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:melktert",
+   "name_english": "Melktert",
+   "name_local": "melktert",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "teatime",
+   "story": "Pastry with a cinnamon-dusted milk custard.",
+   "origin_claimed_by": [
+    "people:afrikaners"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sa-venues.com/cuisine-afrikaans.php",
+    "https://en.wikipedia.org/wiki/South_African_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:boerewors",
+   "name_english": "Boerewors",
+   "name_local": "boerewors",
+   "name_local_script": null,
+   "category": "sausage",
+   "occasion": "braai",
+   "story": "Coarse spiced farmer's sausage, coiled and grilled.",
+   "origin_claimed_by": [
+    "people:afrikaners"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/South_African_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:potjiekos",
+   "people_id": "people:afrikaners",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bobotie",
+   "people_id": "people:afrikaners",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:koeksister",
+   "people_id": "people:afrikaners",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:biltong",
+   "people_id": "people:afrikaners",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:melktert",
+   "people_id": "people:afrikaners",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:boerewors",
+   "people_id": "people:afrikaners",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

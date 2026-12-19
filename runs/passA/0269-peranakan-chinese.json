@@ -1,0 +1,133 @@
+{
+ "peoples": [
+  {
+   "id": "people:peranakan-chinese",
+   "name_english": "Peranakan Chinese",
+   "name_own_language": "Baba Nyonya",
+   "also_known_as": [
+    "Straits Chinese"
+   ],
+   "language": "Baba Malay, English",
+   "religion_main": "Chinese folk religion, Christianity, Buddhism",
+   "history_short": "Descendants of early Chinese settlers in Malacca, Penang, Singapore and Phuket who blended Chinese and Malay culture.",
+   "food_philosophy": "Chinese techniques with Malay spices, coconut, tamarind and belacan; laborious Nyonya kitchen skills prized.",
+   "meal_customs": "Tok panjang long-table feasts.",
+   "festival_foods": [
+    "ayam buah keluak at celebrations"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Peranakan_cuisine",
+    "https://guide.michelin.com/sg/en/article/features/peranakan-cuisine-5-dishes-you-have-to-try",
+    "https://www.roots.gov.sg/en/ich-landing/ich/peranakan-cuisine-in-singapore",
+    "https://www.roughguides.com/article/baba-nyonya-peranakan/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:chinese-malaysians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ayam-buah-keluak",
+   "name_english": "Ayam buah keluak",
+   "name_local": "ayam buah keluak",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "celebrations",
+   "story": "Chicken stewed with the black kernels of kepayang nuts, scooped out, cooked and restuffed.",
+   "origin_claimed_by": [
+    "people:peranakan-chinese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Peranakan_cuisine",
+    "https://guide.michelin.com/sg/en/article/features/peranakan-cuisine-5-dishes-you-have-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:laksa",
+   "name_english": "Laksa",
+   "name_local": "laksa",
+   "name_local_script": null,
+   "category": "noodle soup",
+   "occasion": "everyday",
+   "story": "Spicy noodle soup: coconut laksa lemak (Singapore, Malacca) or sour fish asam laksa (Penang).",
+   "origin_claimed_by": [
+    "people:peranakan-chinese",
+    "country:MY",
+    "country:SG"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/sg/en/article/features/peranakan-cuisine-5-dishes-you-have-to-try",
+    "https://www.roughguides.com/article/baba-nyonya-peranakan/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:babi-pongteh",
+   "name_english": "Babi pongteh",
+   "name_local": "babi pongteh",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Pork stewed with fermented soybean paste and palm sugar.",
+   "origin_claimed_by": [
+    "people:peranakan-chinese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/sg/en/article/features/peranakan-cuisine-5-dishes-you-have-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kueh-pie-tee",
+   "name_english": "Kueh pie tee",
+   "name_local": "kueh pie tee",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "festive",
+   "story": "Crisp cups filled with braised jicama and prawns.",
+   "origin_claimed_by": [
+    "people:peranakan-chinese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/sg/en/article/features/peranakan-cuisine-5-dishes-you-have-to-try",
+    "https://www.roots.gov.sg/en/ich-landing/ich/peranakan-cuisine-in-singapore"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ayam-buah-keluak",
+   "people_id": "people:peranakan-chinese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:laksa",
+   "people_id": "people:peranakan-chinese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:babi-pongteh",
+   "people_id": "people:peranakan-chinese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kueh-pie-tee",
+   "people_id": "people:peranakan-chinese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

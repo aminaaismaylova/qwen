@@ -1,0 +1,56 @@
+{
+ "peoples": [
+  {
+   "id": "people:songhai",
+   "name_english": "Songhai",
+   "name_own_language": "Soŋay",
+   "also_known_as": [
+    "Songhay"
+   ],
+   "language": "Songhay languages",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Heirs of the Songhai Empire along the Niger bend (Gao, Timbuktu) in Mali and western Niger.",
+   "food_philosophy": "Millet porridge in dry areas, rice along the river, thin vegetable sauces; goat and rice at celebrations.",
+   "meal_customs": "Women sell cooked foods and condiments in markets.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://ehrafworldcultures.yale.edu/cultures/ms20/summary",
+    "https://en.wikipedia.org/wiki/Songhai_people",
+    "https://en.wikipedia.org/wiki/Dambou"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dambou",
+   "name_english": "Dambou",
+   "name_local": "dambu",
+   "name_local_script": null,
+   "category": "grain",
+   "occasion": "weddings, festive",
+   "story": "Steamed millet, rice or couscous mixed with moringa leaves.",
+   "origin_claimed_by": [
+    "people:songhai",
+    "people:zarma"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dambou"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dambou",
+   "people_id": "people:songhai",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

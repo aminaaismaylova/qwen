@@ -1,0 +1,76 @@
+{
+ "peoples": [
+  {
+   "id": "people:tumbuka",
+   "name_english": "Tumbuka",
+   "name_own_language": "Tumbuka",
+   "also_known_as": [],
+   "language": "Chitumbuka",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Bantu people of northern Malawi, eastern Zambia and southern Tanzania.",
+   "food_philosophy": "Cassava and maize porridges with lake fish; groundnut-based dishes (regional sources).",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kondowole",
+    "https://en.wikipedia.org/wiki/Malawian_cuisine",
+    "https://en.wikipedia.org/wiki/Tumbuka_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kondowole",
+   "name_english": "Kondowole",
+   "name_local": "kondowole",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Stiff, sticky cassava-flour porridge of northern Malawi, eaten with fish.",
+   "origin_claimed_by": [
+    "country:MW"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kondowole"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:futali",
+   "name_english": "Futali",
+   "name_local": "futali",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Sweet potato or pumpkin cooked with groundnut flour.",
+   "origin_claimed_by": [
+    "country:MW"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malawian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kondowole",
+   "people_id": "people:tumbuka",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:futali",
+   "people_id": "people:tumbuka",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

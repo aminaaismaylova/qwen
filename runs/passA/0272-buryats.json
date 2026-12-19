@@ -1,0 +1,83 @@
+{
+ "peoples": [
+  {
+   "id": "people:buryats",
+   "name_english": "Buryats",
+   "name_own_language": "Буряад (Buryaad)",
+   "also_known_as": [],
+   "language": "Buryat (Mongolic)",
+   "religion_main": "Buddhism, shamanism",
+   "history_short": "Mongolic people around Lake Baikal (Buryatia, Russia) and in northern Mongolia and Inner Mongolia.",
+   "food_philosophy": "Lamb and beef, dairy, Baikal fish; Mongolian and Russian influence.",
+   "meal_customs": "Salamat offered to deities.",
+   "festival_foods": [
+    "buuza at Sagaalgan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Buryat_cuisine",
+    "https://www.gw2ru.com/russian-kitchen/237437-buryat-cuisine-main-dishes",
+    "https://polarpedia.eu/en/buryats-cuisine/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:mongols"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:buuza",
+   "name_english": "Buuza (pozy)",
+   "name_local": "бууза",
+   "name_local_script": "бууза",
+   "category": "dumpling",
+   "occasion": "Sagaalgan, everyday",
+   "story": "Steamed meat dumplings open at the top like a yurt.",
+   "origin_claimed_by": [
+    "people:buryats",
+    "people:mongols"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Buryat_cuisine",
+    "https://www.gw2ru.com/russian-kitchen/237437-buryat-cuisine-main-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:salamat",
+   "name_english": "Salamat",
+   "name_local": "саламат",
+   "name_local_script": "саламат",
+   "category": "porridge",
+   "occasion": "offerings, festive",
+   "story": "Sour cream boiled with flour.",
+   "origin_claimed_by": [
+    "people:buryats"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Buryat_cuisine",
+    "https://www.gw2ru.com/russian-kitchen/237437-buryat-cuisine-main-dishes",
+    "https://polarpedia.eu/en/buryats-cuisine/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:buuza",
+   "people_id": "people:buryats",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:salamat",
+   "people_id": "people:buryats",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
