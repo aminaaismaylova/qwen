@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:berta",
+   "name_english": "Berta",
+   "name_own_language": "Berta",
+   "also_known_as": [
+    "Funj"
+   ],
+   "language": "Berta, Arabic",
+   "religion_main": "Sunni Islam",
+   "history_short": "Nilo-Saharan people of Benishangul-Gumuz.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://library.fes.de/pdf-files/bueros/aethiopien/21236.pdf",
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Ethiopia"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

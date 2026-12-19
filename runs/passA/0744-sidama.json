@@ -1,0 +1,63 @@
+{
+ "peoples": [
+  {
+   "id": "people:sidama",
+   "name_english": "Sidama",
+   "name_own_language": "Sidaama",
+   "also_known_as": [],
+   "language": "Sidaamu Afoo, Amharic",
+   "religion_main": "Protestantism, traditional religion",
+   "history_short": "Cushitic people of the Sidama region; coffee and enset farmers.",
+   "food_philosophy": "Enset and coffee agroforestry.",
+   "meal_customs": "Coffee ceremony in three rounds: abol, tona, bereka.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sidama_people",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199586"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kocho",
+   "name_english": "Kocho",
+   "name_local": "Wassa / Kocho",
+   "name_local_script": "ቆጮ",
+   "category": "fermented bread",
+   "occasion": "daily",
+   "story": "Fermented enset pulp baked as flatbread.",
+   "origin_claimed_by": [
+    "people:gurage",
+    "people:sidama",
+    "people:welayta",
+    "country:ET"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199586",
+    "https://www.africa.upenn.edu:443/eue_web/Enset.htm",
+    "https://en.wikipedia.org/wiki/Ensete_ventricosum"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kocho",
+   "people_id": "people:sidama",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:eritrean-coffee-ceremony",
+   "people_id": "people:sidama",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

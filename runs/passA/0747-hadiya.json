@@ -1,0 +1,33 @@
+{
+ "peoples": [
+  {
+   "id": "people:hadiya",
+   "name_english": "Hadiya",
+   "name_own_language": "Hadiyya",
+   "also_known_as": [],
+   "language": "Hadiyya, Amharic",
+   "religion_main": "Protestantism, Islam",
+   "history_short": "Cushitic enset farmers of the Hadiya zone.",
+   "food_philosophy": "Enset with many named clones.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://ajol.info/index.php/ejbs/article/view/184894/174233"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:kocho",
+   "people_id": "people:hadiya",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

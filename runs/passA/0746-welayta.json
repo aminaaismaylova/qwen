@@ -1,0 +1,62 @@
+{
+ "peoples": [
+  {
+   "id": "people:welayta",
+   "name_english": "Wolaita",
+   "name_own_language": "Wolaitta",
+   "also_known_as": [
+    "Welayta"
+   ],
+   "language": "Wolaytta, Amharic",
+   "religion_main": "Protestantism, Orthodoxy",
+   "history_short": "Omotic people of the Wolaita zone, southern Ethiopia.",
+   "food_philosophy": "Enset processed into kocho, bulla and amicho.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199586",
+    "https://www.africa.upenn.edu:443/eue_web/Enset.htm",
+    "https://en.wikipedia.org/wiki/Ensete_ventricosum"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bulla",
+   "name_english": "Bulla",
+   "name_local": "Bulla",
+   "name_local_script": "ቡላ",
+   "category": "enset starch",
+   "occasion": "festive, for the sick",
+   "story": "Dried enset starch, cooked as porridge or pancake.",
+   "origin_claimed_by": [
+    "people:welayta",
+    "people:gurage"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199586"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kocho",
+   "people_id": "people:welayta",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bulla",
+   "people_id": "people:welayta",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

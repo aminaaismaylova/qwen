@@ -1,0 +1,35 @@
+{
+ "peoples": [
+  {
+   "id": "people:gonja",
+   "name_english": "Gonja",
+   "name_own_language": "Ngbanyito",
+   "also_known_as": [],
+   "language": "Gonja, English",
+   "religion_main": "Sunni Islam",
+   "history_short": "Guang people of the Gonja kingdom (founded 1675), northern Ghana.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gonja_people",
+    "https://www.101lasttribes.com/tribes/gonja.html"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:guan"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:tuo-zaafi",
+   "people_id": "people:gonja",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

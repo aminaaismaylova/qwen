@@ -1,0 +1,54 @@
+{
+ "peoples": [
+  {
+   "id": "people:harari",
+   "name_english": "Harari",
+   "name_own_language": "Gēy Usu",
+   "also_known_as": [
+    "Adere"
+   ],
+   "language": "Harari, Amharic, Oromo",
+   "religion_main": "Sunni Islam",
+   "history_short": "Semitic-speaking people of the walled city of Harar.",
+   "food_philosophy": "Fenugreek-rich stews without berbere.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harari_people",
+    "https://allaboutethio.com/rhabish.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:hulbat-marak",
+   "name_english": "Hulbat marakh",
+   "name_local": "Hulbat marakh",
+   "name_local_script": "Hulbat marakh",
+   "category": "stew",
+   "occasion": "daily",
+   "story": "Meat and potato stew built on fenugreek.",
+   "origin_claimed_by": [
+    "people:harari"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://allaboutethio.com/rhabish.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:hulbat-marak",
+   "people_id": "people:harari",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

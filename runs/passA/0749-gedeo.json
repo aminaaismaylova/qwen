@@ -1,0 +1,33 @@
+{
+ "peoples": [
+  {
+   "id": "people:gedeo",
+   "name_english": "Gedeo",
+   "name_own_language": "Darasa",
+   "also_known_as": [],
+   "language": "Gede'uffa, Amharic",
+   "religion_main": "Protestantism",
+   "history_short": "Cushitic people of the Gedeo zone, intercropping enset with coffee.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.africa.upenn.edu:443/eue_web/Enset.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:kocho",
+   "people_id": "people:gedeo",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

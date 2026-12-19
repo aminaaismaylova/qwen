@@ -1,0 +1,37 @@
+{
+ "peoples": [
+  {
+   "id": "people:kafficho",
+   "name_english": "Kafficho",
+   "name_own_language": "Kafficho",
+   "also_known_as": [
+    "Kaficho"
+   ],
+   "language": "Kafa, Amharic",
+   "religion_main": "Ethiopian Orthodoxy, traditional religion",
+   "history_short": "People of the former Kaffa kingdom, south-west Ethiopia; forests with wild Arabica coffee (UNESCO biosphere 2010).",
+   "food_philosophy": "Coffee and enset agroforestry; Kaffa, Sidama and others each claim coffee's origin.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kafficho_people",
+    "https://www.nationalgeographic.com/travel/article/take-a-trip-to-the-crucible-of-coffee-in-ethiopia-kaffa",
+    "https://dailycoffeenews.com/2018/11/26/thousands-protest-in-kaffa-as-coffees-origin-is-politicized/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:eritrean-coffee-ceremony",
+   "people_id": "people:kafficho",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

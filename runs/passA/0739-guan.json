@@ -1,0 +1,28 @@
+{
+ "peoples": [
+  {
+   "id": "people:guan",
+   "name_english": "Guan",
+   "name_own_language": "Guang",
+   "also_known_as": [],
+   "language": "Guang languages, Twi, English",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Early-settled peoples found across Ghana, including Larteh and other Akuapem towns.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Guan_people",
+    "https://country-studies.com/ghana/the-guan.html",
+    "https://en.wikipedia.org/wiki/Larteh_Akuapem"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

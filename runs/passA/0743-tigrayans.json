@@ -1,0 +1,39 @@
+{
+ "peoples": [
+  {
+   "id": "people:tigrayans",
+   "name_english": "Tigrayans",
+   "name_own_language": "Tegaru",
+   "also_known_as": [],
+   "language": "Tigrinya, Amharic",
+   "religion_main": "Ethiopian Orthodoxy",
+   "history_short": "Tigrinya-speaking people of Tigray, northern Ethiopia.",
+   "food_philosophy": "Spicy stews (tsebhi) served on injera.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tigrayans"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:injera",
+   "people_id": "people:tigrayans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zigni",
+   "people_id": "people:tigrayans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

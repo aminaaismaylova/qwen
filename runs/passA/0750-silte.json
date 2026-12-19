@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:silte",
+   "name_english": "Silte",
+   "name_own_language": "Silte",
+   "also_known_as": [],
+   "language": "Silt'e, Amharic",
+   "religion_main": "Sunni Islam",
+   "history_short": "Semitic-speaking Muslim people of the Silte zone.",
+   "food_philosophy": "Enset farming.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://ajol.info/index.php/ejbs/article/view/184894/174233"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:arvanites",
+   "name_english": "Arvanites",
+   "name_own_language": "Arvanitë",
+   "also_known_as": [],
+   "language": "Arvanitika, Greek",
+   "religion_main": "Greek Orthodoxy",
+   "history_short": "People of medieval Albanian origin in southern Greece (Attica, Boeotia, Peloponnese) who identify as Greek.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arvanites",
+    "https://minorityrights.org/country/greece"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

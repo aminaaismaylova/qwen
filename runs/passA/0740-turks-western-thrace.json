@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:turks-western-thrace",
+   "name_english": "Turks of Western Thrace",
+   "name_own_language": "Batı Trakya Türkleri",
+   "also_known_as": [],
+   "language": "Turkish, Greek",
+   "religion_main": "Sunni Islam",
+   "history_short": "Turkish-speaking Muslims of Komotini and Xanthi, part of the officially recognised Muslim minority of Thrace.",
+   "food_philosophy": "Pilaf served to guests at village ceremonies.",
+   "meal_customs": "",
+   "festival_foods": [
+    "pilaf at hatim ceremonies"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turks_of_Western_Thrace",
+    "https://minorityrights.org/app/uploads/2024/01/mrg-rep-wthrace-en-sept19.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:turks"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

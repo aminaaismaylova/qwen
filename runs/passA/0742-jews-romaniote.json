@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-romaniote",
+   "name_english": "Romaniote Jews",
+   "name_own_language": "Romaniotes",
+   "also_known_as": [],
+   "language": "Greek (formerly Yevanic)",
+   "religion_main": "Judaism",
+   "history_short": "Greek-speaking Jews native to the region for over 2,000 years; synagogues in Ioannina, Chalkis, Athens.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romaniote_Jews"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

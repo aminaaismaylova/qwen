@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:argobba",
+   "name_english": "Argobba",
+   "name_own_language": "Argobba",
+   "also_known_as": [],
+   "language": "Argobba, Amharic",
+   "religion_main": "Sunni Islam",
+   "history_short": "Semitic-speaking Muslim people of the eastern escarpment.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Argobba_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

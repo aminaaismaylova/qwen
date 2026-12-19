@@ -1,0 +1,33 @@
+{
+ "peoples": [
+  {
+   "id": "people:gamo",
+   "name_english": "Gamo",
+   "name_own_language": "Gamo",
+   "also_known_as": [],
+   "language": "Gamo, Amharic",
+   "religion_main": "Orthodoxy, Protestantism",
+   "history_short": "Omotic highland people around Arba Minch and Chencha.",
+   "food_philosophy": "Enset-based diet.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.africa.upenn.edu:443/eue_web/Enset.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:kocho",
+   "people_id": "people:gamo",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

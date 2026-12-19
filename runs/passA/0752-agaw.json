@@ -1,0 +1,31 @@
+{
+ "peoples": [
+  {
+   "id": "people:agaw",
+   "name_english": "Agaw",
+   "name_own_language": "Agaw",
+   "also_known_as": [
+    "Awi",
+    "Qemant",
+    "Xamir"
+   ],
+   "language": "Agaw languages, Amharic",
+   "religion_main": "Ethiopian Orthodoxy",
+   "history_short": "Cushitic peoples of the northern highlands; Zagwe dynasty 1137–1270.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agaw_people",
+    "https://ebsco.com/research-starters/language-and-linguistics/agaw"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

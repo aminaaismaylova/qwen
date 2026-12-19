@@ -1925,3 +1925,17 @@ dish:abysta,people:abkhaz,true,source
 dish:adjika,people:abkhaz,true,source
 dish:kpokpoi,people:ga,true,source
 dish:tuo-zaafi,people:dagomba,false,source
+dish:tuo-zaafi,people:gonja,false,general_knowledge
+dish:injera,people:tigrayans,false,source
+dish:zigni,people:tigrayans,false,source
+dish:kocho,people:sidama,true,source
+dish:eritrean-coffee-ceremony,people:sidama,false,source
+dish:kocho,people:gurage,true,source
+dish:kitfo,people:gurage,false,general_knowledge
+dish:kocho,people:welayta,true,source
+dish:bulla,people:welayta,true,source
+dish:kocho,people:hadiya,false,source
+dish:kocho,people:gamo,false,source
+dish:kocho,people:gedeo,false,source
+dish:eritrean-coffee-ceremony,people:kafficho,false,source
+dish:hulbat-marak,people:harari,true,source

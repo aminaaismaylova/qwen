@@ -1,0 +1,42 @@
+{
+ "peoples": [
+  {
+   "id": "people:gurage",
+   "name_english": "Gurage",
+   "name_own_language": "Gurage",
+   "also_known_as": [],
+   "language": "Gurage languages, Amharic",
+   "religion_main": "Ethiopian Orthodoxy, Islam",
+   "history_short": "Semitic-speaking enset farmers of the Gurage zone; many traders in Addis Ababa.",
+   "food_philosophy": "Kocho supplemented with cabbage, cheese, butter and grains; raw minced beef (kitfo).",
+   "meal_customs": "",
+   "festival_foods": [
+    "kitfo at Meskel"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gurage_people",
+    "https://www.africa.upenn.edu:443/eue_web/Enset.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:kocho",
+   "people_id": "people:gurage",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kitfo",
+   "people_id": "people:gurage",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}
