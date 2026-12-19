@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:kunama",
+   "name_english": "Kunama",
+   "name_own_language": "Kunama",
+   "also_known_as": [],
+   "language": "Kunama (Nilo-Saharan)",
+   "religion_main": "Christianity, Islam, traditional",
+   "history_short": "Nilo-Saharan people of south-west Eritrea.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.globalsecurity.org/military/world/eritrea/people-ethnic.htm",
+    "https://us.embassyeritrea.org/?p=2422"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

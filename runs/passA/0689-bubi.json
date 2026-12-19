@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:bubi",
+   "name_english": "Bubi",
+   "name_own_language": "Bööbe",
+   "also_known_as": [
+    "Bobe"
+   ],
+   "language": "Bube, Spanish",
+   "religion_main": "Christianity",
+   "history_short": "Bantu people indigenous to Bioko island.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://minorityrights.org/communities/bubi/",
+    "https://webarchive.archive.unhcr.org/20240418180418mp_/https://www.refworld.org/docid/4954ce2a2.html",
+    "https://en.wikipedia.org/wiki/Bubi_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

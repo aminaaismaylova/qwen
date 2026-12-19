@@ -1,0 +1,54 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-ecuadorians",
+   "name_english": "Afro-Ecuadorians",
+   "name_own_language": "Afroecuatorianos",
+   "also_known_as": [],
+   "language": "Spanish",
+   "religion_main": "Catholicism",
+   "history_short": "People of African descent in Esmeraldas and the Chota-Mira valley.",
+   "food_philosophy": "Coconut cooking of Esmeraldas: encocado, rice with coconut.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://itchyfeetonthecheap.com/2019/11/28/eat-ecuador-cultures-influenced-ecuadorian-food-encocado/",
+    "https://en.wikipedia.org/wiki/Ecuadorian_cuisine",
+    "https://www.salud.gob.ec/wp-content/uploads/2022/09/GUIяA-NUTRICIOяN-Y-NACIONALIDADES-A.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:encocado",
+   "name_english": "Encocado",
+   "name_local": "Encocado",
+   "name_local_script": "Encocado",
+   "category": "seafood stew",
+   "occasion": "daily",
+   "story": "Fish or shrimp in coconut sauce.",
+   "origin_claimed_by": [
+    "people:afro-ecuadorians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://itchyfeetonthecheap.com/2019/11/28/eat-ecuador-cultures-influenced-ecuadorian-food-encocado/",
+    "https://en.wikipedia.org/wiki/Ecuadorian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:encocado",
+   "people_id": "people:afro-ecuadorians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

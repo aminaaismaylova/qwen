@@ -1,0 +1,37 @@
+{
+ "peoples": [
+  {
+   "id": "people:pipil",
+   "name_english": "Pipil",
+   "name_own_language": "Nawat",
+   "also_known_as": [
+    "Nahua-Pipil"
+   ],
+   "language": "Nawat, Spanish",
+   "religion_main": "Catholicism, indigenous religion",
+   "history_short": "Nahua people of western El Salvador (Izalco, Nahuizalco).",
+   "food_philosophy": "Maize and cacao; pupusa is of Pipil origin.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.refworld.org/node/64857",
+    "https://en.wikipedia.org/wiki/Salvadoran_cuisine",
+    "https://lacs.umd.edu/sites/default/files/2023-01/theresilienceofindigenouscultureinelsalvador.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:pupusa",
+   "people_id": "people:pipil",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

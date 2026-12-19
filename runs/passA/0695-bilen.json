@@ -1,0 +1,28 @@
+{
+ "peoples": [
+  {
+   "id": "people:bilen",
+   "name_english": "Bilen",
+   "name_own_language": "Blin",
+   "also_known_as": [],
+   "language": "Bilen, Tigre",
+   "religion_main": "Christianity, Islam",
+   "history_short": "Cushitic farmers and herders around Keren.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.globalsecurity.org/military/world/eritrea/people-ethnic.htm",
+    "https://us.embassyeritrea.org/?p=2422",
+    "https://explore-eritrea.com/eritreas-culture-harmony-and-unity-in-diversity"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

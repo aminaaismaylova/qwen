@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:nara",
+   "name_english": "Nara",
+   "name_own_language": "Nara",
+   "also_known_as": [],
+   "language": "Nara (Nilo-Saharan)",
+   "religion_main": "Sunni Islam",
+   "history_short": "Farmers and pastoralists of south-west Eritrea.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.globalsecurity.org/military/world/eritrea/people-ethnic.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

@@ -1,0 +1,78 @@
+{
+ "peoples": [
+  {
+   "id": "people:montubios",
+   "name_english": "Montubios",
+   "name_own_language": "Montubios",
+   "also_known_as": [],
+   "language": "Spanish",
+   "religion_main": "Catholicism",
+   "history_short": "Rural mestizo people of the Ecuadorian coast (Manabí, Los Ríos, Guayas), recognised in the census since 2010.",
+   "food_philosophy": "Plantain, rice, yuca, peanut and seafood.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://apps.viajandox.com/portal/gastronomia-de-los-montubios-del-ecuador-hits-different-204140",
+    "https://www.eluniverso.com/vida/2016/11/28/nota/5927323/receta-seco-gallina/",
+    "https://international.ipums.org/international-action/variables/ETHNICEC/ajax_enum_text"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:seco-de-gallina",
+   "name_english": "Seco de gallina criolla",
+   "name_local": "Seco de gallina",
+   "name_local_script": "Seco de gallina",
+   "category": "stew",
+   "occasion": "Sunday",
+   "story": "Hen slowly stewed with naranjilla, beer, peppers and herbs.",
+   "origin_claimed_by": [
+    "people:montubios",
+    "country:EC"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://apps.viajandox.com/portal/gastronomia-de-los-montubios-del-ecuador-hits-different-204140",
+    "https://www.eluniverso.com/vida/2016/11/28/nota/5927323/receta-seco-gallina/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:corviche",
+   "name_english": "Corviche",
+   "name_local": "Corviche",
+   "name_local_script": "Corviche",
+   "category": "fritter",
+   "occasion": "snack",
+   "story": "Green plantain and peanut dough filled with fish, deep-fried.",
+   "origin_claimed_by": [
+    "people:montubios"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://apps.viajandox.com/portal/gastronomia-de-los-montubios-del-ecuador-hits-different-204140"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:seco-de-gallina",
+   "people_id": "people:montubios",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:corviche",
+   "people_id": "people:montubios",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

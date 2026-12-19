@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:bedouin-sinai",
+   "name_english": "Sinai Bedouin",
+   "name_own_language": "Badw Sīnā' / بدو سيناء",
+   "also_known_as": [],
+   "language": "Bedouin Arabic",
+   "religion_main": "Sunni Islam",
+   "history_short": "Tribes of the Sinai peninsula (Jebeliya, Tarabin, Muzeina and others).",
+   "food_philosophy": "Bread baked on coals or saj, dates, goat and lamb; slow cooking in sand ovens.",
+   "meal_customs": "Bread baked fresh for guests.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.hidmc.com/blog-posts/bedouin-food-culture-in-sinai",
+    "https://routri.com/en/travel-inspiration/egypts-red-sea-bedouin-bread-and-waterfront-grills",
+    "https://artsandculture.google.com/story/iQWB2HR_XNQVYg"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:farasheeh",
+   "name_english": "Farasheeh",
+   "name_local": "Farāshīḥ",
+   "name_local_script": "فراشيح",
+   "category": "flatbread",
+   "occasion": "daily",
+   "story": "Paper-thin bread stretched by hand and baked on a domed saj.",
+   "origin_claimed_by": [
+    "people:bedouin-sinai"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://routri.com/en/travel-inspiration/egypts-red-sea-bedouin-bread-and-waterfront-grills"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:farasheeh",
+   "people_id": "people:bedouin-sinai",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zarb",
+   "people_id": "people:bedouin-sinai",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

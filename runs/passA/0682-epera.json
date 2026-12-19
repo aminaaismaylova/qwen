@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:epera",
+   "name_english": "Épera",
+   "name_own_language": "Épera Siapidara",
+   "also_known_as": [],
+   "language": "Sia Pedee, Spanish",
+   "religion_main": "Indigenous religion",
+   "history_short": "Small Emberá-related people of Esmeraldas.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://international.ipums.org/international-action/variables/ETHNICEC/ajax_enum_text",
+    "https://minorityrights.org/country/ecuador/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:hedareb",
+   "name_english": "Hedareb",
+   "name_own_language": "Hedareb",
+   "also_known_as": [],
+   "language": "Bedawi (Beja), Tigre",
+   "religion_main": "Sunni Islam",
+   "history_short": "Beja (Beni-Amer) division of north-west Eritrea.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://us.embassyeritrea.org/?p=2422"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:beja"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

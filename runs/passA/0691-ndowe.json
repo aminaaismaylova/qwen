@@ -1,0 +1,28 @@
+{
+ "peoples": [
+  {
+   "id": "people:ndowe",
+   "name_english": "Ndowe",
+   "name_own_language": "Ndowe",
+   "also_known_as": [
+    "Combe"
+   ],
+   "language": "Ndowe, Spanish",
+   "religion_main": "Christianity",
+   "history_short": "Coastal mainland people of Equatorial Guinea.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://webarchive.archive.unhcr.org/20240418180418mp_/https://www.refworld.org/docid/4954ce2a2.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

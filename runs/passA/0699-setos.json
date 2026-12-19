@@ -1,0 +1,58 @@
+{
+ "peoples": [
+  {
+   "id": "people:setos",
+   "name_english": "Setos",
+   "name_own_language": "Setokõsõ",
+   "also_known_as": [
+    "Seto"
+   ],
+   "language": "Seto (South Estonian), Estonian",
+   "religion_main": "Orthodox Christianity",
+   "history_short": "Finnic people of Setomaa, south-east Estonia and Pechory district.",
+   "food_philosophy": "Orthodox fasting means little meat: mushrooms, fish and dairy.",
+   "meal_customs": "Sõir on every festive table.",
+   "festival_foods": [
+    "sõir"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://visitsetomaa.ee/en/cuisine",
+    "https://agri.ee/sites/default/files/documents/2022-05/kaitstud-t%C3%A4his-s%C3%B5ir-tootespetsifikaat.pdf",
+    "https://visitsouthestonia.com/en/tartu-2024/pop-up-cafe-days-seto-kostipaiv"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:soir",
+   "name_english": "Sõir",
+   "name_local": "Sõir",
+   "name_local_script": "Sõir",
+   "category": "fresh cheese",
+   "occasion": "festive",
+   "story": "Unaged curd cheese cooked with milk and eggs, often with caraway.",
+   "origin_claimed_by": [
+    "people:setos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://visitsetomaa.ee/en/cuisine",
+    "https://agri.ee/sites/default/files/documents/2022-05/kaitstud-t%C3%A4his-s%C3%B5ir-tootespetsifikaat.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:soir",
+   "people_id": "people:setos",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

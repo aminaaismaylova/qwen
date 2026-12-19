@@ -1,0 +1,81 @@
+{
+ "peoples": [
+  {
+   "id": "people:amazigh-siwi",
+   "name_english": "Siwi",
+   "name_own_language": "Isiwan",
+   "also_known_as": [
+    "Siwans"
+   ],
+   "language": "Siwi (Berber), Arabic",
+   "religion_main": "Sunni Islam",
+   "history_short": "Amazigh people of the Siwa oasis, Egypt; dates system listed by FAO (GIAHS).",
+   "food_philosophy": "Dates and olives in most dishes.",
+   "meal_customs": "Dates at iftar.",
+   "festival_foods": [
+    "Siyaha harvest festival"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.fondazioneslowfood.com/en/slow-food-presidia/siwa-oasis-dates/",
+    "https://www.fao.org/giahs/giahs-around-the-world/egypt-siwa-oasis-dates-system/en",
+    "https://www.egypttoday.com/Article/6/1155/The-Oases"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:amazigh"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tagilla",
+   "name_english": "Tagilla",
+   "name_local": "Tagilla",
+   "name_local_script": "Tagilla",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Flatbread with olive oil and dates.",
+   "origin_claimed_by": [
+    "people:amazigh-siwi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.fondazioneslowfood.com/en/slow-food-presidia/siwa-oasis-dates/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tarfant",
+   "name_english": "Tarfant",
+   "name_local": "Tarfant",
+   "name_local_script": "Tarfant",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Bread with olive oil and dates.",
+   "origin_claimed_by": [
+    "people:amazigh-siwi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.fondazioneslowfood.com/en/slow-food-presidia/siwa-oasis-dates/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tagilla",
+   "people_id": "people:amazigh-siwi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tarfant",
+   "people_id": "people:amazigh-siwi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

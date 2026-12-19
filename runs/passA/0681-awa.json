@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:awa",
+   "name_english": "Awá",
+   "name_own_language": "Awá",
+   "also_known_as": [
+    "Awa Kwaiker"
+   ],
+   "language": "Awapit, Spanish",
+   "religion_main": "Indigenous religion",
+   "history_short": "Forest people of Carchi, Esmeraldas and Imbabura (Ecuador) and Nariño (Colombia).",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://international.ipums.org/international-action/variables/ETHNICEC/ajax_enum_text",
+    "https://minorityrights.org/country/ecuador/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}
