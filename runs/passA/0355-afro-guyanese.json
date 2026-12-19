@@ -1,0 +1,129 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-guyanese",
+   "name_english": "Afro-Guyanese",
+   "name_own_language": "Afro-Guyanese",
+   "also_known_as": [],
+   "language": "English, Guyanese Creole",
+   "religion_main": "Christianity",
+   "history_short": "Guyanese of African descent, many in coastal villages founded by freed people after emancipation in 1838.",
+   "food_philosophy": "Village cooking of provisions, coconut, rice and fish.",
+   "meal_customs": "Emancipation Day (1 August) brings cook-up, metemgee and conkie to the National Park.",
+   "festival_foods": [
+    "cook-up rice and metemgee on Emancipation Day",
+    "black cake at Christmas"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://kaieteurnewsonline.com/2022/07/31/four-traditional-afro-guyanese-dishes/",
+    "https://www.stabroeknews.com/2023/07/30/sunday/tastes-like-home/ole-time-food/print/",
+    "https://guyanachronicle.com/2025/08/03/fest-day-in-buxton/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cook-up-rice",
+   "name_english": "Cook-up rice",
+   "name_local": "Cook-up",
+   "name_local_script": "",
+   "category": "rice",
+   "occasion": "weekends, Emancipation Day",
+   "story": "One-pot rice with peas, meat and coconut milk.",
+   "origin_claimed_by": [
+    "people:afro-guyanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://kaieteurnewsonline.com/2022/07/31/four-traditional-afro-guyanese-dishes/",
+    "https://www.stabroeknews.com/2023/07/30/sunday/tastes-like-home/ole-time-food/print/",
+    "https://guyanachronicle.com/2025/08/03/fest-day-in-buxton/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:metemgee",
+   "name_english": "Metemgee",
+   "name_local": "Metemgee",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "Emancipation Day",
+   "story": "Ground provisions and dumplings in coconut milk, with fried fish.",
+   "origin_claimed_by": [
+    "people:afro-guyanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://kaieteurnewsonline.com/2022/07/31/four-traditional-afro-guyanese-dishes/",
+    "https://www.stabroeknews.com/2023/07/30/sunday/tastes-like-home/ole-time-food/print/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:conkie",
+   "name_english": "Conkie",
+   "name_local": "Conkie",
+   "name_local_script": "",
+   "category": "sweet",
+   "occasion": "Independence, Emancipation",
+   "story": "Sweet cornmeal and coconut steamed in banana leaf.",
+   "origin_claimed_by": [
+    "people:afro-guyanese"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://kaieteurnewsonline.com/2022/07/31/four-traditional-afro-guyanese-dishes/",
+    "https://www.stabroeknews.com/2023/07/30/sunday/tastes-like-home/ole-time-food/print/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:black-cake",
+   "name_english": "Black cake",
+   "name_local": "Black cake",
+   "name_local_script": "",
+   "category": "cake",
+   "occasion": "Christmas, weddings",
+   "story": "Dark fruit cake with fruit soaked for weeks in rum and wine.",
+   "origin_claimed_by": [
+    "people:afro-guyanese"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.stabroeknews.com/2023/07/30/sunday/tastes-like-home/ole-time-food/print/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cook-up-rice",
+   "people_id": "people:afro-guyanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:metemgee",
+   "people_id": "people:afro-guyanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:conkie",
+   "people_id": "people:afro-guyanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:black-cake",
+   "people_id": "people:afro-guyanese",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

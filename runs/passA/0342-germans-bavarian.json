@@ -1,0 +1,186 @@
+{
+ "peoples": [
+  {
+   "id": "people:germans-bavarian",
+   "name_english": "Bavarians",
+   "name_own_language": "Bayern / Boarn",
+   "also_known_as": [],
+   "language": "Bavarian (Austro-Bavarian), German",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Old Bavaria in south-east Germany, speaking Austro-Bavarian dialects (Franconians and Swabians of Bavaria are separate traditions).",
+   "food_philosophy": "Hearty pork, dumplings and beer-garden food.",
+   "meal_customs": "Weißwurst is eaten before noon; beer gardens bring their own food.",
+   "festival_foods": [
+    "Oktoberfest roast chicken and pork knuckle"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bavarian_cuisine",
+    "https://www.muenchen.de/en/restaurants/bavarian-cuisine-these-dishes-have-tradition",
+    "https://www.thelocal.de/20241107/10-regional-dishes-you-have-to-try-while-visiting-bavaria"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:germans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:weisswurst",
+   "name_english": "Weißwurst",
+   "name_local": "Weißwurscht",
+   "name_local_script": "",
+   "category": "sausage",
+   "occasion": "late breakfast",
+   "story": "Boiled veal sausage with sweet mustard and pretzel, eaten before noon.",
+   "origin_claimed_by": [
+    "people:germans-bavarian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bavarian_cuisine",
+    "https://www.muenchen.de/en/restaurants/bavarian-cuisine-these-dishes-have-tradition",
+    "https://www.thelocal.de/20241107/10-regional-dishes-you-have-to-try-while-visiting-bavaria"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:schweinshaxe",
+   "name_english": "Pork knuckle",
+   "name_local": "Schweinshaxe",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "beer garden, festive",
+   "story": "Roast pork knuckle with crackling skin, served with dumplings.",
+   "origin_claimed_by": [
+    "people:germans-bavarian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bavarian_cuisine",
+    "https://www.muenchen.de/en/restaurants/bavarian-cuisine-these-dishes-have-tradition",
+    "https://www.thelocal.de/20241107/10-regional-dishes-you-have-to-try-while-visiting-bavaria"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:obatzda",
+   "name_english": "Obatzda",
+   "name_local": "Obatzda",
+   "name_local_script": "",
+   "category": "spread",
+   "occasion": "beer garden",
+   "story": "Camembert spread with butter, onion and paprika.",
+   "origin_claimed_by": [
+    "people:germans-bavarian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bavarian_cuisine",
+    "https://www.muenchen.de/en/restaurants/bavarian-cuisine-these-dishes-have-tradition",
+    "https://www.thelocal.de/20241107/10-regional-dishes-you-have-to-try-while-visiting-bavaria"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:brezn",
+   "name_english": "Bavarian pretzel",
+   "name_local": "Brezn",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Lye-dipped soft pretzel.",
+   "origin_claimed_by": [
+    "people:germans-bavarian",
+    "people:germans-swabian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bavarian_cuisine",
+    "https://www.muenchen.de/en/restaurants/bavarian-cuisine-these-dishes-have-tradition",
+    "https://www.thelocal.de/20241107/10-regional-dishes-you-have-to-try-while-visiting-bavaria"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:knoedel",
+   "name_english": "Dumplings",
+   "name_local": "Knödel",
+   "name_local_script": "",
+   "category": "side",
+   "occasion": "Sundays",
+   "story": "Bread (Semmelknödel) or potato dumplings.",
+   "origin_claimed_by": [
+    "people:germans-bavarian",
+    "country:AT",
+    "country:CZ"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bavarian_cuisine",
+    "https://www.muenchen.de/en/restaurants/bavarian-cuisine-these-dishes-have-tradition",
+    "https://www.thelocal.de/20241107/10-regional-dishes-you-have-to-try-while-visiting-bavaria"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:leberkaese",
+   "name_english": "Leberkäse",
+   "name_local": "Leberkas",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "snack",
+   "story": "Baked meatloaf of finely ground pork and beef, sliced in a roll.",
+   "origin_claimed_by": [
+    "people:germans-bavarian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bavarian_cuisine",
+    "https://www.muenchen.de/en/restaurants/bavarian-cuisine-these-dishes-have-tradition",
+    "https://www.thelocal.de/20241107/10-regional-dishes-you-have-to-try-while-visiting-bavaria"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:weisswurst",
+   "people_id": "people:germans-bavarian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:schweinshaxe",
+   "people_id": "people:germans-bavarian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:obatzda",
+   "people_id": "people:germans-bavarian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:brezn",
+   "people_id": "people:germans-bavarian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:knoedel",
+   "people_id": "people:germans-bavarian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:leberkaese",
+   "people_id": "people:germans-bavarian",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

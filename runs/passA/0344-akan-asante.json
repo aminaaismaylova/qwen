@@ -1,0 +1,134 @@
+{
+ "peoples": [
+  {
+   "id": "people:akan-asante",
+   "name_english": "Asante",
+   "name_own_language": "Asantefoɔ",
+   "also_known_as": [
+    "Ashanti"
+   ],
+   "language": "Twi (Asante), English",
+   "religion_main": "Christianity, Akan traditional religion",
+   "history_short": "Akan people of the Ashanti Region of Ghana, heirs of the Asante kingdom with its Golden Stool.",
+   "food_philosophy": "Pounded fufu with light, palm-nut and groundnut soups; yam and plantain.",
+   "meal_customs": "Food and drink are offered to ancestors at Adae and the yam festival.",
+   "festival_foods": [
+    "new yam at the Asante yam festival"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Culture_of_the_Ashanti_Empire",
+    "https://en.wikipedia.org/wiki/Fufu",
+    "https://en.wikipedia.org/wiki/Ghanaian_cuisine",
+    "https://dice.missouri.edu/assets/docs/niger-congo/Ashanti.pdf",
+    "https://en.wikipedia.org/wiki/Yam_ceremony"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:akan"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:fufu",
+   "name_english": "Fufu",
+   "name_local": "Fufuo",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Boiled cassava, plantain or yam pounded smooth, eaten with soup.",
+   "origin_claimed_by": [
+    "people:akan",
+    "country:GH"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fufu",
+    "https://en.wikipedia.org/wiki/Ghanaian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:light-soup",
+   "name_english": "Light soup",
+   "name_local": "Nkrakra",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "daily",
+   "story": "Thin soup of tomato, onion and garden eggs with meat or fish.",
+   "origin_claimed_by": [
+    "people:akan"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fufu",
+    "https://en.wikipedia.org/wiki/Ghanaian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ampesi",
+   "name_english": "Ampesi",
+   "name_local": "Ampesi",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Boiled yam, plantain or cocoyam eaten with kontomire stew.",
+   "origin_claimed_by": [
+    "people:akan"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ghanaian_cuisine",
+    "https://dice.missouri.edu/assets/docs/niger-congo/Ashanti.pdf"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kontomire-stew",
+   "name_english": "Cocoyam leaf stew",
+   "name_local": "Kontomire",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Cocoyam leaves cooked with palm oil, often with egusi and fish.",
+   "origin_claimed_by": [
+    "people:akan"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ghanaian_cuisine",
+    "https://dice.missouri.edu/assets/docs/niger-congo/Ashanti.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:fufu",
+   "people_id": "people:akan-asante",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:light-soup",
+   "people_id": "people:akan-asante",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ampesi",
+   "people_id": "people:akan-asante",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kontomire-stew",
+   "people_id": "people:akan-asante",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

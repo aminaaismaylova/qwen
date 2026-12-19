@@ -1,0 +1,45 @@
+{
+ "peoples": [
+  {
+   "id": "people:akan-akyem",
+   "name_english": "Akyem",
+   "name_own_language": "Akyemfoɔ",
+   "also_known_as": [
+    "Akim"
+   ],
+   "language": "Twi (Akyem), English",
+   "religion_main": "Christianity, Akan traditional religion",
+   "history_short": "Akan people of the Eastern Region of Ghana (Akyem Abuakwa, Kotoku, Bosome).",
+   "food_philosophy": "Yam and cocoa country; Ohum opens the new-yam season.",
+   "meal_customs": "",
+   "festival_foods": [
+    "yam dishes shared at the Ohum festival"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ohum_Festival",
+    "https://ghanaiantimes.com.gh/ohum-the-pride-of-the-east/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:akan"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:fufu",
+   "people_id": "people:akan-akyem",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:oto",
+   "people_id": "people:akan-akyem",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

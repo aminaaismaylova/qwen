@@ -1,0 +1,66 @@
+{
+ "peoples": [
+  {
+   "id": "people:akan-nzema",
+   "name_english": "Nzema",
+   "name_own_language": "Nzema",
+   "also_known_as": [
+    "Nzima",
+    "Apollonians"
+   ],
+   "language": "Nzema, English",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Akan-related people of Ghana's far south-west coast and neighbouring Côte d'Ivoire.",
+   "food_philosophy": "Kundum harvest food is cooked by women on the sacred Kundum fire.",
+   "meal_customs": "",
+   "festival_foods": [
+    "palm nut soup and fufu at Kundum"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kundum_Festival",
+    "https://visitghana.com/kundum/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:akan"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:palm-nut-soup",
+   "name_english": "Palm nut soup",
+   "name_local": "Abenkwan",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "festivals, Sundays",
+   "story": "Soup of palm-nut cream with meat or fish, eaten with fufu.",
+   "origin_claimed_by": [
+    "people:akan",
+    "country:GH"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kundum_Festival",
+    "https://visitghana.com/kundum/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:fufu",
+   "people_id": "people:akan-nzema",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:palm-nut-soup",
+   "people_id": "people:akan-nzema",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

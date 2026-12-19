@@ -1,0 +1,39 @@
+{
+ "peoples": [
+  {
+   "id": "people:akan-bono",
+   "name_english": "Bono",
+   "name_own_language": "Bonofoɔ",
+   "also_known_as": [
+    "Brong"
+   ],
+   "language": "Bono (Akan), English",
+   "religion_main": "Christianity, Akan traditional religion",
+   "history_short": "Akan people of the Bono and Bono East regions of Ghana (Techiman), heirs of the old Bono kingdom.",
+   "food_philosophy": "Farming of yam and maize; families host guests lavishly at the Apoo festival.",
+   "meal_customs": "",
+   "festival_foods": [
+    "feasting of guests at Apoo"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apoo_festival",
+    "https://visitghana.com/apoo-festival/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:akan"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:fufu",
+   "people_id": "people:akan-bono",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,45 @@
+{
+ "peoples": [
+  {
+   "id": "people:akan-akuapem",
+   "name_english": "Akuapem",
+   "name_own_language": "Akuapemfoɔ",
+   "also_known_as": [
+    "Akwapim"
+   ],
+   "language": "Twi (Akuapem), English",
+   "religion_main": "Christianity, Akan traditional religion",
+   "history_short": "Akan people of the Akuapem ridge north of Accra (Akropong).",
+   "food_philosophy": "At Odwira, eating new yam is forbidden until it is ritually released.",
+   "meal_customs": "",
+   "festival_foods": [
+    "mashed yam (white and with palm oil) carried to the ancestors at Odwira"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Odwira_festival",
+    "https://ghanaweb.com/GhanaHomePage/NewsArchive/People-Places-The-story-behind-the-Odwira-of-the-Akuapem-people-and-the-yam-festival-1863548"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:akan"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:oto",
+   "people_id": "people:akan-akuapem",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fufu",
+   "people_id": "people:akan-akuapem",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,131 @@
+{
+ "peoples": [
+  {
+   "id": "people:greeks-epirote",
+   "name_english": "Epirotes",
+   "name_own_language": "Ηπειρώτες Ipirótes",
+   "also_known_as": [],
+   "language": "Greek (Epirote dialect)",
+   "religion_main": "Christianity (Greek Orthodox)",
+   "history_short": "Greeks of mountainous Epirus in north-west Greece (Ioannina, Zagori), with a pastoral past.",
+   "food_philosophy": "Shepherd's food: butter, cheeses and countless pies.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Epirotic_cuisine",
+    "https://www.visitgreece.gr/en/experiences/nature/gastronomy/the-epirus-cuisine",
+    "https://www.greekgastronomyguide.gr/en/12-paradosiaka-fagita-tou-zagoriou/",
+    "https://neoskosmos.com/en/2014/06/10/life/food-drink/food-of-epirus/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:greeks"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:epirote-pites",
+   "name_english": "Epirote pies",
+   "name_local": "Ηπειρώτικες πίτες",
+   "name_local_script": "Ηπειρώτικες πίτες",
+   "category": "pie",
+   "occasion": "daily, feasts",
+   "story": "Hand-rolled filo pies of cheese, greens, chicken (kotopita) or meat.",
+   "origin_claimed_by": [
+    "people:greeks-epirote"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Epirotic_cuisine",
+    "https://www.visitgreece.gr/en/experiences/nature/gastronomy/the-epirus-cuisine",
+    "https://www.greekgastronomyguide.gr/en/12-paradosiaka-fagita-tou-zagoriou/",
+    "https://neoskosmos.com/en/2014/06/10/life/food-drink/food-of-epirus/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hilopites",
+   "name_english": "Hilopites",
+   "name_local": "Χυλοπίτες",
+   "name_local_script": "Χυλοπίτες",
+   "category": "pasta",
+   "occasion": "everyday",
+   "story": "Egg pasta squares cooked in chicken broth or with butter and cheese.",
+   "origin_claimed_by": [
+    "people:greeks-epirote",
+    "people:greeks"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://neoskosmos.com/en/2014/06/10/life/food-drink/food-of-epirus/",
+    "https://en.wikipedia.org/wiki/Epirotic_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:trahanas",
+   "name_english": "Trahanas",
+   "name_local": "Τραχανάς",
+   "name_local_script": "Τραχανάς",
+   "category": "staple",
+   "occasion": "winter",
+   "story": "Dried grain and milk crumbs cooked as porridge or soup.",
+   "origin_claimed_by": [
+    "people:greeks",
+    "country:TR"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Epirotic_cuisine",
+    "https://neoskosmos.com/en/2014/06/10/life/food-drink/food-of-epirus/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kasiata",
+   "name_english": "Kasiata",
+   "name_local": "Κασιάτα",
+   "name_local_script": "Κασιάτα",
+   "category": "pie",
+   "occasion": "festive",
+   "story": "Cheese pie of Epirus.",
+   "origin_claimed_by": [
+    "people:greeks-epirote"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Epirotic_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:epirote-pites",
+   "people_id": "people:greeks-epirote",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hilopites",
+   "people_id": "people:greeks-epirote",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:trahanas",
+   "people_id": "people:greeks-epirote",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kasiata",
+   "people_id": "people:greeks-epirote",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

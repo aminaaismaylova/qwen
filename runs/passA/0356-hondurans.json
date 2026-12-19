@@ -1,0 +1,132 @@
+{
+ "peoples": [
+  {
+   "id": "people:hondurans",
+   "name_english": "Hondurans",
+   "name_own_language": "Hondureños / Catrachos",
+   "also_known_as": [],
+   "language": "Spanish",
+   "religion_main": "Christianity (Catholic, Evangelical)",
+   "history_short": "Mestizo majority of Honduras.",
+   "food_philosophy": "Beans, tortillas, plantain and coconut on the Caribbean side.",
+   "meal_customs": "",
+   "festival_foods": [
+    "nacatamales at Christmas",
+    "rompopo"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Honduran_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-honduras",
+    "https://www.chefspencil.com/popular-foods-honduras/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:baleada",
+   "name_english": "Baleada",
+   "name_local": "Baleada",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "any time",
+   "story": "Thick flour tortilla folded over refried beans, cheese and cream.",
+   "origin_claimed_by": [
+    "people:hondurans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Honduran_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-honduras",
+    "https://www.chefspencil.com/popular-foods-honduras/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sopa-de-caracol",
+   "name_english": "Conch soup",
+   "name_local": "Sopa de caracol",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "coast",
+   "story": "Conch cooked in coconut milk with yuca and green banana.",
+   "origin_claimed_by": [
+    "people:hondurans",
+    "people:garifuna"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Honduran_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-honduras",
+    "https://www.chefspencil.com/popular-foods-honduras/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tapado-olanchano",
+   "name_english": "Olancho tapado",
+   "name_local": "Tapado olanchano",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "weekends",
+   "story": "Meat soup of pork, chorizo and dried beef with roots.",
+   "origin_claimed_by": [
+    "people:hondurans"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Honduran_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:nacatamal",
+   "name_english": "Nacatamal",
+   "name_local": "Nacatamal",
+   "name_local_script": "",
+   "category": "wrapped",
+   "occasion": "Christmas, Sundays, weddings",
+   "story": "Large corn-dough tamal with pork, rice and vegetables in banana leaf.",
+   "origin_claimed_by": [
+    "people:hondurans",
+    "country:NI"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Honduran_cuisine",
+    "https://www.chefspencil.com/popular-foods-honduras/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:baleada",
+   "people_id": "people:hondurans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sopa-de-caracol",
+   "people_id": "people:hondurans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tapado-olanchano",
+   "people_id": "people:hondurans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:nacatamal",
+   "people_id": "people:hondurans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

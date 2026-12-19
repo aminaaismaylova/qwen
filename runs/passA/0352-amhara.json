@@ -1,0 +1,121 @@
+{
+ "peoples": [
+  {
+   "id": "people:amhara",
+   "name_english": "Amhara",
+   "name_own_language": "አማራ Āmara",
+   "also_known_as": [],
+   "language": "Amharic",
+   "religion_main": "Christianity (Ethiopian Orthodox)",
+   "history_short": "Semitic-speaking people of the north-central Ethiopian highlands, long central to the Ethiopian state.",
+   "food_philosophy": "Spiced stews (wot) on injera; Orthodox fasts (about 180 days for laypeople) make plant-based food central.",
+   "meal_customs": "Food is eaten by hand from a shared injera platter; feeding a guest by hand (gursha) shows affection.",
+   "festival_foods": [
+    "doro wot after the fasts of Genna (Christmas) and Fasika (Easter)",
+    "tej"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethiopian_cuisine",
+    "https://www.npr.org/transcripts/373834051",
+    "https://www.saveur.com/meat-feast-ethiopian-easter/",
+    "https://www.tpr.org/2015-01-01/a-40-day-vegan-fast-then-at-last-a-january-christmas-feast"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:doro-wot",
+   "name_english": "Doro wot",
+   "name_local": "Doro wät",
+   "name_local_script": "ዶሮ ወጥ",
+   "category": "stew",
+   "occasion": "Genna, Fasika, guests",
+   "story": "Chicken stew in berbere and spiced butter with hard-boiled eggs.",
+   "origin_claimed_by": [
+    "people:amhara",
+    "country:ET"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethiopian_cuisine",
+    "https://www.npr.org/transcripts/373834051",
+    "https://www.saveur.com/meat-feast-ethiopian-easter/",
+    "https://www.tpr.org/2015-01-01/a-40-day-vegan-fast-then-at-last-a-january-christmas-feast"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kitfo",
+   "name_english": "Kitfo",
+   "name_local": "Kitfo",
+   "name_local_script": "ክትፎ",
+   "category": "main",
+   "occasion": "festive",
+   "story": "Raw minced beef with mitmita and spiced butter.",
+   "origin_claimed_by": [
+    "country:ET"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethiopian_cuisine",
+    "https://www.npr.org/transcripts/373834051"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tej",
+   "name_english": "Tej",
+   "name_local": "Täj",
+   "name_local_script": "ጠጅ",
+   "category": "drink",
+   "occasion": "feasts",
+   "story": "Honey wine flavoured with gesho leaves.",
+   "origin_claimed_by": [
+    "people:amhara",
+    "country:ET"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethiopian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:injera",
+   "people_id": "people:amhara",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:doro-wot",
+   "people_id": "people:amhara",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kitfo",
+   "people_id": "people:amhara",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tej",
+   "people_id": "people:amhara",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:shiro",
+   "people_id": "people:amhara",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,159 @@
+{
+ "peoples": [
+  {
+   "id": "people:germans-swabian",
+   "name_english": "Swabians",
+   "name_own_language": "Schwaben",
+   "also_known_as": [],
+   "language": "Swabian (Alemannic), German",
+   "religion_main": "Christianity (Protestant, Catholic)",
+   "history_short": "Alemannic-speaking people of Württemberg and Bavarian Swabia in south-west Germany.",
+   "food_philosophy": "Thrifty, saucy dishes built on spätzle, dumplings and lentils.",
+   "meal_customs": "",
+   "festival_foods": [
+    "Maultaschen on Good Friday"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Swabian_cuisine",
+    "https://www.stuttgart-tourist.de/en/eat-and-drink/from-spaetzle-to-maultaschen",
+    "https://en.wikipedia.org/wiki/Linsen_mit_Sp%C3%A4tzle",
+    "https://www.visit-bw.com/en/tips-and-stories/places-of-enjoyment-in-southwest-germany"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:germans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:maultaschen",
+   "name_english": "Maultaschen",
+   "name_local": "Maultasche",
+   "name_local_script": "",
+   "category": "dumpling",
+   "occasion": "Good Friday, everyday",
+   "story": "Pasta pockets filled with meat and spinach, in broth or fried.",
+   "origin_claimed_by": [
+    "people:germans-swabian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Swabian_cuisine",
+    "https://www.stuttgart-tourist.de/en/eat-and-drink/from-spaetzle-to-maultaschen"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kaesespaetzle",
+   "name_english": "Cheese spätzle",
+   "name_local": "Kässpätzle",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Spätzle layered with cheese and fried onions.",
+   "origin_claimed_by": [
+    "people:germans-swabian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Swabian_cuisine",
+    "https://www.stuttgart-tourist.de/en/eat-and-drink/from-spaetzle-to-maultaschen"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:linsen-mit-spaetzle",
+   "name_english": "Lentils with spätzle",
+   "name_local": "Linsa mit Spätzla",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Lentils in vinegar broth with spätzle and sausages; once a poor man's meal.",
+   "origin_claimed_by": [
+    "people:germans-swabian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Linsen_mit_Sp%C3%A4tzle",
+    "https://en.wikipedia.org/wiki/Swabian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:zwiebelrostbraten",
+   "name_english": "Onion roast beef",
+   "name_local": "Zwiebelrostbraten",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "Sundays",
+   "story": "Beef steak with dark onion sauce and fried onions.",
+   "origin_claimed_by": [
+    "people:germans-swabian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.visit-bw.com/en/tips-and-stories/places-of-enjoyment-in-southwest-germany",
+    "https://en.wikipedia.org/wiki/Swabian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:schupfnudeln",
+   "name_english": "Schupfnudeln",
+   "name_local": "Schupfnudla",
+   "name_local_script": "",
+   "category": "side",
+   "occasion": "everyday",
+   "story": "Finger-shaped potato and flour noodles.",
+   "origin_claimed_by": [
+    "people:germans-swabian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Swabian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:spaetzle",
+   "people_id": "people:germans-swabian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:maultaschen",
+   "people_id": "people:germans-swabian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kaesespaetzle",
+   "people_id": "people:germans-swabian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:linsen-mit-spaetzle",
+   "people_id": "people:germans-swabian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zwiebelrostbraten",
+   "people_id": "people:germans-swabian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:schupfnudeln",
+   "people_id": "people:germans-swabian",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

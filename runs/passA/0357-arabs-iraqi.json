@@ -1,0 +1,124 @@
+{
+ "peoples": [
+  {
+   "id": "people:arabs-iraqi",
+   "name_english": "Iraqi Arabs",
+   "name_own_language": "عراقيون ʿIrāqiyyūn",
+   "also_known_as": [
+    "Arabs of Iraq"
+   ],
+   "language": "Mesopotamian Arabic",
+   "religion_main": "Islam (Shia and Sunni)",
+   "history_short": "Arabic-speaking majority of Iraq, from Mosul to Basra, including marsh and tribal communities.",
+   "food_philosophy": "Mesopotamian heritage of river fish, rice, dates, stuffed vegetables and slow soups.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iraqi_cuisine",
+    "https://theculturetrip.com/asia/iraq/articles/10-traditional-iraqi-dishes-you-need-to-try",
+    "https://www.chefspencil.com/most-popular-iraqi-foods/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:arabs"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:masgouf",
+   "name_english": "Masgouf",
+   "name_local": "Masgūf",
+   "name_local_script": "مسگوف",
+   "category": "fish",
+   "occasion": "national dish",
+   "story": "Carp split open and roasted upright beside an open fire.",
+   "origin_claimed_by": [
+    "people:arabs-iraqi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iraqi_cuisine",
+    "https://theculturetrip.com/asia/iraq/articles/10-traditional-iraqi-dishes-you-need-to-try",
+    "https://www.chefspencil.com/most-popular-iraqi-foods/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tashreeb",
+   "name_english": "Tashreeb",
+   "name_local": "Tashrīb",
+   "name_local_script": "تشريب",
+   "category": "soup",
+   "occasion": "winter",
+   "story": "Bread soaked in meat broth topped with lamb or chicken.",
+   "origin_claimed_by": [
+    "people:arabs-iraqi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iraqi_cuisine",
+    "https://theculturetrip.com/asia/iraq/articles/10-traditional-iraqi-dishes-you-need-to-try",
+    "https://www.chefspencil.com/most-popular-iraqi-foods/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kleicha",
+   "name_english": "Kleicha",
+   "name_local": "Klēcha",
+   "name_local_script": "كليچة",
+   "category": "pastry",
+   "occasion": "Eid",
+   "story": "Date- or nut-filled cookies.",
+   "origin_claimed_by": [
+    "people:arabs-iraqi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iraqi_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:masgouf",
+   "people_id": "people:arabs-iraqi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dolma",
+   "people_id": "people:arabs-iraqi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kibbeh",
+   "people_id": "people:arabs-iraqi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tashreeb",
+   "people_id": "people:arabs-iraqi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pacha",
+   "people_id": "people:arabs-iraqi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kleicha",
+   "people_id": "people:arabs-iraqi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

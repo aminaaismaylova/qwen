@@ -1,0 +1,159 @@
+{
+ "peoples": [
+  {
+   "id": "people:odias",
+   "name_english": "Odias",
+   "name_own_language": "ଓଡ଼ିଆ Oṛiā",
+   "also_known_as": [
+    "Oriyas"
+   ],
+   "language": "Odia",
+   "religion_main": "Hinduism",
+   "history_short": "Odia-speaking people of Odisha on India's east coast, whose food culture centres on the Jagannath Temple of Puri.",
+   "food_philosophy": "Rice, lentils, vegetables and fish with little oil; the temple kitchen's mahaprasad sets the standard.",
+   "meal_customs": "",
+   "festival_foods": [
+    "mahaprasad at the Jagannath Temple",
+    "rasagola at Niladri Bije"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Odisha",
+    "https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri",
+    "https://apps.odishatourism.gov.in/the-taste-of-odisha"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pakhala",
+   "name_english": "Pakhala",
+   "name_local": "Pakhāḷa",
+   "name_local_script": "ପଖାଳ",
+   "category": "rice",
+   "occasion": "summer",
+   "story": "Cooked rice fermented in water overnight, eaten with fried vegetables or fish.",
+   "origin_claimed_by": [
+    "people:odias"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Odisha",
+    "https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri",
+    "https://apps.odishatourism.gov.in/the-taste-of-odisha"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dalma",
+   "name_english": "Dalma",
+   "name_local": "Dālmā",
+   "name_local_script": "ଡାଲମା",
+   "category": "lentils",
+   "occasion": "daily",
+   "story": "Lentils cooked with vegetables.",
+   "origin_claimed_by": [
+    "people:odias"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Odisha",
+    "https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri",
+    "https://apps.odishatourism.gov.in/the-taste-of-odisha"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chhena-poda",
+   "name_english": "Chhena poda",
+   "name_local": "Chhena poḍa",
+   "name_local_script": "ଛେନାପୋଡ଼",
+   "category": "sweet",
+   "occasion": "everyday",
+   "story": "Baked sweet cheese ('burnt cheese').",
+   "origin_claimed_by": [
+    "people:odias"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Odisha",
+    "https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri",
+    "https://apps.odishatourism.gov.in/the-taste-of-odisha"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rasagola",
+   "name_english": "Rasagola",
+   "name_local": "Rasagola",
+   "name_local_script": "ରସଗୋଲା",
+   "category": "sweet",
+   "occasion": "Niladri Bije, everyday",
+   "story": "Cheese balls in syrup; Odisha and West Bengal each hold a GI tag for their version.",
+   "origin_claimed_by": [
+    "people:odias",
+    "people:bengalis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Odisha",
+    "https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mahaprasad",
+   "name_english": "Mahaprasad",
+   "name_local": "Mahāprasāda",
+   "name_local_script": "ମହାପ୍ରସାଦ",
+   "category": "temple food",
+   "occasion": "daily offering",
+   "story": "The Jagannath Temple's offering of dozens of dishes cooked in earthen pots over wood fire.",
+   "origin_claimed_by": [
+    "people:odias"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Odisha",
+    "https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pakhala",
+   "people_id": "people:odias",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dalma",
+   "people_id": "people:odias",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chhena-poda",
+   "people_id": "people:odias",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rasagola",
+   "people_id": "people:odias",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mahaprasad",
+   "people_id": "people:odias",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

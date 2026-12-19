@@ -105,3 +105,4 @@ umbrella (needs_split) entries last. Queue is capped: newly found peoples go to 
 - Mayotte: Mahorais card uses "Mayotte (French department; claimed by Comoros)".
 - Megrelians and Svans: children of people:georgians, with the note "most identify as Georgian, some as a distinct people".
 | A17 | Barundi, Istrians, Slavonians, Zagorci, Moravians, Dominicans (Dominica), Tigrinya, Estonians, iTaukei, Normans, Burgundians, Lyonnais, Antillean Creoles, Réunionese, Mahorais, Kakhetians, Imeretians, Megrelians, Svans, Gurians | 170 | 0 | 0% | Barundi replaces hutu/tutsi (user decision); Mayotte note per decision |
+| A18 | Adjarians, Bavarians, Swabians, Asante, Fante, Akyem, Akuapem, Bono, Nzema, Cretans, Epirotes, Amhara, Afro-Grenadians, Balanta, Afro-Guyanese, Hondurans, Iraqi Arabs, Rajasthanis, Assamese, Odias | 164 | 0 | 0% | thin: Balanta (no dishes), Akyem, Akuapem, Bono, Nzema (festival links only) |

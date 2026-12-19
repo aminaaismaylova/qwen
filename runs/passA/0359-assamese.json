@@ -1,0 +1,159 @@
+{
+ "peoples": [
+  {
+   "id": "people:assamese",
+   "name_english": "Assamese",
+   "name_own_language": "অসমীয়া Ôxômiya",
+   "also_known_as": [],
+   "language": "Assamese",
+   "religion_main": "Hinduism, Islam",
+   "history_short": "Assamese-speaking people of the Brahmaputra valley in north-east India.",
+   "food_philosophy": "Meals open with alkaline khar and end with sour fish tenga; rice in many forms.",
+   "meal_customs": "",
+   "festival_foods": [
+    "pitha and jolpan at Bihu",
+    "duck curry at Bihu"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Assamese_cuisine",
+    "https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati",
+    "https://assamtourism.gov.in/cuisine.php",
+    "https://www.outlookindia.com/traveller/cuisine/10-assamese-dishes-try-die/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:khar",
+   "name_english": "Khar",
+   "name_local": "Khar",
+   "name_local_script": "খাৰ",
+   "category": "starter",
+   "occasion": "daily",
+   "story": "Dish cooked with alkaline water filtered from burnt banana peel ash.",
+   "origin_claimed_by": [
+    "people:assamese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Assamese_cuisine",
+    "https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati",
+    "https://assamtourism.gov.in/cuisine.php",
+    "https://www.outlookindia.com/traveller/cuisine/10-assamese-dishes-try-die/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:masor-tenga",
+   "name_english": "Sour fish curry",
+   "name_local": "Masor tenga",
+   "name_local_script": "মাছৰ টেঙা",
+   "category": "fish",
+   "occasion": "daily",
+   "story": "Light sour fish curry with tomato, elephant apple or lemon.",
+   "origin_claimed_by": [
+    "people:assamese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Assamese_cuisine",
+    "https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati",
+    "https://assamtourism.gov.in/cuisine.php",
+    "https://www.outlookindia.com/traveller/cuisine/10-assamese-dishes-try-die/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pitha-assamese",
+   "name_english": "Pitha",
+   "name_local": "Pitha",
+   "name_local_script": "পিঠা",
+   "category": "sweet",
+   "occasion": "Bihu",
+   "story": "Rice cakes filled with sesame, jaggery or coconut.",
+   "origin_claimed_by": [
+    "people:assamese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati",
+    "https://assamtourism.gov.in/cuisine.php",
+    "https://www.outlookindia.com/traveller/cuisine/10-assamese-dishes-try-die/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:jolpan",
+   "name_english": "Jolpan",
+   "name_local": "Jolpan",
+   "name_local_script": "জলপান",
+   "category": "breakfast",
+   "occasion": "Bihu, breakfast",
+   "story": "Flattened, puffed or roasted rice with curd and jaggery.",
+   "origin_claimed_by": [
+    "people:assamese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati",
+    "https://assamtourism.gov.in/cuisine.php"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:duck-curry-assamese",
+   "name_english": "Duck curry",
+   "name_local": "Haahor mangxo",
+   "name_local_script": "হাঁহৰ মাংস",
+   "category": "main",
+   "occasion": "Bihu, festive",
+   "story": "Duck cooked with ash gourd or lentils and spices.",
+   "origin_claimed_by": [
+    "people:assamese"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati",
+    "https://assamtourism.gov.in/cuisine.php"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:khar",
+   "people_id": "people:assamese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:masor-tenga",
+   "people_id": "people:assamese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pitha-assamese",
+   "people_id": "people:assamese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:jolpan",
+   "people_id": "people:assamese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:duck-curry-assamese",
+   "people_id": "people:assamese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

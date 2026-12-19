@@ -1,0 +1,159 @@
+{
+ "peoples": [
+  {
+   "id": "people:georgians-adjarian",
+   "name_english": "Adjarians",
+   "name_own_language": "აჭარლები Ach'arlebi",
+   "also_known_as": [
+    "Ajarians"
+   ],
+   "language": "Georgian (Adjarian dialect)",
+   "religion_main": "Christianity (Georgian Orthodox), Islam (Sunni)",
+   "history_short": "Georgians of Adjara on the Black Sea (Batumi); part of the community is Muslim, from the Ottoman period.",
+   "food_philosophy": "Dairy-rich cooking of butter, fresh curd and cheese, plus Black Sea fish.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://georgia.travel/en/ajarian-dishes",
+    "https://www.inyourpocket.com/georgia/batumi/articles/Ajarian-Food",
+    "https://advantour.com/georgia/adjara/culture/cuisine.htm",
+    "https://en.wikipedia.org/wiki/Georgian_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:georgians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:adjaruli-khachapuri",
+   "name_english": "Adjarian khachapuri",
+   "name_local": "Acharuli khachapuri",
+   "name_local_script": "აჭარული ხაჭაპური",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Boat-shaped cheese bread topped with butter and a raw egg yolk.",
+   "origin_claimed_by": [
+    "people:georgians-adjarian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://georgia.travel/en/ajarian-dishes",
+    "https://www.inyourpocket.com/georgia/batumi/articles/Ajarian-Food",
+    "https://advantour.com/georgia/adjara/culture/cuisine.htm",
+    "https://en.wikipedia.org/wiki/Georgian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:borano",
+   "name_english": "Borano",
+   "name_local": "Borano",
+   "name_local_script": "ბორანო",
+   "category": "dish",
+   "occasion": "everyday",
+   "story": "Melted cheese in boiled butter, sometimes with corn flour.",
+   "origin_claimed_by": [
+    "people:georgians-adjarian"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://georgia.travel/en/ajarian-dishes",
+    "https://www.inyourpocket.com/georgia/batumi/articles/Ajarian-Food",
+    "https://advantour.com/georgia/adjara/culture/cuisine.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sinori",
+   "name_english": "Sinori",
+   "name_local": "Sinori",
+   "name_local_script": "სინორი",
+   "category": "pastry",
+   "occasion": "festive",
+   "story": "Rolled thin dough with nadughi curd and butter.",
+   "origin_claimed_by": [
+    "people:georgians-adjarian"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://georgia.travel/en/ajarian-dishes",
+    "https://www.inyourpocket.com/georgia/batumi/articles/Ajarian-Food",
+    "https://advantour.com/georgia/adjara/culture/cuisine.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:achma",
+   "name_english": "Achma",
+   "name_local": "Achma",
+   "name_local_script": "აჩმა",
+   "category": "pastry",
+   "occasion": "festive",
+   "story": "Layered boiled dough with cheese, like a cheese lasagne.",
+   "origin_claimed_by": [
+    "people:georgians-adjarian",
+    "people:georgians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://georgia.travel/en/ajarian-dishes",
+    "https://www.inyourpocket.com/georgia/batumi/articles/Ajarian-Food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chirbuli",
+   "name_english": "Chirbuli",
+   "name_local": "Chirbuli",
+   "name_local_script": "ჩირბული",
+   "category": "breakfast",
+   "occasion": "breakfast",
+   "story": "Eggs cooked with walnuts and tomato.",
+   "origin_claimed_by": [
+    "people:georgians-adjarian"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://georgia.travel/en/ajarian-dishes",
+    "https://www.inyourpocket.com/georgia/batumi/articles/Ajarian-Food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:adjaruli-khachapuri",
+   "people_id": "people:georgians-adjarian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:borano",
+   "people_id": "people:georgians-adjarian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sinori",
+   "people_id": "people:georgians-adjarian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:achma",
+   "people_id": "people:georgians-adjarian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chirbuli",
+   "people_id": "people:georgians-adjarian",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,107 @@
+{
+ "peoples": [
+  {
+   "id": "people:akan-fante",
+   "name_english": "Fante",
+   "name_own_language": "Mfantsefo",
+   "also_known_as": [
+    "Fanti"
+   ],
+   "language": "Fante (Akan), English",
+   "religion_main": "Christianity, Akan traditional religion",
+   "history_short": "Coastal Akan people of Ghana's Central and Western regions (Cape Coast, Elmina).",
+   "food_philosophy": "Fishing coast: kenkey with fried fish and pepper, palm-oil fish stews.",
+   "meal_customs": "Food is first offered to the ancestors at Fetu Afahye.",
+   "festival_foods": [
+    "kenkey, fante-fante stew and mashed yam (oto) at Oguaa Fetu Afahye"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://gna.org.gh/2023/09/celebrating-oguaa-fetu-afahye-with-sumptuous-fanti-delicacies/",
+    "https://www.graphic.com.gh/lifestyle/life/fante-kenkey-food-that-must-be-protected.html",
+    "https://www.myjoyonline.com/ghana-month-series-the-power-in-fante-kenkey/",
+    "https://en.wikipedia.org/wiki/Fetu_Afahye"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:akan"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:fante-kenkey",
+   "name_english": "Fante kenkey",
+   "name_local": "Dokon",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Fermented corn dough cooked in dried plantain leaves.",
+   "origin_claimed_by": [
+    "people:akan-fante"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://gna.org.gh/2023/09/celebrating-oguaa-fetu-afahye-with-sumptuous-fanti-delicacies/",
+    "https://www.graphic.com.gh/lifestyle/life/fante-kenkey-food-that-must-be-protected.html",
+    "https://www.myjoyonline.com/ghana-month-series-the-power-in-fante-kenkey/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fante-fante",
+   "name_english": "Fante-fante stew",
+   "name_local": "Fante-fante",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday, festivals",
+   "story": "Palm-oil stew of small fresh fish.",
+   "origin_claimed_by": [
+    "people:akan-fante"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://gna.org.gh/2023/09/celebrating-oguaa-fetu-afahye-with-sumptuous-fanti-delicacies/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:oto",
+   "name_english": "Mashed yam",
+   "name_local": "Oto",
+   "name_local_script": "",
+   "category": "festival food",
+   "occasion": "festivals, offerings",
+   "story": "Mashed yam with palm oil, often with eggs, offered at festivals.",
+   "origin_claimed_by": [
+    "people:akan"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://gna.org.gh/2023/09/celebrating-oguaa-fetu-afahye-with-sumptuous-fanti-delicacies/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:fante-kenkey",
+   "people_id": "people:akan-fante",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fante-fante",
+   "people_id": "people:akan-fante",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:oto",
+   "people_id": "people:akan-fante",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

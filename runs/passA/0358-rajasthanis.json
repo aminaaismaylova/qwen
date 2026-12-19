@@ -1,0 +1,156 @@
+{
+ "peoples": [
+  {
+   "id": "people:rajasthanis",
+   "name_english": "Rajasthanis",
+   "name_own_language": "राजस्थानी Rājasthānī",
+   "also_known_as": [],
+   "language": "Rajasthani (Marwari, Mewari and others), Hindi",
+   "religion_main": "Hinduism, Islam, Jainism",
+   "history_short": "People of the desert state of Rajasthan in north-west India, with Rajput, Marwari and many other communities.",
+   "food_philosophy": "Desert cooking with little water: gram flour, lentils, millet, ghee and dried desert beans and berries.",
+   "meal_customs": "",
+   "festival_foods": [
+    "ghevar at Teej"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rajasthani_cuisine",
+    "https://theculturetrip.com/asia/india/articles/11-mouth-watering-rajasthani-dishes-you-need-to-try",
+    "https://www.deccanherald.com/lifestyle/from-land-royals-2164941"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dal-baati-churma",
+   "name_english": "Dal baati churma",
+   "name_local": "Dāl bāṭī cūrmā",
+   "name_local_script": "दाल बाटी चूरमा",
+   "category": "main",
+   "occasion": "festive",
+   "story": "Baked wheat balls with lentils and sweet crumbled wheat, soaked in ghee.",
+   "origin_claimed_by": [
+    "people:rajasthanis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rajasthani_cuisine",
+    "https://theculturetrip.com/asia/india/articles/11-mouth-watering-rajasthani-dishes-you-need-to-try",
+    "https://www.deccanherald.com/lifestyle/from-land-royals-2164941"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:laal-maas",
+   "name_english": "Laal maas",
+   "name_local": "Lāl māṁs",
+   "name_local_script": "लाल मांस",
+   "category": "main",
+   "occasion": "festive",
+   "story": "Fiery red mutton curry with Mathania chillies.",
+   "origin_claimed_by": [
+    "people:rajasthanis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rajasthani_cuisine",
+    "https://theculturetrip.com/asia/india/articles/11-mouth-watering-rajasthani-dishes-you-need-to-try",
+    "https://www.deccanherald.com/lifestyle/from-land-royals-2164941"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ker-sangri",
+   "name_english": "Ker sangri",
+   "name_local": "Ker sāṅgrī",
+   "name_local_script": "केर सांगरी",
+   "category": "side",
+   "occasion": "everyday",
+   "story": "Dried desert berries and beans cooked with spices.",
+   "origin_claimed_by": [
+    "people:rajasthanis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rajasthani_cuisine",
+    "https://theculturetrip.com/asia/india/articles/11-mouth-watering-rajasthani-dishes-you-need-to-try",
+    "https://www.deccanherald.com/lifestyle/from-land-royals-2164941"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gatte-ki-sabzi",
+   "name_english": "Gatte ki sabzi",
+   "name_local": "Gaṭṭe kī sabzī",
+   "name_local_script": "गट्टे की सब्ज़ी",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Gram-flour dumplings in yogurt gravy.",
+   "origin_claimed_by": [
+    "people:rajasthanis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rajasthani_cuisine",
+    "https://theculturetrip.com/asia/india/articles/11-mouth-watering-rajasthani-dishes-you-need-to-try",
+    "https://www.deccanherald.com/lifestyle/from-land-royals-2164941"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ghevar",
+   "name_english": "Ghevar",
+   "name_local": "Ghevar",
+   "name_local_script": "घेवर",
+   "category": "sweet",
+   "occasion": "Teej, monsoon",
+   "story": "Disc-shaped honeycomb sweet soaked in syrup.",
+   "origin_claimed_by": [
+    "people:rajasthanis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rajasthani_cuisine",
+    "https://theculturetrip.com/asia/india/articles/11-mouth-watering-rajasthani-dishes-you-need-to-try"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dal-baati-churma",
+   "people_id": "people:rajasthanis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:laal-maas",
+   "people_id": "people:rajasthanis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ker-sangri",
+   "people_id": "people:rajasthanis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gatte-ki-sabzi",
+   "people_id": "people:rajasthanis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ghevar",
+   "people_id": "people:rajasthanis",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

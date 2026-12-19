@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:balanta",
+   "name_english": "Balanta",
+   "name_own_language": "Brassa",
+   "also_known_as": [
+    "Bulanda"
+   ],
+   "language": "Balanta, Guinea-Bissau Creole",
+   "religion_main": "Traditional religion, Christianity, Islam",
+   "history_short": "Largest people of Guinea-Bissau, famous growers of mangrove-swamp rice in diked fields (bolanha).",
+   "food_philosophy": "Rice is the main food and is used in every social and ritual event.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Balanta_people",
+    "https://superscout.co/innovation/balanta-mangrove-rice-polders",
+    "https://agris.fao.org/search/en/records/65df305263b8185d9cab7e33"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

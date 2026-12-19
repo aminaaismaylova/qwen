@@ -1,0 +1,187 @@
+{
+ "peoples": [
+  {
+   "id": "people:greeks-cretan",
+   "name_english": "Cretans",
+   "name_own_language": "Κρητικοί Kritikí",
+   "also_known_as": [],
+   "language": "Greek (Cretan dialect)",
+   "religion_main": "Christianity (Greek Orthodox)",
+   "history_short": "Greeks of Crete, with a strong island identity, music (mantinades) and diet.",
+   "food_philosophy": "Olive oil, wild greens, barley rusks, sheep and goat dairy, and raki shared with guests.",
+   "meal_customs": "Tavernas bring a free shot of raki with the bill.",
+   "festival_foods": [
+    "gamopilafo at weddings",
+    "kalitsounia at Easter"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cretan_cuisine",
+    "https://www.discovergreece.com/travel-ideas/cover-story/foodie-guide-crete",
+    "https://theculturetrip.com/europe/greece/articles/10-local-food-specialties-to-try-in-crete",
+    "https://greatbritishchefs.com/features/best-crete-dishes-food"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:greeks"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dakos",
+   "name_english": "Dakos",
+   "name_local": "Ντάκος",
+   "name_local_script": "Ντάκος",
+   "category": "meze",
+   "occasion": "everyday",
+   "story": "Barley rusk topped with grated tomato, mizithra cheese and olive oil.",
+   "origin_claimed_by": [
+    "people:greeks-cretan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cretan_cuisine",
+    "https://www.discovergreece.com/travel-ideas/cover-story/foodie-guide-crete",
+    "https://theculturetrip.com/europe/greece/articles/10-local-food-specialties-to-try-in-crete",
+    "https://greatbritishchefs.com/features/best-crete-dishes-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:staka",
+   "name_english": "Staka",
+   "name_local": "Στάκα",
+   "name_local_script": "Στάκα",
+   "category": "dairy",
+   "occasion": "festive",
+   "story": "Cream of ewe or goat milk cooked down with flour; also gives staka butter.",
+   "origin_claimed_by": [
+    "people:greeks-cretan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.discovergreece.com/travel-ideas/cover-story/foodie-guide-crete",
+    "https://theculturetrip.com/europe/greece/articles/10-local-food-specialties-to-try-in-crete",
+    "https://greatbritishchefs.com/features/best-crete-dishes-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kalitsounia",
+   "name_english": "Kalitsounia",
+   "name_local": "Καλιτσούνια",
+   "name_local_script": "Καλιτσούνια",
+   "category": "pastry",
+   "occasion": "Easter, year-round",
+   "story": "Small pies of mizithra cheese or greens.",
+   "origin_claimed_by": [
+    "people:greeks-cretan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.discovergreece.com/travel-ideas/cover-story/foodie-guide-crete",
+    "https://theculturetrip.com/europe/greece/articles/10-local-food-specialties-to-try-in-crete",
+    "https://greatbritishchefs.com/features/best-crete-dishes-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gamopilafo",
+   "name_english": "Wedding pilaf",
+   "name_local": "Γαμοπίλαφο",
+   "name_local_script": "Γαμοπίλαφο",
+   "category": "rice",
+   "occasion": "weddings",
+   "story": "Rice cooked in goat or rooster broth, finished with staka butter.",
+   "origin_claimed_by": [
+    "people:greeks-cretan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.discovergreece.com/travel-ideas/cover-story/foodie-guide-crete",
+    "https://theculturetrip.com/europe/greece/articles/10-local-food-specialties-to-try-in-crete",
+    "https://greatbritishchefs.com/features/best-crete-dishes-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chochlioi-boubouristi",
+   "name_english": "Fried snails",
+   "name_local": "Χοχλιοί μπουμπουριστοί",
+   "name_local_script": "Χοχλιοί μπουμπουριστοί",
+   "category": "meze",
+   "occasion": "Lent",
+   "story": "Snails fried face-down in olive oil, then splashed with vinegar and rosemary.",
+   "origin_claimed_by": [
+    "people:greeks-cretan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.discovergreece.com/travel-ideas/cover-story/foodie-guide-crete",
+    "https://theculturetrip.com/europe/greece/articles/10-local-food-specialties-to-try-in-crete",
+    "https://greatbritishchefs.com/features/best-crete-dishes-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tsikoudia",
+   "name_english": "Raki",
+   "name_local": "Τσικουδιά",
+   "name_local_script": "Τσικουδιά",
+   "category": "drink",
+   "occasion": "hospitality",
+   "story": "Grape-pomace spirit distilled after the harvest.",
+   "origin_claimed_by": [
+    "people:greeks-cretan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cretan_cuisine",
+    "https://www.discovergreece.com/travel-ideas/cover-story/foodie-guide-crete",
+    "https://theculturetrip.com/europe/greece/articles/10-local-food-specialties-to-try-in-crete",
+    "https://greatbritishchefs.com/features/best-crete-dishes-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dakos",
+   "people_id": "people:greeks-cretan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:staka",
+   "people_id": "people:greeks-cretan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kalitsounia",
+   "people_id": "people:greeks-cretan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gamopilafo",
+   "people_id": "people:greeks-cretan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chochlioi-boubouristi",
+   "people_id": "people:greeks-cretan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tsikoudia",
+   "people_id": "people:greeks-cretan",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,106 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-grenadians",
+   "name_english": "Afro-Grenadians",
+   "name_own_language": "Grenadians",
+   "also_known_as": [],
+   "language": "English, Grenadian Creole English",
+   "religion_main": "Christianity (Catholic, Anglican)",
+   "history_short": "Majority people of Grenada, descended mainly from enslaved Africans.",
+   "food_philosophy": "Breadfruit, provisions, coconut and the island's nutmeg.",
+   "meal_customs": "An 'oil down' is also a neighbourhood party where the stew is cooked.",
+   "festival_foods": [
+    "oil down at gatherings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oil_down",
+    "https://en.wikipedia.org/wiki/Culture_of_Grenada",
+    "https://www.npr.org/sections/thesalt/2016/09/11/493157111/this-hearty-stew-is-a-one-pot-lesson-in-grenadas-history",
+    "https://www.carnival.com/awaywego/travel/caribbean/top-13-things-to-eat-in-grenada"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:oil-down",
+   "name_english": "Oil down",
+   "name_local": "Oil down",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "national dish, gatherings",
+   "story": "Breadfruit, salted meat, dumplings and callaloo cooked in coconut milk until the liquid is absorbed.",
+   "origin_claimed_by": [
+    "people:afro-grenadians",
+    "country:TT"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oil_down",
+    "https://en.wikipedia.org/wiki/Culture_of_Grenada",
+    "https://www.npr.org/sections/thesalt/2016/09/11/493157111/this-hearty-stew-is-a-one-pot-lesson-in-grenadas-history"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lambie-souse",
+   "name_english": "Conch souse",
+   "name_local": "Lambie souse",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "snack",
+   "story": "Conch in a lime and pepper brine.",
+   "origin_claimed_by": [
+    "people:afro-grenadians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.carnival.com/awaywego/travel/caribbean/top-13-things-to-eat-in-grenada"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bake-and-saltfish",
+   "name_english": "Bake and saltfish",
+   "name_local": "Bake and saltfish",
+   "name_local_script": "",
+   "category": "breakfast",
+   "occasion": "breakfast",
+   "story": "Fried bake with seasoned saltfish.",
+   "origin_claimed_by": [
+    "people:afro-grenadians",
+    "country:TT"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.carnival.com/awaywego/travel/caribbean/top-13-things-to-eat-in-grenada"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:oil-down",
+   "people_id": "people:afro-grenadians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lambie-souse",
+   "people_id": "people:afro-grenadians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bake-and-saltfish",
+   "people_id": "people:afro-grenadians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
