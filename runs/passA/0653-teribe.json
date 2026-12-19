@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:teribe",
+   "name_english": "Teribe",
+   "name_own_language": "Bröran",
+   "also_known_as": [
+    "Térraba",
+    "Naso (related)"
+   ],
+   "language": "Spanish",
+   "religion_main": "Catholicism",
+   "history_short": "People of the Térraba territory, southern Costa Rica; related to the Naso of Panama.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indigenous_peoples_of_Costa_Rica",
+    "https://minorityrights.org/communities/indigenous-peoples/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

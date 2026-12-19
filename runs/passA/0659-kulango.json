@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:kulango",
+   "name_english": "Kulango",
+   "name_own_language": "Kulango",
+   "also_known_as": [
+    "Koulango"
+   ],
+   "language": "Kulango, French",
+   "religion_main": "Traditional religion, Islam",
+   "history_short": "Gur people of north-east Côte d'Ivoire and Ghana, historically linked with the Abron.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://core.ac.uk/download/39865123.pdf",
+    "https://loidici.biz/2018/12/30/les-groupes-ethniques/cotedivoire/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

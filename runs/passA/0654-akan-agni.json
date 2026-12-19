@@ -1,0 +1,44 @@
+{
+ "peoples": [
+  {
+   "id": "people:akan-agni",
+   "name_english": "Agni",
+   "name_own_language": "Anyi",
+   "also_known_as": [
+    "Anyin"
+   ],
+   "language": "Anyin, French",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Akan people of south-east Côte d'Ivoire and Ghana, with centralised kingdoms (Sanwi, Indénié).",
+   "food_philosophy": "Akan foods: foutou with sauce graine.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://minorityrights.org/country/Cote-dIvoire",
+    "https://countrystudies.us/ivory-coast/23.htm",
+    "https://annuaireci.com/blog/foutou-banane-et-sauce-graine-recette-histoire-et-variantes-regionales/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:akan"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:foutou",
+   "people_id": "people:akan-agni",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sauce-graine",
+   "people_id": "people:akan-agni",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

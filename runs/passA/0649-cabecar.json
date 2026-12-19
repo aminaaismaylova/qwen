@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:cabecar",
+   "name_english": "Cabécar",
+   "name_own_language": "Cabécar",
+   "also_known_as": [],
+   "language": "Cabécar, Spanish",
+   "religion_main": "Indigenous religion",
+   "history_short": "Largest and most isolated Indigenous people of Costa Rica (Talamanca, Chirripó).",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indigenous_peoples_of_Costa_Rica",
+    "https://minorityrights.org/communities/indigenous-peoples/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

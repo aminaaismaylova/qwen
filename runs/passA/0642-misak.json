@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:misak",
+   "name_english": "Misak",
+   "name_own_language": "Misak",
+   "also_known_as": [
+    "Guambiano"
+   ],
+   "language": "Namtrik, Spanish",
+   "religion_main": "Indigenous religion, Christianity",
+   "history_short": "Andean people of the Guambía reserve, Silvia, Cauca.",
+   "food_philosophy": "Food links territory, memory and spirit; yatul home gardens are pantry and pharmacy; maize recipes.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.britishcouncil.co/en/sowing-our-knowledge/misak/traditional-cuisine",
+    "https://globalvoices.org/2021/07/24/in-colombia-yatules-are-the-misak-peoples-pantry-and-pharmacy/",
+    "https://britishcouncil.co/en/sowing-our-knowledge/misak/about-misak-people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

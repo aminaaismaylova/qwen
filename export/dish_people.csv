@@ -1866,3 +1866,17 @@ dish:caballito-papaya,people:palenqueros,true,source
 dish:bollo,people:zenu,true,source
 dish:chicha-de-maiz,people:zenu,false,source
 dish:cuy,people:pastos,false,source
+dish:vary,people:malagasy,false,source
+dish:romazava,people:malagasy,false,source
+dish:ravitoto,people:malagasy,false,source
+dish:saka-saka,people:mbochi,false,source
+dish:poulet-moambe,people:mbochi,false,source
+dish:maboke,people:mbochi,false,source
+dish:rice-and-beans-limon,people:afro-costa-ricans,true,source
+dish:rondon,people:afro-costa-ricans,false,source
+dish:pati,people:afro-costa-ricans,true,source
+dish:foutou,people:akan-agni,false,source
+dish:sauce-graine,people:akan-agni,false,source
+dish:foutou,people:akan-abron,false,general_knowledge
+dish:locossoukeu,people:bete,true,source
+dish:ajiaco,people:afro-cubans,false,general_knowledge

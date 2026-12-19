@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:maleku",
+   "name_english": "Maleku",
+   "name_own_language": "Maleku",
+   "also_known_as": [
+    "Guatuso"
+   ],
+   "language": "Maleku, Spanish",
+   "religion_main": "Indigenous religion",
+   "history_short": "People of the Guatuso reserve, northern Alajuela.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indigenous_peoples_of_Costa_Rica",
+    "https://minorityrights.org/communities/indigenous-peoples/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

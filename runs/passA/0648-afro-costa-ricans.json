@@ -1,0 +1,87 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-costa-ricans",
+   "name_english": "Afro-Costa Ricans",
+   "name_own_language": "Afrocostarricenses",
+   "also_known_as": [
+    "Limonenses"
+   ],
+   "language": "Limón Creole English, Spanish",
+   "religion_main": "Protestantism",
+   "history_short": "Descendants of Jamaican and other Caribbean workers who came to Limón from the 1870s.",
+   "food_philosophy": "Coconut milk, Panamanian chile and thyme; rice and beans, rondón, patí.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/costa-ricas-afro-caribbean-community-cooking-traditions",
+    "https://www.lateja.cr/nacional/rice-and-beans-rondon-y-coco-la-cocina/DXCTPSQMWJCXHDE4BYY2BKWUHY/story/",
+    "https://ticotimes.net/2011/10/07/caribbean-cuisine-a-fusion-of-flavors-cultures"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:rice-and-beans-limon",
+   "name_english": "Rice and beans (Limón)",
+   "name_local": "Rice and beans",
+   "name_local_script": "Rice and beans",
+   "category": "rice",
+   "occasion": "Sunday",
+   "story": "Rice and red beans cooked in coconut milk with thyme and Panamanian chile.",
+   "origin_claimed_by": [
+    "people:afro-costa-ricans",
+    "people:jamaicans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lateja.cr/nacional/rice-and-beans-rondon-y-coco-la-cocina/DXCTPSQMWJCXHDE4BYY2BKWUHY/story/",
+    "https://ticotimes.net/2011/10/07/caribbean-cuisine-a-fusion-of-flavors-cultures"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pati",
+   "name_english": "Patí",
+   "name_local": "Patí",
+   "name_local_script": "Patí",
+   "category": "pastry",
+   "occasion": "snack",
+   "story": "Spiced beef turnover related to Jamaican patties.",
+   "origin_claimed_by": [
+    "people:afro-costa-ricans",
+    "people:jamaicans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://ticotimes.net/2011/10/07/caribbean-cuisine-a-fusion-of-flavors-cultures"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:rice-and-beans-limon",
+   "people_id": "people:afro-costa-ricans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rondon",
+   "people_id": "people:afro-costa-ricans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pati",
+   "people_id": "people:afro-costa-ricans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

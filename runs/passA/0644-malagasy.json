@@ -1,0 +1,47 @@
+{
+ "peoples": [
+  {
+   "id": "people:malagasy",
+   "name_english": "Malagasy",
+   "name_own_language": "Malagasy",
+   "also_known_as": [],
+   "language": "Malagasy, French",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Austronesian-African people of Madagascar (Merina, Sakalava and other groups have own cards); small communities in Comoros.",
+   "food_philosophy": "Rice (vary) is the meal; 'to eat' is literally 'to eat rice'; dishes are laoka served with it.",
+   "meal_customs": "Laoka accompany rice.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malagasy_cuisine",
+    "https://en.wikipedia.org/wiki/Romazava",
+    "https://en.wikipedia.org/wiki/Ravitoto"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:vary",
+   "people_id": "people:malagasy",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:romazava",
+   "people_id": "people:malagasy",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ravitoto",
+   "people_id": "people:malagasy",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

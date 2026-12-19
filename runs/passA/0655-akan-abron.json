@@ -1,0 +1,38 @@
+{
+ "peoples": [
+  {
+   "id": "people:akan-abron",
+   "name_english": "Abron",
+   "name_own_language": "Bono",
+   "also_known_as": [
+    "Brong"
+   ],
+   "language": "Bono, French",
+   "religion_main": "Islam, traditional religion",
+   "history_short": "Akan people of the old Gyaman kingdom around Bondoukou.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://minorityrights.org/country/Cote-dIvoire",
+    "https://countrystudies.us/ivory-coast/23.htm",
+    "https://core.ac.uk/download/39865123.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:akan"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:foutou",
+   "people_id": "people:akan-abron",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

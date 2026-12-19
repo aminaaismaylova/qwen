@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:roma-kalderash",
+   "name_english": "Kalderash Roma (Colombia)",
+   "name_own_language": "Rrom",
+   "also_known_as": [
+    "Kalderash"
+   ],
+   "language": "Romani, Spanish",
+   "religion_main": "Christianity",
+   "history_short": "Roma present in Colombia since at least the 19th century; recognised as an ethnic group.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://rm.coe.int/factsheets-on-romani-culture-3-17-roma-in-colombia-arrivals-lives-and-/1680aac399"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:roma"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:vili",
+   "name_english": "Vili",
+   "name_own_language": "Bavili",
+   "also_known_as": [],
+   "language": "Vili (Kikongo), French",
+   "religion_main": "Christianity",
+   "history_short": "Kongo-related people of the Loango coast (Pointe-Noire), also in Gabon, Cabinda and DRC.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vili_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

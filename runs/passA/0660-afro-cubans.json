@@ -1,0 +1,37 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-cubans",
+   "name_english": "Afro-Cubans",
+   "name_own_language": "Afrocubanos",
+   "also_known_as": [],
+   "language": "Spanish, Lucumí (liturgical)",
+   "religion_main": "Santería (Regla de Ocha), Catholicism, Palo",
+   "history_short": "Cubans of African descent; Yoruba-derived Lucumí religion shapes ritual food.",
+   "food_philosophy": "Food is the hub of Santería: offerings to orichas and to the ancestors (egun).",
+   "meal_customs": "Honey is tasted before being offered to Ochún.",
+   "festival_foods": [
+    "food offerings to orichas"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://news.ucsb.edu/2016/017403/thanksgiving-feasts-african-gods",
+    "https://www.religion.ucsb.edu/wp-content/uploads/EPerez-Cooking-for-the-Gods.pdf",
+    "https://www.southernfoodways.org/?p=60826"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:ajiaco",
+   "people_id": "people:afro-cubans",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

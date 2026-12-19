@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:huetar",
+   "name_english": "Huetar",
+   "name_own_language": "Huetar",
+   "also_known_as": [],
+   "language": "Spanish",
+   "religion_main": "Catholicism",
+   "history_short": "People of Quitirrisí and Zapatón (Central Valley); known for basketry; language extinct.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indigenous_peoples_of_Costa_Rica",
+    "https://minorityrights.org/communities/indigenous-peoples/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

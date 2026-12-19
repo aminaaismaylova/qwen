@@ -1,0 +1,68 @@
+{
+ "peoples": [
+  {
+   "id": "people:mbochi",
+   "name_english": "Mbochi",
+   "name_own_language": "Mbosi",
+   "also_known_as": [
+    "Mboshi"
+   ],
+   "language": "Mbosi, Lingala, French",
+   "religion_main": "Christianity",
+   "history_short": "Bantu people of the Cuvette, northern Republic of Congo.",
+   "food_philosophy": "Congolese food shaped by Kongo, Teke and Mbochi peoples: saka-saka, moambe, maboke.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mbosi_people",
+    "https://en.wikipedia.org/wiki/Congolese_cuisine",
+    "https://sunheron.com/blog/cuisine/what-to-eat-republic-of-the-congo/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:maboke",
+   "name_english": "Maboke",
+   "name_local": "Liboké",
+   "name_local_script": "Liboké",
+   "category": "steamed fish",
+   "occasion": "daily",
+   "story": "Fish steamed in leaves.",
+   "origin_claimed_by": [
+    "country:CG",
+    "country:CD"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://sunheron.com/blog/cuisine/what-to-eat-republic-of-the-congo/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:saka-saka",
+   "people_id": "people:mbochi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:poulet-moambe",
+   "people_id": "people:mbochi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:maboke",
+   "people_id": "people:mbochi",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

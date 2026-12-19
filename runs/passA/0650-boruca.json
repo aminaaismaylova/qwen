@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:boruca",
+   "name_english": "Boruca",
+   "name_own_language": "Brunka",
+   "also_known_as": [
+    "Brunca"
+   ],
+   "language": "Spanish (Boruca revived)",
+   "religion_main": "Catholicism",
+   "history_short": "People of Boruca and Curré, Diquís valley, southern Pacific Costa Rica.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indigenous_peoples_of_Costa_Rica",
+    "https://minorityrights.org/communities/indigenous-peoples/",
+    "https://dia.upenn.edu/es/maps/COR0004"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

@@ -1,0 +1,52 @@
+{
+ "peoples": [
+  {
+   "id": "people:bete",
+   "name_english": "Bété",
+   "name_own_language": "Bété",
+   "also_known_as": [],
+   "language": "Bété, French",
+   "religion_main": "Christianity",
+   "history_short": "Kru people of Gagnoa, Daloa and Issia, west-central Côte d'Ivoire.",
+   "food_philosophy": "Plantain purée with Bété sauce.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://minorityrights.org/country/Cote-dIvoire",
+    "https://www.afrik.com/locossoukeu-au-siako"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:locossoukeu",
+   "name_english": "Locossoukeu with siakô",
+   "name_local": "Locossoukeu",
+   "name_local_script": "Locossoukeu",
+   "category": "plantain",
+   "occasion": "daily",
+   "story": "Plantain purée served with Bété sauce.",
+   "origin_claimed_by": [
+    "people:bete"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.afrik.com/locossoukeu-au-siako"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:locossoukeu",
+   "people_id": "people:bete",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

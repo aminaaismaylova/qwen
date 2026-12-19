@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:dan",
+   "name_english": "Dan",
+   "name_own_language": "Dan",
+   "also_known_as": [
+    "Yacouba"
+   ],
+   "language": "Dan, French",
+   "religion_main": "Traditional religion, Christianity",
+   "history_short": "Mande people of the far west (Man) and Liberia.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://minorityrights.org/country/Cote-dIvoire",
+    "https://countrystudies.us/ivory-coast/23.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:gouro",
+   "name_english": "Gouro",
+   "name_own_language": "Kweni",
+   "also_known_as": [
+    "Guro"
+   ],
+   "language": "Guro, French",
+   "religion_main": "Traditional religion, Christianity",
+   "history_short": "Mande people at the forest edge of central Côte d'Ivoire (Bouaflé, Zuénoula).",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://minorityrights.org/country/Cote-dIvoire",
+    "https://loidici.biz/2018/12/30/les-groupes-ethniques/cotedivoire/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

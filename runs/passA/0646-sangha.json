@@ -1,0 +1,28 @@
+{
+ "peoples": [
+  {
+   "id": "people:sangha",
+   "name_english": "Sangha",
+   "name_own_language": "Sangha",
+   "also_known_as": [
+    "Sanga"
+   ],
+   "language": "Sangha, Lingala, French",
+   "religion_main": "Christianity",
+   "history_short": "People of northern Republic of Congo (Sangha region).",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sangha_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}
