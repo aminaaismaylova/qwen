@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:ossetians",
+   "name_english": "Ossetians",
+   "name_own_language": "Ирæттæ (Irættæ) / Дигорæ (Digoræ)",
+   "also_known_as": [
+    "Ossetes"
+   ],
+   "language": "Ossetian (Iranian)",
+   "religion_main": "Christianity (Orthodox), Uatsdin, Islam",
+   "history_short": "Iranian-speaking people of the central Caucasus: North Ossetia–Alania (Russia) and South Ossetia (disputed; internationally recognised as part of Georgia).",
+   "food_philosophy": "Layered pies, cheese, beef and lamb, home-brewed beer.",
+   "meal_customs": "Three pies always on the ritual table, stacked and moved aside before the meal.",
+   "festival_foods": [
+    "three pies at feasts"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ossetian_cuisine",
+    "https://en.wikipedia.org/wiki/Culture_of_Ossetia",
+    "https://oc-media.org/how-ossetian-uatsdin-became-the-most-successful-pagan-faith-in-the-world/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ossetian-pie",
+   "name_english": "Ossetian pies",
+   "name_local": "фыдджын (fydjyn), уалибах (walibakh)",
+   "name_local_script": "фыдджын",
+   "category": "pie",
+   "occasion": "feasts, everyday",
+   "story": "Thin-dough pies with cheese, meat or vegetables; three pies symbolise sun, earth and water (or sky, earth, underworld).",
+   "origin_claimed_by": [
+    "people:ossetians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ossetian_cuisine",
+    "https://en.wikipedia.org/wiki/Culture_of_Ossetia",
+    "https://oc-media.org/how-ossetian-uatsdin-became-the-most-successful-pagan-faith-in-the-world/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ossetian-pie",
+   "people_id": "people:ossetians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

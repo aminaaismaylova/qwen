@@ -1,0 +1,127 @@
+{
+ "peoples": [
+  {
+   "id": "people:parsis",
+   "name_english": "Parsis",
+   "name_own_language": "Parsi",
+   "also_known_as": [],
+   "language": "Gujarati, English",
+   "religion_main": "Zoroastrianism",
+   "history_short": "Zoroastrians who left Iran for Gujarat over a millennium ago; centred on Mumbai, with communities in Karachi.",
+   "food_philosophy": "Persian roots in Gujarati land: eggs on everything, sweet-sour-hot balance, lentils with meat, wedding feasts on banana leaves.",
+   "meal_customs": "Lagan nu bhonu wedding feast on banana leaves.",
+   "festival_foods": [
+    "dhansak on Sundays",
+    "lagan nu custard at weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parsi_cuisine",
+    "https://thebetterindia.com/59341/parsi-cuisine-india/",
+    "https://www.saveur.com/story/food/the-parsi-pantry"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dhansak",
+   "name_english": "Dhansak",
+   "name_local": "dhansak",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "Sundays",
+   "story": "Lentils cooked with meat and vegetables, served with browned rice.",
+   "origin_claimed_by": [
+    "people:parsis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parsi_cuisine",
+    "https://thebetterindia.com/59341/parsi-cuisine-india/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:patra-ni-machhi",
+   "name_english": "Patra ni machhi",
+   "name_local": "patra ni machhi",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "weddings, festive",
+   "story": "Pomfret in green coconut chutney steamed in banana leaf.",
+   "origin_claimed_by": [
+    "people:parsis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://thebetterindia.com/59341/parsi-cuisine-india/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sali-boti",
+   "name_english": "Sali boti",
+   "name_local": "sali boti",
+   "name_local_script": null,
+   "category": "meat",
+   "occasion": "festive",
+   "story": "Mutton in sweet-sour onion and tomato gravy topped with potato straws.",
+   "origin_claimed_by": [
+    "people:parsis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://thebetterindia.com/59341/parsi-cuisine-india/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lagan-nu-custard",
+   "name_english": "Lagan nu custard",
+   "name_local": "lagan nu custard",
+   "name_local_script": null,
+   "category": "dessert",
+   "occasion": "weddings",
+   "story": "Baked milk-and-egg custard with cardamom and nutmeg.",
+   "origin_claimed_by": [
+    "people:parsis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parsi_cuisine",
+    "https://thebetterindia.com/59341/parsi-cuisine-india/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dhansak",
+   "people_id": "people:parsis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:patra-ni-machhi",
+   "people_id": "people:parsis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sali-boti",
+   "people_id": "people:parsis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lagan-nu-custard",
+   "people_id": "people:parsis",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

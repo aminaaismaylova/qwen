@@ -1,0 +1,78 @@
+{
+ "peoples": [
+  {
+   "id": "people:siddi",
+   "name_english": "Siddi",
+   "name_own_language": "Siddi / Sheedi",
+   "also_known_as": [
+    "Habshi"
+   ],
+   "language": "Konkani, Kannada, Gujarati, Urdu, Sindhi",
+   "religion_main": "Islam, Christianity, Hinduism",
+   "history_short": "People of African descent in India (Karnataka, Gujarat) and Pakistan (Sindh, Makran).",
+   "food_philosophy": "Forest-based cooking with Indian spices in Karnataka; fish, crab and wild honey.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.goya.in/blog/a-chefs-journey-into-the-forest-with-the-siddi-community",
+    "https://en.wikipedia.org/wiki/Siddi",
+    "https://www.savaari.com/blog/african-siddi-tribe-in-karnataka/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:machli-tambli",
+   "name_english": "Machli tambli",
+   "name_local": "machli tambli",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Curry of ghagor fish.",
+   "origin_claimed_by": [
+    "people:siddi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.goya.in/blog/a-chefs-journey-into-the-forest-with-the-siddi-community"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:red-ant-chutney-siddi",
+   "name_english": "Red ant chutney",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "chutney",
+   "occasion": "seasonal",
+   "story": "Chutney of forest red ants.",
+   "origin_claimed_by": [
+    "people:siddi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.goya.in/blog/a-chefs-journey-into-the-forest-with-the-siddi-community"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:machli-tambli",
+   "people_id": "people:siddi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:red-ant-chutney-siddi",
+   "people_id": "people:siddi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

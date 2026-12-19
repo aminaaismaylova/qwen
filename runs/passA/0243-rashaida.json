@@ -1,0 +1,34 @@
+{
+ "peoples": [
+  {
+   "id": "people:rashaida",
+   "name_english": "Rashaida",
+   "name_own_language": "Rashaida",
+   "also_known_as": [],
+   "language": "Hejazi Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Arab camel herders who came from the Hejaz in the 19th century, living in eastern Sudan and Eritrea.",
+   "food_philosophy": "Camel milk as near-exclusive protein, with sorghum as the other staple.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rashaida_people",
+    "https://www.fao.org/4/u6600t/u6600T0s.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:camel-milk",
+   "people_id": "people:rashaida",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

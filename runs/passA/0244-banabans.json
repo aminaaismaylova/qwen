@@ -1,0 +1,56 @@
+{
+ "peoples": [
+  {
+   "id": "people:banabans",
+   "name_english": "Banabans",
+   "name_own_language": "Te Aka-ni-Banaba",
+   "also_known_as": [],
+   "language": "Banaban (Kiribati), English, Fijian",
+   "religion_main": "Christianity",
+   "history_short": "People of Banaba (Kiribati), mostly resettled on Rabi Island (Fiji) in 1945 after phosphate mining destroyed their home island.",
+   "food_philosophy": "Coconut and fish as staples; toddy cut by men, syrup cooked by women; imported food since resettlement.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.banaban.com/post/banaban-tradition-cutting-coconut-toddy",
+    "https://phamaplus.com.au/?p=43094",
+    "https://www.refworld.org/docid/49749d251e.html",
+    "https://en.wikipedia.org/wiki/Rabi_Island"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kamaimai",
+   "name_english": "Kamaimai (coconut syrup)",
+   "name_local": "kamaimai",
+   "name_local_script": null,
+   "category": "sweet",
+   "occasion": "daily",
+   "story": "Coconut toddy boiled down into golden syrup, used as food and drink.",
+   "origin_claimed_by": [
+    "people:banabans",
+    "country:KI"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.banaban.com/post/banaban-tradition-cutting-coconut-toddy",
+    "https://phamaplus.com.au/?p=43094"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kamaimai",
+   "people_id": "people:banabans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

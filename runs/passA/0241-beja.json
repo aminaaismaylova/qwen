@@ -1,0 +1,69 @@
+{
+ "peoples": [
+  {
+   "id": "people:beja",
+   "name_english": "Beja",
+   "name_own_language": "Bidhaawyeet / Beja",
+   "also_known_as": [
+    "Bedawiye",
+    "Hadendowa",
+    "Bishariin",
+    "Beni Amer (subgroups)"
+   ],
+   "language": "Bedawiyet, Tigre, Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Cushitic herders of the Red Sea hills of eastern Sudan, south-east Egypt and Eritrea; many settled near Port Sudan after droughts in the 1970s–80s.",
+   "food_philosophy": "Camel milk and dairy with some meat and grain; coffee as the centre of hospitality.",
+   "meal_customs": "Jabana coffee brewed and poured at least three rounds for guests.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://dice.missouri.edu/assets/docs/afro-asiatic/Beja.pdf",
+    "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/beja",
+    "https://andariya.com/post/jabana-a-sudanese-memory-that-never-grows-cold-1",
+    "https://minorityrights.org/communities/beja/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:jabana",
+   "name_english": "Jabana coffee",
+   "name_local": "jabana",
+   "name_local_script": "جبنة",
+   "category": "drink",
+   "occasion": "daily, hospitality",
+   "story": "Coffee roasted with spices and brewed in a clay jabana pot, filtered through palm fibre and poured in repeated rounds.",
+   "origin_claimed_by": [
+    "people:beja",
+    "country:SD",
+    "country:ER",
+    "country:ET"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://dice.missouri.edu/assets/docs/afro-asiatic/Beja.pdf",
+    "https://andariya.com/post/jabana-a-sudanese-memory-that-never-grows-cold-1"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:jabana",
+   "people_id": "people:beja",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:camel-milk",
+   "people_id": "people:beja",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

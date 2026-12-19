@@ -1,0 +1,58 @@
+{
+ "peoples": [
+  {
+   "id": "people:mandaeans",
+   "name_english": "Mandaeans",
+   "name_own_language": "Mandaiia / Ṣabiʾa",
+   "also_known_as": [
+    "Sabians"
+   ],
+   "language": "Mandaic (liturgical), Arabic, Persian",
+   "religion_main": "Mandaeism",
+   "history_short": "Gnostic ethno-religious community of southern Iraq and Khuzestan (Iran), now mostly in diaspora.",
+   "food_philosophy": "Strict purity laws for food and body; ritually slaughtered meat; communal ritual meals for the dead.",
+   "meal_customs": "Lofani meal shared to link the living with the souls of the dead.",
+   "festival_foods": [
+    "lofani at Parwanaya"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lofani",
+    "https://shafaq.com/en/Report/Five-days-to-eternity-inside-the-Mandaeans-sacred-Brunaya",
+    "https://en.wikipedia.org/wiki/Mandaeans"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:lofani",
+   "name_english": "Lofani",
+   "name_local": "lofani",
+   "name_local_script": null,
+   "category": "ritual meal",
+   "occasion": "memorials, Parwanaya",
+   "story": "Ritual meal of pure foods, sometimes with sacrificed sheep or dove, commemorating the dead.",
+   "origin_claimed_by": [
+    "people:mandaeans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lofani",
+    "https://shafaq.com/en/Report/Five-days-to-eternity-inside-the-Mandaeans-sacred-Brunaya"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:lofani",
+   "people_id": "people:mandaeans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

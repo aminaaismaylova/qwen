@@ -1,0 +1,64 @@
+{
+ "peoples": [
+  {
+   "id": "people:samaritans",
+   "name_english": "Samaritans",
+   "name_own_language": "Shamerim",
+   "also_known_as": [
+    "Israelite Samaritans"
+   ],
+   "language": "Arabic, Hebrew, Samaritan Hebrew/Aramaic (liturgical)",
+   "religion_main": "Samaritanism",
+   "history_short": "Ancient Israelite community of about 900, living at Kiryat Luza on Mount Gerizim near Nablus and in Holon (Israel).",
+   "food_philosophy": "Torah food laws without later rabbinic rules; fresh, never frozen, produce and meat; anise, cumin and za'atar.",
+   "meal_customs": "No cooking on the Sabbath; processed food banned at Passover.",
+   "festival_foods": [
+    "Passover lamb on Mount Gerizim"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/culture/article/samaritan-passover",
+    "https://en.wikipedia.org/wiki/Passover_(Samaritan_holiday)",
+    "https://www.timesofisrael.com/samaritan-cookbook-introduces-ancient-peoples-cuisine-to-new-global-audiences/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:samaritan-passover-lamb",
+   "name_english": "Samaritan Passover lamb",
+   "name_local": "קרבן פסח",
+   "name_local_script": "קרבן פסח",
+   "category": "meat",
+   "occasion": "Passover",
+   "story": "Lambs sacrificed at sunset on Mount Gerizim, roasted in pits and eaten with matzah and bitter herbs.",
+   "origin_claimed_by": [
+    "people:samaritans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/culture/article/samaritan-passover",
+    "https://en.wikipedia.org/wiki/Passover_(Samaritan_holiday)"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:samaritan-passover-lamb",
+   "people_id": "people:samaritans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:knafeh",
+   "people_id": "people:samaritans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

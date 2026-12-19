@@ -1,0 +1,56 @@
+{
+ "peoples": [
+  {
+   "id": "people:germans-danube-swabian",
+   "name_english": "Danube Swabians",
+   "name_own_language": "Donauschwaben",
+   "also_known_as": [],
+   "language": "German (Swabian and other dialects)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Descendants of 18th-century German settlers of the Banat, Bačka and Hungary; most expelled or emigrated after 1945.",
+   "food_philosophy": "Austro-Swabian peasant cooking mixed with Hungarian, Serbian and Romanian; wedding cooks shaped the repertoire.",
+   "meal_customs": "Elaborate wedding cooking.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://irinageorgescu.substack.com/p/creamed-courgettes-or-banat-ciuspais",
+    "https://romaniatourism.com/banat-european-region-gastronomy-cuisine-and-artisan-food.html",
+    "https://en.wikipedia.org/wiki/Danube_Swabians"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:germans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ciuspais",
+   "name_english": "Zuspeis (creamed courgettes)",
+   "name_local": "ciușpais / Zuspeis",
+   "name_local_script": null,
+   "category": "sauce",
+   "occasion": "everyday",
+   "story": "Creamed courgette sauce served with meat, of Viennese origin, passed by Swabians to the Banat.",
+   "origin_claimed_by": [
+    "people:germans-danube-swabian",
+    "country:AT"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://irinageorgescu.substack.com/p/creamed-courgettes-or-banat-ciuspais",
+    "https://romaniatourism.com/banat-european-region-gastronomy-cuisine-and-artisan-food.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ciuspais",
+   "people_id": "people:germans-danube-swabian",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

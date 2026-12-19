@@ -1,0 +1,103 @@
+{
+ "peoples": [
+  {
+   "id": "people:frisians",
+   "name_english": "Frisians",
+   "name_own_language": "Friezen / Fräisen / Friisk",
+   "also_known_as": [],
+   "language": "West, East (Saterland) and North Frisian; Low German, Dutch",
+   "religion_main": "Christianity (Protestant)",
+   "history_short": "Coastal people of the Netherlands (Friesland) and Germany (East and North Frisia).",
+   "food_philosophy": "Dairy, bread, beans and smoked meat; strong tea with rock sugar and cream in East Frisia.",
+   "meal_customs": "East Frisian tea, unstirred, so the cream forms a 'wulkje' cloud.",
+   "festival_foods": [
+    "sûkerbôle for new parents"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frisian_cuisine",
+    "https://www.niedersachsen-tourism.com/experiences/culture-in-lower-saxony/unesco-world-heritage/east-frisian-tea-culture",
+    "https://www.rug.nl/cf/campus-fryslan/bloggen/dutch-foods-you-need-to-try-26-02-2021"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:east-frisian-tea",
+   "name_english": "East Frisian tea",
+   "name_local": "Ostfriesentee / Teetied",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "daily",
+   "story": "Strong Assam blend poured over kluntje rock sugar with cream; German intangible heritage since 2016.",
+   "origin_claimed_by": [
+    "people:frisians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frisian_cuisine",
+    "https://www.niedersachsen-tourism.com/experiences/culture-in-lower-saxony/unesco-world-heritage/east-frisian-tea-culture"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sukerbole",
+   "name_english": "Sûkerbôle",
+   "name_local": "sûkerbôle",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "birth of a child",
+   "story": "Yeast bread with large sugar lumps and cinnamon.",
+   "origin_claimed_by": [
+    "people:frisians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frisian_cuisine",
+    "https://www.rug.nl/cf/campus-fryslan/bloggen/dutch-foods-you-need-to-try-26-02-2021"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:updrogt-bohnen",
+   "name_english": "Updrögt Bohnen",
+   "name_local": "updrögt bohnen",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "winter",
+   "story": "East Frisian stew of dried beans.",
+   "origin_claimed_by": [
+    "people:frisians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frisian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:east-frisian-tea",
+   "people_id": "people:frisians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sukerbole",
+   "people_id": "people:frisians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:updrogt-bohnen",
+   "people_id": "people:frisians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

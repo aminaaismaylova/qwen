@@ -1,0 +1,55 @@
+{
+ "peoples": [
+  {
+   "id": "people:anuak",
+   "name_english": "Anywaa",
+   "name_own_language": "Anywaa",
+   "also_known_as": [
+    "Anuak"
+   ],
+   "language": "Anywaa (Nilotic)",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Nilotic river people of Gambella (Ethiopia) and eastern South Sudan.",
+   "food_philosophy": "Sorghum flour, fish and fowl; fishing camps set up at good waters; women thresh, grind, brew and cook.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anuak_people",
+    "https://minpaku.repo.nii.ac.jp/record/2969/files/SES43_003.pdf",
+    "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/anuak-threatened-culture"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sorghum-porridge-fish",
+   "name_english": "Sorghum porridge with fish",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Sorghum porridge eaten with river fish.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anuak_people",
+    "https://minpaku.repo.nii.ac.jp/record/2969/files/SES43_003.pdf",
+    "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/anuak-threatened-culture"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sorghum-porridge-fish",
+   "people_id": "people:anuak",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

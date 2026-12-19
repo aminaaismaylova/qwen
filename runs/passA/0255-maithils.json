@@ -1,0 +1,127 @@
+{
+ "peoples": [
+  {
+   "id": "people:maithils",
+   "name_english": "Maithils",
+   "name_own_language": "Maithil",
+   "also_known_as": [],
+   "language": "Maithili",
+   "religion_main": "Hinduism",
+   "history_short": "People of the Mithila region of northern Bihar (India) and the eastern Terai (Nepal).",
+   "food_philosophy": "Rice, curd, fish and makhana; largely vegetarian daily meals with fish prized.",
+   "meal_customs": "Curd and flattened rice for breakfast and guests.",
+   "festival_foods": [
+    "dahi-chura at Makar Sankranti"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maithil_cuisine",
+    "https://en.wikipedia.org/wiki/Tilkor_Tarua",
+    "https://en.wikipedia.org/wiki/Mithila_Makhana",
+    "https://kathmandupost.com/art-culture/2024/12/13/the-cultural-significance-of-mithila-foods"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dahi-chura",
+   "name_english": "Dahi chura",
+   "name_local": "दही चूड़ा",
+   "name_local_script": "दही चूड़ा",
+   "category": "breakfast",
+   "occasion": "daily, Makar Sankranti",
+   "story": "Flattened rice with curd and jaggery.",
+   "origin_claimed_by": [
+    "people:maithils"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maithil_cuisine",
+    "https://kathmandupost.com/art-culture/2024/12/13/the-cultural-significance-of-mithila-foods"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tilkor-tarua",
+   "name_english": "Tilkor tarua",
+   "name_local": "तिलकोर तरुआ",
+   "name_local_script": "तिलकोर तरुआ",
+   "category": "fritter",
+   "occasion": "festivals, guests",
+   "story": "Fritters of wild tilkor leaves.",
+   "origin_claimed_by": [
+    "people:maithils"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tilkor_Tarua"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:makhana-kheer",
+   "name_english": "Makhan payas (makhana kheer)",
+   "name_local": "मखानक पायस",
+   "name_local_script": "मखानक पायस",
+   "category": "dessert",
+   "occasion": "festivals",
+   "story": "Fox nuts from Mithila ponds cooked in milk.",
+   "origin_claimed_by": [
+    "people:maithils"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maithil_cuisine",
+    "https://en.wikipedia.org/wiki/Mithila_Makhana"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:machh-jhor",
+   "name_english": "Machhak jhor",
+   "name_local": "माछक झोर",
+   "name_local_script": "माछक झोर",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Fish curry in mustard paste.",
+   "origin_claimed_by": [
+    "people:maithils"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maithil_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dahi-chura",
+   "people_id": "people:maithils",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tilkor-tarua",
+   "people_id": "people:maithils",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:makhana-kheer",
+   "people_id": "people:maithils",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:machh-jhor",
+   "people_id": "people:maithils",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

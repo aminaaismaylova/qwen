@@ -1,0 +1,68 @@
+{
+ "peoples": [
+  {
+   "id": "people:lenca",
+   "name_english": "Lenca",
+   "name_own_language": "Lenca",
+   "also_known_as": [],
+   "language": "Spanish (Lenca languages largely lost)",
+   "religion_main": "Christianity (Catholic) with Lenca ritual (compostura)",
+   "history_short": "Mesoamerican people of western Honduras (Intibucá, Lempira, La Paz) and eastern El Salvador.",
+   "food_philosophy": "Maize, beans and squash; maize drinks essential to rituals with animal sacrifice and prayer.",
+   "meal_customs": "Chicha and chilate shared at community ceremonies (composturas).",
+   "festival_foods": [
+    "chicha at composturas"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lenca_people",
+    "https://crisol.parisnanterre.fr/index.php/crisol/article/download/508/577",
+    "https://www.elheraldo.hn/cocina/gastronomia-recetas-tradicionales-cocina-hondurena-dia-de-lempira-EA31462978"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:atol-shuco",
+   "name_english": "Atol shuco",
+   "name_local": "atol shuco",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "everyday",
+   "story": "Fermented black-maize gruel.",
+   "origin_claimed_by": [
+    "people:lenca",
+    "country:SV"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lenca_people"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:chicha-de-maiz",
+   "people_id": "people:lenca",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chilate",
+   "people_id": "people:lenca",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:atol-shuco",
+   "people_id": "people:lenca",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

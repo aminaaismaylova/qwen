@@ -1,0 +1,127 @@
+{
+ "peoples": [
+  {
+   "id": "people:balti",
+   "name_english": "Balti",
+   "name_own_language": "Balti",
+   "also_known_as": [],
+   "language": "Balti (Tibetic)",
+   "religion_main": "Islam (Shia, Noorbakhshi)",
+   "history_short": "Tibetic people of Baltistan (Pakistan-administered Gilgit-Baltistan; disputed) and Kargil and Turtuk (Ladakh, Indian-administered; disputed).",
+   "food_philosophy": "Wheat and buckwheat, apricots and apricot-kernel oil, dried meat; mild rather than spicy.",
+   "meal_customs": "Rdoong balay cooked for Eid al-Fitr.",
+   "festival_foods": [
+    "rdoong balay at Eid al-Fitr"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://migrationology.com/baltistan-food",
+    "https://travelshoebum.com/2017/09/08/wisdom-of-tradition-food-in-indian-baltistan/",
+    "https://www.arabnews.com/node/2075911/%7B%7B",
+    "https://en.wikipedia.org/wiki/Balti_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mamtu",
+   "name_english": "Mamtu",
+   "name_local": "mamtu",
+   "name_local_script": null,
+   "category": "dumpling",
+   "occasion": "everyday",
+   "story": "Steamed dumplings of minced meat and onion.",
+   "origin_claimed_by": [
+    "people:balti"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://migrationology.com/baltistan-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:prapu",
+   "name_english": "Prapu",
+   "name_local": "prapu",
+   "name_local_script": null,
+   "category": "noodles",
+   "occasion": "everyday",
+   "story": "Buckwheat noodles in a garlic, cheese or ground-almond sauce.",
+   "origin_claimed_by": [
+    "people:balti"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://migrationology.com/baltistan-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:balay",
+   "name_english": "Balay",
+   "name_local": "balay / rdoong balay",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "Eid, winter",
+   "story": "Thick soup of hand-torn wheat dough, dried meat and apricot oil.",
+   "origin_claimed_by": [
+    "people:balti"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://migrationology.com/baltistan-food",
+    "https://www.arabnews.com/node/2075911/%7B%7B"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:khurba",
+   "name_english": "Khurba",
+   "name_local": "khurba",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Wheat flatbread baked on hot stone, brushed with apricot-kernel oil.",
+   "origin_claimed_by": [
+    "people:balti"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://migrationology.com/baltistan-food",
+    "https://travelshoebum.com/2017/09/08/wisdom-of-tradition-food-in-indian-baltistan/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mamtu",
+   "people_id": "people:balti",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:prapu",
+   "people_id": "people:balti",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:balay",
+   "people_id": "people:balti",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khurba",
+   "people_id": "people:balti",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

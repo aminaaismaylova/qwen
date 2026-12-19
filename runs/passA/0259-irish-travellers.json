@@ -1,0 +1,41 @@
+{
+ "peoples": [
+  {
+   "id": "people:irish-travellers",
+   "name_english": "Irish Travellers",
+   "name_own_language": "Mincéirí / Pavees",
+   "also_known_as": [],
+   "language": "Shelta (Gammon/Cant), English",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Indigenous nomadic ethnic group of Ireland (recognised 2017), also in Britain and the US.",
+   "food_philosophy": "Irish home cooking adapted to a travelling life; wild foods; Cant words for food and cooking.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.salford.gov.uk/culture/heritage-culture-and-language",
+    "https://www.irishtimes.com/news/served-with-passion-traveller-women-share-a-wild-and-delicious-repertoire-1.766485",
+    "https://en.wikipedia.org/wiki/Irish_Travellers"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:coddle",
+   "people_id": "people:irish-travellers",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:soda-bread",
+   "people_id": "people:irish-travellers",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

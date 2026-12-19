@@ -1,0 +1,94 @@
+{
+ "peoples": [
+  {
+   "id": "people:jola",
+   "name_english": "Jola",
+   "name_own_language": "Joola / Ajamat",
+   "also_known_as": [
+    "Diola"
+   ],
+   "language": "Jola languages",
+   "religion_main": "Traditional religion (awasena), Christianity, Islam",
+   "history_short": "Rice-farming people of Casamance (Senegal), The Gambia and northern Guinea-Bissau.",
+   "food_philosophy": "Wet-rice culture of at least a thousand years; palm oil, palm wine, mangrove fish and oysters.",
+   "meal_customs": "Rice farming and its sacred tools carry spiritual meaning; palm wine at rituals.",
+   "festival_foods": [
+    "palm wine festival in spring"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jola_people",
+    "https://en.wikipedia.org/wiki/Thiebou_Diola",
+    "https://lesoleil.sn/actualites/societe-fait-divers/le-eporok-un-poisson-omnipresent-dans-la-cuisine-traditionnelle-diola/",
+    "https://minorityrights.org/communities/diola-jola/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:thiebou-diola",
+   "name_english": "Thiébou Diola (C'bon)",
+   "name_local": "c'bon / thiébou diola",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "everyday, festive",
+   "story": "Rice cooked with fish and palm oil.",
+   "origin_claimed_by": [
+    "people:jola"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thiebou_Diola",
+    "https://lesoleil.sn/actualites/societe-fait-divers/le-eporok-un-poisson-omnipresent-dans-la-cuisine-traditionnelle-diola/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kaldou",
+   "name_english": "Kaldou",
+   "name_local": "kaldou",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Fresh-fish court-bouillon with white sorrel leaves.",
+   "origin_claimed_by": [
+    "people:jola"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://lesoleil.sn/actualites/societe-fait-divers/le-eporok-un-poisson-omnipresent-dans-la-cuisine-traditionnelle-diola/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:yassa",
+   "people_id": "people:jola",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:palm-wine",
+   "people_id": "people:jola",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:thiebou-diola",
+   "people_id": "people:jola",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kaldou",
+   "people_id": "people:jola",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

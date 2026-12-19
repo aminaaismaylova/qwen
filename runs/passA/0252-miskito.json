@@ -1,0 +1,56 @@
+{
+ "peoples": [
+  {
+   "id": "people:miskito",
+   "name_english": "Miskitu",
+   "name_own_language": "Miskitu",
+   "also_known_as": [
+    "Miskito"
+   ],
+   "language": "Miskito, Kriol, Spanish",
+   "religion_main": "Christianity (Moravian)",
+   "history_short": "People of the Mosquito Coast of Nicaragua and Honduras, of Indigenous, African and European ancestry.",
+   "food_philosophy": "Seafood, turtle, coconut, cassava and plantain.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Miskito_people",
+    "https://www.centralamerica.com/experiencing/eating/nicaraguan-food-guide/",
+    "https://islandora-ailla.lib.utexas.edu/islandora/object/ailla%3A138408"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:rondon",
+   "name_english": "Rondón (rundown)",
+   "name_local": "rondón",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "everyday, festive",
+   "story": "Coconut-milk stew formerly of turtle, now of fish and shellfish with root vegetables.",
+   "origin_claimed_by": [
+    "country:NI",
+    "country:JM"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.centralamerica.com/experiencing/eating/nicaraguan-food-guide/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:rondon",
+   "people_id": "people:miskito",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

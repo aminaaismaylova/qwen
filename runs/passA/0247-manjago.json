@@ -1,0 +1,38 @@
+{
+ "peoples": [
+  {
+   "id": "people:manjago",
+   "name_english": "Manjak",
+   "name_own_language": "Manjaku",
+   "also_known_as": [
+    "Manjago",
+    "Manjaco",
+    "Mandyak"
+   ],
+   "language": "Manjak",
+   "religion_main": "Traditional religion, Christianity",
+   "history_short": "Rice-farming people of the Cacheu region of Guinea-Bissau, with communities in Senegal, The Gambia and a diaspora in France.",
+   "food_philosophy": "Wet rice, palm oil, chicken, bananas; palm wine central to ceremonies.",
+   "meal_customs": "Families bring gourds of palm wine at weddings.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Manjak_people",
+    "https://en.wikipedia.org/wiki/Guinea-Bissauan_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:palm-wine",
+   "people_id": "people:manjago",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

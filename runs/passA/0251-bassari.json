@@ -1,0 +1,34 @@
+{
+ "peoples": [
+  {
+   "id": "people:bassari",
+   "name_english": "Bassari",
+   "name_own_language": "Beliyan / Onyan",
+   "also_known_as": [],
+   "language": "Oniyan",
+   "religion_main": "Traditional religion, Christianity",
+   "history_short": "People of the Bassari country around Kédougou on the Senegal–Guinea border (UNESCO cultural landscape).",
+   "food_philosophy": "Rice, millet, fonio, sorghum and Bambara groundnut; food stored for 2–3 years.",
+   "meal_customs": "Fonio as the main food at marriages, baptisms and sacrifices.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bassari_people",
+    "https://ojs.ethnobiology.org/index.php/ebl/article/view/1072"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:fonio",
+   "people_id": "people:bassari",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

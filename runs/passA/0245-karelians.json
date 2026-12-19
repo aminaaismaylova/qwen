@@ -1,0 +1,108 @@
+{
+ "peoples": [
+  {
+   "id": "people:karelians",
+   "name_english": "Karelians",
+   "name_own_language": "Karjalaižet",
+   "also_known_as": [],
+   "language": "Karelian, Finnish, Russian",
+   "religion_main": "Christianity (Orthodox, Lutheran)",
+   "history_short": "Finnic people of Karelia, split between Russia's Republic of Karelia and Finland; many Finnish Karelians resettled after 1944.",
+   "food_philosophy": "Rye pastries, porridge, lake fish and forest berries.",
+   "meal_customs": "Pies with tea; fish soup from lakes.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Karelian_pasty",
+    "https://www.themoscowtimes.com/2024/05/11/in-between-russia-and-finland-fish-are-king-a85080",
+    "https://artsandculture.google.com/asset/kalitki/9AFcgmjTb6r7ZA",
+    "https://en.wikipedia.org/wiki/Karelian_hot_pot"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kalitki",
+   "name_english": "Kalitki",
+   "name_local": "калитки / kalitat",
+   "name_local_script": "калитки",
+   "category": "pastry",
+   "occasion": "everyday",
+   "story": "Open rye pies filled with porridge or mashed potato, eaten with sweet tea.",
+   "origin_claimed_by": [
+    "people:karelians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.themoscowtimes.com/2024/05/11/in-between-russia-and-finland-fish-are-king-a85080",
+    "https://artsandculture.google.com/asset/kalitki/9AFcgmjTb6r7ZA"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:karjalanpaisti",
+   "name_english": "Karelian hot pot",
+   "name_local": "karjalanpaisti",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "festive",
+   "story": "Slow-cooked stew of pork, beef and lamb.",
+   "origin_claimed_by": [
+    "people:karelians",
+    "country:FI"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Karelian_hot_pot"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kalarokka",
+   "name_english": "Kalarokka (fish soup)",
+   "name_local": "kalarokka",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Karelian fish soup.",
+   "origin_claimed_by": [
+    "people:karelians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.themoscowtimes.com/2024/05/11/in-between-russia-and-finland-fish-are-king-a85080"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:karjalanpiirakka",
+   "people_id": "people:karelians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kalitki",
+   "people_id": "people:karelians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:karjalanpaisti",
+   "people_id": "people:karelians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kalarokka",
+   "people_id": "people:karelians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
