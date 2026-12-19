@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:qom",
+   "name_english": "Qom",
+   "name_own_language": "Qom / Qomlek",
+   "also_known_as": [
+    "Toba"
+   ],
+   "language": "Qom, Spanish",
+   "religion_main": "Christianity (Pentecostal, Evangelical), traditional",
+   "history_short": "Indigenous people of the Gran Chaco in Argentina, Paraguay and Bolivia.",
+   "food_philosophy": "Hunting, fishing and gathering: carob (algarroba), honey, jujube and dry-season fishing.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toba_people",
+    "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/toba",
+    "https://journalofethnicfoods.biomedcentral.com/track/pdf/10.1186/s42779-019-0028-0"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:algarroba-pods",
+   "name_english": "Carob pods",
+   "name_local": "",
+   "name_local_script": "",
+   "category": "wild food",
+   "occasion": "seasonal",
+   "story": "Gathered algarroba fruit.",
+   "origin_claimed_by": [
+    "people:qom",
+    "people:wichi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/toba"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chaco-wild-honey",
+   "name_english": "Wild honey",
+   "name_local": "",
+   "name_local_script": "",
+   "category": "wild food",
+   "occasion": "seasonal",
+   "story": "Honey gathered from wild bees of the Chaco.",
+   "origin_claimed_by": [
+    "people:qom"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/toba"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:algarroba-pods",
+   "people_id": "people:qom",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chaco-wild-honey",
+   "people_id": "people:qom",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

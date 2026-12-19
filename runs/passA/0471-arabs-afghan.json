@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:arabs-afghan",
+   "name_english": "Afghan Arabs",
+   "name_own_language": "عرب Arab",
+   "also_known_as": [],
+   "language": "Arabic (Balkh), Dari",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Descendants of Arab settlers since the 7th century, mainly in Balkh; farmers and carpet weavers.",
+   "food_philosophy": "No source found on a distinct food tradition.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Arabs_in_Afghanistan"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:arabs"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

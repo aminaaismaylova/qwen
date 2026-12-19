@@ -1,0 +1,46 @@
+{
+ "peoples": [
+  {
+   "id": "people:amazigh-chaoui",
+   "name_english": "Chaoui",
+   "name_own_language": "Ishawiyen",
+   "also_known_as": [
+    "Shawiya"
+   ],
+   "language": "Tachawit, Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Amazigh people of the Aurès mountains of north-east Algeria.",
+   "food_philosophy": "Torn flatbread in stew and hand-rolled pasta.",
+   "meal_customs": "Chakhchoukha is eaten at celebrations.",
+   "festival_foods": [
+    "chakhchoukha at festivals"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chakhchoukha",
+    "https://en.wikipedia.org/wiki/Algerian_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:amazigh"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:chakhchoukha",
+   "people_id": "people:amazigh-chaoui",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:berkoukes",
+   "people_id": "people:amazigh-chaoui",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

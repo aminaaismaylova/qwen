@@ -1,0 +1,63 @@
+{
+ "peoples": [
+  {
+   "id": "people:hoklo-taiwanese",
+   "name_english": "Taiwanese Hoklo",
+   "name_own_language": "Hō-ló-lâng",
+   "also_known_as": [
+    "Taiwanese Hokkien"
+   ],
+   "language": "Taiwanese Hokkien, Mandarin",
+   "religion_main": "Chinese folk religion, Buddhism, Taoism",
+   "history_short": "Descendants of 17th–19th-century settlers from southern Fujian; the largest group in Taiwan.",
+   "food_philosophy": "Braised pork, seafood, night-market snacks and soy-braised dishes.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Taiwanese_cuisine",
+    "https://guide.michelin.com/tw/en/article/dining-out/know-your-taiwanese-minced-pork-rice-lu-rou-fan",
+    "https://en.wikipedia.org/wiki/Oyster_omelette"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:han-hokkien"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:lu-rou-fan",
+   "name_english": "Braised pork rice",
+   "name_local": "Lóo-bah-pn̄g / lu rou fan",
+   "name_local_script": "滷肉飯",
+   "category": "rice",
+   "occasion": "daily",
+   "story": "Braised diced pork and sauce over rice.",
+   "origin_claimed_by": [
+    "people:hoklo-taiwanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Taiwanese_cuisine",
+    "https://guide.michelin.com/tw/en/article/dining-out/know-your-taiwanese-minced-pork-rice-lu-rou-fan"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:lu-rou-fan",
+   "people_id": "people:hoklo-taiwanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:oyster-omelette",
+   "people_id": "people:hoklo-taiwanese",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

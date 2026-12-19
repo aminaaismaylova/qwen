@@ -1,0 +1,40 @@
+{
+ "peoples": [
+  {
+   "id": "people:mesticos-angolan",
+   "name_english": "Angolan Mestiços",
+   "name_own_language": "Mestiços",
+   "also_known_as": [],
+   "language": "Portuguese",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Angolans of mixed African and Portuguese descent, mainly urban.",
+   "food_philosophy": "Luso-Angolan cooking of Luanda.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angolan_cuisine",
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-muamba-de-galinha-angola-national-dish"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:muamba-de-galinha",
+   "people_id": "people:mesticos-angolan",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:funje",
+   "people_id": "people:mesticos-angolan",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

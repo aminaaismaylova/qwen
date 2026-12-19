@@ -1,0 +1,52 @@
+{
+ "peoples": [
+  {
+   "id": "people:amazigh-mozabite",
+   "name_english": "Mozabites",
+   "name_own_language": "At Mzab",
+   "also_known_as": [],
+   "language": "Tumzabt, Arabic",
+   "religion_main": "Islam (Ibadi)",
+   "history_short": "Ibadi Amazigh of the M'zab valley oases around Ghardaïa.",
+   "food_philosophy": "Oasis food adapted to the desert; dates, herbs and citrus.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:amazigh"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:takerwait",
+   "name_english": "Takerwait",
+   "name_local": "Takerwait",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "summer",
+   "story": "Blend of herbs, citrus juice and dates.",
+   "origin_claimed_by": [
+    "people:amazigh-mozabite"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:takerwait",
+   "people_id": "people:amazigh-mozabite",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

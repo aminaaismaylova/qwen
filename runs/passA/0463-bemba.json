@@ -1,0 +1,110 @@
+{
+ "peoples": [
+  {
+   "id": "people:bemba",
+   "name_english": "Bemba",
+   "name_own_language": "Ababemba",
+   "also_known_as": [],
+   "language": "Icibemba, English",
+   "religion_main": "Christianity",
+   "history_short": "Largest people of northern Zambia, also in the DR Congo.",
+   "food_philosophy": "Millet porridge (ubwali) with relish (umunani); plain flavours, caterpillars and orchid tubers as delicacies.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zambian_cuisine",
+    "https://theculturetrip.com/africa/zambia/articles/9-traditional-foods-you-must-eat-while-youre-in-zambia",
+    "https://forestsnews.cifor.org/52266/wild-nourishment?fnl=en",
+    "https://areainfo.asafas.kyoto-u.ac.jp/english/fwft/lectures/kakeya/kakeya6.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ifisashi",
+   "name_english": "Ifisashi",
+   "name_local": "Ifisashi",
+   "name_local_script": "",
+   "category": "vegetables",
+   "occasion": "daily",
+   "story": "Greens cooked in groundnut sauce.",
+   "origin_claimed_by": [
+    "people:bemba",
+    "country:ZM"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zambian_cuisine",
+    "https://theculturetrip.com/africa/zambia/articles/9-traditional-foods-you-must-eat-while-youre-in-zambia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:caterpillars-zm",
+   "name_english": "Caterpillars",
+   "name_local": "Ifinkubala",
+   "name_local_script": "",
+   "category": "insects",
+   "occasion": "seasonal",
+   "story": "Dried caterpillars fried with tomato and onion; the habit is said to come from the Bemba.",
+   "origin_claimed_by": [
+    "people:bemba"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zambian_cuisine",
+    "https://areainfo.asafas.kyoto-u.ac.jp/english/fwft/lectures/kakeya/kakeya6.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chikanda",
+   "name_english": "Chikanda",
+   "name_local": "Chikanda",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "delicacy",
+   "story": "'African polony' of orchid tubers with groundnuts and chilli.",
+   "origin_claimed_by": [
+    "people:bemba"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zambian_cuisine",
+    "https://forestsnews.cifor.org/52266/wild-nourishment?fnl=en"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:nshima",
+   "people_id": "people:bemba",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ifisashi",
+   "people_id": "people:bemba",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:caterpillars-zm",
+   "people_id": "people:bemba",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chikanda",
+   "people_id": "people:bemba",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

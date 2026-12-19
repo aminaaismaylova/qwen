@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:pashayi",
+   "name_english": "Pashayi",
+   "name_own_language": "Pashai",
+   "also_known_as": [],
+   "language": "Pashayi, Pashto, Dari",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Dardic-speaking people of the eastern Afghan valleys (Laghman, Kunar, Kapisa).",
+   "food_philosophy": "No source found on a distinct food tradition.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Afghan_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

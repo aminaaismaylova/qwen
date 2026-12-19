@@ -1,0 +1,53 @@
+{
+ "peoples": [
+  {
+   "id": "people:nyaneka-nkhumbi",
+   "name_english": "Nyaneka-Nkhumbi",
+   "name_own_language": "Nyaneka-Humbe",
+   "also_known_as": [],
+   "language": "Nyaneka, Nkhumbi, Portuguese",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Agro-pastoral cattle-keeping peoples of Huíla in south-western Angola.",
+   "food_philosophy": "Cattle milk, fermented as omavele.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://minorityrights.org/communities/pastoralists-and-nomads/",
+    "https://repositorio.iscte-iul.pt/bitstream/10071/2731/1/CEA_OP_ELISETE_ANGOLA_8.pdf",
+    "https://fr.allafrica.com/stories/202612140608.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:omavele",
+   "name_english": "Omavele",
+   "name_local": "Omavele",
+   "name_local_script": "",
+   "category": "dairy",
+   "occasion": "daily",
+   "story": "Fermented milk.",
+   "origin_claimed_by": [
+    "people:nyaneka-nkhumbi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://fr.allafrica.com/stories/202612140608.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:omavele",
+   "people_id": "people:nyaneka-nkhumbi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

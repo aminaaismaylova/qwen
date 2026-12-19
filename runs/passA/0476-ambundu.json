@@ -1,0 +1,68 @@
+{
+ "peoples": [
+  {
+   "id": "people:ambundu",
+   "name_english": "Ambundu",
+   "name_own_language": "Ambundu",
+   "also_known_as": [
+    "Mbundu"
+   ],
+   "language": "Kimbundu, Portuguese",
+   "religion_main": "Christianity",
+   "history_short": "Bantu people of north-central Angola around Luanda and Malanje, of the old Ndongo kingdom.",
+   "food_philosophy": "Funge of cassava with palm-oil stews and dried fish.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angolan_cuisine",
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-muamba-de-galinha-angola-national-dish",
+    "https://en.wikipedia.org/wiki/Calulu"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:muamba-de-galinha",
+   "name_english": "Chicken muamba",
+   "name_local": "Moamba de galinha",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "family gatherings",
+   "story": "Chicken in palm-oil sauce with okra and garlic.",
+   "origin_claimed_by": [
+    "country:AO"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angolan_cuisine",
+    "https://www.remitly.com/blog/lifestyle-culture/nationaldishes-muamba-de-galinha-angola-national-dish"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:funje",
+   "people_id": "people:ambundu",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:muamba-de-galinha",
+   "people_id": "people:ambundu",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:calulu",
+   "people_id": "people:ambundu",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

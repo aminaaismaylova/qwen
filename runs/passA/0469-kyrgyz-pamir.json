@@ -1,0 +1,77 @@
+{
+ "peoples": [
+  {
+   "id": "people:kyrgyz-pamir",
+   "name_english": "Pamir Kyrgyz",
+   "name_own_language": "Kyrgyz of the Pamirs",
+   "also_known_as": [],
+   "language": "Kyrgyz",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Yak-herding Kyrgyz of the Little Pamir and Wakhan corridor of Afghanistan.",
+   "food_philosophy": "Milk, yak meat, bread and salted milk tea; little grows at that altitude.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.nationalgeographic.com/photography/article/we-are-what-we-eat-the-high-altitude-diet-of-afghanistans-nomads",
+    "https://www.fao.org/3/ad347e/ad347e0t.htm"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:kyrgyz"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:salted-milk-tea",
+   "name_english": "Salted milk tea",
+   "name_local": "Shir chai",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "daily",
+   "story": "Tea with milk and rock salt.",
+   "origin_claimed_by": [
+    "people:kyrgyz-pamir"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/photography/article/we-are-what-we-eat-the-high-altitude-diet-of-afghanistans-nomads"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:qurut",
+   "name_english": "Qurut",
+   "name_local": "Qurut",
+   "name_local_script": "",
+   "category": "dairy",
+   "occasion": "winter",
+   "story": "Dried sour curd balls, dissolved in broth in winter.",
+   "origin_claimed_by": [
+    "people:kyrgyz",
+    "people:tajiks"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.fao.org/3/ad347e/ad347e0t.htm"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:salted-milk-tea",
+   "people_id": "people:kyrgyz-pamir",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:qurut",
+   "people_id": "people:kyrgyz-pamir",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

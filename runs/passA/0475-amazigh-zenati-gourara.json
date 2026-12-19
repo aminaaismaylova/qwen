@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:amazigh-zenati-gourara",
+   "name_english": "Zenati of Gourara",
+   "name_own_language": "Zenata",
+   "also_known_as": [],
+   "language": "Taznatit, Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Zenati Amazigh of the Gourara oases around Timimoun.",
+   "food_philosophy": "No source found on a distinct food tradition.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Algerian_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "general_knowledge",
+   "parent_id": "people:amazigh"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

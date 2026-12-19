@@ -1,0 +1,177 @@
+{
+ "peoples": [
+  {
+   "id": "people:puerto-ricans",
+   "name_english": "Puerto Ricans",
+   "name_own_language": "Puertorriqueños / Boricuas",
+   "also_known_as": [],
+   "language": "Spanish, English",
+   "religion_main": "Christianity (Catholic, Protestant)",
+   "history_short": "People of Puerto Rico (a US territory) and its large diaspora, of Taíno, African and Spanish heritage.",
+   "food_philosophy": "Sofrito and adobo, plantains, pork and rice and beans.",
+   "meal_customs": "Christmas is the great food season: pernil, pasteles and coquito.",
+   "festival_foods": [
+    "pernil, pasteles and coquito at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Puerto_Rican_cuisine",
+    "https://www.discoverpuertorico.com/article/guide-to-traditional-puerto-rican-food?hl=es-US",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-puerto-rico"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mofongo",
+   "name_english": "Mofongo",
+   "name_local": "Mofongo",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Mashed fried green plantain with garlic and pork crackling.",
+   "origin_claimed_by": [
+    "people:puerto-ricans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Puerto_Rican_cuisine",
+    "https://www.discoverpuertorico.com/article/guide-to-traditional-puerto-rican-food?hl=es-US",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-puerto-rico"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:arroz-con-gandules",
+   "name_english": "Rice with pigeon peas",
+   "name_local": "Arroz con gandules",
+   "name_local_script": "",
+   "category": "rice",
+   "occasion": "festive",
+   "story": "Rice with pigeon peas and sofrito.",
+   "origin_claimed_by": [
+    "people:puerto-ricans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Puerto_Rican_cuisine",
+    "https://www.discoverpuertorico.com/article/guide-to-traditional-puerto-rican-food?hl=es-US"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pernil",
+   "name_english": "Pernil",
+   "name_local": "Pernil",
+   "name_local_script": "",
+   "category": "roast",
+   "occasion": "Christmas",
+   "story": "Roast pork shoulder with crisp skin (cuerito).",
+   "origin_claimed_by": [
+    "people:puerto-ricans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Puerto_Rican_cuisine",
+    "https://www.discoverpuertorico.com/article/guide-to-traditional-puerto-rican-food?hl=es-US"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pasteles-pr",
+   "name_english": "Pasteles",
+   "name_local": "Pasteles",
+   "name_local_script": "",
+   "category": "tamal",
+   "occasion": "Christmas",
+   "story": "Green plantain masa with pork, wrapped in banana leaf.",
+   "origin_claimed_by": [
+    "people:puerto-ricans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Puerto_Rican_cuisine",
+    "https://www.discoverpuertorico.com/article/guide-to-traditional-puerto-rican-food?hl=es-US"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:coquito",
+   "name_english": "Coquito",
+   "name_local": "Coquito",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "Christmas",
+   "story": "Coconut and rum holiday drink.",
+   "origin_claimed_by": [
+    "people:puerto-ricans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Puerto_Rican_cuisine",
+    "https://www.discoverpuertorico.com/article/guide-to-traditional-puerto-rican-food?hl=es-US"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sofrito-pr",
+   "name_english": "Sofrito",
+   "name_local": "Sofrito",
+   "name_local_script": "",
+   "category": "base",
+   "occasion": "daily",
+   "story": "Blended herbs and peppers, the base of many dishes.",
+   "origin_claimed_by": [
+    "people:puerto-ricans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Puerto_Rican_cuisine",
+    "https://www.discoverpuertorico.com/article/guide-to-traditional-puerto-rican-food?hl=es-US"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mofongo",
+   "people_id": "people:puerto-ricans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:arroz-con-gandules",
+   "people_id": "people:puerto-ricans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pernil",
+   "people_id": "people:puerto-ricans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pasteles-pr",
+   "people_id": "people:puerto-ricans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:coquito",
+   "people_id": "people:puerto-ricans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sofrito-pr",
+   "people_id": "people:puerto-ricans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

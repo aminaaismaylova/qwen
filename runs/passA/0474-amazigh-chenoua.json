@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:amazigh-chenoua",
+   "name_english": "Chenoua",
+   "name_own_language": "Ichenwiyen",
+   "also_known_as": [],
+   "language": "Chenoui, Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Amazigh people of Mount Chenoua and Tipaza province on the Algerian coast.",
+   "food_philosophy": "No source found on a distinct food tradition.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chenouas"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:amazigh"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

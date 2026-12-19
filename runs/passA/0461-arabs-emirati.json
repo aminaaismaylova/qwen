@@ -1,0 +1,131 @@
+{
+ "peoples": [
+  {
+   "id": "people:arabs-emirati",
+   "name_english": "Emiratis",
+   "name_own_language": "الإماراتيون al-Imārātiyyūn",
+   "also_known_as": [],
+   "language": "Gulf Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Arab citizens of the United Arab Emirates, from Bedouin, oasis and pearling-coast traditions.",
+   "food_philosophy": "Rice with dried lime and spice, wheat porridges, dates and breads; hospitality with coffee and dates.",
+   "meal_customs": "",
+   "festival_foods": [
+    "harees at Ramadan, Eid and weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Emirati_cuisine",
+    "https://u.ae/en/about-the-uae/culture/food",
+    "https://www.thenationalnews.com/lifestyle/food/a-guide-to-emirati-cuisine-the-history-the-classic-dishes-and-the-restaurants-to-try-1.1120337"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:arabs"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:thareed",
+   "name_english": "Thareed",
+   "name_local": "Tharīd",
+   "name_local_script": "ثريد",
+   "category": "stew",
+   "occasion": "Ramadan, everyday",
+   "story": "Meat and vegetable stew over regag flatbread.",
+   "origin_claimed_by": [
+    "people:arabs-emirati",
+    "country:AE"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Emirati_cuisine",
+    "https://u.ae/en/about-the-uae/culture/food",
+    "https://www.thenationalnews.com/lifestyle/food/a-guide-to-emirati-cuisine-the-history-the-classic-dishes-and-the-restaurants-to-try-1.1120337"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:khameer",
+   "name_english": "Khameer",
+   "name_local": "Khamīr",
+   "name_local_script": "خمير",
+   "category": "bread",
+   "occasion": "breakfast",
+   "story": "Yeasted bread, often with date syrup or cheese.",
+   "origin_claimed_by": [
+    "people:arabs-emirati"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Emirati_cuisine",
+    "https://u.ae/en/about-the-uae/culture/food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:regag",
+   "name_english": "Regag",
+   "name_local": "Rigāg",
+   "name_local_script": "رقاق",
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Paper-thin crisp flatbread.",
+   "origin_claimed_by": [
+    "people:arabs-emirati"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Emirati_cuisine",
+    "https://www.thenationalnews.com/lifestyle/food/a-guide-to-emirati-cuisine-the-history-the-classic-dishes-and-the-restaurants-to-try-1.1120337"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:harees",
+   "people_id": "people:arabs-emirati",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:machboos",
+   "people_id": "people:arabs-emirati",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:luqaimat",
+   "people_id": "people:arabs-emirati",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:balaleet",
+   "people_id": "people:arabs-emirati",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:thareed",
+   "people_id": "people:arabs-emirati",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khameer",
+   "people_id": "people:arabs-emirati",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:regag",
+   "people_id": "people:arabs-emirati",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:qizilbash",
+   "name_english": "Afghan Qizilbash",
+   "name_own_language": "Qizilbash",
+   "also_known_as": [],
+   "language": "Dari",
+   "religion_main": "Islam (Twelver Shia)",
+   "history_short": "Turkic-origin, Dari-speaking Shia community of Kabul (Chindawol), descended from soldiers and officials of Nadir Shah.",
+   "food_philosophy": "No source found on a food tradition distinct from Kabul cooking.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Afghan_Qizilbash"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

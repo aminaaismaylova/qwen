@@ -199,15 +199,15 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 198,PEOPLE,people:tajiks,major people of Afghanistan,done,2026-12-18T09:07:26+00:00,0,
 199,PEOPLE,people:hazaras,major people of Afghanistan,done,2026-12-18T09:07:26+00:00,0,
 200,PEOPLE,people:uzbeks,major people of Afghanistan,done,2026-12-18T09:07:26+00:00,0,
-201,PEOPLE,people:aimaq,people of western Afghanistan,pending,2026-12-18T09:07:26+00:00,0,
+201,PEOPLE,people:aimaq,people of western Afghanistan,done,2026-12-18T09:07:26+00:00,0,
 202,PEOPLE,people:turkmens,people of northern Afghanistan,done,2026-12-18T09:07:26+00:00,0,
 203,PEOPLE,people:baloch,people of south-western Afghanistan,done,2026-12-18T09:07:26+00:00,0,
-204,PEOPLE,people:nuristanis,Indigenous people of Nuristan,pending,2026-12-18T09:07:26+00:00,0,
-205,PEOPLE,people:pashayi,Indigenous people of eastern Afghanistan,pending,2026-12-18T09:07:26+00:00,0,
-206,PEOPLE,people:kyrgyz-pamir,Kyrgyz herders of the Wakhan,pending,2026-12-18T09:07:26+00:00,0,people:kyrgyz
+204,PEOPLE,people:nuristanis,Indigenous people of Nuristan,done,2026-12-18T09:07:26+00:00,0,
+205,PEOPLE,people:pashayi,Indigenous people of eastern Afghanistan,done,2026-12-18T09:07:26+00:00,0,
+206,PEOPLE,people:kyrgyz-pamir,Kyrgyz herders of the Wakhan,done,2026-12-18T09:07:26+00:00,0,people:kyrgyz
 207,PEOPLE,people:pamiris,Pamiri peoples of Badakhshan,pending,2026-12-18T09:07:26+00:00,1,
-208,PEOPLE,people:qizilbash,minority of Kabul and Herat,pending,2026-12-18T09:07:26+00:00,0,
-209,PEOPLE,people:arabs-afghan,Arab communities of northern Afghanistan,pending,2026-12-18T09:07:26+00:00,0,people:arabs
+208,PEOPLE,people:qizilbash,minority of Kabul and Herat,done,2026-12-18T09:07:26+00:00,0,
+209,PEOPLE,people:arabs-afghan,Arab communities of northern Afghanistan,done,2026-12-18T09:07:26+00:00,0,people:arabs
 210,PEOPLE,people:brahuis,Brahui minority in the south,done,2026-12-18T09:07:26+00:00,0,
 211,PEOPLE,people:gujjars,pastoral Gujjar communities,done,2026-12-18T09:07:26+00:00,0,
 212,PEOPLE,people:albanians,majority people of Albania,done,2026-12-18T09:07:52+00:00,0,
@@ -223,27 +223,27 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 222,PEOPLE,people:gorani,Gorani community of north-east Albania,done,2026-12-18T09:07:52+00:00,0,
 223,PEOPLE,people:arabs-algerian,majority people of Algeria,done,2026-12-18T09:08:15+00:00,0,people:arabs
 224,PEOPLE,people:amazigh-kabyle,largest Amazigh people of Algeria,done,2026-12-18T09:08:15+00:00,0,people:amazigh
-225,PEOPLE,people:amazigh-chaoui,Amazigh people of the Aurès,pending,2026-12-18T09:08:15+00:00,0,people:amazigh
-226,PEOPLE,people:amazigh-mozabite,Amazigh people of the M'zab,pending,2026-12-18T09:08:15+00:00,0,people:amazigh
+225,PEOPLE,people:amazigh-chaoui,Amazigh people of the Aurès,done,2026-12-18T09:08:15+00:00,0,people:amazigh
+226,PEOPLE,people:amazigh-mozabite,Amazigh people of the M'zab,done,2026-12-18T09:08:15+00:00,0,people:amazigh
 227,PEOPLE,people:tuareg,Amazigh people of the Sahara,done,2026-12-18T09:08:15+00:00,0,people:amazigh
-228,PEOPLE,people:amazigh-chenoua,small Amazigh people west of Algiers,pending,2026-12-18T09:08:15+00:00,0,people:amazigh
-229,PEOPLE,people:amazigh-zenati-gourara,Zenati Amazigh of the Gourara oases,pending,2026-12-18T09:08:15+00:00,0,people:amazigh
+228,PEOPLE,people:amazigh-chenoua,small Amazigh people west of Algiers,done,2026-12-18T09:08:15+00:00,0,people:amazigh
+229,PEOPLE,people:amazigh-zenati-gourara,Zenati Amazigh of the Gourara oases,done,2026-12-18T09:08:15+00:00,0,people:amazigh
 230,PEOPLE,people:sahrawis,Sahrawi refugee community in Tindouf,done,2026-12-18T09:08:15+00:00,0,
 231,PEOPLE,people:andorrans,"citizens of Andorra, Catalan-speaking mountain culture",done,2026-12-18T09:09:01+00:00,0,
 232,PEOPLE,people:catalans,large resident community in Andorra,done,2026-12-18T09:09:01+00:00,0,
 233,PEOPLE,people:portuguese,long-standing community in Andorra,done,2026-12-18T09:09:01+00:00,0,
 234,PEOPLE,people:french,resident community in Andorra,pending,2026-12-18T09:09:01+00:00,1,
 235,PEOPLE,people:ovimbundu,largest people of Angola,done,2026-12-18T09:09:01+00:00,0,
-236,PEOPLE,people:ambundu,major people of Angola,pending,2026-12-18T09:09:01+00:00,0,
+236,PEOPLE,people:ambundu,major people of Angola,done,2026-12-18T09:09:01+00:00,0,
 237,PEOPLE,people:bakongo,major people of Angola,done,2026-12-18T09:09:01+00:00,0,
 238,PEOPLE,people:lunda,people of north-east Angola,done,2026-12-18T09:09:01+00:00,0,
 239,PEOPLE,people:chokwe,people of north-east Angola,done,2026-12-18T09:09:01+00:00,0,
-240,PEOPLE,people:nganguela,people of eastern Angola,pending,2026-12-18T09:09:01+00:00,0,
-241,PEOPLE,people:nyaneka-nkhumbi,cattle-herding people of Huíla,pending,2026-12-18T09:09:01+00:00,0,
+240,PEOPLE,people:nganguela,people of eastern Angola,done,2026-12-18T09:09:01+00:00,0,
+241,PEOPLE,people:nyaneka-nkhumbi,cattle-herding people of Huíla,done,2026-12-18T09:09:01+00:00,0,
 242,PEOPLE,people:ovambo,people of southern Angola,done,2026-12-18T09:09:01+00:00,0,
 243,PEOPLE,people:herero,pastoral people of south-west Angola,done,2026-12-18T09:09:01+00:00,0,
 244,PEOPLE,people:san,Indigenous Khoisan people of southern Angola,pending,2026-12-18T09:09:01+00:00,1,
-245,PEOPLE,people:mesticos-angolan,Creole urban community of Angola,pending,2026-12-18T09:09:01+00:00,0,
+245,PEOPLE,people:mesticos-angolan,Creole urban community of Angola,done,2026-12-18T09:09:01+00:00,0,
 442,PEOPLE,people:afro-antiguans-barbudans,majority people of Antigua and Barbuda,done,2026-12-18T09:15:23+00:00,0,
 443,PEOPLE,people:lebanese,Lebanese diaspora (Antigua),done,2026-12-18T09:15:23+00:00,0,
 444,PEOPLE,people:syrians,Syrian diaspora (Antigua),pending,2026-12-18T09:15:23+00:00,1,
@@ -253,7 +253,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 448,PEOPLE,people:mapuche,largest Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
 449,PEOPLE,people:guarani,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,1,
 450,PEOPLE,people:diaguita,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
-451,PEOPLE,people:qom,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0,
+451,PEOPLE,people:qom,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
 452,PEOPLE,people:kolla,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
 453,PEOPLE,people:wichi,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0,
 454,PEOPLE,people:quechua,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
@@ -1507,9 +1507,9 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2510,PEOPLE,people:karaites-crimean,indigenous people in Ukraine,pending,2026-12-18T19:06:06+00:00,0,
 2511,PEOPLE,people:krymchaks,indigenous people in Ukraine,pending,2026-12-18T19:06:06+00:00,0,
 2512,PEOPLE,people:greeks-azov,minority people in Ukraine,pending,2026-12-18T19:06:06+00:00,0,people:greeks
-2514,PEOPLE,people:arabs-emirati,majority people in United Arab Emirates,pending,2026-12-18T19:06:06+00:00,0,
+2514,PEOPLE,people:arabs-emirati,majority people in United Arab Emirates,done,2026-12-18T19:06:06+00:00,0,
 2515,PEOPLE,people:english,majority people in United Kingdom,done,2026-12-18T19:06:06+00:00,0,
-2516,PEOPLE,people:scots,majority people in United Kingdom,pending,2026-12-18T19:06:06+00:00,0,
+2516,PEOPLE,people:scots,majority people in United Kingdom,done,2026-12-18T19:06:06+00:00,0,
 2517,PEOPLE,people:cornish,indigenous people in United Kingdom,pending,2026-12-18T19:06:06+00:00,0,
 2518,PEOPLE,people:ulster-scots,minority people in United Kingdom,pending,2026-12-18T19:06:06+00:00,0,
 2519,PEOPLE,people:romanichal,minority people in United Kingdom,pending,2026-12-18T19:06:06+00:00,0,
@@ -1539,7 +1539,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2544,PEOPLE,people:ede,indigenous people in Vietnam,pending,2026-12-18T19:52:42+00:00,0,
 2546,PEOPLE,people:soqotri,indigenous people in Yemen,pending,2026-12-18T19:52:42+00:00,0,
 2547,PEOPLE,people:muhamasheen,minority people in Yemen,pending,2026-12-18T19:52:42+00:00,0,
-2548,PEOPLE,people:bemba,majority people in Zambia,pending,2026-12-18T19:52:42+00:00,0,
+2548,PEOPLE,people:bemba,majority people in Zambia,done,2026-12-18T19:52:42+00:00,0,
 2549,PEOPLE,people:tonga-zambezi,majority people in Zambia,done,2026-12-18T19:52:42+00:00,0,
 2550,PEOPLE,people:nsenga,minority people in Zambia,pending,2026-12-18T19:52:42+00:00,0,
 2551,PEOPLE,people:lala,minority people in Zambia,pending,2026-12-18T19:52:42+00:00,0,
@@ -1550,7 +1550,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2556,PEOPLE,people:bedouin-west-bank,indigenous people in Palestine,pending,2026-12-18T19:52:42+00:00,0,
 2557,PEOPLE,people:dom,minority people in Palestine,pending,2026-12-18T19:52:42+00:00,0,
 2558,PEOPLE,people:afro-palestinians,minority people in Palestine,pending,2026-12-18T19:52:42+00:00,0,
-2559,PEOPLE,people:hoklo-taiwanese,majority people in Taiwan,pending,2026-12-18T19:52:42+00:00,0,people:han-hokkien
+2559,PEOPLE,people:hoklo-taiwanese,majority people in Taiwan,done,2026-12-18T19:52:42+00:00,0,people:han-hokkien
 2561,PEOPLE,people:waishengren,minority people in Taiwan,pending,2026-12-18T19:52:42+00:00,1,
 2562,PEOPLE,people:amis,indigenous people in Taiwan,pending,2026-12-18T19:52:42+00:00,0,
 2563,PEOPLE,people:atayal,indigenous people in Taiwan,pending,2026-12-18T19:52:42+00:00,0,
@@ -1594,7 +1594,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2603,PEOPLE,people:hispanos,minority people in United States,pending,2026-12-18T19:55:53+00:00,0,
 2604,PEOPLE,people:tejanos,minority people in United States,pending,2026-12-18T19:55:53+00:00,0,people:mexican-americans
 2605,PEOPLE,people:mexican-americans,parent entry (shared culture of its children),pending,2026-12-18T19:55:53+00:00,1,
-2607,PEOPLE,people:puerto-ricans,majority people in United States,pending,2026-12-18T19:55:53+00:00,0,
+2607,PEOPLE,people:puerto-ricans,majority people in United States,done,2026-12-18T19:55:53+00:00,0,
 2608,PEOPLE,people:chinese-americans,diaspora people in United States,pending,2026-12-18T19:55:53+00:00,0,people:han
 2610,PEOPLE,people:indian-americans,diaspora people in United States,pending,2026-12-18T19:55:53+00:00,1,
 2611,PEOPLE,people:nikkei-americans,diaspora people in United States,pending,2026-12-18T19:55:53+00:00,0,

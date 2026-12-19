@@ -1,0 +1,178 @@
+{
+ "peoples": [
+  {
+   "id": "people:scots",
+   "name_english": "Scots",
+   "name_own_language": "Albannaich / Scots folk",
+   "also_known_as": [],
+   "language": "English, Scots, Scottish Gaelic",
+   "religion_main": "Christianity (Church of Scotland, Catholic), non-religious",
+   "history_short": "People of Scotland.",
+   "food_philosophy": "Oats, game, fish and seafood, root vegetables and whisky.",
+   "meal_customs": "Burns Night (25 January) is celebrated with haggis, neeps and tatties.",
+   "festival_foods": [
+    "haggis at Burns Night",
+    "clootie dumpling at Hogmanay"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scottish_cuisine",
+    "https://www.visitscotland.com/things-to-do/food-drink/traditional-food",
+    "https://www.nts.org.uk/stories/scottish-food-traditions"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:haggis",
+   "name_english": "Haggis",
+   "name_local": "Haggis",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "Burns Night",
+   "story": "Sheep's offal, oats and spice; eaten with neeps and tatties.",
+   "origin_claimed_by": [
+    "people:scots"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scottish_cuisine",
+    "https://www.visitscotland.com/things-to-do/food-drink/traditional-food",
+    "https://www.nts.org.uk/stories/scottish-food-traditions"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cullen-skink",
+   "name_english": "Cullen skink",
+   "name_local": "Cullen skink",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Smoked haddock, potato and onion soup from Cullen.",
+   "origin_claimed_by": [
+    "people:scots"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scottish_cuisine",
+    "https://www.visitscotland.com/things-to-do/food-drink/traditional-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cranachan",
+   "name_english": "Cranachan",
+   "name_local": "Cranachan",
+   "name_local_script": "",
+   "category": "dessert",
+   "occasion": "Burns Night",
+   "story": "Raspberries, toasted oats, cream, honey and whisky.",
+   "origin_claimed_by": [
+    "people:scots"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scottish_cuisine",
+    "https://www.visitscotland.com/things-to-do/food-drink/traditional-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:porridge-oats",
+   "name_english": "Porridge",
+   "name_local": "Porridge",
+   "name_local_script": "",
+   "category": "breakfast",
+   "occasion": "daily",
+   "story": "Oat porridge, salted or sweet.",
+   "origin_claimed_by": [
+    "people:scots"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scottish_cuisine",
+    "https://www.visitscotland.com/things-to-do/food-drink/traditional-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:oatcakes",
+   "name_english": "Oatcakes",
+   "name_local": "Oatcakes",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Oat biscuits, once made on a griddle.",
+   "origin_claimed_by": [
+    "people:scots"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scottish_cuisine",
+    "https://www.visitscotland.com/things-to-do/food-drink/traditional-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:clootie-dumpling",
+   "name_english": "Clootie dumpling",
+   "name_local": "Clootie dumpling",
+   "name_local_script": "",
+   "category": "pudding",
+   "occasion": "Hogmanay, Burns Night",
+   "story": "Fruit pudding steamed in a cloth.",
+   "origin_claimed_by": [
+    "people:scots"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.visitscotland.com/things-to-do/food-drink/traditional-food",
+    "https://www.nts.org.uk/stories/scottish-food-traditions"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:haggis",
+   "people_id": "people:scots",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cullen-skink",
+   "people_id": "people:scots",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cranachan",
+   "people_id": "people:scots",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:porridge-oats",
+   "people_id": "people:scots",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:oatcakes",
+   "people_id": "people:scots",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:clootie-dumpling",
+   "people_id": "people:scots",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

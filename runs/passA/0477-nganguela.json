@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:nganguela",
+   "name_english": "Nganguela",
+   "name_own_language": "Ngangela",
+   "also_known_as": [],
+   "language": "Ngangela, Portuguese",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Cluster of Bantu peoples of eastern and south-eastern Angola.",
+   "food_philosophy": "No source found on a distinct food tradition.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angolan_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}
