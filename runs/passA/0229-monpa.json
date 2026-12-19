@@ -1,0 +1,122 @@
+{
+ "peoples": [
+  {
+   "id": "people:monpa",
+   "name_english": "Monpa",
+   "name_own_language": "Monpa",
+   "also_known_as": [],
+   "language": "Monpa (Tshangla, Dakpa)",
+   "religion_main": "Buddhism (Gelug)",
+   "history_short": "Buddhist people of Tawang and West Kameng (Arunachal Pradesh, administered by India; claimed by China), with communities in Bhutan and Tibet (China).",
+   "food_philosophy": "Millet, barley and buckwheat, fermented cheese, butter tea; Tibetan-influenced momos and thukpa.",
+   "meal_customs": "Butter tea for guests; youth drinking it less.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://incredibleindia.org/content/incredible-india-v2/en/destinations/tawang/food-and-cuisine.html",
+    "https://india.mongabay.com/video/reviving-the-culinary-heritage-of-the-monpas/",
+    "https://en.wikipedia.org/wiki/Monpa_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:zan",
+   "name_english": "Zan",
+   "name_local": "zan",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Millet or barley flour dough eaten with vegetables, meat, cheese or butter tea.",
+   "origin_claimed_by": [
+    "people:monpa"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://incredibleindia.org/content/incredible-india-v2/en/destinations/tawang/food-and-cuisine.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:khura",
+   "name_english": "Khura",
+   "name_local": "khura",
+   "name_local_script": null,
+   "category": "pancake",
+   "occasion": "breakfast",
+   "story": "Buckwheat pancake eaten with tea, honey or butter.",
+   "origin_claimed_by": [
+    "people:monpa"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://incredibleindia.org/content/incredible-india-v2/en/destinations/tawang/food-and-cuisine.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gyapa-khazi",
+   "name_english": "Gyapa khazi",
+   "name_local": "gyapa khazi",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "special",
+   "story": "Rice cooked with fermented cheese and small dried fish.",
+   "origin_claimed_by": [
+    "people:monpa"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://incredibleindia.org/content/incredible-india-v2/en/destinations/tawang/food-and-cuisine.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:butter-tea",
+   "name_english": "Butter tea",
+   "name_local": "po cha / sueja",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "daily, guests",
+   "story": "Tea churned with butter and salt, drunk across the Himalaya.",
+   "origin_claimed_by": [
+    "people:tibetans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://incredibleindia.org/content/incredible-india-v2/en/destinations/tawang/food-and-cuisine.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:zan",
+   "people_id": "people:monpa",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khura",
+   "people_id": "people:monpa",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gyapa-khazi",
+   "people_id": "people:monpa",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:butter-tea",
+   "people_id": "people:monpa",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

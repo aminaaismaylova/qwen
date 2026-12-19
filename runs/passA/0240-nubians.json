@@ -1,0 +1,102 @@
+{
+ "peoples": [
+  {
+   "id": "people:nubians",
+   "name_english": "Nubians",
+   "name_own_language": "Nobiin / Kenzi (Nubians)",
+   "also_known_as": [],
+   "language": "Nobiin, Kenzi-Dongolawi, Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Nile Valley people of southern Egypt (Aswan) and northern Sudan; many displaced by the Aswan High Dam in the 1960s.",
+   "food_philosophy": "Sun-raised bread, Nile fish, dried okra and meat, dates; recipes being revived after displacement.",
+   "meal_customs": "Abrey drink and kod bey in Ramadan.",
+   "festival_foods": [
+    "abrey at Ramadan"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://sunheron.com/blog/cuisine/what-to-eat-in-aswan/",
+    "https://www.middleeasteye.net/discover/egypt-nubian-recipes-rescuing-extinction",
+    "https://artsandculture.google.com/asset/sakhena-fish-dish-from-nuba-nawaya/owHDYJj3K0xGoQ"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:aish-shamsi",
+   "name_english": "Aish shamsi (sun bread)",
+   "name_local": "عيش شمسي",
+   "name_local_script": "عيش شمسي",
+   "category": "bread",
+   "occasion": "every meal",
+   "story": "Sourdough bread left to rise in the sun, the bread of Aswan and Nubian villages.",
+   "origin_claimed_by": [
+    "country:EG"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://sunheron.com/blog/cuisine/what-to-eat-in-aswan/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sakhena",
+   "name_english": "Sakhena",
+   "name_local": "sakhena",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Fried fish baked in a clay pot with onion and tomato; Nubians add apricots.",
+   "origin_claimed_by": [
+    "people:nubians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://artsandculture.google.com/asset/sakhena-fish-dish-from-nuba-nawaya/owHDYJj3K0xGoQ",
+    "https://www.middleeasteye.net/discover/egypt-nubian-recipes-rescuing-extinction"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kod-bey",
+   "name_english": "Kod bey",
+   "name_local": "kod bey",
+   "name_local_script": null,
+   "category": "stew",
+   "occasion": "Ramadan",
+   "story": "Dried meat with dried okra, now often with minced meat.",
+   "origin_claimed_by": [
+    "people:nubians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.middleeasteye.net/discover/egypt-nubian-recipes-rescuing-extinction"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:aish-shamsi",
+   "people_id": "people:nubians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sakhena",
+   "people_id": "people:nubians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kod-bey",
+   "people_id": "people:nubians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

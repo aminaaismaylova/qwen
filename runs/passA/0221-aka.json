@@ -1,0 +1,61 @@
+{
+ "peoples": [
+  {
+   "id": "people:aka",
+   "name_english": "Aka",
+   "name_own_language": "BaAka",
+   "also_known_as": [
+    "Bayaka",
+    "Biaka",
+    "Bambenga (exonym)"
+   ],
+   "language": "Aka (Bantu C10)",
+   "religion_main": "Traditional religion, Christianity",
+   "history_short": "Forest foragers of the south-western Central African Republic and northern Republic of the Congo, living in exchange relations with farming neighbours.",
+   "food_philosophy": "Broad forest diet: wild yams, fat-rich nuts, honey, game, insects, mushrooms and wild leaves; manioc and plantain from farmer neighbours.",
+   "meal_customs": "Men hunt with nets and collect honey; food in camp is widely shared.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aka_people",
+    "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/aka",
+    "https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/68133/1/ASM_16_73.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:gnetum-leaves",
+   "name_english": "Gnetum leaves (koko)",
+   "name_local": "koko / fumbwa",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Wild Gnetum vine leaves, gathered in the forest and shredded into stews across Central Africa.",
+   "origin_claimed_by": [],
+   "confidence": "medium",
+   "sources": [
+    "https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/68133/1/ASM_16_73.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:forest-honey",
+   "people_id": "people:aka",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gnetum-leaves",
+   "people_id": "people:aka",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

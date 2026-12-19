@@ -1,0 +1,86 @@
+{
+ "peoples": [
+  {
+   "id": "people:kalinago",
+   "name_english": "Kalinago",
+   "name_own_language": "Kalinago",
+   "also_known_as": [
+    "Island Caribs"
+   ],
+   "language": "English, Kwéyòl (Kalinago language extinct)",
+   "religion_main": "Christianity, Kalinago traditions",
+   "history_short": "Indigenous people of the Lesser Antilles; about 3,000 live in the Kalinago Territory in Dominica, others in St Vincent.",
+   "food_philosophy": "Bitter cassava processed into bread and farine; smoked fish and meat; open-fire and earth-oven cooking.",
+   "meal_customs": "Cassava bread still baked in Territory bakeries.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://npr.org/2024/12/19/nx-s1-5228103/cassava-bread-is-named-a-cultural-heritage-of-humanity",
+    "https://www.avirtualdominica.com/?p=2945",
+    "https://www.uncommoncaribbean.com/?p=15722",
+    "https://en.wikipedia.org/wiki/Kalinago_Territory"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cassava-bread",
+   "name_english": "Cassava bread (casabe)",
+   "name_local": "casabe / kasav",
+   "name_local_script": null,
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Flatbread of grated, pressed and toasted bitter cassava; inscribed by UNESCO in 2024.",
+   "origin_claimed_by": [
+    "people:kalinago",
+    "people:taino",
+    "country:CU",
+    "country:DO",
+    "country:HT",
+    "country:HN",
+    "country:VE"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://npr.org/2024/12/19/nx-s1-5228103/cassava-bread-is-named-a-cultural-heritage-of-humanity",
+    "https://www.avirtualdominica.com/?p=2945"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cassava-porridge",
+   "name_english": "Farine porridge",
+   "name_local": "farine porridge",
+   "name_local_script": null,
+   "category": "porridge",
+   "occasion": "breakfast",
+   "story": "Farine (toasted cassava meal) cooked with milk.",
+   "origin_claimed_by": [
+    "people:kalinago"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.uncommoncaribbean.com/?p=15722"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cassava-bread",
+   "people_id": "people:kalinago",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cassava-porridge",
+   "people_id": "people:kalinago",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

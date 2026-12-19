@@ -1,0 +1,77 @@
+{
+ "peoples": [
+  {
+   "id": "people:ngabe",
+   "name_english": "Ngäbe",
+   "name_own_language": "Ngäbe",
+   "also_known_as": [
+    "Guaymí"
+   ],
+   "language": "Ngäbere",
+   "religion_main": "Mama Tata, Christianity",
+   "history_short": "Largest Indigenous people of Panama (Ngäbe-Buglé comarca), with communities in southern Costa Rica.",
+   "food_philosophy": "Maize, beans, plantain, yam, otoe and cassava; fermented drinks at celebrations.",
+   "meal_customs": "Chichas served at gatherings such as the krun (balsería).",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.panamaamerica.com.pa/variedades/secretos-de-la-gastronomia-ngabe-1201497",
+    "https://matadornetwork.com/es/11-bebidas-con-sabor-panameno-que-tienes-que-probar/",
+    "https://www.panamaamerica.com.pa/sociedad/como-ha-evolucionado-la-dieta-del-pueblo-ngabe-bugle-1210673"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cofongo",
+   "name_english": "Cofongo",
+   "name_local": "cofongo",
+   "name_local_script": null,
+   "category": "maize",
+   "occasion": "everyday",
+   "story": "Ball of ground maize with a hollow filled with beans or soup.",
+   "origin_claimed_by": [
+    "people:ngabe"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.panamaamerica.com.pa/variedades/secretos-de-la-gastronomia-ngabe-1201497"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chicha-de-maiz",
+   "name_english": "Chicha de maíz",
+   "name_local": "chicha de maíz",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "celebrations",
+   "story": "Maize drink, sweet or fermented; Ngäbe 'dö kwaka' is the strong germinated-maize chicha.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.panamaamerica.com.pa/variedades/secretos-de-la-gastronomia-ngabe-1201497",
+    "https://matadornetwork.com/es/11-bebidas-con-sabor-panameno-que-tienes-que-probar/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cofongo",
+   "people_id": "people:ngabe",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chicha-de-maiz",
+   "people_id": "people:ngabe",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

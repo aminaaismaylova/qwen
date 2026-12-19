@@ -1,0 +1,36 @@
+{
+ "peoples": [
+  {
+   "id": "people:zaghawa",
+   "name_english": "Zaghawa",
+   "name_own_language": "Beri",
+   "also_known_as": [
+    "Zaghawa"
+   ],
+   "language": "Beria (Zaghawa)",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Saharan herding people of north Darfur and north-east Chad.",
+   "food_philosophy": "Milk of camels, cattle and sheep, fresh or sour, with millet porridge and butter; wild grains, berries, honey and locusts gathered by women.",
+   "meal_customs": "Livestock and gum arabic traded for sugar, tea and dates.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zaghawa_people",
+    "https://www.101lasttribes.com/tribes/zaghawa.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:millet-porridge-milk",
+   "people_id": "people:zaghawa",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:yao",
+   "name_english": "Yao",
+   "name_own_language": "Mienh / Iu Mienh (and other Yao groups)",
+   "also_known_as": [
+    "Mien",
+    "Iu Mien"
+   ],
+   "language": "Mienic and other Yao languages",
+   "religion_main": "Taoist-influenced Yao religion, Christianity",
+   "history_short": "Peoples of the mountains of southern China (Guangxi, Hunan, Guangdong, Yunnan) and northern Vietnam, Laos and Thailand; Iu Mien refugees resettled in the US.",
+   "food_philosophy": "Rice, maize and sweet potato; oil tea as daily food and welcome for guests.",
+   "meal_customs": "Oil tea served to guests; the third and fourth bowls are said to be best.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.travelchina.org.cn/en/article/btHwXFWggSXG",
+    "https://vice.com/en/article/eating-indigenous-chinese-food-in-the-mountains-of-china",
+    "https://www.newworldencyclopedia.org/entry/Yao_people",
+    "https://en.wikipedia.org/wiki/Yao_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:oil-tea",
+   "name_english": "Oil tea (youcha)",
+   "name_local": "youcha",
+   "name_local_script": "油茶",
+   "category": "tea soup",
+   "occasion": "daily, guests",
+   "story": "Tea leaves fried with ginger, garlic and peanuts, pounded and boiled into a savoury drink; inscribed by UNESCO in 2022 among Chinese tea customs.",
+   "origin_claimed_by": [
+    "people:yao"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.travelchina.org.cn/en/article/btHwXFWggSXG",
+    "https://vice.com/en/article/eating-indigenous-chinese-food-in-the-mountains-of-china",
+    "https://www.newworldencyclopedia.org/entry/Yao_people"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:oil-tea",
+   "people_id": "people:yao",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

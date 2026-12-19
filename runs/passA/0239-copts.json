@@ -1,0 +1,91 @@
+{
+ "peoples": [
+  {
+   "id": "people:copts",
+   "name_english": "Copts",
+   "name_own_language": "ⲣⲉⲙⲛ̀ⲭⲏⲙⲓ (Remenkēmi) / Aqbat",
+   "also_known_as": [],
+   "language": "Egyptian Arabic, Coptic (liturgical)",
+   "religion_main": "Christianity (Coptic Orthodox)",
+   "history_short": "Indigenous Christians of Egypt, with communities in Sudan and a large diaspora.",
+   "food_philosophy": "Over 200 fasting days a year shape cooking: vegan (seyami) dishes of beans, lentils, eggplant and vine leaves; feasting after Lent and Advent.",
+   "meal_customs": "One vegan meal after sunset on strict fast days.",
+   "festival_foods": [
+    "kahk after Lent",
+    "fatta at Christmas and Easter"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fasting_and_abstinence_of_the_Coptic_Orthodox_Church",
+    "https://dailynewsegypt.com/2013/03/13/lent-in-the-coptic-church/",
+    "https://cheznermine.com/category/occasions/lent-vegan-recipes/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:feteer-malak",
+   "name_english": "Feteer al-malak",
+   "name_local": "فطير الملاك",
+   "name_local_script": "فطير الملاك",
+   "category": "bread",
+   "occasion": "fasting days, St Michael's feast",
+   "story": "Vegan bun baked in honour of the Archangel Michael.",
+   "origin_claimed_by": [
+    "people:copts"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://cheznermine.com/category/occasions/lent-vegan-recipes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kahk",
+   "name_english": "Kahk",
+   "name_local": "كحك",
+   "name_local_script": "كحك",
+   "category": "biscuit",
+   "occasion": "Eid, Easter, Christmas",
+   "story": "Ghee-rich biscuits baked by Muslim and Christian families for the feasts.",
+   "origin_claimed_by": [
+    "country:EG"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://dailynewsegypt.com/2013/03/13/lent-in-the-coptic-church/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ful-medames",
+   "people_id": "people:copts",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:koshari",
+   "people_id": "people:copts",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:feteer-malak",
+   "people_id": "people:copts",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kahk",
+   "people_id": "people:copts",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

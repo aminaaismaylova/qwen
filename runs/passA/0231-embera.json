@@ -1,0 +1,53 @@
+{
+ "peoples": [
+  {
+   "id": "people:embera",
+   "name_english": "Emberá",
+   "name_own_language": "Emberá",
+   "also_known_as": [],
+   "language": "Emberá",
+   "religion_main": "Traditional religion (jaibaná), Christianity",
+   "history_short": "Riverine people of the Darién (Panama) and the Pacific forests of Colombia.",
+   "food_philosophy": "Plantain, maize, cassava and rice from forest plots; river fish, birds and game.",
+   "meal_customs": "Fried fish and plantain served on banana leaves.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.undp.org/foodsystems/blog/ancestral-recipes-future-listening-wisdom-embera-communities-darien-panama",
+    "https://dice.missouri.edu/assets/docs/south-america-other/Embera.pdf",
+    "https://www.saveur.com/embera-tribe-panana-lunch"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:fried-fish-plantain",
+   "name_english": "Fried fish with plantain",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "River fish fried with thick chunks of plantain, served on a banana leaf.",
+   "origin_claimed_by": [
+    "people:embera"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.saveur.com/embera-tribe-panana-lunch"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:fried-fish-plantain",
+   "people_id": "people:embera",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

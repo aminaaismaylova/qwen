@@ -1,0 +1,54 @@
+{
+ "peoples": [
+  {
+   "id": "people:bribri",
+   "name_english": "Bribri",
+   "name_own_language": "Bribri",
+   "also_known_as": [],
+   "language": "Bribri",
+   "religion_main": "Bribri religion (Sibö), Christianity",
+   "history_short": "Chibchan people of Talamanca (Costa Rica) and Bocas del Toro (Panama), matrilineal clans.",
+   "food_philosophy": "Cacao in agroforestry plots (mostly women's work), plantain, cassava, beans, chicken.",
+   "meal_customs": "Cacao central to belief and ceremony.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://ticotimes.net/2021/09/05/the-bribri-indigenous-culture-of-costa-rica",
+    "https://strangersguide.com/articles/cacao-food-of-the-gods/",
+    "https://es.mongabay.com/2021/12/mujeres-bribris-sistema-agroforestal-biodiversidad-costa-rica/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bribri-cacao",
+   "name_english": "Bribri cacao drink (tsiru)",
+   "name_local": "tsirú",
+   "name_local_script": null,
+   "category": "drink",
+   "occasion": "ceremonies, daily",
+   "story": "Cacao ground and stirred into boiling water, a sacred drink tied to the Bribri creation story.",
+   "origin_claimed_by": [
+    "people:bribri"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://ticotimes.net/2021/09/05/the-bribri-indigenous-culture-of-costa-rica",
+    "https://strangersguide.com/articles/cacao-food-of-the-gods/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bribri-cacao",
+   "people_id": "people:bribri",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

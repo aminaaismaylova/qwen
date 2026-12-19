@@ -1,0 +1,57 @@
+{
+ "peoples": [
+  {
+   "id": "people:wayuu",
+   "name_english": "Wayuu",
+   "name_own_language": "Wayuu",
+   "also_known_as": [
+    "Guajiro"
+   ],
+   "language": "Wayuunaiki",
+   "religion_main": "Wayuu religion, Christianity",
+   "history_short": "Largest Indigenous people of Colombia and Venezuela, on the La Guajira peninsula, organised in matrilineal clans.",
+   "food_philosophy": "Goat (introduced some 500 years ago) and seafood in a dry land; maize, beans and cassava.",
+   "meal_customs": "Visitors to a rancheria greeted with a plate of friche.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://radionacional.co/cultura/tradiciones/gastronomia-wayuu-platos-tipicos-de-su-gastronomia",
+    "https://www.radionacional.co/especial/cocinas-campesinas/friche-comida-tipica-guajira",
+    "https://newworlder.substack.com/p/zaida-cotes-of-clan-ipuana"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:friche",
+   "name_english": "Friche (juriiche)",
+   "name_local": "juriiche",
+   "name_local_script": null,
+   "category": "meat",
+   "occasion": "guests, celebrations",
+   "story": "Young goat meat and offal cooked in its own juices, then fried in its fat; formerly with blood.",
+   "origin_claimed_by": [
+    "people:wayuu"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://radionacional.co/cultura/tradiciones/gastronomia-wayuu-platos-tipicos-de-su-gastronomia",
+    "https://www.radionacional.co/especial/cocinas-campesinas/friche-comida-tipica-guajira",
+    "https://newworlder.substack.com/p/zaida-cotes-of-clan-ipuana"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:friche",
+   "people_id": "people:wayuu",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

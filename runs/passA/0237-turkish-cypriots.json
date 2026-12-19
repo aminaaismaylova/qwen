@@ -1,0 +1,96 @@
+{
+ "peoples": [
+  {
+   "id": "people:turkish-cypriots",
+   "name_english": "Turkish Cypriots",
+   "name_own_language": "Kıbrıslı Türkler",
+   "also_known_as": [],
+   "language": "Turkish (Cypriot dialect)",
+   "religion_main": "Islam (Sunni), secular",
+   "history_short": "Turkish-speaking Cypriots, on the island since the Ottoman period; most live in the north, with a large community in the UK.",
+   "food_philosophy": "Meze culture, hellim, sour (ekşi) dishes with lemon, taro and pulses; much shared with Greek Cypriots.",
+   "meal_customs": "Long meze tables with family.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.inyourpocket.com/cyprus/turkish-cypriot-cuisine_79701f",
+    "https://hurriyetdailynews.com/opinion/aylin-oney-tan/blending-plates-beyond-borders-193457",
+    "https://www.iskelebelediyesi.com/en/introducing/northern-cyprus/cypriot-cuisine.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kolokas",
+   "name_english": "Kolokas (taro)",
+   "name_local": "kolokas / kolokasi",
+   "name_local_script": null,
+   "category": "vegetables",
+   "occasion": "everyday",
+   "story": "Cypriot taro stewed with chicken or lamb in tomato and celery.",
+   "origin_claimed_by": [
+    "people:greek-cypriots",
+    "people:turkish-cypriots"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.inyourpocket.com/cyprus/turkish-cypriot-cuisine_79701f"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pilavuna",
+   "name_english": "Pilavuna / flaouna",
+   "name_local": "pilavuna / φλαούνα",
+   "name_local_script": null,
+   "category": "pastry",
+   "occasion": "Easter, Ramadan, everyday",
+   "story": "Cheese-filled pastry with raisins and mint, made by both communities.",
+   "origin_claimed_by": [
+    "people:greek-cypriots",
+    "people:turkish-cypriots"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.inyourpocket.com/cyprus/turkish-cypriot-cuisine_79701f"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:halloumi",
+   "people_id": "people:turkish-cypriots",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:molokhia",
+   "people_id": "people:turkish-cypriots",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sheftalia",
+   "people_id": "people:turkish-cypriots",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kolokas",
+   "people_id": "people:turkish-cypriots",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pilavuna",
+   "people_id": "people:turkish-cypriots",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

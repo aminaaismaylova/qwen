@@ -1,0 +1,60 @@
+{
+ "peoples": [
+  {
+   "id": "people:buduma",
+   "name_english": "Yedina",
+   "name_own_language": "Yedina",
+   "also_known_as": [
+    "Buduma"
+   ],
+   "language": "Yedina (Chadic)",
+   "religion_main": "Islam",
+   "history_short": "Islanders of Lake Chad (Chad, Niger, Nigeria, Cameroon) who fish and raise the long-horned Kuri cattle.",
+   "food_philosophy": "Cow's milk and fish with few cereals; Kuri cattle kept for milk and sacrifice rather than meat.",
+   "meal_customs": "Dried fish sold to Nigerian markets.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Buduma_people",
+    "https://dice.missouri.edu/assets/docs/afro-asiatic/Buduma.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:water-lily-flour",
+   "name_english": "Water-lily root flour",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "staple",
+   "occasion": "lean season",
+   "story": "Roots of the lake's water lilies dried and ground into flour to supplement milk and fish.",
+   "origin_claimed_by": [
+    "people:buduma"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://dice.missouri.edu/assets/docs/afro-asiatic/Buduma.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:water-lily-flour",
+   "people_id": "people:buduma",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:smoked-dried-fish",
+   "people_id": "people:buduma",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:masalit",
+   "name_english": "Masalit",
+   "name_own_language": "Masalit",
+   "also_known_as": [],
+   "language": "Masalit",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Farming people of western Darfur (Geneina) and eastern Chad; the former Dar Masalit sultanate. Many displaced to Chad since 2003 and again since 2023.",
+   "food_philosophy": "Millet and sorghum, groundnuts, okra; honey and gum gathered; cattle, sheep and goats.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Masalit_people",
+    "https://www.culturalsurvival.org/news/peoples-darfur",
+    "https://ajol.info/index.php/acsj/article/view/225617/212898"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:khemiss-tweira",
+   "name_english": "Khemiss-tweira",
+   "name_local": "خميس طويرة",
+   "name_local_script": "خميس طويرة",
+   "category": "fermented food",
+   "occasion": "famine food",
+   "story": "Fermented millet food of Darfur, eaten in times of scarcity.",
+   "origin_claimed_by": [
+    "country:SD"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://ajol.info/index.php/acsj/article/view/225617/212898"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:asida",
+   "people_id": "people:masalit",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:khemiss-tweira",
+   "people_id": "people:masalit",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

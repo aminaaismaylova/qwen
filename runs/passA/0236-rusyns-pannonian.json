@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:rusyns-pannonian",
+   "name_english": "Pannonian Rusyns",
+   "name_own_language": "Руснаци (Rusnaci)",
+   "also_known_as": [
+    "Bačka Rusyns"
+   ],
+   "language": "Pannonian Rusyn",
+   "religion_main": "Christianity (Greek Catholic)",
+   "history_short": "Descendants of 18th-century settlers from the Carpathians in Bačka and Srem (Serbia, Croatia); cultural centre Ruski Krstur.",
+   "food_philosophy": "Adopted much of the Vojvodina menu; some traditional dishes kept in Krstur households (no named dishes found).",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://turizamkula.rs/en/rusyn-cuisine/",
+    "https://en.wikipedia.org/wiki/Pannonian_Rusyns"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

@@ -1,0 +1,55 @@
+{
+ "peoples": [
+  {
+   "id": "people:wa",
+   "name_english": "Wa",
+   "name_own_language": "Vax / Parauk",
+   "also_known_as": [],
+   "language": "Wa (Austroasiatic)",
+   "religion_main": "Traditional religion, Christianity, Buddhism",
+   "history_short": "Austroasiatic people of the Wa hills on the China–Myanmar border (Ximeng, Cangyuan; Wa State in Myanmar).",
+   "food_philosophy": "Upland rice, chillies, wild herbs; chicken porridge as the signature dish.",
+   "meal_customs": "Cold herbed chicken and chicken porridge as a classic meal.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.gokunming.com/en/blog/item/2942/getting-away-exploring-ximeng-county",
+    "https://chinatravel.com/guide/wa-ethnic-minority",
+    "https://blacksmithbooks.com/2016/11/wa-cheesemaker-excerpt-recipe-yunnan-cookbook"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:wa-chicken-porridge",
+   "name_english": "Wa chicken porridge (moik)",
+   "name_local": "moik / jirou xifan",
+   "name_local_script": "鸡肉稀饭",
+   "category": "porridge",
+   "occasion": "everyday, guests",
+   "story": "Fiery rice porridge with chicken, herbs and coriander.",
+   "origin_claimed_by": [
+    "people:wa"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.gokunming.com/en/blog/item/2942/getting-away-exploring-ximeng-county",
+    "https://chinatravel.com/guide/wa-ethnic-minority",
+    "https://blacksmithbooks.com/2016/11/wa-cheesemaker-excerpt-recipe-yunnan-cookbook"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:wa-chicken-porridge",
+   "people_id": "people:wa",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

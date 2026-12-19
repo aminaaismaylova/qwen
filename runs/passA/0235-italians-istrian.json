@@ -1,0 +1,63 @@
+{
+ "peoples": [
+  {
+   "id": "people:italians-istrian",
+   "name_english": "Istrian Italians",
+   "name_own_language": "Italiani d'Istria",
+   "also_known_as": [
+    "Istriani"
+   ],
+   "language": "Italian, Istro-Venetian",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Long-settled Italian-speaking community of Istria and Rijeka (Croatia, Slovenia); much reduced by the 1940s–50s exodus.",
+   "food_philosophy": "Venetian-Istrian peasant and coastal cooking: hand-made pasta, maneštra, fish brodetto, olive oil and truffles.",
+   "meal_customs": "Fuži reserved for Sundays and feasts.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.istra.hr/en/gourmet/istrian-cuisine/istrian-manestra?chapter=1",
+    "https://www.istra.hr/en/gourmet/istrian-cuisine/istrian-pasta",
+    "https://en.wikipedia.org/wiki/Istrian_Italians"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:italians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:manestra",
+   "name_english": "Istrian maneštra",
+   "name_local": "maneštra / minestra",
+   "name_local_script": null,
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Thick soup of beans, potatoes, sweetcorn and cured meat, a variation of the Italian minestra.",
+   "origin_claimed_by": [
+    "people:croats",
+    "people:italians-istrian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.istra.hr/en/gourmet/istrian-cuisine/istrian-manestra?chapter=1"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:fuzi",
+   "people_id": "people:italians-istrian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:manestra",
+   "people_id": "people:italians-istrian",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

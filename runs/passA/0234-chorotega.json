@@ -1,0 +1,80 @@
+{
+ "peoples": [
+  {
+   "id": "people:chorotega",
+   "name_english": "Chorotega",
+   "name_own_language": "Chorotega",
+   "also_known_as": [],
+   "language": "Spanish (Chorotega language extinct)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Mesoamerican people of Guanacaste (Matambú territory, Costa Rica) and Pacific Nicaragua.",
+   "food_philosophy": "Maize-based cooking: tortillas, rosquillas, tanelas, maize rice and chicheme.",
+   "meal_customs": "Cooking in Matambú passes down the community's identity.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.teletica.com/nacional/ultima-reserva-indigena-chorotega-apuesta-por-turismo-para-preservar-siglos-de-historia_413982",
+    "https://crhoy.com/nacionales/la-tradicion-guanacasteca-se-saborea-entre-rosquillas-tortillas-y-arroz-de-maiz/",
+    "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page6.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:rosquillas",
+   "name_english": "Rosquillas",
+   "name_local": "rosquillas",
+   "name_local_script": null,
+   "category": "baked maize",
+   "occasion": "everyday, coffee",
+   "story": "Ring-shaped baked biscuits of maize dough and cheese, typical of Guanacaste.",
+   "origin_claimed_by": [
+    "people:chorotega"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.teletica.com/nacional/ultima-reserva-indigena-chorotega-apuesta-por-turismo-para-preservar-siglos-de-historia_413982",
+    "https://crhoy.com/nacionales/la-tradicion-guanacasteca-se-saborea-entre-rosquillas-tortillas-y-arroz-de-maiz/",
+    "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page6.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tanelas",
+   "name_english": "Tanelas",
+   "name_local": "tanelas",
+   "name_local_script": null,
+   "category": "baked maize",
+   "occasion": "everyday",
+   "story": "Sweet baked maize-and-cheese cakes of Guanacaste.",
+   "origin_claimed_by": [
+    "people:chorotega"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.teletica.com/nacional/ultima-reserva-indigena-chorotega-apuesta-por-turismo-para-preservar-siglos-de-historia_413982",
+    "https://crhoy.com/nacionales/la-tradicion-guanacasteca-se-saborea-entre-rosquillas-tortillas-y-arroz-de-maiz/",
+    "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page6.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:rosquillas",
+   "people_id": "people:chorotega",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tanelas",
+   "people_id": "people:chorotega",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

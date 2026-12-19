@@ -1,0 +1,78 @@
+{
+ "peoples": [
+  {
+   "id": "people:lisu",
+   "name_english": "Lisu",
+   "name_own_language": "Lisu",
+   "also_known_as": [],
+   "language": "Lisu",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Tibeto-Burman people of the Nujiang valley (Yunnan) and northern Myanmar, Thailand and India.",
+   "food_philosophy": "Maize and buckwheat as staples; roast meat and roast piglet; home-made wine for every guest.",
+   "meal_customs": "Hand-grasping rice served with 'unity wine' for honoured guests.",
+   "festival_foods": [
+    "lacquer chicken at festivals"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.yunnanexploration.com/?p=47403",
+    "https://www.yunnanexploration.com/?p=47404",
+    "https://www.travelchinaguide.com/intro/nationality/lisu/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:lacquer-chicken",
+   "name_english": "Lacquer-oil chicken",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "chicken",
+   "occasion": "festivals, visiting relatives",
+   "story": "Chicken stewed in oil from lacquer-tree (sumac) seeds; a Nujiang Lisu dish.",
+   "origin_claimed_by": [
+    "people:lisu"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.yunnanexploration.com/?p=47403"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hand-grasping-rice",
+   "name_english": "Hand-grasping rice",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "rice",
+   "occasion": "hospitality",
+   "story": "Rice and meats eaten with the hands from a shared spread, with toasting wine.",
+   "origin_claimed_by": [
+    "people:lisu"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.yunnanexploration.com/?p=47404"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:lacquer-chicken",
+   "people_id": "people:lisu",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hand-grasping-rice",
+   "people_id": "people:lisu",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,62 @@
+{
+ "peoples": [
+  {
+   "id": "people:zande",
+   "name_english": "Azande",
+   "name_own_language": "Azande",
+   "also_known_as": [
+    "Zande",
+    "Niam-Niam (exonym, offensive)"
+   ],
+   "language": "Pazande",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Ubangian people of north-east DR Congo, south-western South Sudan and south-east Central African Republic, once organised in Avungara kingdoms.",
+   "food_philosophy": "Cassava has replaced eleusine millet as the main staple in the west; maize, sorghum, groundnuts, greens and bananas; women farm and cook.",
+   "meal_customs": "Termites gathered in the dry season as a delicacy; women make palm wine.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zande_people",
+    "https://ehrafworldcultures.yale.edu/cultures/fo07/summary",
+    "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/zande"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:fried-termites",
+   "name_english": "Roasted termites",
+   "name_local": "",
+   "name_local_script": null,
+   "category": "snack",
+   "occasion": "dry season",
+   "story": "Winged termites caught at swarming, roasted or fried; a prized seasonal food.",
+   "origin_claimed_by": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zande_people",
+    "https://ehrafworldcultures.yale.edu/cultures/fo07/summary",
+    "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/zande"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:fried-termites",
+   "people_id": "people:zande",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:palm-wine",
+   "people_id": "people:zande",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
