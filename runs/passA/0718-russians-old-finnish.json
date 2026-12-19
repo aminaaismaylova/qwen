@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:russians-old-finnish",
+   "name_english": "Old Russians of Finland",
+   "name_own_language": "Starye russkiye",
+   "also_known_as": [
+    "Old Russians"
+   ],
+   "language": "Russian, Finnish, Swedish",
+   "religion_main": "Orthodox Christianity",
+   "history_short": "Descendants of officers, officials and merchants who settled 18th century to WWI (Helsinki, Turku, Tampere).",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Finland"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:russians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

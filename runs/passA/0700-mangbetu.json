@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:mangbetu",
+   "name_english": "Mangbetu",
+   "name_own_language": "Mangbetu",
+   "also_known_as": [],
+   "language": "Mangbetu, Lingala, French",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Central Sudanic people of Haut-Uele, north-east DR Congo, known for art and music.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mangbetu_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

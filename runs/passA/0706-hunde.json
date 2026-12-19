@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:hunde",
+   "name_english": "Hunde",
+   "name_own_language": "Bahunde",
+   "also_known_as": [],
+   "language": "Kihunde, Swahili",
+   "religion_main": "Christianity",
+   "history_short": "Bantu people of Masisi, Walikale and Rutshuru, North Kivu.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hunde_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

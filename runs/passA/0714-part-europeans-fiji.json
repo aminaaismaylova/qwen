@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:part-europeans-fiji",
+   "name_english": "Part-Europeans of Fiji",
+   "name_own_language": "Kai Loma",
+   "also_known_as": [
+    "Vasu"
+   ],
+   "language": "English, Fijian",
+   "religion_main": "Christianity",
+   "history_short": "Descendants of Indigenous Fijians and European settlers.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://press.anu.edu.au/downloads/press/p22891/mobile/ch07.html",
+    "https://pih.org.uk/?p=46"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

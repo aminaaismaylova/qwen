@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:solomon-islanders-fiji",
+   "name_english": "Solomon Islander Fijians",
+   "name_own_language": "Solomoni",
+   "also_known_as": [],
+   "language": "Fijian, English",
+   "religion_main": "Christianity",
+   "history_short": "Descendants of Solomon Islanders brought as indentured plantation labour 1870–1914.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.fiji.gov.fj/Media-Centre/News/PRIME-MINISTER-VISITS-SOLOMON-ISLANDS-DESCENDANTS",
+    "https://webarchive.archive.unhcr.org/20230525203052if_/https://www.refworld.org/pdfid/4f14257c2.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

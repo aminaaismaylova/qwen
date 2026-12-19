@@ -1,0 +1,34 @@
+{
+ "peoples": [
+  {
+   "id": "people:mbuti",
+   "name_english": "Mbuti",
+   "name_own_language": "Bambuti",
+   "also_known_as": [],
+   "language": "Languages of neighbouring farmers",
+   "religion_main": "Traditional religion",
+   "history_short": "Forest hunter-gatherers of the Ituri forest.",
+   "food_philosophy": "Game, honey, fruits, nuts, caterpillars and mushrooms, plus starch traded from farmers.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.osti.gov/biblio/7172688",
+    "https://ehrafworldcultures.yale.edu/cultures/fo04/summary"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:forest-honey",
+   "people_id": "people:mbuti",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

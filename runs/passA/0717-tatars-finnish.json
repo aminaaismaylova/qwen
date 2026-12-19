@@ -1,0 +1,42 @@
+{
+ "peoples": [
+  {
+   "id": "people:tatars-finnish",
+   "name_english": "Finnish Tatars",
+   "name_own_language": "Suomen tataarit",
+   "also_known_as": [
+    "Mishar Tatars"
+   ],
+   "language": "Tatar, Finnish",
+   "religion_main": "Sunni Islam",
+   "history_short": "Mishar Tatars from Sergach on the Volga who came as merchants from the 1880s; mostly in Helsinki.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://historia.hel.fi/en/ilmiot/helsinki-residents/tatars-in-helsinki"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:tatars"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:echpochmak",
+   "people_id": "people:tatars-finnish",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  },
+  {
+   "dish_id": "dish:chak-chak",
+   "people_id": "people:tatars-finnish",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

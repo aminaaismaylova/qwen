@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:yaka",
+   "name_english": "Yaka",
+   "name_own_language": "Bayaka",
+   "also_known_as": [],
+   "language": "Yaka, Kikongo, French",
+   "religion_main": "Christianity",
+   "history_short": "Bantu people of Kwango, south-west DR Congo.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.africanexponent.com/top-10-tribes-of-dr-congo-by-population-in-2026/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:roma-kale",
+   "name_english": "Finnish Kale",
+   "name_own_language": "Kaale",
+   "also_known_as": [
+    "Finnish Roma"
+   ],
+   "language": "Finnish Kalo, Finnish",
+   "religion_main": "Lutheranism, Pentecostalism",
+   "history_short": "Eastern Kale Roma, in Finland since the 16th century.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://rm.coe.int/factsheets-on-romani-culture-3-8-kaale-in-finland/1680aac39c",
+    "https://en.wikipedia.org/wiki/Finnish_Kale"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:roma"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

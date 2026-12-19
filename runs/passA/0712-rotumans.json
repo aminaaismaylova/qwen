@@ -1,0 +1,37 @@
+{
+ "peoples": [
+  {
+   "id": "people:rotumans",
+   "name_english": "Rotumans",
+   "name_own_language": "Rotuam",
+   "also_known_as": [],
+   "language": "Rotuman, Fijian, English",
+   "religion_main": "Christianity",
+   "history_short": "Polynesian people of Rotuma, a dependency of Fiji; communities in Suva and New Zealand.",
+   "food_philosophy": "Earth-oven (koua) cooking by men; fekei puddings in about 25 flavours.",
+   "meal_customs": "Men make the koua and fekei for weddings and ceremonies.",
+   "festival_foods": [
+    "fekei at weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://hawaii.edu/oceanic/rotuma/os/MacGregor/McFood.html",
+    "https://thespinoff.co.nz/food/15-05-2022/recipe-a-sweet-gelatinous-taro-pudding-called-fekei",
+    "https://hawaii.edu/oceanic/rotuma/os/ceremonies/koua.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:fekei",
+   "people_id": "people:rotumans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

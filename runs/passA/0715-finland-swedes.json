@@ -1,0 +1,55 @@
+{
+ "peoples": [
+  {
+   "id": "people:finland-swedes",
+   "name_english": "Finland Swedes",
+   "name_own_language": "Finlandssvenskar",
+   "also_known_as": [],
+   "language": "Swedish, Finnish",
+   "religion_main": "Lutheranism",
+   "history_short": "Swedish-speaking Finns of the coast (Ostrobothnia, Uusimaa, Turku archipelago) and Åland.",
+   "food_philosophy": "Archipelago food; crayfish parties in August.",
+   "meal_customs": "",
+   "festival_foods": [
+    "kräftskiva crayfish party"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Åland_pancake",
+    "https://www.swedishfinnhistoricalsociety.org/food-customs/",
+    "https://www.scandinaviastandard.com/swedish-speaking-finns-everything-you-need-to-know"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:aland-pancake",
+   "name_english": "Åland pancake",
+   "name_local": "Ålandspannkaka",
+   "name_local_script": "Ålandspannkaka",
+   "category": "dessert",
+   "occasion": "festive",
+   "story": "Oven-baked semolina pancake with cardamom, served with prune cream.",
+   "origin_claimed_by": [
+    "people:finland-swedes"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Åland_pancake"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:aland-pancake",
+   "people_id": "people:finland-swedes",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

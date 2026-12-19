@@ -1,0 +1,28 @@
+{
+ "peoples": [
+  {
+   "id": "people:lega",
+   "name_english": "Lega",
+   "name_own_language": "Balega",
+   "also_known_as": [
+    "Rega"
+   ],
+   "language": "Kilega, Swahili",
+   "religion_main": "Christianity, Bwami tradition",
+   "history_short": "Bantu people of Mwenga and Shabunda (South Kivu) and Pangi (Maniema).",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://101lasttribes.com/tribes/lega.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

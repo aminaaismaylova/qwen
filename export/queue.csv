@@ -705,34 +705,34 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1557,PEOPLE,people:russians-old-believers,minority people in Estonia,done,2026-12-18T09:49:53+00:00,0,people:russians
 1559,PEOPLE,people:luba,majority people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,1,
 1560,PEOPLE,people:mongo,majority people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,1,
-1561,PEOPLE,people:mangbetu,minority people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,0,
+1561,PEOPLE,people:mangbetu,minority people in Democratic Republic of the Congo,done,2026-12-18T09:50:58+00:00,0,
 1562,PEOPLE,people:ngbandi,minority people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,0,
-1563,PEOPLE,people:tetela,minority people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,0,
-1564,PEOPLE,people:yaka,minority people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,0,
-1565,PEOPLE,people:shi,minority people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,0,
-1566,PEOPLE,people:lega,minority people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,0,
-1567,PEOPLE,people:nande,minority people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,0,
-1568,PEOPLE,people:hunde,minority people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,0,
-1569,PEOPLE,people:nyanga,minority people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,0,
-1570,PEOPLE,people:mbuti,indigenous people in Democratic Republic of the Congo,pending,2026-12-18T09:50:58+00:00,0,
-1571,PEOPLE,people:banyamulenge,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),pending,2026-12-18T10:09:39+00:00,0,
+1563,PEOPLE,people:tetela,minority people in Democratic Republic of the Congo,done,2026-12-18T09:50:58+00:00,0,
+1564,PEOPLE,people:yaka,minority people in Democratic Republic of the Congo,done,2026-12-18T09:50:58+00:00,0,
+1565,PEOPLE,people:shi,minority people in Democratic Republic of the Congo,done,2026-12-18T09:50:58+00:00,0,
+1566,PEOPLE,people:lega,minority people in Democratic Republic of the Congo,done,2026-12-18T09:50:58+00:00,0,
+1567,PEOPLE,people:nande,minority people in Democratic Republic of the Congo,done,2026-12-18T09:50:58+00:00,0,
+1568,PEOPLE,people:hunde,minority people in Democratic Republic of the Congo,done,2026-12-18T09:50:58+00:00,0,
+1569,PEOPLE,people:nyanga,minority people in Democratic Republic of the Congo,done,2026-12-18T09:50:58+00:00,0,
+1570,PEOPLE,people:mbuti,indigenous people in Democratic Republic of the Congo,done,2026-12-18T09:50:58+00:00,0,
+1571,PEOPLE,people:banyamulenge,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),done,2026-12-18T10:09:39+00:00,0,
 1572,PEOPLE,people:banyarwanda,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),done,2026-12-18T10:09:39+00:00,0,
-1573,PEOPLE,people:hema,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),pending,2026-12-18T10:09:39+00:00,0,
-1574,PEOPLE,people:lendu,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),pending,2026-12-18T10:09:39+00:00,0,
+1573,PEOPLE,people:hema,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),done,2026-12-18T10:09:39+00:00,0,
+1574,PEOPLE,people:lendu,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),done,2026-12-18T10:09:39+00:00,0,
 1575,PEOPLE,people:swazi,majority people in Eswatini,done,2026-12-18T10:13:31+00:00,0,
 1576,PEOPLE,people:itaukei,majority people in Fiji,done,2026-12-18T10:13:31+00:00,0,
-1577,PEOPLE,people:rotumans,indigenous people in Fiji,pending,2026-12-18T10:13:31+00:00,0,
+1577,PEOPLE,people:rotumans,indigenous people in Fiji,done,2026-12-18T10:13:31+00:00,0,
 1578,PEOPLE,people:banabans,minority people in Fiji,done,2026-12-18T10:13:31+00:00,0,
 1579,PEOPLE,people:tuvaluans,minority people in Fiji,done,2026-12-18T10:13:31+00:00,0,
 1580,PEOPLE,people:i-kiribati,minority people in Fiji,done,2026-12-18T10:13:31+00:00,0,
-1581,PEOPLE,people:solomon-islanders-fiji,minority people in Fiji,pending,2026-12-18T10:13:31+00:00,0,
-1582,PEOPLE,people:part-europeans-fiji,minority people in Fiji,pending,2026-12-18T10:13:31+00:00,0,
-1583,PEOPLE,people:finland-swedes,minority people in Finland,pending,2026-12-18T10:13:31+00:00,0,
+1581,PEOPLE,people:solomon-islanders-fiji,minority people in Fiji,done,2026-12-18T10:13:31+00:00,0,
+1582,PEOPLE,people:part-europeans-fiji,minority people in Fiji,done,2026-12-18T10:13:31+00:00,0,
+1583,PEOPLE,people:finland-swedes,minority people in Finland,done,2026-12-18T10:13:31+00:00,0,
 1584,PEOPLE,people:sami,indigenous people in Finland,pending,2026-12-18T10:13:31+00:00,1,
 1585,PEOPLE,people:karelians,minority people in Finland,done,2026-12-18T10:13:31+00:00,0,
-1586,PEOPLE,people:roma-kale,minority people in Finland,pending,2026-12-18T10:13:31+00:00,0,people:roma
-1588,PEOPLE,people:tatars-finnish,minority people in Finland,pending,2026-12-18T10:13:31+00:00,0,people:tatars
-1590,PEOPLE,people:russians-old-finnish,minority people in Finland,pending,2026-12-18T10:13:31+00:00,0,people:russians
+1586,PEOPLE,people:roma-kale,minority people in Finland,done,2026-12-18T10:13:31+00:00,0,people:roma
+1588,PEOPLE,people:tatars-finnish,minority people in Finland,done,2026-12-18T10:13:31+00:00,0,people:tatars
+1590,PEOPLE,people:russians-old-finnish,minority people in Finland,done,2026-12-18T10:13:31+00:00,0,people:russians
 1593,PEOPLE,people:french-norman,majority people in France,done,2026-12-18T10:13:31+00:00,0,people:french
 1595,PEOPLE,people:french-burgundian,majority people in France,done,2026-12-18T10:13:31+00:00,0,people:french
 1597,PEOPLE,people:french-lyonnais,majority people in France,done,2026-12-18T10:13:31+00:00,0,people:french

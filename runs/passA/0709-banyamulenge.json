@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:banyamulenge",
+   "name_english": "Banyamulenge",
+   "name_own_language": "Banyamulenge",
+   "also_known_as": [],
+   "language": "Kinyamulenge (Kinyarwanda-Kirundi), Swahili",
+   "religion_main": "Christianity",
+   "history_short": "Cattle-keeping people of the South Kivu highlands (Mulenge, Itombwe).",
+   "food_philosophy": "Cattle are central; milk is important.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Banyamulenge",
+    "https://eprints.whiterose.ac.uk/id/eprint/156592/1/Cows%20and%20guns.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

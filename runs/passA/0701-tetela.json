@@ -1,0 +1,36 @@
+{
+ "peoples": [
+  {
+   "id": "people:tetela",
+   "name_english": "Tetela",
+   "name_own_language": "Atetela",
+   "also_known_as": [
+    "Batetela"
+   ],
+   "language": "Tetela, French",
+   "religion_main": "Christianity",
+   "history_short": "Mongo-related people of Sankuru, central DR Congo.",
+   "food_philosophy": "Cassava, yam and banana staples of the equatorial forest.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tetela_people",
+    "https://en.wikipedia.org/wiki/Mongo_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:fufu",
+   "people_id": "people:tetela",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

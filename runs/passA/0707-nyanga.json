@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:nyanga",
+   "name_english": "Nyanga",
+   "name_own_language": "Banyanga",
+   "also_known_as": [],
+   "language": "Kinyanga, Swahili",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Bantu people of Walikale, North Kivu.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://ucdp.uu.se/nonstate/5345"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}
