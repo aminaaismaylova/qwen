@@ -1,0 +1,154 @@
+{
+ "peoples": [
+  {
+   "id": "people:venetians",
+   "name_english": "Venetians",
+   "name_own_language": "Vèneti",
+   "also_known_as": [],
+   "language": "Venetian, Italian",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the Veneto in north-east Italy, heirs of the Venetian Republic.",
+   "food_philosophy": "Lagoon seafood, rice, polenta and spices from the old trade routes.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Venetian_cuisine",
+    "https://www.italia.it/en/veneto/things-to-do/typical-food-and-dishes-in-veneto-italy",
+    "https://www.tastingtable.com/1601883/classic-venice-dishes/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:italians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sarde-in-saor",
+   "name_english": "Sweet-sour sardines",
+   "name_local": "Sarde in saor",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "Redentore feast",
+   "story": "Fried sardines marinated with onion, vinegar, pine nuts and raisins.",
+   "origin_claimed_by": [
+    "people:venetians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Venetian_cuisine",
+    "https://www.italia.it/en/veneto/things-to-do/typical-food-and-dishes-in-veneto-italy",
+    "https://www.tastingtable.com/1601883/classic-venice-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:risi-e-bisi",
+   "name_english": "Rice and peas",
+   "name_local": "Risi e bisi",
+   "name_local_script": "",
+   "category": "rice",
+   "occasion": "spring",
+   "story": "Soupy rice with fresh peas and pancetta.",
+   "origin_claimed_by": [
+    "people:venetians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Venetian_cuisine",
+    "https://www.italia.it/en/veneto/things-to-do/typical-food-and-dishes-in-veneto-italy",
+    "https://www.tastingtable.com/1601883/classic-venice-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fegato-alla-veneziana",
+   "name_english": "Venetian liver",
+   "name_local": "Figà a la venexiana",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Liver cooked with sweet onions.",
+   "origin_claimed_by": [
+    "people:venetians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Venetian_cuisine",
+    "https://www.italia.it/en/veneto/things-to-do/typical-food-and-dishes-in-veneto-italy",
+    "https://www.tastingtable.com/1601883/classic-venice-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:baccala-mantecato",
+   "name_english": "Creamed salt cod",
+   "name_local": "Bacalà mantecà",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Dried cod whipped with olive oil.",
+   "origin_claimed_by": [
+    "people:venetians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.italia.it/en/veneto/things-to-do/typical-food-and-dishes-in-veneto-italy",
+    "https://www.tastingtable.com/1601883/classic-venice-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tiramisu",
+   "name_english": "Tiramisù",
+   "name_local": "Tiramesù",
+   "name_local_script": "",
+   "category": "dessert",
+   "occasion": "everyday",
+   "story": "Coffee-soaked biscuits layered with mascarpone cream.",
+   "origin_claimed_by": [
+    "people:venetians",
+    "people:friulians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.italia.it/en/veneto/things-to-do/typical-food-and-dishes-in-veneto-italy"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sarde-in-saor",
+   "people_id": "people:venetians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:risi-e-bisi",
+   "people_id": "people:venetians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fegato-alla-veneziana",
+   "people_id": "people:venetians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:baccala-mantecato",
+   "people_id": "people:venetians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tiramisu",
+   "people_id": "people:venetians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

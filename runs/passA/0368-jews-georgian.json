@@ -1,0 +1,88 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-georgian",
+   "name_english": "Georgian Jews",
+   "name_own_language": "ქართველი ებრაელები / יהודי גאורגיה",
+   "also_known_as": [
+    "Gruzinim"
+   ],
+   "language": "Hebrew, Georgian",
+   "religion_main": "Judaism",
+   "history_short": "Jews of Georgia, present for about 2,600 years; most moved to Israel in the 1970s and after 1991.",
+   "food_philosophy": "Georgian cooking kept kosher: ground walnuts replace cream in meat dishes.",
+   "meal_customs": "",
+   "festival_foods": [
+    "sateni (fish in walnut-tamarind sauce) on holidays and Shabbat",
+    "khalia on Shabbat"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.tabletmag.com/jewish-life-and-religion/166087/israelis-georgian-cuisine",
+    "https://aish.com/a-taste-of-jewish-georgian-cuisine-a-feast-of-history-tradition-and-flavor/",
+    "https://forward.com/food/136975/shabbat-meals-the-taste-of-home-fragrant-and-ta"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sateni",
+   "name_english": "Sateni",
+   "name_local": "Sateni",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "Shabbat, holidays",
+   "story": "Fried fish in a walnut, tamarind and tomato sauce.",
+   "origin_claimed_by": [
+    "people:jews-georgian"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://aish.com/a-taste-of-jewish-georgian-cuisine-a-feast-of-history-tradition-and-flavor/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:khalia",
+   "name_english": "Khalia",
+   "name_local": "Khalia",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "Shabbat",
+   "story": "Tangy meat stew with herbs and sour plums or tomatoes.",
+   "origin_claimed_by": [
+    "people:jews-georgian"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://forward.com/food/136975/shabbat-meals-the-taste-of-home-fragrant-and-ta"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:khachapuri",
+   "people_id": "people:jews-georgian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sateni",
+   "people_id": "people:jews-georgian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khalia",
+   "people_id": "people:jews-georgian",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

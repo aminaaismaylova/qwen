@@ -1,0 +1,157 @@
+{
+ "peoples": [
+  {
+   "id": "people:lombards",
+   "name_english": "Lombards",
+   "name_own_language": "Lombard",
+   "also_known_as": [],
+   "language": "Lombard, Italian",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Lombardy (Milan, Bergamo, Brescia) in northern Italy.",
+   "food_philosophy": "Butter, rice, polenta and slow braises; each province has its own dishes.",
+   "meal_customs": "",
+   "festival_foods": [
+    "panettone at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lombard_cuisine",
+    "https://www.nationalgeographic.com/travel/article/culinary-guide-lombardy-italy",
+    "https://www.italia.it/en/lombardy/things-to-do/typical-food-and-dishes-in-lombardy-italy"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:italians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:risotto-alla-milanese",
+   "name_english": "Saffron risotto",
+   "name_local": "Risòtt a la milanesa",
+   "name_local_script": "",
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "Saffron risotto with butter and cheese.",
+   "origin_claimed_by": [
+    "people:lombards"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lombard_cuisine",
+    "https://www.nationalgeographic.com/travel/article/culinary-guide-lombardy-italy",
+    "https://www.italia.it/en/lombardy/things-to-do/typical-food-and-dishes-in-lombardy-italy"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cotoletta-alla-milanese",
+   "name_english": "Milanese cutlet",
+   "name_local": "Cotolèta a la milanesa",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Breaded veal chop fried in butter.",
+   "origin_claimed_by": [
+    "people:lombards"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lombard_cuisine",
+    "https://www.nationalgeographic.com/travel/article/culinary-guide-lombardy-italy",
+    "https://www.italia.it/en/lombardy/things-to-do/typical-food-and-dishes-in-lombardy-italy"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ossobuco",
+   "name_english": "Ossobuco",
+   "name_local": "Oss bus",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "festive",
+   "story": "Braised veal shanks.",
+   "origin_claimed_by": [
+    "people:lombards"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lombard_cuisine",
+    "https://www.nationalgeographic.com/travel/article/culinary-guide-lombardy-italy",
+    "https://www.italia.it/en/lombardy/things-to-do/typical-food-and-dishes-in-lombardy-italy"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cassoeula",
+   "name_english": "Cassoeula",
+   "name_local": "Cassœula",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "winter",
+   "story": "Pork rind, ribs and sausage stewed with savoy cabbage.",
+   "origin_claimed_by": [
+    "people:lombards"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lombard_cuisine",
+    "https://www.nationalgeographic.com/travel/article/culinary-guide-lombardy-italy",
+    "https://www.italia.it/en/lombardy/things-to-do/typical-food-and-dishes-in-lombardy-italy"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:panettone",
+   "name_english": "Panettone",
+   "name_local": "Panetton",
+   "name_local_script": "",
+   "category": "cake",
+   "occasion": "Christmas",
+   "story": "Tall sweet yeast bread with candied fruit.",
+   "origin_claimed_by": [
+    "people:lombards"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/culinary-guide-lombardy-italy",
+    "https://www.italia.it/en/lombardy/things-to-do/typical-food-and-dishes-in-lombardy-italy"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:risotto-alla-milanese",
+   "people_id": "people:lombards",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cotoletta-alla-milanese",
+   "people_id": "people:lombards",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ossobuco",
+   "people_id": "people:lombards",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cassoeula",
+   "people_id": "people:lombards",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:panettone",
+   "people_id": "people:lombards",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

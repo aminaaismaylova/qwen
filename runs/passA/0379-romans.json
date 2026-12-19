@@ -1,0 +1,184 @@
+{
+ "peoples": [
+  {
+   "id": "people:romans",
+   "name_english": "Romans",
+   "name_own_language": "Romani",
+   "also_known_as": [],
+   "language": "Italian (Romanesco)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Rome and its region (Lazio).",
+   "food_philosophy": "Simple, bold food of pecorino, guanciale, offal (quinto quarto) and artichokes.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roman_cuisine",
+    "https://www.turismoroma.it/en/page/rome-eat-traditional-recipes",
+    "https://www.lonelyplanet.com/articles/romes-top-dishes-taste",
+    "https://www.thelocal.it/20240620/15-typical-roman-foods-you-need-to-try-at-least-once"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:italians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:carbonara",
+   "name_english": "Carbonara",
+   "name_local": "Carbonara",
+   "name_local_script": "",
+   "category": "pasta",
+   "occasion": "everyday",
+   "story": "Pasta with guanciale, egg yolk, pecorino and pepper.",
+   "origin_claimed_by": [
+    "people:romans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roman_cuisine",
+    "https://www.turismoroma.it/en/page/rome-eat-traditional-recipes",
+    "https://www.lonelyplanet.com/articles/romes-top-dishes-taste",
+    "https://www.thelocal.it/20240620/15-typical-roman-foods-you-need-to-try-at-least-once"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cacio-e-pepe",
+   "name_english": "Cacio e pepe",
+   "name_local": "Cacio e pepe",
+   "name_local_script": "",
+   "category": "pasta",
+   "occasion": "everyday",
+   "story": "Spaghetti with pecorino romano and black pepper.",
+   "origin_claimed_by": [
+    "people:romans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roman_cuisine",
+    "https://www.turismoroma.it/en/page/rome-eat-traditional-recipes",
+    "https://www.lonelyplanet.com/articles/romes-top-dishes-taste",
+    "https://www.thelocal.it/20240620/15-typical-roman-foods-you-need-to-try-at-least-once"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:amatriciana",
+   "name_english": "Amatriciana",
+   "name_local": "Matriciana",
+   "name_local_script": "",
+   "category": "pasta",
+   "occasion": "everyday",
+   "story": "Pasta with guanciale, tomato and pecorino, named after Amatrice.",
+   "origin_claimed_by": [
+    "people:romans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roman_cuisine",
+    "https://www.turismoroma.it/en/page/rome-eat-traditional-recipes",
+    "https://www.lonelyplanet.com/articles/romes-top-dishes-taste",
+    "https://www.thelocal.it/20240620/15-typical-roman-foods-you-need-to-try-at-least-once"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:carciofi-alla-giudia",
+   "name_english": "Jewish-style artichokes",
+   "name_local": "Carciofi alla giudia",
+   "name_local_script": "",
+   "category": "side",
+   "occasion": "spring",
+   "story": "Whole artichokes fried twice, from Rome's Jewish quarter.",
+   "origin_claimed_by": [
+    "people:romans",
+    "people:jews-italian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roman_cuisine",
+    "https://www.turismoroma.it/en/page/rome-eat-traditional-recipes",
+    "https://www.lonelyplanet.com/articles/romes-top-dishes-taste",
+    "https://www.thelocal.it/20240620/15-typical-roman-foods-you-need-to-try-at-least-once"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:saltimbocca",
+   "name_english": "Saltimbocca",
+   "name_local": "Saltimbocca alla romana",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Veal with prosciutto and sage cooked in wine.",
+   "origin_claimed_by": [
+    "people:romans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/romes-top-dishes-taste",
+    "https://www.thelocal.it/20240620/15-typical-roman-foods-you-need-to-try-at-least-once"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:suppli",
+   "name_english": "Supplì",
+   "name_local": "Supplì",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "snack",
+   "story": "Fried rice croquettes with mozzarella.",
+   "origin_claimed_by": [
+    "people:romans"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.thelocal.it/20240620/15-typical-roman-foods-you-need-to-try-at-least-once"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:carbonara",
+   "people_id": "people:romans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cacio-e-pepe",
+   "people_id": "people:romans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:amatriciana",
+   "people_id": "people:romans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:carciofi-alla-giudia",
+   "people_id": "people:romans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:saltimbocca",
+   "people_id": "people:romans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:suppli",
+   "people_id": "people:romans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

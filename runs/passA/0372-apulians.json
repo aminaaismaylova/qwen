@@ -1,0 +1,153 @@
+{
+ "peoples": [
+  {
+   "id": "people:apulians",
+   "name_english": "Apulians",
+   "name_own_language": "Pugliesi",
+   "also_known_as": [],
+   "language": "Italian, Apulian dialects",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Apulia (Puglia), the heel of Italy.",
+   "food_philosophy": "Cucina povera of vegetables, bread, durum-wheat pasta and olive oil.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apulian_cuisine",
+    "https://www.italia.it/en/puglia/things-to-do/puglia-of-flavours-made-in-italy",
+    "https://www.cellartours.com/blog/italy/puglian-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:italians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:orecchiette-cime-di-rapa",
+   "name_english": "Orecchiette with turnip tops",
+   "name_local": "Recchietelle cu le cime de rape",
+   "name_local_script": "",
+   "category": "pasta",
+   "occasion": "everyday",
+   "story": "Ear-shaped pasta with turnip greens, garlic, anchovy and oil (Bari).",
+   "origin_claimed_by": [
+    "people:apulians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apulian_cuisine",
+    "https://www.italia.it/en/puglia/things-to-do/puglia-of-flavours-made-in-italy",
+    "https://www.cellartours.com/blog/italy/puglian-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fave-e-cicorie",
+   "name_english": "Fava purée with chicory",
+   "name_local": "Fave e cicorie",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Dried fava bean purée with boiled wild chicory.",
+   "origin_claimed_by": [
+    "people:apulians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apulian_cuisine",
+    "https://www.italia.it/en/puglia/things-to-do/puglia-of-flavours-made-in-italy",
+    "https://www.cellartours.com/blog/italy/puglian-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:burrata",
+   "name_english": "Burrata",
+   "name_local": "Burrata",
+   "name_local_script": "",
+   "category": "cheese",
+   "occasion": "everyday",
+   "story": "Mozzarella pouch filled with stracciatella and cream (Andria, EU protected).",
+   "origin_claimed_by": [
+    "people:apulians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apulian_cuisine",
+    "https://www.italia.it/en/puglia/things-to-do/puglia-of-flavours-made-in-italy"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:taralli",
+   "name_english": "Taralli",
+   "name_local": "Taralli",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "daily",
+   "story": "Crisp ring-shaped bread snacks.",
+   "origin_claimed_by": [
+    "people:apulians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apulian_cuisine",
+    "https://www.italia.it/en/puglia/things-to-do/puglia-of-flavours-made-in-italy"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:focaccia-barese",
+   "name_english": "Bari focaccia",
+   "name_local": "Focaccia barese",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Focaccia with tomatoes, olives and oregano, sometimes with potato in the dough.",
+   "origin_claimed_by": [
+    "people:apulians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apulian_cuisine",
+    "https://www.cellartours.com/blog/italy/puglian-cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:orecchiette-cime-di-rapa",
+   "people_id": "people:apulians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fave-e-cicorie",
+   "people_id": "people:apulians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:burrata",
+   "people_id": "people:apulians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:taralli",
+   "people_id": "people:apulians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:focaccia-barese",
+   "people_id": "people:apulians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

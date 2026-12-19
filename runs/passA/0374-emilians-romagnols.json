@@ -1,0 +1,153 @@
+{
+ "peoples": [
+  {
+   "id": "people:emilians-romagnols",
+   "name_english": "Emilians and Romagnols",
+   "name_own_language": "Emiliani e Romagnoli",
+   "also_known_as": [],
+   "language": "Italian, Emilian and Romagnol",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Emilia-Romagna (Bologna, Parma, Modena, Ravenna), the 'food valley' with dozens of protected products.",
+   "food_philosophy": "Fresh egg pasta rolled by hand, cured pork, aged cheese and balsamic vinegar.",
+   "meal_customs": "",
+   "festival_foods": [
+    "tortellini in brodo at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.italia.it/en/emilia-romagna/things-to-do/typical-food-and-dishes-in-emilia-italy",
+    "https://www.lonelyplanet.com/news/emilia-romagna-italys-gastronomic-paradise",
+    "https://emiliaromagnaturismo.it/en/food-valley/emilia-romagna-on-a-plate/first-courses",
+    "https://www.cellartours.com/blog/italy/emilia-romagna-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:italians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tagliatelle-al-ragu",
+   "name_english": "Tagliatelle with ragù",
+   "name_local": "Tagliatelle al ragù",
+   "name_local_script": "",
+   "category": "pasta",
+   "occasion": "Sundays",
+   "story": "Egg ribbons with slow meat ragù (Bologna).",
+   "origin_claimed_by": [
+    "people:emilians-romagnols"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.italia.it/en/emilia-romagna/things-to-do/typical-food-and-dishes-in-emilia-italy",
+    "https://www.lonelyplanet.com/news/emilia-romagna-italys-gastronomic-paradise"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tortellini-in-brodo",
+   "name_english": "Tortellini in broth",
+   "name_local": "Tortellini in brodo",
+   "name_local_script": "",
+   "category": "pasta",
+   "occasion": "Christmas",
+   "story": "Small filled egg pasta in capon or hen broth.",
+   "origin_claimed_by": [
+    "people:emilians-romagnols"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://emiliaromagnaturismo.it/en/food-valley/emilia-romagna-on-a-plate/first-courses",
+    "https://www.cellartours.com/blog/italy/emilia-romagna-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:parmigiano-reggiano",
+   "name_english": "Parmigiano Reggiano",
+   "name_local": "Parmigiano Reggiano",
+   "name_local_script": "",
+   "category": "cheese",
+   "occasion": "daily",
+   "story": "Long-aged hard cow's milk cheese (PDO).",
+   "origin_claimed_by": [
+    "people:emilians-romagnols"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/news/emilia-romagna-italys-gastronomic-paradise",
+    "https://www.cellartours.com/blog/italy/emilia-romagna-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:prosciutto-di-parma",
+   "name_english": "Parma ham",
+   "name_local": "Prosciutto di Parma",
+   "name_local_script": "",
+   "category": "charcuterie",
+   "occasion": "daily",
+   "story": "Air-dried salted ham (PDO).",
+   "origin_claimed_by": [
+    "people:emilians-romagnols"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/news/emilia-romagna-italys-gastronomic-paradise",
+    "https://www.cellartours.com/blog/italy/emilia-romagna-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:piadina",
+   "name_english": "Piadina",
+   "name_local": "Piadina romagnola",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "street food",
+   "story": "Thin flatbread folded around ham, cheese or greens (Romagna).",
+   "origin_claimed_by": [
+    "people:emilians-romagnols"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.cellartours.com/blog/italy/emilia-romagna-cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tagliatelle-al-ragu",
+   "people_id": "people:emilians-romagnols",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tortellini-in-brodo",
+   "people_id": "people:emilians-romagnols",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:parmigiano-reggiano",
+   "people_id": "people:emilians-romagnols",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:prosciutto-di-parma",
+   "people_id": "people:emilians-romagnols",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:piadina",
+   "people_id": "people:emilians-romagnols",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

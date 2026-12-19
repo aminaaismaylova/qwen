@@ -1,0 +1,176 @@
+{
+ "peoples": [
+  {
+   "id": "people:tuscans",
+   "name_english": "Tuscans",
+   "name_own_language": "Toscani",
+   "also_known_as": [],
+   "language": "Italian (Tuscan)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Tuscany, whose dialect became the basis of standard Italian.",
+   "food_philosophy": "Peasant cooking of bread, beans, olive oil, greens and grilled meat.",
+   "meal_customs": "Stale bread is never wasted: it goes into soups and salads.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tuscan_cuisine",
+    "https://www.visittuscany.com/en/ideas/10-dishes-to-taste-in-tuscany/",
+    "https://devourtours.com/blog/typical-tuscan-dishes/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:italians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ribollita",
+   "name_english": "Ribollita",
+   "name_local": "Ribollita",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "winter",
+   "story": "'Reboiled' bread, bean and black-cabbage soup.",
+   "origin_claimed_by": [
+    "people:tuscans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tuscan_cuisine",
+    "https://www.visittuscany.com/en/ideas/10-dishes-to-taste-in-tuscany/",
+    "https://devourtours.com/blog/typical-tuscan-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bistecca-alla-fiorentina",
+   "name_english": "Florentine steak",
+   "name_local": "Bistecca alla fiorentina",
+   "name_local_script": "",
+   "category": "grill",
+   "occasion": "festive",
+   "story": "Thick T-bone of Chianina beef grilled rare.",
+   "origin_claimed_by": [
+    "people:tuscans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tuscan_cuisine",
+    "https://www.visittuscany.com/en/ideas/10-dishes-to-taste-in-tuscany/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pappa-al-pomodoro",
+   "name_english": "Bread and tomato soup",
+   "name_local": "Pappa al pomodoro",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "summer",
+   "story": "Stale bread cooked with tomato, garlic, oil and basil.",
+   "origin_claimed_by": [
+    "people:tuscans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tuscan_cuisine",
+    "https://www.visittuscany.com/en/ideas/10-dishes-to-taste-in-tuscany/",
+    "https://devourtours.com/blog/typical-tuscan-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:panzanella",
+   "name_english": "Panzanella",
+   "name_local": "Panzanella",
+   "name_local_script": "",
+   "category": "salad",
+   "occasion": "summer",
+   "story": "Soaked stale bread with tomato, onion and basil.",
+   "origin_claimed_by": [
+    "people:tuscans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tuscan_cuisine",
+    "https://www.visittuscany.com/en/ideas/10-dishes-to-taste-in-tuscany/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lampredotto",
+   "name_english": "Lampredotto",
+   "name_local": "Lampredotto",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "everyday",
+   "story": "Simmered tripe (fourth stomach) in a bread roll (Florence).",
+   "origin_claimed_by": [
+    "people:tuscans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tuscan_cuisine",
+    "https://www.visittuscany.com/en/ideas/10-dishes-to-taste-in-tuscany/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cantucci",
+   "name_english": "Cantucci",
+   "name_local": "Cantucci / biscotti di Prato",
+   "name_local_script": "",
+   "category": "biscuit",
+   "occasion": "after dinner",
+   "story": "Twice-baked almond biscuits dipped in vin santo.",
+   "origin_claimed_by": [
+    "people:tuscans"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.visittuscany.com/en/ideas/10-dishes-to-taste-in-tuscany/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ribollita",
+   "people_id": "people:tuscans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bistecca-alla-fiorentina",
+   "people_id": "people:tuscans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pappa-al-pomodoro",
+   "people_id": "people:tuscans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:panzanella",
+   "people_id": "people:tuscans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lampredotto",
+   "people_id": "people:tuscans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cantucci",
+   "people_id": "people:tuscans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

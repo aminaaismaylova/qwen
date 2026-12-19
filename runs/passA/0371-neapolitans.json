@@ -1,0 +1,157 @@
+{
+ "peoples": [
+  {
+   "id": "people:neapolitans",
+   "name_english": "Neapolitans",
+   "name_own_language": "Napulitane / Napoletani",
+   "also_known_as": [],
+   "language": "Neapolitan, Italian",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Naples and Campania; the art of the Neapolitan pizzaiuolo is UNESCO intangible heritage (2017).",
+   "food_philosophy": "Street food, slow Sunday ragù, tomatoes, buffalo mozzarella and pastries.",
+   "meal_customs": "Ragù is started on Saturday evening for Sunday lunch.",
+   "festival_foods": [
+    "pastiera at Easter"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://ich.unesco.org/en/RL/art-of-neapolitan-pizzaiuolo-00722",
+    "https://en.wikipedia.org/wiki/Neapolitan_cuisine",
+    "https://foodnetwork.co.uk/articles/born-in-the-streets-the-bold-beautiful-bites-of-naples",
+    "https://www.fodors.com/news/photos/15-classic-dishes-from-naples-and-the-amalfi-coast"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:italians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pizza-napoletana",
+   "name_english": "Neapolitan pizza",
+   "name_local": "Pizza napulitana",
+   "name_local_script": "",
+   "category": "pizza",
+   "occasion": "everyday",
+   "story": "Soft-crusted pizza baked in a wood-fired oven.",
+   "origin_claimed_by": [
+    "people:neapolitans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://ich.unesco.org/en/RL/art-of-neapolitan-pizzaiuolo-00722",
+    "https://en.wikipedia.org/wiki/Neapolitan_cuisine",
+    "https://foodnetwork.co.uk/articles/born-in-the-streets-the-bold-beautiful-bites-of-naples"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ragu-napoletano",
+   "name_english": "Neapolitan ragù",
+   "name_local": "Raù",
+   "name_local_script": "",
+   "category": "sauce",
+   "occasion": "Sunday",
+   "story": "Large cuts of beef and pork simmered for hours in tomato.",
+   "origin_claimed_by": [
+    "people:neapolitans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://foodnetwork.co.uk/articles/born-in-the-streets-the-bold-beautiful-bites-of-naples",
+    "https://www.fodors.com/news/photos/15-classic-dishes-from-naples-and-the-amalfi-coast"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sfogliatella",
+   "name_english": "Sfogliatella",
+   "name_local": "Sfogliatella",
+   "name_local_script": "",
+   "category": "pastry",
+   "occasion": "breakfast",
+   "story": "Shell-shaped ricotta pastry in riccia (layered) and frolla forms.",
+   "origin_claimed_by": [
+    "people:neapolitans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://foodnetwork.co.uk/articles/born-in-the-streets-the-bold-beautiful-bites-of-naples",
+    "https://www.fodors.com/news/photos/15-classic-dishes-from-naples-and-the-amalfi-coast"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pastiera",
+   "name_english": "Pastiera",
+   "name_local": "Pastiera",
+   "name_local_script": "",
+   "category": "cake",
+   "occasion": "Easter",
+   "story": "Tart of ricotta, cooked wheat and orange-blossom water.",
+   "origin_claimed_by": [
+    "people:neapolitans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://foodnetwork.co.uk/articles/born-in-the-streets-the-bold-beautiful-bites-of-naples",
+    "https://www.fodors.com/news/photos/15-classic-dishes-from-naples-and-the-amalfi-coast"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:baba-napoletano",
+   "name_english": "Babà",
+   "name_local": "Babbà",
+   "name_local_script": "",
+   "category": "cake",
+   "occasion": "everyday",
+   "story": "Yeast cake soaked in rum syrup.",
+   "origin_claimed_by": [
+    "people:neapolitans",
+    "country:FR",
+    "country:PL"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://foodnetwork.co.uk/articles/born-in-the-streets-the-bold-beautiful-bites-of-naples",
+    "https://www.fodors.com/news/photos/15-classic-dishes-from-naples-and-the-amalfi-coast"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pizza-napoletana",
+   "people_id": "people:neapolitans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ragu-napoletano",
+   "people_id": "people:neapolitans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sfogliatella",
+   "people_id": "people:neapolitans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pastiera",
+   "people_id": "people:neapolitans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:baba-napoletano",
+   "people_id": "people:neapolitans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

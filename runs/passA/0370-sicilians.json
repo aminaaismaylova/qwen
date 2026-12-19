@@ -1,0 +1,188 @@
+{
+ "peoples": [
+  {
+   "id": "people:sicilians",
+   "name_english": "Sicilians",
+   "name_own_language": "Siciliani",
+   "also_known_as": [],
+   "language": "Sicilian, Italian",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Sicily, whose food carries Greek, Arab, Norman and Spanish layers.",
+   "food_philosophy": "Sweet-sour flavours, almonds, citrus, ricotta, eggplant and fish.",
+   "meal_customs": "",
+   "festival_foods": [
+    "cassata and cannoli at Easter and Carnival"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Sicilian_dishes",
+    "https://en.wikipedia.org/wiki/Sicilian_cuisine",
+    "https://www.deliciousmagazine.co.uk/your-essential-food-guide-to-sicily/",
+    "https://thetourguy.com/travel-blog/italy/sicily/top-foods-to-try-in-sicily/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:italians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:arancini",
+   "name_english": "Arancini",
+   "name_local": "Arancini / arancine",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "everyday",
+   "story": "Fried stuffed rice balls; round in the west, conical in the east.",
+   "origin_claimed_by": [
+    "people:sicilians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Sicilian_dishes",
+    "https://en.wikipedia.org/wiki/Sicilian_cuisine",
+    "https://www.deliciousmagazine.co.uk/your-essential-food-guide-to-sicily/",
+    "https://thetourguy.com/travel-blog/italy/sicily/top-foods-to-try-in-sicily/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:caponata",
+   "name_english": "Caponata",
+   "name_local": "Capunata",
+   "name_local_script": "",
+   "category": "side",
+   "occasion": "everyday",
+   "story": "Sweet-sour fried eggplant with celery, capers and olives.",
+   "origin_claimed_by": [
+    "people:sicilians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Sicilian_dishes",
+    "https://en.wikipedia.org/wiki/Sicilian_cuisine",
+    "https://www.deliciousmagazine.co.uk/your-essential-food-guide-to-sicily/",
+    "https://thetourguy.com/travel-blog/italy/sicily/top-foods-to-try-in-sicily/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pasta-alla-norma",
+   "name_english": "Pasta alla Norma",
+   "name_local": "Pasta â Norma",
+   "name_local_script": "",
+   "category": "pasta",
+   "occasion": "everyday",
+   "story": "Pasta with tomato, fried eggplant and salted ricotta (Catania).",
+   "origin_claimed_by": [
+    "people:sicilians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Sicilian_dishes",
+    "https://en.wikipedia.org/wiki/Sicilian_cuisine",
+    "https://www.deliciousmagazine.co.uk/your-essential-food-guide-to-sicily/",
+    "https://thetourguy.com/travel-blog/italy/sicily/top-foods-to-try-in-sicily/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cannoli",
+   "name_english": "Cannoli",
+   "name_local": "Cannola",
+   "name_local_script": "",
+   "category": "dessert",
+   "occasion": "Carnival, year-round",
+   "story": "Fried pastry tubes filled with sweet sheep's ricotta.",
+   "origin_claimed_by": [
+    "people:sicilians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Sicilian_dishes",
+    "https://en.wikipedia.org/wiki/Sicilian_cuisine",
+    "https://www.deliciousmagazine.co.uk/your-essential-food-guide-to-sicily/",
+    "https://thetourguy.com/travel-blog/italy/sicily/top-foods-to-try-in-sicily/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cassata",
+   "name_english": "Cassata",
+   "name_local": "Cassata",
+   "name_local_script": "",
+   "category": "cake",
+   "occasion": "Easter",
+   "story": "Sponge cake with ricotta, marzipan and candied fruit.",
+   "origin_claimed_by": [
+    "people:sicilians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Sicilian_dishes",
+    "https://en.wikipedia.org/wiki/Sicilian_cuisine",
+    "https://www.deliciousmagazine.co.uk/your-essential-food-guide-to-sicily/",
+    "https://thetourguy.com/travel-blog/italy/sicily/top-foods-to-try-in-sicily/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sfincione",
+   "name_english": "Sfincione",
+   "name_local": "Sfinciuni",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "Christmas, street",
+   "story": "Thick spongy pizza with tomato, onion and breadcrumbs (Palermo).",
+   "origin_claimed_by": [
+    "people:sicilians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Sicilian_dishes",
+    "https://thetourguy.com/travel-blog/italy/sicily/top-foods-to-try-in-sicily/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:arancini",
+   "people_id": "people:sicilians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:caponata",
+   "people_id": "people:sicilians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pasta-alla-norma",
+   "people_id": "people:sicilians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cannoli",
+   "people_id": "people:sicilians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cassata",
+   "people_id": "people:sicilians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sfincione",
+   "people_id": "people:sicilians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

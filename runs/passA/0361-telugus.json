@@ -1,0 +1,152 @@
+{
+ "peoples": [
+  {
+   "id": "people:telugus",
+   "name_english": "Telugus",
+   "name_own_language": "తెలుగువారు Teluguvāru",
+   "also_known_as": [],
+   "language": "Telugu",
+   "religion_main": "Hinduism, Islam, Christianity",
+   "history_short": "Telugu-speaking people of Andhra Pradesh and Telangana in south-east India.",
+   "food_philosophy": "Bold, spicy and sour food: tamarind, red chilli, sorrel leaves and many pickles and chutneys.",
+   "meal_customs": "A full meal is served on a banana leaf with rice, ghee, lentils, rasam, curries, pachadi, pickle and curd.",
+   "festival_foods": [
+    "Ugadi pachadi at the Telugu New Year",
+    "pulihora at festivals"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andhra_cuisine",
+    "https://en.wikipedia.org/wiki/Telugu_cuisine",
+    "https://newsable.asianetnews.com/gallery/lifestyle/traditional-ugadi-recipes-for-a-festive-telugu-new-year-feast-1vcgo1v"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pesarattu",
+   "name_english": "Pesarattu",
+   "name_local": "Pesaraṭṭu",
+   "name_local_script": "పెసరట్టు",
+   "category": "breakfast",
+   "occasion": "breakfast",
+   "story": "Green moong crepe with ginger chutney, sometimes filled with upma.",
+   "origin_claimed_by": [
+    "people:telugus"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andhra_cuisine",
+    "https://en.wikipedia.org/wiki/Telugu_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gongura-pachadi",
+   "name_english": "Gongura pachadi",
+   "name_local": "Gōṅgūra paccaḍi",
+   "name_local_script": "గోంగూర పచ్చడి",
+   "category": "chutney",
+   "occasion": "daily",
+   "story": "Sour sorrel-leaf chutney eaten with rice and ghee.",
+   "origin_claimed_by": [
+    "people:telugus"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andhra_cuisine",
+    "https://en.wikipedia.org/wiki/Telugu_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pulihora",
+   "name_english": "Tamarind rice",
+   "name_local": "Pulihōra",
+   "name_local_script": "పులిహోర",
+   "category": "rice",
+   "occasion": "festivals, temple offerings",
+   "story": "Rice with tamarind, mustard seeds, curry leaves and peanuts.",
+   "origin_claimed_by": [
+    "people:telugus"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andhra_cuisine",
+    "https://en.wikipedia.org/wiki/Telugu_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ugadi-pachadi",
+   "name_english": "Ugadi pachadi",
+   "name_local": "Ugādi paccaḍi",
+   "name_local_script": "ఉగాది పచ్చడి",
+   "category": "festival food",
+   "occasion": "Ugadi",
+   "story": "Mix of tamarind, raw mango, neem flowers, jaggery, salt and chilli: the six tastes of the year.",
+   "origin_claimed_by": [
+    "people:telugus",
+    "people:kannadigas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://newsable.asianetnews.com/gallery/lifestyle/traditional-ugadi-recipes-for-a-festive-telugu-new-year-feast-1vcgo1v"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:avakaya",
+   "name_english": "Avakaya",
+   "name_local": "Āvakāya",
+   "name_local_script": "ఆవకాయ",
+   "category": "pickle",
+   "occasion": "daily",
+   "story": "Raw-mango pickle with mustard and chilli.",
+   "origin_claimed_by": [
+    "people:telugus"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andhra_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pesarattu",
+   "people_id": "people:telugus",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gongura-pachadi",
+   "people_id": "people:telugus",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pulihora",
+   "people_id": "people:telugus",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ugadi-pachadi",
+   "people_id": "people:telugus",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:avakaya",
+   "people_id": "people:telugus",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

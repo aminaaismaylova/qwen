@@ -1,0 +1,158 @@
+{
+ "peoples": [
+  {
+   "id": "people:piedmontese",
+   "name_english": "Piedmontese",
+   "name_own_language": "Piemontèis",
+   "also_known_as": [],
+   "language": "Italian, Piedmontese",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Piedmont in north-west Italy (Turin, Langhe), close to France.",
+   "food_philosophy": "Rich egg pasta, white truffles, butter, braised meats and wine.",
+   "meal_customs": "",
+   "festival_foods": [
+    "bagna cauda in winter"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Piedmontese_cuisine",
+    "https://turismotorino.org/en/visit/things-to-do-and-things-to-see/food-and-wine/traditional-dishes",
+    "https://www.tastingtable.com/1593800/classic-dishes-piedmont-italy/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:italians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bagna-cauda",
+   "name_english": "Bagna cauda",
+   "name_local": "Bagna càuda",
+   "name_local_script": "",
+   "category": "dip",
+   "occasion": "winter gatherings",
+   "story": "Warm garlic, anchovy and olive oil dip for vegetables.",
+   "origin_claimed_by": [
+    "people:piedmontese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Piedmontese_cuisine",
+    "https://turismotorino.org/en/visit/things-to-do-and-things-to-see/food-and-wine/traditional-dishes",
+    "https://www.tastingtable.com/1593800/classic-dishes-piedmont-italy/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:vitello-tonnato",
+   "name_english": "Vitello tonnato",
+   "name_local": "Vitel tonà",
+   "name_local_script": "",
+   "category": "cold dish",
+   "occasion": "summer, festive",
+   "story": "Cold sliced veal with tuna-caper sauce.",
+   "origin_claimed_by": [
+    "people:piedmontese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Piedmontese_cuisine",
+    "https://turismotorino.org/en/visit/things-to-do-and-things-to-see/food-and-wine/traditional-dishes",
+    "https://www.tastingtable.com/1593800/classic-dishes-piedmont-italy/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:agnolotti-del-plin",
+   "name_english": "Agnolotti del plin",
+   "name_local": "Agnolòt dël plin",
+   "name_local_script": "",
+   "category": "pasta",
+   "occasion": "festive",
+   "story": "Small pinched pasta filled with braised meat (Langhe).",
+   "origin_claimed_by": [
+    "people:piedmontese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Piedmontese_cuisine",
+    "https://turismotorino.org/en/visit/things-to-do-and-things-to-see/food-and-wine/traditional-dishes",
+    "https://www.tastingtable.com/1593800/classic-dishes-piedmont-italy/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tajarin",
+   "name_english": "Tajarin",
+   "name_local": "Tajarin",
+   "name_local_script": "",
+   "category": "pasta",
+   "occasion": "festive",
+   "story": "Very thin egg-yolk noodles, with butter or white truffle.",
+   "origin_claimed_by": [
+    "people:piedmontese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Piedmontese_cuisine",
+    "https://turismotorino.org/en/visit/things-to-do-and-things-to-see/food-and-wine/traditional-dishes",
+    "https://www.tastingtable.com/1593800/classic-dishes-piedmont-italy/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bollito-misto",
+   "name_english": "Mixed boiled meats",
+   "name_local": "Bujì",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "winter",
+   "story": "Seven cuts of boiled meat with green sauce.",
+   "origin_claimed_by": [
+    "people:piedmontese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Piedmontese_cuisine",
+    "https://turismotorino.org/en/visit/things-to-do-and-things-to-see/food-and-wine/traditional-dishes",
+    "https://www.tastingtable.com/1593800/classic-dishes-piedmont-italy/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bagna-cauda",
+   "people_id": "people:piedmontese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:vitello-tonnato",
+   "people_id": "people:piedmontese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:agnolotti-del-plin",
+   "people_id": "people:piedmontese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tajarin",
+   "people_id": "people:piedmontese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bollito-misto",
+   "people_id": "people:piedmontese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

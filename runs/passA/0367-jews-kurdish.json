@@ -1,0 +1,86 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-kurdish",
+   "name_english": "Kurdish Jews",
+   "name_own_language": "יהודי כורדיסטן Yehudei Kurdistan",
+   "also_known_as": [
+    "Kurdistani Jews"
+   ],
+   "language": "Hebrew, Jewish Neo-Aramaic",
+   "religion_main": "Judaism",
+   "history_short": "Jews of Kurdistan who spoke Neo-Aramaic; about 150,000 live in Israel.",
+   "food_philosophy": "Sour soups with semolina dumplings, cooked for the Friday midday meal.",
+   "meal_customs": "Kubbeh soup welcomed the husband home on Friday before Shabbat.",
+   "festival_foods": [
+    "kubbeh soup on Fridays"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://tabletmag.com/sections/food/articles/kubbeh-soup-kurdish-treat-jerusalem-staple",
+    "https://www.npr.org/sections/thesalt/2017/08/10/541456723/an-iraqi-kurdish-israeli-dumpling-soup-makes-its-way-to-america",
+    "https://m.jpost.com/food-index/the-jewish-palate-the-jews-of-kurdistan",
+    "https://asif.org/en/recipes/kubbeh-hamusta/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kubbeh-hamusta",
+   "name_english": "Sour kubbeh soup",
+   "name_local": "Kubbeh hamusta",
+   "name_local_script": "קובה חמוסטה",
+   "category": "soup",
+   "occasion": "Friday",
+   "story": "Lemon-sour vegetable soup with meat-filled semolina dumplings.",
+   "origin_claimed_by": [
+    "people:jews-kurdish",
+    "people:jews-iraqi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://tabletmag.com/sections/food/articles/kubbeh-soup-kurdish-treat-jerusalem-staple",
+    "https://www.npr.org/sections/thesalt/2017/08/10/541456723/an-iraqi-kurdish-israeli-dumpling-soup-makes-its-way-to-america",
+    "https://m.jpost.com/food-index/the-jewish-palate-the-jews-of-kurdistan",
+    "https://asif.org/en/recipes/kubbeh-hamusta/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kubbeh-adom",
+   "name_english": "Red kubbeh soup",
+   "name_local": "Kubbeh adom",
+   "name_local_script": "קובה אדום",
+   "category": "soup",
+   "occasion": "Friday",
+   "story": "Beet broth with semolina dumplings, a Kurdish specialty.",
+   "origin_claimed_by": [
+    "people:jews-kurdish"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://tabletmag.com/sections/food/articles/kubbeh-soup-kurdish-treat-jerusalem-staple"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kubbeh-hamusta",
+   "people_id": "people:jews-kurdish",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kubbeh-adom",
+   "people_id": "people:jews-kurdish",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

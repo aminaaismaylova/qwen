@@ -1,0 +1,160 @@
+{
+ "peoples": [
+  {
+   "id": "people:marathis",
+   "name_english": "Marathis",
+   "name_own_language": "मराठी Marāṭhī",
+   "also_known_as": [
+    "Maharashtrians"
+   ],
+   "language": "Marathi",
+   "religion_main": "Hinduism, Buddhism, Islam",
+   "history_short": "Marathi-speaking people of Maharashtra in western India.",
+   "food_philosophy": "From coastal coconut and fish to jowar bhakri and peanut on the Deccan plateau.",
+   "meal_customs": "",
+   "festival_foods": [
+    "modak at Ganesh Chaturthi",
+    "puran poli at Holi and Gudi Padwa"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maharashtrian_cuisine",
+    "https://indianculture.gov.in/food-and-culture/central/food-maharashtra-sweet-and-tangy-journey",
+    "https://www.outlooktraveller.com/destinations/india/culinary-traditions-of-maharashtra"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:puran-poli",
+   "name_english": "Puran poli",
+   "name_local": "Puraṇ poḷī",
+   "name_local_script": "पुरण पोळी",
+   "category": "sweet bread",
+   "occasion": "Holi, Gudi Padwa, Ganesh Chaturthi",
+   "story": "Flatbread stuffed with sweet chana dal and jaggery.",
+   "origin_claimed_by": [
+    "people:marathis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maharashtrian_cuisine",
+    "https://indianculture.gov.in/food-and-culture/central/food-maharashtra-sweet-and-tangy-journey",
+    "https://www.outlooktraveller.com/destinations/india/culinary-traditions-of-maharashtra"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:modak",
+   "name_english": "Modak",
+   "name_local": "Modak",
+   "name_local_script": "मोदक",
+   "category": "sweet",
+   "occasion": "Ganesh Chaturthi",
+   "story": "Steamed rice dumplings with coconut and jaggery (ukadiche modak).",
+   "origin_claimed_by": [
+    "people:marathis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maharashtrian_cuisine",
+    "https://indianculture.gov.in/food-and-culture/central/food-maharashtra-sweet-and-tangy-journey",
+    "https://www.outlooktraveller.com/destinations/india/culinary-traditions-of-maharashtra"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:vada-pav",
+   "name_english": "Vada pav",
+   "name_local": "Vaḍā pāv",
+   "name_local_script": "वडा पाव",
+   "category": "snack",
+   "occasion": "street food",
+   "story": "Spiced potato fritter in a bun with chutneys (Mumbai).",
+   "origin_claimed_by": [
+    "people:marathis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maharashtrian_cuisine",
+    "https://indianculture.gov.in/food-and-culture/central/food-maharashtra-sweet-and-tangy-journey",
+    "https://www.outlooktraveller.com/destinations/india/culinary-traditions-of-maharashtra"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:misal-pav",
+   "name_english": "Misal pav",
+   "name_local": "Misaḷ pāv",
+   "name_local_script": "मिसळ पाव",
+   "category": "breakfast",
+   "occasion": "everyday",
+   "story": "Spicy sprouted-bean curry topped with farsan, eaten with bread (Pune, Kolhapur).",
+   "origin_claimed_by": [
+    "people:marathis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maharashtrian_cuisine",
+    "https://indianculture.gov.in/food-and-culture/central/food-maharashtra-sweet-and-tangy-journey",
+    "https://www.outlooktraveller.com/destinations/india/culinary-traditions-of-maharashtra"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pithla-bhakri",
+   "name_english": "Pithla bhakri",
+   "name_local": "Piṭhla bhākrī",
+   "name_local_script": "पिठलं भाकरी",
+   "category": "staple",
+   "occasion": "farmers' meal",
+   "story": "Gram-flour curry with jowar flatbread.",
+   "origin_claimed_by": [
+    "people:marathis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maharashtrian_cuisine",
+    "https://indianculture.gov.in/food-and-culture/central/food-maharashtra-sweet-and-tangy-journey",
+    "https://www.outlooktraveller.com/destinations/india/culinary-traditions-of-maharashtra"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:puran-poli",
+   "people_id": "people:marathis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:modak",
+   "people_id": "people:marathis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:vada-pav",
+   "people_id": "people:marathis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:misal-pav",
+   "people_id": "people:marathis",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pithla-bhakri",
+   "people_id": "people:marathis",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

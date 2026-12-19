@@ -1,0 +1,158 @@
+{
+ "peoples": [
+  {
+   "id": "people:kannadigas",
+   "name_english": "Kannadigas",
+   "name_own_language": "ಕನ್ನಡಿಗರು Kannaḍigaru",
+   "also_known_as": [],
+   "language": "Kannada",
+   "religion_main": "Hinduism, Islam, Jainism",
+   "history_short": "Kannada-speaking people of Karnataka in south-west India.",
+   "food_philosophy": "From vegetarian Udupi temple food to millet balls in the rural south.",
+   "meal_customs": "",
+   "festival_foods": [
+    "Ugadi",
+    "holige at festivals"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Karnataka_cuisine",
+    "https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru",
+    "https://theculturetrip.com/asia/india/articles/6-things-you-need-to-know-about-karnatakas-local-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bisi-bele-bath",
+   "name_english": "Bisi bele bath",
+   "name_local": "Bisi bēḷe bāt",
+   "name_local_script": "ಬಿಸಿ ಬೇಳೆ ಬಾತ್",
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "'Hot lentil rice' with vegetables and a special spice mix.",
+   "origin_claimed_by": [
+    "people:kannadigas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Karnataka_cuisine",
+    "https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru",
+    "https://theculturetrip.com/asia/india/articles/6-things-you-need-to-know-about-karnatakas-local-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ragi-mudde",
+   "name_english": "Finger-millet balls",
+   "name_local": "Rāgi mudde",
+   "name_local_script": "ರಾಗಿ ಮುದ್ದೆ",
+   "category": "staple",
+   "occasion": "daily (rural south)",
+   "story": "Balls of cooked finger-millet flour eaten with saaru.",
+   "origin_claimed_by": [
+    "people:kannadigas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Karnataka_cuisine",
+    "https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru",
+    "https://theculturetrip.com/asia/india/articles/6-things-you-need-to-know-about-karnatakas-local-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mysore-pak",
+   "name_english": "Mysore pak",
+   "name_local": "Maisūr pāk",
+   "name_local_script": "ಮೈಸೂರು ಪಾಕ್",
+   "category": "sweet",
+   "occasion": "festivals",
+   "story": "Gram flour, ghee and sugar fudge from the Mysore palace kitchen.",
+   "origin_claimed_by": [
+    "people:kannadigas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Karnataka_cuisine",
+    "https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:neer-dosa",
+   "name_english": "Neer dosa",
+   "name_local": "Nīr dōse",
+   "name_local_script": "ನೀರ್ ದೋಸೆ",
+   "category": "breakfast",
+   "occasion": "everyday",
+   "story": "Thin unfermented rice-batter crepe of the coast.",
+   "origin_claimed_by": [
+    "people:kannadigas",
+    "people:tuluvas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Karnataka_cuisine",
+    "https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru",
+    "https://theculturetrip.com/asia/india/articles/6-things-you-need-to-know-about-karnatakas-local-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:masala-dosa",
+   "name_english": "Masala dosa",
+   "name_local": "Masāla dōse",
+   "name_local_script": "ಮಸಾಲೆ ದೋಸೆ",
+   "category": "breakfast",
+   "occasion": "breakfast",
+   "story": "Fermented rice-lentil crepe with spiced potato, linked to Udupi.",
+   "origin_claimed_by": [
+    "people:kannadigas",
+    "country:IN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Karnataka_cuisine",
+    "https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bisi-bele-bath",
+   "people_id": "people:kannadigas",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ragi-mudde",
+   "people_id": "people:kannadigas",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mysore-pak",
+   "people_id": "people:kannadigas",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:neer-dosa",
+   "people_id": "people:kannadigas",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:masala-dosa",
+   "people_id": "people:kannadigas",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,74 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-ethiopian",
+   "name_english": "Beta Israel",
+   "name_own_language": "ቤተ እስራኤል Beta Israel",
+   "also_known_as": [
+    "Ethiopian Jews"
+   ],
+   "language": "Hebrew, Amharic, Tigrinya",
+   "religion_main": "Judaism (Haymanot tradition)",
+   "history_short": "Jewish community of north-west Ethiopia; most moved to Israel in the 1980s and 1990s.",
+   "food_philosophy": "Ethiopian highland food kept by Jewish law; dabo is the bread of Shabbat and holidays.",
+   "meal_customs": "The coffee ceremony is held before or after Shabbat, never on it.",
+   "festival_foods": [
+    "dabo on Shabbat",
+    "stew with dabo to break the Sigd fast"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethiopian_Jewish_cuisine",
+    "https://www.myjewishlearning.com/the-nosher/how-to-make-dabo-the-festive-ethiopian-jewish-bread/",
+    "https://www.hillel.org/what-even-is-sigd-a-short-explainer/",
+    "https://forward.com/food/132894/eating-the-fat-and-drinking-the-sweet-on-sigd/?amp=1"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dabo",
+   "name_english": "Dabo",
+   "name_local": "Dabo",
+   "name_local_script": "ዳቦ",
+   "category": "bread",
+   "occasion": "Shabbat, holidays",
+   "story": "Lightly sweet wheat loaf, traditionally baked in a clay pot wrapped in leaves.",
+   "origin_claimed_by": [
+    "people:jews-ethiopian",
+    "country:ET"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethiopian_Jewish_cuisine",
+    "https://www.myjewishlearning.com/the-nosher/how-to-make-dabo-the-festive-ethiopian-jewish-bread/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dabo",
+   "people_id": "people:jews-ethiopian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:injera",
+   "people_id": "people:jews-ethiopian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:doro-wot",
+   "people_id": "people:jews-ethiopian",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

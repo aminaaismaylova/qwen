@@ -1,0 +1,140 @@
+{
+ "peoples": [
+  {
+   "id": "people:jews-iraqi",
+   "name_english": "Iraqi Jews",
+   "name_own_language": "יהודי עיראק Yehudei Iraq",
+   "also_known_as": [
+    "Babylonian Jews",
+    "Bavlim"
+   ],
+   "language": "Hebrew, Judeo-Iraqi Arabic",
+   "religion_main": "Judaism",
+   "history_short": "One of the oldest Jewish communities, dating to the Babylonian exile; most moved to Israel in 1950–51.",
+   "food_philosophy": "Shabbat slow cooking, kubbeh in soups, rice dishes and amba.",
+   "meal_customs": "Hot food for Shabbat is cooked on Friday and kept warm overnight.",
+   "festival_foods": [
+    "tbit on Shabbat",
+    "sabich for Shabbat breakfast"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.jewishfoodsociety.org/collections/iraqi-jewish-recipes",
+    "https://m.jpost.com/food-index/the-jewish-palate-tbeet-flavors-of-iraqi-jewish-exile",
+    "https://www.myjewishlearning.com/the-nosher/everything-you-need-to-make-my-grandmothers-iraqi-shabbat-breakfast/",
+    "https://en.wikipedia.org/wiki/Mizrahi_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:jews"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tbit",
+   "name_english": "Tbit",
+   "name_local": "Tbit",
+   "name_local_script": "תביט",
+   "category": "main",
+   "occasion": "Shabbat",
+   "story": "Whole chicken cooked overnight in spiced tomato rice.",
+   "origin_claimed_by": [
+    "people:jews-iraqi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.jewishfoodsociety.org/collections/iraqi-jewish-recipes",
+    "https://m.jpost.com/food-index/the-jewish-palate-tbeet-flavors-of-iraqi-jewish-exile"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sambusak",
+   "name_english": "Sambusak",
+   "name_local": "Sambusak",
+   "name_local_script": "סמבוסק",
+   "category": "pastry",
+   "occasion": "Shabbat, festivals",
+   "story": "Fried or baked half-moon pastries filled with chickpeas or cheese.",
+   "origin_claimed_by": [
+    "people:jews-iraqi",
+    "country:IQ"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mizrahi_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:amba",
+   "name_english": "Amba",
+   "name_local": "Amba",
+   "name_local_script": "עמבה",
+   "category": "condiment",
+   "occasion": "daily",
+   "story": "Pickled mango sauce with fenugreek and turmeric.",
+   "origin_claimed_by": [
+    "people:jews-iraqi",
+    "country:IQ",
+    "country:IN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myjewishlearning.com/the-nosher/everything-you-need-to-make-my-grandmothers-iraqi-shabbat-breakfast/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sabich",
+   "name_english": "Sabich",
+   "name_local": "Sabich",
+   "name_local_script": "סביח",
+   "category": "breakfast",
+   "occasion": "Shabbat morning",
+   "story": "Pita with fried eggplant, hard-boiled egg, amba and salad.",
+   "origin_claimed_by": [
+    "people:jews-iraqi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myjewishlearning.com/the-nosher/everything-you-need-to-make-my-grandmothers-iraqi-shabbat-breakfast/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tbit",
+   "people_id": "people:jews-iraqi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kibbeh",
+   "people_id": "people:jews-iraqi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sambusak",
+   "people_id": "people:jews-iraqi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:amba",
+   "people_id": "people:jews-iraqi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sabich",
+   "people_id": "people:jews-iraqi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

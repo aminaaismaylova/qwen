@@ -1,0 +1,175 @@
+{
+ "peoples": [
+  {
+   "id": "people:sundanese",
+   "name_english": "Sundanese",
+   "name_own_language": "Urang Sunda",
+   "also_known_as": [],
+   "language": "Sundanese, Indonesian",
+   "religion_main": "Islam",
+   "history_short": "People of West Java and Banten, Indonesia's second-largest ethnic group.",
+   "food_philosophy": "Fresh and raw: vegetables with sambal, freshwater fish, leaf-wrapped steaming.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sundanese_cuisine",
+    "https://www.thejakartapost.com/news/2011/09/25/all-about-sundanese-dishes.html",
+    "https://www.viva.co.id/english/1473658-here-is-best-20-west-java-food?page=all"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:lalapan",
+   "name_english": "Lalapan",
+   "name_local": "Lalab",
+   "name_local_script": "",
+   "category": "side",
+   "occasion": "daily",
+   "story": "Raw or blanched vegetables eaten with sambal.",
+   "origin_claimed_by": [
+    "people:sundanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sundanese_cuisine",
+    "https://www.thejakartapost.com/news/2011/09/25/all-about-sundanese-dishes.html",
+    "https://www.viva.co.id/english/1473658-here-is-best-20-west-java-food?page=all"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sambal-terasi",
+   "name_english": "Shrimp-paste sambal",
+   "name_local": "Sambel terasi",
+   "name_local_script": "",
+   "category": "condiment",
+   "occasion": "daily",
+   "story": "Chilli and fermented shrimp paste relish.",
+   "origin_claimed_by": [
+    "people:sundanese",
+    "people:javanese",
+    "country:ID"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sundanese_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:karedok",
+   "name_english": "Karedok",
+   "name_local": "Karedok",
+   "name_local_script": "",
+   "category": "salad",
+   "occasion": "everyday",
+   "story": "Raw vegetables in peanut sauce with kencur.",
+   "origin_claimed_by": [
+    "people:sundanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sundanese_cuisine",
+    "https://www.thejakartapost.com/news/2011/09/25/all-about-sundanese-dishes.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:nasi-timbel",
+   "name_english": "Nasi timbel",
+   "name_local": "Sangu timbel",
+   "name_local_script": "",
+   "category": "rice",
+   "occasion": "everyday",
+   "story": "Rice wrapped in banana leaf, once farmers' provisions.",
+   "origin_claimed_by": [
+    "people:sundanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sundanese_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pepes",
+   "name_english": "Pepes",
+   "name_local": "Pepes",
+   "name_local_script": "",
+   "category": "steamed",
+   "occasion": "everyday",
+   "story": "Fish, tofu or oncom steamed or grilled in banana leaf.",
+   "origin_claimed_by": [
+    "people:sundanese",
+    "people:javanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sundanese_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:batagor",
+   "name_english": "Batagor",
+   "name_local": "Batagor",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "street food",
+   "story": "Fried fish dumplings with peanut sauce (Bandung).",
+   "origin_claimed_by": [
+    "people:sundanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.viva.co.id/english/1473658-here-is-best-20-west-java-food?page=all",
+    "https://en.wikipedia.org/wiki/Sundanese_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:lalapan",
+   "people_id": "people:sundanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sambal-terasi",
+   "people_id": "people:sundanese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:karedok",
+   "people_id": "people:sundanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:nasi-timbel",
+   "people_id": "people:sundanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pepes",
+   "people_id": "people:sundanese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:batagor",
+   "people_id": "people:sundanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

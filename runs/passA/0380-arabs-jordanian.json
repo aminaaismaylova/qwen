@@ -1,0 +1,110 @@
+{
+ "peoples": [
+  {
+   "id": "people:arabs-jordanian",
+   "name_english": "Jordanians (East Bank)",
+   "name_own_language": "الأردنيون al-Urduniyyūn",
+   "also_known_as": [
+    "Transjordanians"
+   ],
+   "language": "Levantine and Bedouin Arabic",
+   "religion_main": "Islam (Sunni), Christianity",
+   "history_short": "Arabs of the East Bank of the Jordan, of settled and Bedouin tribal heritage; Jordanians of Palestinian origin are linked separately.",
+   "food_philosophy": "Lamb, rice and jameed (dried yogurt) at the centre; generous hospitality.",
+   "meal_customs": "Mansaf is eaten standing around a shared platter at weddings and funerals.",
+   "festival_foods": [
+    "mansaf at weddings, funerals and Eid"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jordanian_cuisine",
+    "https://www.nationalgeographic.com/travel/article/culinary-guide-jordan",
+    "https://theculturetrip.com/asia/jordan/articles/10-traditional-jordanian-dishes-you-need-to-try",
+    "https://www.afar.com/magazine/best-food-and-drink-in-jordan"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:arabs"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:zarb",
+   "name_english": "Zarb",
+   "name_local": "Zarb",
+   "name_local_script": "زرب",
+   "category": "barbecue",
+   "occasion": "gatherings",
+   "story": "Meat and vegetables cooked in an underground pit (Petra, Wadi Rum).",
+   "origin_claimed_by": [
+    "people:arabs-jordanian",
+    "people:bedouin-jordanian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jordanian_cuisine",
+    "https://www.nationalgeographic.com/travel/article/culinary-guide-jordan",
+    "https://www.afar.com/magazine/best-food-and-drink-in-jordan"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:jameed",
+   "name_english": "Jameed",
+   "name_local": "Jamīd",
+   "name_local_script": "جميد",
+   "category": "dairy",
+   "occasion": "staple",
+   "story": "Hard dried fermented yogurt, rehydrated for mansaf.",
+   "origin_claimed_by": [
+    "people:arabs-jordanian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jordanian_cuisine",
+    "https://www.nationalgeographic.com/travel/article/culinary-guide-jordan"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mansaf",
+   "people_id": "people:arabs-jordanian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:maqluba",
+   "people_id": "people:arabs-jordanian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zarb",
+   "people_id": "people:arabs-jordanian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:jameed",
+   "people_id": "people:arabs-jordanian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:musakhan",
+   "people_id": "people:arabs-jordanian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:knafeh",
+   "people_id": "people:arabs-jordanian",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

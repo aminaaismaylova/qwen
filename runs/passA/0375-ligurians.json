@@ -1,0 +1,130 @@
+{
+ "peoples": [
+  {
+   "id": "people:ligurians",
+   "name_english": "Ligurians",
+   "name_own_language": "Liguri",
+   "also_known_as": [
+    "Genoese"
+   ],
+   "language": "Italian, Ligurian (Genoese)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Liguria on the Italian Riviera (Genoa).",
+   "food_philosophy": "Herbs, olive oil, basil, chickpeas and seafood from a narrow strip of land.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.deliciousmagazine.co.uk/our-essential-food-guide-to-liguria/",
+    "https://www.greatitalianchefs.com/features/food-guide-liguria",
+    "https://www.italia.it/en/liguria/things-to-do/typical-food-and-dishes-in-liguria-italy"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:italians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pesto-genovese",
+   "name_english": "Pesto genovese",
+   "name_local": "Pesto zeneize",
+   "name_local_script": "",
+   "category": "sauce",
+   "occasion": "everyday",
+   "story": "Basil pounded with pine nuts, garlic, cheese and olive oil.",
+   "origin_claimed_by": [
+    "people:ligurians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.deliciousmagazine.co.uk/our-essential-food-guide-to-liguria/",
+    "https://www.greatitalianchefs.com/features/food-guide-liguria",
+    "https://www.italia.it/en/liguria/things-to-do/typical-food-and-dishes-in-liguria-italy"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:trofie-al-pesto",
+   "name_english": "Trofie with pesto",
+   "name_local": "Trofie co-o pesto",
+   "name_local_script": "",
+   "category": "pasta",
+   "occasion": "everyday",
+   "story": "Hand-rolled pasta twists with pesto, potato and green beans.",
+   "origin_claimed_by": [
+    "people:ligurians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.deliciousmagazine.co.uk/our-essential-food-guide-to-liguria/",
+    "https://www.greatitalianchefs.com/features/food-guide-liguria"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:focaccia-genovese",
+   "name_english": "Genoese focaccia",
+   "name_local": "Fugassa",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "breakfast",
+   "story": "Thin focaccia with olive oil and salt.",
+   "origin_claimed_by": [
+    "people:ligurians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.deliciousmagazine.co.uk/our-essential-food-guide-to-liguria/",
+    "https://www.greatitalianchefs.com/features/food-guide-liguria"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:farinata",
+   "name_english": "Farinata",
+   "name_local": "Fainâ",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "street food",
+   "story": "Thin baked chickpea-flour pancake.",
+   "origin_claimed_by": [
+    "people:ligurians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.deliciousmagazine.co.uk/our-essential-food-guide-to-liguria/",
+    "https://www.greatitalianchefs.com/features/food-guide-liguria"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pesto-genovese",
+   "people_id": "people:ligurians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:trofie-al-pesto",
+   "people_id": "people:ligurians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:focaccia-genovese",
+   "people_id": "people:ligurians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:farinata",
+   "people_id": "people:ligurians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

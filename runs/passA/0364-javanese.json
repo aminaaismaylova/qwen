@@ -1,0 +1,160 @@
+{
+ "peoples": [
+  {
+   "id": "people:javanese",
+   "name_english": "Javanese",
+   "name_own_language": "Wong Jawa",
+   "also_known_as": [
+    "Jawa"
+   ],
+   "language": "Javanese, Indonesian",
+   "religion_main": "Islam, Christianity, Kejawen",
+   "history_short": "Largest people of Indonesia, from Central and East Java and Yogyakarta, with large communities across the archipelago.",
+   "food_philosophy": "Rice with tempeh, coconut and palm sugar; Central Java leans sweet, East Java spicier and saltier.",
+   "meal_customs": "Communal slametan feasts mark life events with a rice cone (tumpeng).",
+   "festival_foods": [
+    "tumpeng at slametan feasts"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Javanese_cuisine",
+    "https://en.wikipedia.org/wiki/Tumpeng",
+    "https://en.wikipedia.org/wiki/Gudeg",
+    "https://www.fodors.com/world/asia/indonesia/experiences/news/photos/12-mouthwatering-traditional-foods-you-need-to-try-in-java"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tumpeng",
+   "name_english": "Tumpeng",
+   "name_local": "Tumpeng",
+   "name_local_script": "ꦠꦸꦩ꧀ꦥꦼꦁ",
+   "category": "rice",
+   "occasion": "slametan, celebrations",
+   "story": "Cone of yellow or white rice surrounded by side dishes.",
+   "origin_claimed_by": [
+    "people:javanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Javanese_cuisine",
+    "https://en.wikipedia.org/wiki/Tumpeng"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gudeg",
+   "name_english": "Gudeg",
+   "name_local": "Gudeg",
+   "name_local_script": "ꦒꦸꦝꦼꦒ꧀",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Young jackfruit stewed in coconut milk and palm sugar (Yogyakarta, Solo).",
+   "origin_claimed_by": [
+    "people:javanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Javanese_cuisine",
+    "https://en.wikipedia.org/wiki/Gudeg"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rawon",
+   "name_english": "Rawon",
+   "name_local": "Rawon",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Black beef soup coloured with kluwek nuts (Surabaya).",
+   "origin_claimed_by": [
+    "people:javanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Javanese_cuisine",
+    "https://www.fodors.com/world/asia/indonesia/experiences/news/photos/12-mouthwatering-traditional-foods-you-need-to-try-in-java"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tempeh",
+   "name_english": "Tempeh",
+   "name_local": "Tempe",
+   "name_local_script": "ꦠꦺꦩ꧀ꦥꦺ",
+   "category": "protein",
+   "occasion": "daily",
+   "story": "Fermented soybean cake, first recorded in the Serat Centhini (1815).",
+   "origin_claimed_by": [
+    "people:javanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Javanese_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:soto",
+   "name_english": "Soto",
+   "name_local": "Soto",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Turmeric broth with chicken or beef; many regional versions.",
+   "origin_claimed_by": [
+    "people:javanese",
+    "country:ID"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Javanese_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tumpeng",
+   "people_id": "people:javanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gudeg",
+   "people_id": "people:javanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rawon",
+   "people_id": "people:javanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tempeh",
+   "people_id": "people:javanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:soto",
+   "people_id": "people:javanese",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pecel",
+   "people_id": "people:javanese",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
