@@ -1,0 +1,42 @@
+{
+ "peoples": [
+  {
+   "id": "people:kisii",
+   "name_english": "Abagusii",
+   "name_own_language": "Abagusii",
+   "also_known_as": [
+    "Kisii",
+    "Gusii"
+   ],
+   "language": "Ekegusii, Swahili, English",
+   "religion_main": "Christianity",
+   "history_short": "Bantu people of the Kisii highlands in south-western Kenya.",
+   "food_philosophy": "Ugali of maize, millet, cassava or sorghum, with bananas, sweet potatoes and greens.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kenyan_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:ugali",
+   "people_id": "people:kisii",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:githeri",
+   "people_id": "people:kisii",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

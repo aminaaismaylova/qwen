@@ -1,0 +1,55 @@
+{
+ "peoples": [
+  {
+   "id": "people:beydane",
+   "name_english": "Beydane",
+   "name_own_language": "البيضان al-Bīḍān",
+   "also_known_as": [
+    "Bidhan",
+    "White Moors"
+   ],
+   "language": "Hassaniya Arabic",
+   "religion_main": "Islam (Sunni, Maliki)",
+   "history_short": "Hassaniya-speaking Arab-Berber people of Mauritania and the western Sahara; Haratine are a separate people in this database.",
+   "food_philosophy": "Pastoral food of camel milk, dates, millet and dried meat; tea is hospitality.",
+   "meal_customs": "Mint tea is served in three rounds, poured from height.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mauritanian_cuisine",
+    "https://en.wikipedia.org/wiki/Zrig"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:camel-milk",
+   "people_id": "people:beydane",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zrig",
+   "people_id": "people:beydane",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mint-tea",
+   "people_id": "people:beydane",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:thieboudienne",
+   "people_id": "people:beydane",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

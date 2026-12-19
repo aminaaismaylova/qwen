@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:kamba",
+   "name_english": "Kamba",
+   "name_own_language": "Akamba",
+   "also_known_as": [],
+   "language": "Kamba, Swahili, English",
+   "religion_main": "Christianity",
+   "history_short": "Bantu people of the dry Ukambani region (Machakos, Kitui, Makueni) of Kenya.",
+   "food_philosophy": "Maize and beans cooked slowly on three stones; meat as a garnish rather than the base.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Githeri",
+    "https://csmonitor.com/1984/0111/011110.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:muthokoi",
+   "name_english": "Muthokoi",
+   "name_local": "Muthokoi",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Dehusked maize cooked with beans.",
+   "origin_claimed_by": [
+    "people:kamba"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Githeri",
+    "https://csmonitor.com/1984/0111/011110.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:muthokoi",
+   "people_id": "people:kamba",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:githeri",
+   "people_id": "people:kamba",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

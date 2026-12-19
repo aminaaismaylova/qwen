@@ -1,0 +1,155 @@
+{
+ "peoples": [
+  {
+   "id": "people:creoles-mauritian",
+   "name_english": "Mauritian Creoles",
+   "name_own_language": "Kreol Morisien",
+   "also_known_as": [],
+   "language": "Mauritian Creole, French, English",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Mauritians of mainly African and Malagasy descent with European heritage.",
+   "food_philosophy": "Island food mixing Creole, Indian, Chinese and French: rougaille, curries, fried noodles and street snacks.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mauritian_cuisine",
+    "https://www.roughguides.com/destinations/africa/mauritius/food-drink",
+    "https://www.sbs.com.au/food/article/about-mauritian-food/ps5k675zi"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:rougaille",
+   "name_english": "Rougaille",
+   "name_local": "Rougay",
+   "name_local_script": "",
+   "category": "sauce",
+   "occasion": "everyday",
+   "story": "Tomato, onion, garlic, thyme and chilli sauce with sausage or fish.",
+   "origin_claimed_by": [
+    "people:creoles-mauritian",
+    "people:reunionese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mauritian_cuisine",
+    "https://www.roughguides.com/destinations/africa/mauritius/food-drink",
+    "https://www.sbs.com.au/food/article/about-mauritian-food/ps5k675zi"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dholl-puri",
+   "name_english": "Dholl puri",
+   "name_local": "Dholl puri",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "everyday",
+   "story": "Split-pea-stuffed flatbread with bean curry and chutney.",
+   "origin_claimed_by": [
+    "people:indo-mauritians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mauritian_cuisine",
+    "https://www.roughguides.com/destinations/africa/mauritius/food-drink",
+    "https://www.sbs.com.au/food/article/about-mauritian-food/ps5k675zi"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gateau-piment",
+   "name_english": "Chilli cakes",
+   "name_local": "Gato piman",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "street food",
+   "story": "Split-pea and chilli fritters.",
+   "origin_claimed_by": [
+    "people:creoles-mauritian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mauritian_cuisine",
+    "https://www.roughguides.com/destinations/africa/mauritius/food-drink",
+    "https://www.sbs.com.au/food/article/about-mauritian-food/ps5k675zi"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:vindaye",
+   "name_english": "Vindaye",
+   "name_local": "Vindaye",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Fish in mustard, turmeric, garlic and vinegar.",
+   "origin_claimed_by": [
+    "people:creoles-mauritian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mauritian_cuisine",
+    "https://www.roughguides.com/destinations/africa/mauritius/food-drink",
+    "https://www.sbs.com.au/food/article/about-mauritian-food/ps5k675zi"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mine-frite",
+   "name_english": "Fried noodles",
+   "name_local": "Mine frire",
+   "name_local_script": "",
+   "category": "noodles",
+   "occasion": "everyday",
+   "story": "Fried noodles of Sino-Mauritian origin.",
+   "origin_claimed_by": [
+    "people:sino-mauritians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.roughguides.com/destinations/africa/mauritius/food-drink",
+    "https://www.sbs.com.au/food/article/about-mauritian-food/ps5k675zi"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:rougaille",
+   "people_id": "people:creoles-mauritian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dholl-puri",
+   "people_id": "people:creoles-mauritian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gateau-piment",
+   "people_id": "people:creoles-mauritian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:vindaye",
+   "people_id": "people:creoles-mauritian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mine-frite",
+   "people_id": "people:creoles-mauritian",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

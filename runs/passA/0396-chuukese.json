@@ -1,0 +1,76 @@
+{
+ "peoples": [
+  {
+   "id": "people:chuukese",
+   "name_english": "Chuukese",
+   "name_own_language": "Chuuk",
+   "also_known_as": [],
+   "language": "Chuukese, English",
+   "religion_main": "Christianity",
+   "history_short": "People of Chuuk State, Federated States of Micronesia.",
+   "food_philosophy": "Pounded breadfruit and giant taro; the head of the family is served first.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://manoa.hawaii.edu/ctahr/pacificfoodguide/index.php/about-the-guide/food-preferences/",
+    "https://comfsm.fm/~dleeling/ethnobotany/e23foodpresentations.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kon",
+   "name_english": "Pounded breadfruit",
+   "name_local": "Kon",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Breadfruit pounded into a dense paste.",
+   "origin_claimed_by": [
+    "people:chuukese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://manoa.hawaii.edu/ctahr/pacificfoodguide/index.php/about-the-guide/food-preferences/",
+    "https://comfsm.fm/~dleeling/ethnobotany/e23foodpresentations.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:konun-puna",
+   "name_english": "Pounded giant taro",
+   "name_local": "Konun puna",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "feasts",
+   "story": "Pounded giant swamp taro.",
+   "origin_claimed_by": [
+    "people:chuukese"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://manoa.hawaii.edu/ctahr/pacificfoodguide/index.php/about-the-guide/food-preferences/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kon",
+   "people_id": "people:chuukese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:konun-puna",
+   "people_id": "people:chuukese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,154 @@
+{
+ "peoples": [
+  {
+   "id": "people:latvians",
+   "name_english": "Latvians",
+   "name_own_language": "Latvieši",
+   "also_known_as": [],
+   "language": "Latvian",
+   "religion_main": "Christianity (Lutheran, Catholic), non-religious",
+   "history_short": "Baltic people of Latvia.",
+   "food_philosophy": "Rye, grey peas, potatoes, dairy and smoked fish.",
+   "meal_customs": "Midsummer (Jāņi) is the biggest food festival, with caraway cheese and beer.",
+   "festival_foods": [
+    "Jāņu siers at Midsummer",
+    "grey peas at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Latvian_cuisine",
+    "https://en.wikipedia.org/wiki/Grey_peas",
+    "https://guide.michelin.com/en/article/travel/an-introduction-to-latvia-its-cuisine",
+    "https://colours-by-europe.campaign.europa.eu/en/latvijas-lielie-pelekie-zirni-pdo"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:peleki-zirni",
+   "name_english": "Grey peas with bacon",
+   "name_local": "Pelēkie zirņi ar speķi",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "Christmas",
+   "story": "Large grey peas cooked with bacon and onion.",
+   "origin_claimed_by": [
+    "people:latvians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Latvian_cuisine",
+    "https://en.wikipedia.org/wiki/Grey_peas",
+    "https://colours-by-europe.campaign.europa.eu/en/latvijas-lielie-pelekie-zirni-pdo"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:piradzini",
+   "name_english": "Bacon buns",
+   "name_local": "Pīrādziņi",
+   "name_local_script": "",
+   "category": "pastry",
+   "occasion": "festive",
+   "story": "Crescent buns filled with bacon and onion.",
+   "origin_claimed_by": [
+    "people:latvians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/en/article/travel/an-introduction-to-latvia-its-cuisine",
+    "https://en.wikipedia.org/wiki/Latvian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rupjmaize",
+   "name_english": "Dark rye bread",
+   "name_local": "Rupjmaize",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Dark rye bread, a Latvian staple.",
+   "origin_claimed_by": [
+    "people:latvians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Latvian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:janu-siers",
+   "name_english": "Midsummer cheese",
+   "name_local": "Jāņu siers",
+   "name_local_script": "",
+   "category": "cheese",
+   "occasion": "Jāņi (Midsummer)",
+   "story": "Fresh caraway cheese (EU TSG).",
+   "origin_claimed_by": [
+    "people:latvians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://colours-by-europe.campaign.europa.eu/en/latvijas-lielie-pelekie-zirni-pdo",
+    "https://en.wikipedia.org/wiki/Latvian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sklandrausis",
+   "name_english": "Sklandrausis",
+   "name_local": "Sklandrausis",
+   "name_local_script": "",
+   "category": "pie",
+   "occasion": "festive",
+   "story": "Rye tart filled with potato and carrot, of Livonian origin.",
+   "origin_claimed_by": [
+    "people:latvians",
+    "people:livonians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Latvian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:peleki-zirni",
+   "people_id": "people:latvians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:piradzini",
+   "people_id": "people:latvians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rupjmaize",
+   "people_id": "people:latvians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:janu-siers",
+   "people_id": "people:latvians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sklandrausis",
+   "people_id": "people:latvians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

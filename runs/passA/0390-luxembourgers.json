@@ -1,0 +1,101 @@
+{
+ "peoples": [
+  {
+   "id": "people:luxembourgers",
+   "name_english": "Luxembourgers",
+   "name_own_language": "Lëtzebuerger",
+   "also_known_as": [],
+   "language": "Luxembourgish, French, German",
+   "religion_main": "Christianity (Catholic), non-religious",
+   "history_short": "People of the Grand Duchy of Luxembourg.",
+   "food_philosophy": "Hearty pork, potatoes and beans, with French and German influence.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Luxembourg_cuisine",
+    "https://www.luxembourg-city.com/en/about-luxembourg-city/blog/luxembourg-cuisine",
+    "https://www.expatica.com/lu/about/cuisine/top-10-foods-in-luxembourg-with-recipes-507809"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:judd-mat-gaardebounen",
+   "name_english": "Smoked pork collar with broad beans",
+   "name_local": "Judd mat Gaardebounen",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "national dish",
+   "story": "Smoked pork neck with broad beans and potatoes.",
+   "origin_claimed_by": [
+    "people:luxembourgers"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Luxembourg_cuisine",
+    "https://www.luxembourg-city.com/en/about-luxembourg-city/blog/luxembourg-cuisine",
+    "https://www.expatica.com/lu/about/cuisine/top-10-foods-in-luxembourg-with-recipes-507809"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bouneschlupp",
+   "name_english": "Green bean soup",
+   "name_local": "Bouneschlupp",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Thick soup of green beans, potatoes and bacon.",
+   "origin_claimed_by": [
+    "people:luxembourgers"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.expatica.com/lu/about/cuisine/top-10-foods-in-luxembourg-with-recipes-507809"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:liewekniddelen",
+   "name_english": "Liver dumplings",
+   "name_local": "Liewekniddelen",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Liver dumplings with sauerkraut.",
+   "origin_claimed_by": [
+    "people:luxembourgers"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.expatica.com/lu/about/cuisine/top-10-foods-in-luxembourg-with-recipes-507809"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:judd-mat-gaardebounen",
+   "people_id": "people:luxembourgers",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bouneschlupp",
+   "people_id": "people:luxembourgers",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:liewekniddelen",
+   "people_id": "people:luxembourgers",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

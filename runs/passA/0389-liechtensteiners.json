@@ -1,0 +1,108 @@
+{
+ "peoples": [
+  {
+   "id": "people:liechtensteiners",
+   "name_english": "Liechtensteiners",
+   "name_own_language": "Liechtensteiner",
+   "also_known_as": [],
+   "language": "Alemannic German",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the Alpine principality of Liechtenstein.",
+   "food_philosophy": "Alpine farm food: cheese, maize and dumplings.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Liechtenstein_cuisine",
+    "https://willflyforfood.net/food-in-liechtenstein",
+    "https://www.nationalgeographic.com/travel/article/traditional-family-meal-liechtenstein"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:alemanni"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kaesknoepfle",
+   "name_english": "Cheese dumplings",
+   "name_local": "Käsknöpfle",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Small dumplings with strong local cheese and fried onions.",
+   "origin_claimed_by": [
+    "people:liechtensteiners",
+    "country:AT",
+    "country:CH"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Liechtenstein_cuisine",
+    "https://willflyforfood.net/food-in-liechtenstein",
+    "https://www.nationalgeographic.com/travel/article/traditional-family-meal-liechtenstein"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ribel",
+   "name_english": "Ribel",
+   "name_local": "Ribel",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "breakfast",
+   "story": "Fried maize semolina crumbs, once a poor man's food.",
+   "origin_claimed_by": [
+    "people:liechtensteiners",
+    "country:CH",
+    "country:AT"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Liechtenstein_cuisine",
+    "https://willflyforfood.net/food-in-liechtenstein",
+    "https://www.nationalgeographic.com/travel/article/traditional-family-meal-liechtenstein"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hafalaab",
+   "name_english": "Hafalaab",
+   "name_local": "Hafalaab",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "winter",
+   "story": "Broth with wheat and cornmeal dumplings and smoked bacon.",
+   "origin_claimed_by": [
+    "people:liechtensteiners"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Liechtenstein_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kaesknoepfle",
+   "people_id": "people:liechtensteiners",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ribel",
+   "people_id": "people:liechtensteiners",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hafalaab",
+   "people_id": "people:liechtensteiners",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

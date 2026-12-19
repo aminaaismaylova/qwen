@@ -1,0 +1,113 @@
+{
+ "peoples": [
+  {
+   "id": "people:yucatecans",
+   "name_english": "Yucatecans",
+   "name_own_language": "Yucatecos",
+   "also_known_as": [],
+   "language": "Spanish (Yucatec), Yucatec Maya",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Mixed Maya-Spanish people of the Yucatán peninsula, with a strong regional identity.",
+   "food_philosophy": "Recado spice pastes, sour orange, achiote and pit cooking (pib) from Maya tradition.",
+   "meal_customs": "",
+   "festival_foods": [
+    "relleno negro and pib at Hanal Pixán (Day of the Dead)"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://yucatantoday.com/en/yucatecan-gastronomy",
+    "https://www.mexicodesconocido.com.mx/gastronomia-de-yucatan.html",
+    "https://matadornetwork.com/read/traditional-dishes-yucatan-peninsula-mexico"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:mexicans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:poc-chuc",
+   "name_english": "Poc chuc",
+   "name_local": "Poc chuc",
+   "name_local_script": "",
+   "category": "grill",
+   "occasion": "everyday",
+   "story": "Pork marinated in sour orange and grilled over charcoal.",
+   "origin_claimed_by": [
+    "people:yucatecans",
+    "people:maya-yucatec"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://yucatantoday.com/en/yucatecan-gastronomy",
+    "https://www.mexicodesconocido.com.mx/gastronomia-de-yucatan.html",
+    "https://matadornetwork.com/read/traditional-dishes-yucatan-peninsula-mexico"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:panuchos",
+   "name_english": "Panuchos",
+   "name_local": "Panuchos",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "evening",
+   "story": "Fried bean-stuffed tortillas topped with meat.",
+   "origin_claimed_by": [
+    "people:yucatecans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://yucatantoday.com/en/yucatecan-gastronomy",
+    "https://matadornetwork.com/read/traditional-dishes-yucatan-peninsula-mexico"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cochinita-pibil",
+   "people_id": "people:yucatecans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sopa-de-lima",
+   "people_id": "people:yucatecans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:papadzules",
+   "people_id": "people:yucatecans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:relleno-negro",
+   "people_id": "people:yucatecans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:poc-chuc",
+   "people_id": "people:yucatecans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:panuchos",
+   "people_id": "people:yucatecans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:salbutes",
+   "people_id": "people:yucatecans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

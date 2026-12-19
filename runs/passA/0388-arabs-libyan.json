@@ -1,0 +1,138 @@
+{
+ "peoples": [
+  {
+   "id": "people:arabs-libyan",
+   "name_english": "Libyans",
+   "name_own_language": "الليبيون al-Lībiyyūn",
+   "also_known_as": [],
+   "language": "Libyan Arabic",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "Arabic-speaking majority of Libya, from Tripolitania, Cyrenaica and Fezzan, many of tribal heritage.",
+   "food_philosophy": "Barley dough, couscous, tomato-based soups and pasta (from the Italian period).",
+   "meal_customs": "",
+   "festival_foods": [
+    "sharba in Ramadan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Libyan_cuisine",
+    "https://libyanheritagehouse.org/arts-culture/libyan-cuisine",
+    "https://www.chefspencil.com/top-most-popular-foods-in-libya/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:arabs"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bazeen",
+   "name_english": "Bazeen",
+   "name_local": "Bāzīn",
+   "name_local_script": "بازين",
+   "category": "staple",
+   "occasion": "festive, family",
+   "story": "Dome of barley dough in a tomato and lamb sauce with eggs and potatoes.",
+   "origin_claimed_by": [
+    "people:arabs-libyan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Libyan_cuisine",
+    "https://libyanheritagehouse.org/arts-culture/libyan-cuisine",
+    "https://www.chefspencil.com/top-most-popular-foods-in-libya/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sharba-libiya",
+   "name_english": "Libyan soup",
+   "name_local": "Sharba lībiyya",
+   "name_local_script": "شربة ليبية",
+   "category": "soup",
+   "occasion": "Ramadan",
+   "story": "Spicy tomato soup with lamb and orzo.",
+   "origin_claimed_by": [
+    "people:arabs-libyan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Libyan_cuisine",
+    "https://libyanheritagehouse.org/arts-culture/libyan-cuisine",
+    "https://www.chefspencil.com/top-most-popular-foods-in-libya/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:usban",
+   "name_english": "Usban",
+   "name_local": "ʿUṣbān",
+   "name_local_script": "عصبان",
+   "category": "sausage",
+   "occasion": "feasts",
+   "story": "Intestine stuffed with rice, herbs and meat.",
+   "origin_claimed_by": [
+    "people:arabs-libyan",
+    "country:TN"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Libyan_cuisine",
+    "https://www.chefspencil.com/top-most-popular-foods-in-libya/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rishda",
+   "name_english": "Rishda",
+   "name_local": "Rishda",
+   "name_local_script": "رشدة",
+   "category": "pasta",
+   "occasion": "everyday",
+   "story": "Fine homemade noodles in red sauce with chickpeas and meat.",
+   "origin_claimed_by": [
+    "people:arabs-libyan"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://libyanheritagehouse.org/arts-culture/libyan-cuisine",
+    "https://www.chefspencil.com/top-most-popular-foods-in-libya/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bazeen",
+   "people_id": "people:arabs-libyan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sharba-libiya",
+   "people_id": "people:arabs-libyan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:usban",
+   "people_id": "people:arabs-libyan",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rishda",
+   "people_id": "people:arabs-libyan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:couscous",
+   "people_id": "people:arabs-libyan",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

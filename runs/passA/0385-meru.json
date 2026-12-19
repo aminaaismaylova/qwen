@@ -1,0 +1,42 @@
+{
+ "peoples": [
+  {
+   "id": "people:meru",
+   "name_english": "Ameru",
+   "name_own_language": "Ameru",
+   "also_known_as": [
+    "Meru"
+   ],
+   "language": "Kimeru, Swahili, English",
+   "religion_main": "Christianity",
+   "history_short": "Bantu people on the north-east slopes of Mount Kenya.",
+   "food_philosophy": "Githeri and mukimo, as in the wider Mount Kenya region.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Githeri",
+    "https://www.the-star.co.ke/news/world/2020-10-18-eat-indigenous-food-to-curb-cancer-merus-told"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:githeri",
+   "people_id": "people:meru",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mukimo",
+   "people_id": "people:meru",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

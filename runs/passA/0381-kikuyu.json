@@ -1,0 +1,115 @@
+{
+ "peoples": [
+  {
+   "id": "people:kikuyu",
+   "name_english": "Kikuyu",
+   "name_own_language": "Agĩkũyũ",
+   "also_known_as": [
+    "Gikuyu"
+   ],
+   "language": "Kikuyu (Gĩkũyũ), Swahili, English",
+   "religion_main": "Christianity",
+   "history_short": "Largest people of Kenya, farmers of the central highlands around Mount Kenya.",
+   "food_philosophy": "Maize, beans, potatoes and greens, boiled together and often mashed.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kenyan_cuisine",
+    "https://en.wikipedia.org/wiki/Githeri",
+    "https://kahawatungu.com/list-of-traditional-kenyan-dishes/",
+    "https://k24.digital/lifestyle/how-kenyan-traditional-foods-tell-the-story-of-culture"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:githeri",
+   "name_english": "Githeri",
+   "name_local": "Githeri",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily, school meals",
+   "story": "Maize and beans boiled together, sometimes fried with onion.",
+   "origin_claimed_by": [
+    "people:kikuyu",
+    "people:meru",
+    "people:embu"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Githeri",
+    "https://kahawatungu.com/list-of-traditional-kenyan-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mukimo",
+   "name_english": "Mukimo",
+   "name_local": "Mũkimo",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "everyday, ceremonies",
+   "story": "Potatoes mashed with maize, peas or beans, greens and sometimes bananas.",
+   "origin_claimed_by": [
+    "people:kikuyu",
+    "people:meru"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Githeri",
+    "https://kahawatungu.com/list-of-traditional-kenyan-dishes/",
+    "https://k24.digital/lifestyle/how-kenyan-traditional-foods-tell-the-story-of-culture"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:irio",
+   "name_english": "Irio",
+   "name_local": "Irio",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Mashed potatoes, maize and peas or greens; the name means 'food'.",
+   "origin_claimed_by": [
+    "people:kikuyu"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://kahawatungu.com/list-of-traditional-kenyan-dishes/",
+    "https://k24.digital/lifestyle/how-kenyan-traditional-foods-tell-the-story-of-culture"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:githeri",
+   "people_id": "people:kikuyu",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mukimo",
+   "people_id": "people:kikuyu",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:irio",
+   "people_id": "people:kikuyu",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ugali",
+   "people_id": "people:kikuyu",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

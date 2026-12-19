@@ -1,0 +1,112 @@
+{
+ "peoples": [
+  {
+   "id": "people:luo",
+   "name_english": "Luo",
+   "name_own_language": "Joluo",
+   "also_known_as": [
+    "Jaluo"
+   ],
+   "language": "Dholuo, Swahili, English",
+   "religion_main": "Christianity",
+   "history_short": "Nilotic people living around Lake Victoria in western Kenya and northern Tanzania.",
+   "food_philosophy": "Lake fish nearly every day with ugali (kuon) and greens.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kenyan_cuisine",
+    "https://en.wikipedia.org/wiki/Githeri",
+    "https://kahawatungu.com/list-of-traditional-kenyan-dishes/",
+    "https://k24.digital/lifestyle/how-kenyan-traditional-foods-tell-the-story-of-culture"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:omena",
+   "name_english": "Omena",
+   "name_local": "Omena",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "daily",
+   "story": "Small sun-dried silver fish from Lake Victoria, fried or stewed with tomato.",
+   "origin_claimed_by": [
+    "people:luo",
+    "country:UG",
+    "country:TZ"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://kahawatungu.com/list-of-traditional-kenyan-dishes/",
+    "https://k24.digital/lifestyle/how-kenyan-traditional-foods-tell-the-story-of-culture"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rech-kuon",
+   "name_english": "Fish with ugali",
+   "name_local": "Rech gi kuon",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "daily",
+   "story": "Whole lake fish (often tilapia) fried or stewed, eaten with ugali.",
+   "origin_claimed_by": [
+    "people:luo"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kenyan_cuisine",
+    "https://k24.digital/lifestyle/how-kenyan-traditional-foods-tell-the-story-of-culture"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:aliya",
+   "name_english": "Aliya",
+   "name_local": "Aliya",
+   "name_local_script": "",
+   "category": "meat",
+   "occasion": "preserved",
+   "story": "Sun-dried meat.",
+   "origin_claimed_by": [
+    "people:luo"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kenyan_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ugali",
+   "people_id": "people:luo",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:omena",
+   "people_id": "people:luo",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rech-kuon",
+   "people_id": "people:luo",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:aliya",
+   "people_id": "people:luo",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:pohnpeians",
+   "name_english": "Pohnpeians",
+   "name_own_language": "Mehn Pohnpei",
+   "also_known_as": [],
+   "language": "Pohnpeian, English",
+   "religion_main": "Christianity",
+   "history_short": "People of Pohnpei, FSM, with a living system of paramount chiefs (Nahnmwarki).",
+   "food_philosophy": "Yams mark a good provider; first breadfruit goes to the Nahnmwarki.",
+   "meal_customs": "Sakau (kava) is pounded and drunk at ceremonies.",
+   "festival_foods": [
+    "sakau ceremonies",
+    "first fruits to the Nahnmwarki"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://manoa.hawaii.edu/ctahr/pacificfoodguide/index.php/about-the-guide/food-preferences/",
+    "https://www.worldtravelguide.net/guides/oceania/pacific-islands-of-micronesia/federated-states-of-micronesia/food-and-drink",
+    "https://danaleeling.blogspot.com/2011/10/traditional-food-dishes-of-micronesia.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sakau",
+   "name_english": "Sakau",
+   "name_local": "Sakau",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "ceremonies",
+   "story": "Kava root pounded on stone and strained through hibiscus bark.",
+   "origin_claimed_by": [
+    "people:pohnpeians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.worldtravelguide.net/guides/oceania/pacific-islands-of-micronesia/federated-states-of-micronesia/food-and-drink"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lihli",
+   "name_english": "Lihli",
+   "name_local": "Lihli",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Fermented or pounded breadfruit with coconut cream in ti leaf.",
+   "origin_claimed_by": [
+    "people:pohnpeians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://manoa.hawaii.edu/ctahr/pacificfoodguide/index.php/about-the-guide/food-preferences/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sakau",
+   "people_id": "people:pohnpeians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lihli",
+   "people_id": "people:pohnpeians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

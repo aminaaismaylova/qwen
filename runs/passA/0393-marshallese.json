@@ -1,0 +1,78 @@
+{
+ "peoples": [
+  {
+   "id": "people:marshallese",
+   "name_english": "Marshallese",
+   "name_own_language": "Ri-Majeļ",
+   "also_known_as": [],
+   "language": "Marshallese, English",
+   "religion_main": "Christianity",
+   "history_short": "Micronesian people of the Marshall Islands' coral atolls.",
+   "food_philosophy": "Breadfruit, pandanus, coconut and fish, with preservation for lean seasons and voyages.",
+   "meal_customs": "A child's first birthday (kemem) is celebrated with a large feast.",
+   "festival_foods": [
+    "kemem feast"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marshallese_cuisine",
+    "https://hawaii.edu/cpis/MI/uses/food.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bwiro",
+   "name_english": "Bwiro",
+   "name_local": "Bwiro",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "preserved",
+   "story": "Fermented breadfruit paste wrapped in leaves and baked in an earth oven.",
+   "origin_claimed_by": [
+    "people:marshallese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marshallese_cuisine",
+    "https://hawaii.edu/cpis/MI/uses/food.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:jaankun",
+   "name_english": "Preserved pandanus or breadfruit",
+   "name_local": "Jāānkun",
+   "name_local_script": "",
+   "category": "preserve",
+   "occasion": "voyaging, lean season",
+   "story": "Dried pandanus or breadfruit paste.",
+   "origin_claimed_by": [
+    "people:marshallese"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://hawaii.edu/cpis/MI/uses/food.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bwiro",
+   "people_id": "people:marshallese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:jaankun",
+   "people_id": "people:marshallese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

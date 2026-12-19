@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:yapese",
+   "name_english": "Yapese",
+   "name_own_language": "Yap",
+   "also_known_as": [],
+   "language": "Yapese, English",
+   "religion_main": "Christianity, traditional",
+   "history_short": "People of Yap, FSM, known for stone money and a strong customary system.",
+   "food_philosophy": "Taro, breadfruit and fish; fermented breadfruit is called thow.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://manoa.hawaii.edu/ctahr/pacificfoodguide/index.php/about-the-guide/food-preferences/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

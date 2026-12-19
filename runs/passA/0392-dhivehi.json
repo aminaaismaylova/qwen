@@ -1,0 +1,130 @@
+{
+ "peoples": [
+  {
+   "id": "people:dhivehi",
+   "name_english": "Maldivians",
+   "name_own_language": "ދިވެހިން Dhivehin",
+   "also_known_as": [
+    "Dhivehi people"
+   ],
+   "language": "Dhivehi",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "People of the Maldives atolls in the Indian Ocean.",
+   "food_philosophy": "Tuna, coconut, starch and chilli; tuna is fresh, dried, smoked or cooked down to paste.",
+   "meal_customs": "Short eats (hedhikaa) are served with afternoon tea.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maldivian_cuisine",
+    "https://visitmaldives.com/en/experience/maldivian-cuisine-a-myriad-of-rich-tastes-and-flavors",
+    "https://www.nationalgeographic.com/travel/article/paid-content-maldives-best-food-dishes"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:garudhiya",
+   "name_english": "Garudhiya",
+   "name_local": "Garudhiya",
+   "name_local_script": "ގަރުދިޔަ",
+   "category": "soup",
+   "occasion": "daily",
+   "story": "Clear tuna broth eaten with rice, lime and chilli; the national dish.",
+   "origin_claimed_by": [
+    "people:dhivehi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maldivian_cuisine",
+    "https://visitmaldives.com/en/experience/maldivian-cuisine-a-myriad-of-rich-tastes-and-flavors",
+    "https://www.nationalgeographic.com/travel/article/paid-content-maldives-best-food-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mas-huni",
+   "name_english": "Mas huni",
+   "name_local": "Mas huni",
+   "name_local_script": "މަސްހުނި",
+   "category": "breakfast",
+   "occasion": "breakfast",
+   "story": "Shredded tuna with coconut, onion and chilli, eaten with roshi.",
+   "origin_claimed_by": [
+    "people:dhivehi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maldivian_cuisine",
+    "https://visitmaldives.com/en/experience/maldivian-cuisine-a-myriad-of-rich-tastes-and-flavors",
+    "https://www.nationalgeographic.com/travel/article/paid-content-maldives-best-food-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rihaakuru",
+   "name_english": "Rihaakuru",
+   "name_local": "Rihaakuru",
+   "name_local_script": "ރިހާކުރު",
+   "category": "condiment",
+   "occasion": "daily",
+   "story": "Thick tuna paste cooked down for days.",
+   "origin_claimed_by": [
+    "people:dhivehi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maldivian_cuisine",
+    "https://www.nationalgeographic.com/travel/article/paid-content-maldives-best-food-dishes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hedhikaa",
+   "name_english": "Short eats",
+   "name_local": "Hedhikaa",
+   "name_local_script": "ހެދިކާ",
+   "category": "snacks",
+   "occasion": "afternoon tea",
+   "story": "Fish cakes, bajiyaa and mas roshi.",
+   "origin_claimed_by": [
+    "people:dhivehi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maldivian_cuisine",
+    "https://visitmaldives.com/en/experience/maldivian-cuisine-a-myriad-of-rich-tastes-and-flavors"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:garudhiya",
+   "people_id": "people:dhivehi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mas-huni",
+   "people_id": "people:dhivehi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rihaakuru",
+   "people_id": "people:dhivehi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hedhikaa",
+   "people_id": "people:dhivehi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

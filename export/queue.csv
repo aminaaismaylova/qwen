@@ -994,21 +994,21 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1930,PEOPLE,people:chechens,minority people in Jordan,done,2026-12-18T10:25:45+00:00,0,
 1931,PEOPLE,people:koryo-saram,minority people in Kazakhstan,done,2026-12-18T10:25:45+00:00,0,people:koreans
 1933,PEOPLE,people:dungans,minority people in Kazakhstan,done,2026-12-18T10:25:45+00:00,0,people:hui
-1935,PEOPLE,people:kikuyu,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
+1935,PEOPLE,people:kikuyu,majority people in Kenya,done,2026-12-18T10:25:45+00:00,0,
 1936,PEOPLE,people:luhya,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,1,
 1937,PEOPLE,people:kalenjin,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,1,
-1938,PEOPLE,people:luo,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
-1939,PEOPLE,people:kamba,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
-1940,PEOPLE,people:kisii,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
+1938,PEOPLE,people:luo,majority people in Kenya,done,2026-12-18T10:25:45+00:00,0,
+1939,PEOPLE,people:kamba,majority people in Kenya,done,2026-12-18T10:25:45+00:00,0,
+1940,PEOPLE,people:kisii,majority people in Kenya,done,2026-12-18T10:25:45+00:00,0,
 1941,PEOPLE,people:mijikenda,indigenous people in Kenya,pending,2026-12-18T10:25:45+00:00,1,
-1942,PEOPLE,people:meru,majority people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
+1942,PEOPLE,people:meru,majority people in Kenya,done,2026-12-18T10:25:45+00:00,0,
 1943,PEOPLE,people:maasai,indigenous people in Kenya,done,2026-12-18T10:25:45+00:00,0,
 1944,PEOPLE,people:swahili,indigenous people in Kenya,done,2026-12-18T10:25:45+00:00,0,
 1945,PEOPLE,people:kenyan-asians,minority people in Kenya,pending,2026-12-18T10:25:45+00:00,1,
 1946,PEOPLE,people:turkana,indigenous people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
 1947,PEOPLE,people:samburu,indigenous people in Kenya,pending,2026-12-18T10:25:45+00:00,0,
 1948,PEOPLE,people:borana,indigenous people in Kenya,pending,2026-12-18T10:25:45+00:00,0,people:oromo
-1950,PEOPLE,people:arabs-kuwaiti,majority people in Kuwait,pending,2026-12-18T10:25:45+00:00,0,people:arabs
+1950,PEOPLE,people:arabs-kuwaiti,majority people in Kuwait,done,2026-12-18T10:25:45+00:00,0,people:arabs
 1952,PEOPLE,people:bidoon,minority people in Kuwait,pending,2026-12-18T10:25:45+00:00,0,
 1953,PEOPLE,people:ajam-kuwaiti,minority people in Kuwait,pending,2026-12-18T10:25:45+00:00,0,
 1954,PEOPLE,people:khmu,indigenous people in Laos,pending,2026-12-18T10:28:02+00:00,0,
@@ -1019,7 +1019,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1959,PEOPLE,people:lue,indigenous people in Laos,pending,2026-12-18T10:28:02+00:00,0,
 1960,PEOPLE,people:katu,indigenous people in Laos,pending,2026-12-18T10:28:02+00:00,0,
 1961,PEOPLE,people:vietnamese,diaspora people in Laos,done,2026-12-18T10:28:02+00:00,0,
-1962,PEOPLE,people:latvians,majority people in Latvia,pending,2026-12-18T10:28:02+00:00,0,
+1962,PEOPLE,people:latvians,majority people in Latvia,done,2026-12-18T10:28:02+00:00,0,
 1963,PEOPLE,people:latgalians,minority people in Latvia,pending,2026-12-18T10:28:02+00:00,0,people:latvians
 1965,PEOPLE,people:livonians,indigenous people in Latvia,pending,2026-12-18T10:28:02+00:00,0,
 1966,PEOPLE,people:alawites,minority people in Lebanon,done,2026-12-18T10:28:02+00:00,0,
@@ -1036,17 +1036,17 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1977,PEOPLE,people:americo-liberians,minority people in Liberia,pending,2026-12-18T10:28:02+00:00,0,
 1978,PEOPLE,people:gola,indigenous people in Liberia,pending,2026-12-18T10:28:02+00:00,0,
 1979,PEOPLE,people:lorma,indigenous people in Liberia,pending,2026-12-18T10:28:02+00:00,0,
-1980,PEOPLE,people:arabs-libyan,majority people in Libya,pending,2026-12-18T10:28:02+00:00,0,people:arabs
+1980,PEOPLE,people:arabs-libyan,majority people in Libya,done,2026-12-18T10:28:02+00:00,0,people:arabs
 1982,PEOPLE,people:amazigh-nafusi,indigenous people in Libya,pending,2026-12-18T10:28:02+00:00,0,people:amazigh
 1984,PEOPLE,people:jews-libyan,diaspora people in Libya,pending,2026-12-18T10:28:02+00:00,0,people:jews
-1986,PEOPLE,people:liechtensteiners,majority people in Liechtenstein,pending,2026-12-18T10:28:02+00:00,0,people:alemanni
+1986,PEOPLE,people:liechtensteiners,majority people in Liechtenstein,done,2026-12-18T10:28:02+00:00,0,people:alemanni
 1987,PEOPLE,people:alemanni,parent entry (shared culture of its children),pending,2026-12-18T10:28:02+00:00,0,
 1988,PEOPLE,people:walser,minority people in Liechtenstein,pending,2026-12-18T10:28:02+00:00,0,
 1989,PEOPLE,people:swiss,diaspora people in Liechtenstein,pending,2026-12-18T10:28:02+00:00,0,
 1990,PEOPLE,people:samogitians,minority people in Lithuania,pending,2026-12-18T10:28:02+00:00,0,people:lithuanians
 1992,PEOPLE,people:karaim,minority people in Lithuania,pending,2026-12-18T10:28:02+00:00,0,
-1993,PEOPLE,people:luxembourgers,majority people in Luxembourg,pending,2026-12-18T10:28:02+00:00,0,
-1994,PEOPLE,people:merina,majority people in Madagascar,pending,2026-12-18T10:30:43+00:00,0,
+1993,PEOPLE,people:luxembourgers,majority people in Luxembourg,done,2026-12-18T10:28:02+00:00,0,
+1994,PEOPLE,people:merina,majority people in Madagascar,done,2026-12-18T10:30:43+00:00,0,
 1995,PEOPLE,people:betsimisaraka,indigenous people in Madagascar,pending,2026-12-18T10:30:43+00:00,0,
 1996,PEOPLE,people:betsileo,indigenous people in Madagascar,pending,2026-12-18T10:30:43+00:00,0,
 1997,PEOPLE,people:sakalava,indigenous people in Madagascar,pending,2026-12-18T10:30:43+00:00,0,
@@ -1078,7 +1078,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2026,PEOPLE,people:bidayuh,indigenous people in Malaysia,pending,2026-12-18T10:30:43+00:00,0,
 2027,PEOPLE,people:melanau,indigenous people in Malaysia,pending,2026-12-18T10:30:43+00:00,0,
 2028,PEOPLE,people:orang-ulu,indigenous people in Malaysia,pending,2026-12-18T10:30:43+00:00,1,
-2029,PEOPLE,people:dhivehi,majority people in Maldives,pending,2026-12-18T10:30:43+00:00,0,
+2029,PEOPLE,people:dhivehi,majority people in Maldives,done,2026-12-18T10:30:43+00:00,0,
 2030,PEOPLE,people:soninke,indigenous people in Mali,done,2026-12-18T10:30:43+00:00,0,
 2031,PEOPLE,people:minianka,indigenous people in Mali,pending,2026-12-18T10:30:43+00:00,0,people:senufo
 2033,PEOPLE,people:dogon,indigenous people in Mali,pending,2026-12-18T10:30:43+00:00,0,
@@ -1087,26 +1087,26 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2036,PEOPLE,people:moors-malian,indigenous people in Mali,pending,2026-12-18T10:30:43+00:00,0,
 2037,PEOPLE,people:bozo,indigenous people in Mali,pending,2026-12-18T10:30:43+00:00,0,
 2038,PEOPLE,people:gozitans,minority people in Malta,pending,2026-12-18T10:30:43+00:00,0,people:maltese
-2040,PEOPLE,people:marshallese,majority people in Marshall Islands,pending,2026-12-18T10:30:43+00:00,0,
+2040,PEOPLE,people:marshallese,majority people in Marshall Islands,done,2026-12-18T10:30:43+00:00,0,
 2041,PEOPLE,people:haratine,majority people in Mauritania,done,2026-12-18T10:30:43+00:00,0,
-2042,PEOPLE,people:beydane,majority people in Mauritania,pending,2026-12-18T10:30:43+00:00,0,
+2042,PEOPLE,people:beydane,majority people in Mauritania,done,2026-12-18T10:30:43+00:00,0,
 2043,PEOPLE,people:halpulaar,indigenous people in Mauritania,done,2026-12-18T10:30:43+00:00,0,
 2044,PEOPLE,people:imraguen,indigenous people in Mauritania,pending,2026-12-18T10:30:43+00:00,0,
 2045,PEOPLE,people:indo-mauritians,majority people in Mauritius,pending,2026-12-18T10:30:43+00:00,1,
-2046,PEOPLE,people:creoles-mauritian,majority people in Mauritius,pending,2026-12-18T10:30:43+00:00,0,
+2046,PEOPLE,people:creoles-mauritian,majority people in Mauritius,done,2026-12-18T10:30:43+00:00,0,
 2047,PEOPLE,people:sino-mauritians,minority people in Mauritius,pending,2026-12-18T10:30:43+00:00,0,people:han-hakka
 2049,PEOPLE,people:franco-mauritians,minority people in Mauritius,pending,2026-12-18T10:30:43+00:00,0,
 2050,PEOPLE,people:rodriguans,indigenous people in Mauritius,pending,2026-12-18T10:30:43+00:00,0,people:creoles-mauritian
 2052,PEOPLE,people:chagossians,minority people in Mauritius,pending,2026-12-18T10:30:43+00:00,0,
-2053,PEOPLE,people:chuukese,majority people in Micronesia (Federated States),pending,2026-12-18T10:30:51+00:00,0,
-2054,PEOPLE,people:pohnpeians,majority people in Micronesia (Federated States),pending,2026-12-18T10:30:51+00:00,0,
-2055,PEOPLE,people:kosraeans,majority people in Micronesia (Federated States),pending,2026-12-18T10:30:51+00:00,0,
-2056,PEOPLE,people:yapese,majority people in Micronesia (Federated States),pending,2026-12-18T10:30:51+00:00,0,
+2053,PEOPLE,people:chuukese,majority people in Micronesia (Federated States),done,2026-12-18T10:30:51+00:00,0,
+2054,PEOPLE,people:pohnpeians,majority people in Micronesia (Federated States),done,2026-12-18T10:30:51+00:00,0,
+2055,PEOPLE,people:kosraeans,majority people in Micronesia (Federated States),done,2026-12-18T10:30:51+00:00,0,
+2056,PEOPLE,people:yapese,majority people in Micronesia (Federated States),done,2026-12-18T10:30:51+00:00,0,
 2057,PEOPLE,people:yap-outer-islanders,indigenous people in Micronesia (Federated States),pending,2026-12-18T10:30:51+00:00,0,
 2058,PEOPLE,people:kapingamarangi,indigenous people in Micronesia (Federated States),pending,2026-12-18T10:30:51+00:00,0,
 2059,PEOPLE,people:nukuoro,indigenous people in Micronesia (Federated States),pending,2026-12-18T10:30:51+00:00,0,
 2060,PEOPLE,people:mexicans,majority people in Mexico,pending,2026-12-18T10:31:58+00:00,1,
-2061,PEOPLE,people:yucatecans,majority people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:mexicans
+2061,PEOPLE,people:yucatecans,majority people in Mexico,done,2026-12-18T10:31:58+00:00,0,people:mexicans
 2063,PEOPLE,people:oaxacans,majority people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:mexicans
 2065,PEOPLE,people:poblanos,majority people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:mexicans
 2067,PEOPLE,people:michoacanos,majority people in Mexico,pending,2026-12-18T10:31:58+00:00,0,people:mexicans

@@ -1,0 +1,132 @@
+{
+ "peoples": [
+  {
+   "id": "people:merina",
+   "name_english": "Merina",
+   "name_own_language": "Merina / Ambaniandro",
+   "also_known_as": [],
+   "language": "Malagasy (Merina dialect)",
+   "religion_main": "Christianity, Malagasy ancestral religion",
+   "history_short": "Malagasy people of the central highlands around Antananarivo; the Merina kingdom unified much of Madagascar in the 19th century.",
+   "food_philosophy": "Rice (vary) is the meal; everything else is laoka, the accompaniment.",
+   "meal_customs": "Burnt-rice water (ranon'apango) is drunk with every meal.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malagasy_cuisine",
+    "https://en.wikipedia.org/wiki/Romazava",
+    "https://en.wikipedia.org/wiki/Ravitoto",
+    "https://www.alimentarium.org/en/story/delights-madagascan-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:vary",
+   "name_english": "Rice",
+   "name_local": "Vary",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "every meal",
+   "story": "Rice eaten in large quantities at every meal.",
+   "origin_claimed_by": [
+    "people:merina",
+    "country:MG"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malagasy_cuisine",
+    "https://www.alimentarium.org/en/story/delights-madagascan-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ravitoto",
+   "name_english": "Ravitoto",
+   "name_local": "Ravitoto",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Pounded cassava leaves with zebu or fatty pork.",
+   "origin_claimed_by": [
+    "country:MG"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ravitoto",
+    "https://en.wikipedia.org/wiki/Malagasy_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sakay",
+   "name_english": "Sakay",
+   "name_local": "Sakay",
+   "name_local_script": "",
+   "category": "condiment",
+   "occasion": "daily",
+   "story": "Red or green chilli relish.",
+   "origin_claimed_by": [
+    "country:MG"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malagasy_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ranonapango",
+   "name_english": "Burnt rice water",
+   "name_local": "Ranon'apango",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "every meal",
+   "story": "Water boiled in the pot with the toasted rice crust.",
+   "origin_claimed_by": [
+    "people:merina"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malagasy_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:vary",
+   "people_id": "people:merina",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:romazava",
+   "people_id": "people:merina",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ravitoto",
+   "people_id": "people:merina",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sakay",
+   "people_id": "people:merina",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ranonapango",
+   "people_id": "people:merina",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,94 @@
+{
+ "peoples": [
+  {
+   "id": "people:arabs-kuwaiti",
+   "name_english": "Kuwaitis",
+   "name_own_language": "الكويتيون al-Kuwaytiyyūn",
+   "also_known_as": [],
+   "language": "Gulf Arabic",
+   "religion_main": "Islam (Sunni and Shia)",
+   "history_short": "Arab citizens of Kuwait, from a pearl-diving, seafaring and trading past.",
+   "food_philosophy": "Spiced rice with dried lime, Gulf fish and Indian Ocean spices.",
+   "meal_customs": "",
+   "festival_foods": [
+    "harees at Ramadan",
+    "gers ogaily at Eid and weddings"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kuwaiti_cuisine",
+    "https://www.chefspencil.com/top-20-most-popular-foods-in-kuwait/",
+    "https://www.remitly.com/blog/lifestyle-culture/kuwaiti-machboos-nationaldishes"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:arabs"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mutabbaq-samak",
+   "name_english": "Fish on rice",
+   "name_local": "Muṭabbag samak",
+   "name_local_script": "مطبق سمك",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Fried zubaidi (silver pomfret) over spiced rice.",
+   "origin_claimed_by": [
+    "people:arabs-kuwaiti"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kuwaiti_cuisine",
+    "https://www.chefspencil.com/top-20-most-popular-foods-in-kuwait/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gers-ogaily",
+   "name_english": "Gers ogaily",
+   "name_local": "Gurs ʿugaylī",
+   "name_local_script": "قرص عقيلي",
+   "category": "cake",
+   "occasion": "Eid, weddings",
+   "story": "Cake scented with cardamom, saffron and rose water.",
+   "origin_claimed_by": [
+    "people:arabs-kuwaiti"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kuwaiti_cuisine",
+    "https://www.chefspencil.com/top-20-most-popular-foods-in-kuwait/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:machboos",
+   "people_id": "people:arabs-kuwaiti",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mutabbaq-samak",
+   "people_id": "people:arabs-kuwaiti",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gers-ogaily",
+   "people_id": "people:arabs-kuwaiti",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:harees",
+   "people_id": "people:arabs-kuwaiti",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
