@@ -1,0 +1,31 @@
+{
+ "peoples": [
+  {
+   "id": "people:hezhen",
+   "name_english": "Hezhen",
+   "name_own_language": "Hezhe / 赫哲族",
+   "also_known_as": [
+    "Nanai (China)",
+    "Fish Skin Tribe"
+   ],
+   "language": "Nanai, Mandarin",
+   "religion_main": "Shamanism",
+   "history_short": "Tungusic fishing people of the Amur, Ussuri and Songhua rivers, Heilongjiang; the Chinese branch of the Nanai.",
+   "food_philosophy": "Fishing culture; fish skin even used for clothing.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://learningenglish.voanews.com/a/fish-skin-clothing-tradition-at-risk-of-dying-out/5255747.html",
+    "https://www.chinadaily.com.cn/a/202001/23/WS5e290924a310128217272fbc.html"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:nanai"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

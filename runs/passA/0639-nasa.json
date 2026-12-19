@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:nasa",
+   "name_english": "Nasa",
+   "name_own_language": "Nasa",
+   "also_known_as": [
+    "Páez"
+   ],
+   "language": "Nasa Yuwe, Spanish",
+   "religion_main": "Indigenous religion, Catholicism",
+   "history_short": "Andean people of Cauca (Tierradentro, Silvia).",
+   "food_philosophy": "Native maize grown by Nasa cabildos.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://vitela.javerianacali.edu.co/bitstreams/0d80e656-abeb-4c9f-bd43-28106345a709/download",
+    "https://www.semillas.org.co/apc-aa-files/5d99b14191c59782eab3da99d8f95126/regin-cauca-y-nario.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

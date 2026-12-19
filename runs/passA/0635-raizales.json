@@ -1,0 +1,37 @@
+{
+ "peoples": [
+  {
+   "id": "people:raizales",
+   "name_english": "Raizales",
+   "name_own_language": "Raizal",
+   "also_known_as": [
+    "Islanders"
+   ],
+   "language": "San Andrés–Providencia Creole, English, Spanish",
+   "religion_main": "Baptist Christianity",
+   "history_short": "Afro-Caribbean people of San Andrés, Providencia and Santa Catalina, with Anglo roots.",
+   "food_philosophy": "Farmers, fishers and seafarers; coconut-milk cooking.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://minorityrights.org/communities/raizales/",
+    "https://www.cali.gov.co/etnias/publicaciones/103998/raizales/",
+    "https://en.wikipedia.org/wiki/Colombian_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:rondon",
+   "people_id": "people:raizales",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

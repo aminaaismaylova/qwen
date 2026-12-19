@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:derung",
+   "name_english": "Derung",
+   "name_own_language": "Dulong / 独龙族",
+   "also_known_as": [
+    "Dulong",
+    "Trung"
+   ],
+   "language": "Derung, Mandarin",
+   "religion_main": "Animism, Christianity",
+   "history_short": "People of the Dulong valley, Gongshan County, Yunnan.",
+   "food_philosophy": "Swidden farming, hunting and gathering; 148 wild edible plant species recorded.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Derung_people",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8781162"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

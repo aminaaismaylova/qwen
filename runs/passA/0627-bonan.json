@@ -1,0 +1,28 @@
+{
+ "peoples": [
+  {
+   "id": "people:bonan",
+   "name_english": "Bonan",
+   "name_own_language": "Baoan / 保安族",
+   "also_known_as": [
+    "Baoan"
+   ],
+   "language": "Bonan (Mongolic), Mandarin",
+   "religion_main": "Sunni Islam",
+   "history_short": "Muslim Mongolic people of Jishishan County, Gansu.",
+   "food_philosophy": "Halal food.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.travelchinaguide.com/intro/nationality/baoan"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

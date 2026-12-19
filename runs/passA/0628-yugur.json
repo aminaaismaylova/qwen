@@ -1,0 +1,58 @@
+{
+ "peoples": [
+  {
+   "id": "people:yugur",
+   "name_english": "Yugur",
+   "name_own_language": "Yogor / 裕固族",
+   "also_known_as": [
+    "Yellow Uyghurs"
+   ],
+   "language": "Western and Eastern Yugur, Mandarin",
+   "religion_main": "Tibetan Buddhism",
+   "history_short": "Pastoral people of Sunan Yugur Autonomous County, Gansu.",
+   "food_philosophy": "Beef, mutton, milk, barley and tea; milk tea with fried noodles daily; baked (never boiled) bread.",
+   "meal_customs": "Guests are given milk tea on arrival.",
+   "festival_foods": [
+    "baked mutton"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.travelchinaguide.com/intro/nationality/yugur",
+    "https://www.flavorandfortune.com/ffdataaccess/article.php?ID=1419",
+    "https://factsanddetails.com/china/cat5/4sub6/entry-4350.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:yugur-milk-tea",
+   "name_english": "Yugur milk tea",
+   "name_local": "Nǎichá",
+   "name_local_script": "奶茶",
+   "category": "tea",
+   "occasion": "daily, guests",
+   "story": "Milk tea mixed with ginger, parched flour, ghee or fried noodles.",
+   "origin_claimed_by": [
+    "people:yugur"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.travelchinaguide.com/intro/nationality/yugur",
+    "https://www.flavorandfortune.com/ffdataaccess/article.php?ID=1419"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:yugur-milk-tea",
+   "people_id": "people:yugur",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

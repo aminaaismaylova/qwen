@@ -1,0 +1,31 @@
+{
+ "peoples": [
+  {
+   "id": "people:jino",
+   "name_english": "Jino",
+   "name_own_language": "Jinuo / 基诺族",
+   "also_known_as": [
+    "Jinuo"
+   ],
+   "language": "Jino, Mandarin",
+   "religion_main": "Animism, ancestor worship",
+   "history_short": "People of Jino township, Jinghong, Xishuangbanna; recognised as a nationality in 1979.",
+   "food_philosophy": "Rice and maize; fresh, spicy flavours; glutinous rice for guests and festivals.",
+   "meal_customs": "",
+   "festival_foods": [
+    "new rice festival"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://travelchinaguide.com/intro/nationality/jinuo",
+    "https://resources.made-in-china.com/article/culture-life/SQxnaCGFOmHd/The-Jino-Nationality"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

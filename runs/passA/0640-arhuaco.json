@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:arhuaco",
+   "name_english": "Arhuaco",
+   "name_own_language": "Iku",
+   "also_known_as": [
+    "Ika"
+   ],
+   "language": "Ika, Spanish",
+   "religion_main": "Indigenous religion",
+   "history_short": "One of four peoples of the Sierra Nevada de Santa Marta.",
+   "food_philosophy": "Coffee and sugar for home use, small livestock; coca leaf is sacred.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://minorityrights.org/communities/arhuacos/",
+    "https://news.mongabay.com/2019/01/indigenous-communities-in-post-farc-colombia-struggle-to-destigmatize-sacred-leaf/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

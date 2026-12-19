@@ -1,0 +1,54 @@
+{
+ "peoples": [
+  {
+   "id": "people:nu",
+   "name_english": "Nu",
+   "name_own_language": "Nusu / 怒族",
+   "also_known_as": [],
+   "language": "Nu languages, Mandarin",
+   "religion_main": "Animism, Christianity, Tibetan Buddhism",
+   "history_short": "People of the Nu (Salween) valley, Gongshan and Fugong, Yunnan.",
+   "food_philosophy": "Maize is the staple; two meals a day; lacquer-oil tea modelled on butter tea.",
+   "meal_customs": "",
+   "festival_foods": [
+    "Flower Fairy festival"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nu_people",
+    "https://yunnanexploration.com/category/yunnan-food/ethnic-minority-food"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:lacquer-tea",
+   "name_english": "Lacquer-oil tea",
+   "name_local": "Qīyóu chá",
+   "name_local_script": "漆油茶",
+   "category": "tea",
+   "occasion": "daily",
+   "story": "Tea churned with lacquer-tree seed oil, in the manner of butter tea.",
+   "origin_claimed_by": [
+    "people:nu"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://yunnanexploration.com/category/yunnan-food/ethnic-minority-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:lacquer-tea",
+   "people_id": "people:nu",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:lhoba",
+   "name_english": "Lhoba",
+   "name_own_language": "Lhoba / 珞巴族",
+   "also_known_as": [
+    "Adi, Mishmi (related groups)"
+   ],
+   "language": "Tani languages, Tibetan, Mandarin",
+   "religion_main": "Donyi-Polo, Tibetan Buddhism",
+   "history_short": "Small group in Mainling and Medog, Nyingchi (Tibet); 'Lhoba' covers several groups with their own names.",
+   "food_philosophy": "Roasting is the main method; finger millet, rice, maize, buckwheat; red-hot stones heat drinks in gourds.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lhoba_people",
+    "https://resources.made-in-china.com/article/culture-life/XnJmtsGYFQDM/Ancient-Dining-Habits-of-The-Lhoba-People",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4374410"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

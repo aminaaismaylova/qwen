@@ -1,0 +1,34 @@
+{
+ "peoples": [
+  {
+   "id": "people:pastos",
+   "name_english": "Pastos",
+   "name_own_language": "Pastos",
+   "also_known_as": [],
+   "language": "Spanish",
+   "religion_main": "Catholicism",
+   "history_short": "Andean people of Nariño (Cumbal and others) and Carchi, Ecuador.",
+   "food_philosophy": "Guinea pig raising, potatoes and maize; cuy is a symbol of identity.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.radionacional.co/especiales-paz/cuy-asado-cocina-tradicional-pasto-platos-tipicos",
+    "https://vitela.javerianacali.edu.co/bitstreams/0d80e656-abeb-4c9f-bd43-28106345a709/download"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:cuy",
+   "people_id": "people:pastos",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

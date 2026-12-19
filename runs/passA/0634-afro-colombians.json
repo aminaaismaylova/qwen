@@ -1,0 +1,42 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-colombians",
+   "name_english": "Afro-Colombians",
+   "name_own_language": "Afrocolombianos",
+   "also_known_as": [
+    "Comunidades negras"
+   ],
+   "language": "Spanish",
+   "religion_main": "Catholicism",
+   "history_short": "Descendants of enslaved Africans; Pacific coast (Chocó, Cauca, Nariño) and Caribbean.",
+   "food_philosophy": "Pacific cooking documented by Ministry of Culture cookbooks with Quibdó women's groups.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://patrimonio.mincultura.gov.co:443/SiteAssets/Paginas/Publicaciones-biblioteca-cocinas/Libro%20Pacífico.pdf",
+    "https://patrimonio.mincultura.gov.co:443/Publicaciones%20Cocinas/Recetario%20Quibdó%20altas.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:cocada",
+   "people_id": "people:afro-colombians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sancocho",
+   "people_id": "people:afro-colombians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

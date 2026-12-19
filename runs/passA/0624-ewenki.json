@@ -1,0 +1,32 @@
+{
+ "peoples": [
+  {
+   "id": "people:ewenki",
+   "name_english": "Ewenki (China)",
+   "name_own_language": "Ewengki / 鄂温克族",
+   "also_known_as": [
+    "Evenki",
+    "Solon"
+   ],
+   "language": "Evenki, Mongolian, Mandarin",
+   "religion_main": "Shamanism, Tibetan Buddhism",
+   "history_short": "Evenk groups of Hulunbuir (Inner Mongolia) and Heilongjiang: herders, farmers and a small reindeer-herding group.",
+   "food_philosophy": "Forest groups lived on meat; herders on milk, meat and flour; farmers on rice and noodles.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.travelchinaguide.com/intro/nationality/ewenki",
+    "https://folklife.si.edu/magazine/china-ewenki-reindeer-herders",
+    "https://globaltimes.cn/page/202402/1307503.shtml"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:evenks"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

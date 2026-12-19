@@ -1,0 +1,55 @@
+{
+ "peoples": [
+  {
+   "id": "people:llaneros",
+   "name_english": "Llaneros (Colombia)",
+   "name_own_language": "Llaneros",
+   "also_known_as": [],
+   "language": "Spanish",
+   "religion_main": "Catholicism",
+   "history_short": "Cattle people of the Orinoquía plains (Meta, Casanare, Arauca).",
+   "food_philosophy": "Meat over open fire; river fish such as amarillo.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://colombia.travel/en/blog/exploring-colombian-cuisine-insular-region-orinoquia-and-eastern-plains",
+    "https://m.colombiaone.com/wordpress/c/5/i/105147/typical-dishes-colombias-llanos-land-meat"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:colombians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mamona",
+   "name_english": "Mamona (ternera a la llanera)",
+   "name_local": "Mamona",
+   "name_local_script": "Mamona",
+   "category": "grilled meat",
+   "occasion": "festive",
+   "story": "Large pieces of veal slow-roasted for hours over a fire.",
+   "origin_claimed_by": [
+    "people:llaneros",
+    "people:venezuelans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://colombia.travel/en/blog/exploring-colombian-cuisine-insular-region-orinoquia-and-eastern-plains",
+    "https://m.colombiaone.com/wordpress/c/5/i/105147/typical-dishes-colombias-llanos-land-meat"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mamona",
+   "people_id": "people:llaneros",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

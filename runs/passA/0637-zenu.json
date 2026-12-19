@@ -1,0 +1,63 @@
+{
+ "peoples": [
+  {
+   "id": "people:zenu",
+   "name_english": "Zenú",
+   "name_own_language": "Zenú",
+   "also_known_as": [
+    "Sinú"
+   ],
+   "language": "Spanish",
+   "religion_main": "Catholicism",
+   "history_short": "People of Córdoba and Sucre (San Andrés de Sotavento), keepers of native maize.",
+   "food_philosophy": "Maize: bollos, mazamorra, chicha; native varieties like cariaco and negrito.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://mng.mincultura.gov.co/prensa/noticias/Documents/Poblaciones/PUEBLO%20ZENÚ.pdf",
+    "https://www.fondazioneslowfood.com/en/?p=50804",
+    "https://www.fondazioneslowfood.com/en/?p=77586"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bollo",
+   "name_english": "Bollo",
+   "name_local": "Bollo",
+   "name_local_script": "Bollo",
+   "category": "maize",
+   "occasion": "breakfast",
+   "story": "Maize dough cooked wrapped in husks.",
+   "origin_claimed_by": [
+    "people:zenu",
+    "country:CO"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.fondazioneslowfood.com/en/?p=50804",
+    "https://www.elheraldo.co/sociedad/2023/07/23/el-bollo-herencia-culinaria-preparada-desde-al-amor-y-el-amarre-1017365/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bollo",
+   "people_id": "people:zenu",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chicha-de-maiz",
+   "people_id": "people:zenu",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

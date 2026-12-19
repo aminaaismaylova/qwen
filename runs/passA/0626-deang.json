@@ -1,0 +1,55 @@
+{
+ "peoples": [
+  {
+   "id": "people:deang",
+   "name_english": "De'ang",
+   "name_own_language": "Ta'ang / 德昂族",
+   "also_known_as": [
+    "Palaung",
+    "Ta'ang"
+   ],
+   "language": "Palaung, Mandarin",
+   "religion_main": "Theravada Buddhism",
+   "history_short": "Palaungic people of Dehong and Lincang, Yunnan; called China's ancient tea farmers.",
+   "food_philosophy": "Tea is central; fermented sour tea is intangible heritage.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.utusan.com.my/?p=1269471",
+    "https://archive.globalteahut.org/article/941"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:deang-sour-tea",
+   "name_english": "De'ang sour tea",
+   "name_local": "Suān chá",
+   "name_local_script": "酸茶",
+   "category": "fermented tea",
+   "occasion": "daily, gifts",
+   "story": "Fermented tea, a craft passed from master to apprentice.",
+   "origin_claimed_by": [
+    "people:deang"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.utusan.com.my/?p=1269471"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:deang-sour-tea",
+   "people_id": "people:deang",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

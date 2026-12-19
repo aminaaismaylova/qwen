@@ -1,0 +1,86 @@
+{
+ "peoples": [
+  {
+   "id": "people:palenqueros",
+   "name_english": "Palenqueros",
+   "name_own_language": "Palenqueros",
+   "also_known_as": [],
+   "language": "Palenquero, Spanish",
+   "religion_main": "Catholicism, Lumbalú traditions",
+   "history_short": "People of San Basilio de Palenque, a free town founded by escaped enslaved Africans; palenqueras sell sweets in Cartagena.",
+   "food_philosophy": "Sweets are heritage: cocadas, alegrías, caballitos, enyucado.",
+   "meal_customs": "",
+   "festival_foods": [
+    "sweets at Semana Santa"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://bibliotecadigital.udea.edu.co/dspace/bitstream/10495/14711/1/PelaezSusan_2008_DulzuraSanBasilo.pdf",
+    "https://revistas.udea.edu.co/index.php/kogoro/article/view/340243",
+    "https://www.radionacional.co/cultura/palenque-se-relata-traves-de-su-lengua-y-su-cocina"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:alegria-de-millo",
+   "name_english": "Alegría de millo",
+   "name_local": "Alegría",
+   "name_local_script": "Alegría",
+   "category": "sweet",
+   "occasion": "snack, sale",
+   "story": "Balls of millo seed bound with cane syrup.",
+   "origin_claimed_by": [
+    "people:palenqueros"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://bibliotecadigital.udea.edu.co/dspace/bitstream/10495/14711/1/PelaezSusan_2008_DulzuraSanBasilo.pdf",
+    "https://revistas.udea.edu.co/index.php/kogoro/article/view/340243",
+    "https://www.radionacional.co/cultura/palenque-se-relata-traves-de-su-lengua-y-su-cocina"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:caballito-papaya",
+   "name_english": "Caballito",
+   "name_local": "Caballito",
+   "name_local_script": "Caballito",
+   "category": "sweet",
+   "occasion": "Semana Santa",
+   "story": "Green papaya strips in syrup.",
+   "origin_claimed_by": [
+    "people:palenqueros"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.eltiempo.com/cultura/gastronomia/bocados-colombianos-que-se-disfrutan-mas-en-semana-santa-576249"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cocada",
+   "people_id": "people:palenqueros",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:alegria-de-millo",
+   "people_id": "people:palenqueros",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:caballito-papaya",
+   "people_id": "people:palenqueros",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,55 @@
+{
+ "peoples": [
+  {
+   "id": "people:pumi",
+   "name_english": "Pumi",
+   "name_own_language": "Phzome / 普米族",
+   "also_known_as": [
+    "Prinmi"
+   ],
+   "language": "Pumi, Mandarin",
+   "religion_main": "Hangui folk religion, Tibetan Buddhism",
+   "history_short": "Qiangic people of north-west Yunnan (Lanping, Ninglang) and Sichuan; ancestors traced to the ancient Qiang.",
+   "food_philosophy": "Livestock and poultry give meat; rice is now the staple, traded for potatoes in cold villages.",
+   "meal_customs": "Elders keep a food cabinet at the bedside.",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pumi_people",
+    "https://www.yunnanexploration.com/?p=46245",
+    "https://global.chinadaily.com.cn/m/lijiang/2010-02/25/content_9505381.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pipa-meat",
+   "name_english": "Pipa meat",
+   "name_local": "Pípa ròu",
+   "name_local_script": "琵琶肉",
+   "category": "preserved pork",
+   "occasion": "winter store, guests",
+   "story": "Whole pig deboned, salted with Sichuan pepper, stitched and kept in a lute shape.",
+   "origin_claimed_by": [
+    "people:pumi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.yunnanexploration.com/?p=46245"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pipa-meat",
+   "people_id": "people:pumi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
