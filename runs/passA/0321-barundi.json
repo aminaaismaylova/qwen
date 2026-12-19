@@ -1,0 +1,131 @@
+{
+ "peoples": [
+  {
+   "id": "people:barundi",
+   "name_english": "Barundi",
+   "name_own_language": "Barundi",
+   "also_known_as": [
+    "Burundians",
+    "Abarundi (Hutu, Tutsi and Ganwa heritage)"
+   ],
+   "language": "Kirundi, French, Swahili",
+   "religion_main": "Christianity (Catholic, Protestant)",
+   "history_short": "All Kirundi-speaking people of Burundi. They share one language and food tradition; this database does not split them by the Hutu/Tutsi distinction.",
+   "food_philosophy": "Beans at almost every meal, with bananas, sweet potato, cassava and maize; lake fish near Lake Tanganyika.",
+   "meal_customs": "Food is shared from a common pot; banana beer is shared at celebrations and agreements.",
+   "festival_foods": [
+    "urwarwa (banana beer) at celebrations",
+    "brochettes"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burundian_cuisine",
+    "https://www.worldtravelguide.net/guides/africa/burundi/food-and-drink/",
+    "https://www.chefspencil.com/the-top-10-foods-in-burundi/",
+    "https://globaltableadventure.com/2010/08/10/about-the-food-of-burundi/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ibiharage",
+   "name_english": "Burundian beans",
+   "name_local": "Ibiharage",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "daily",
+   "story": "Red beans cooked with onion and tomato, often fried in palm oil; eaten at almost every meal.",
+   "origin_claimed_by": [
+    "people:barundi"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burundian_cuisine",
+    "https://www.chefspencil.com/the-top-10-foods-in-burundi/",
+    "https://globaltableadventure.com/2010/08/10/about-the-food-of-burundi/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ndagala",
+   "name_english": "Ndagala",
+   "name_local": "Ndagala",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Small Lake Tanganyika fish, dried or fried whole.",
+   "origin_claimed_by": [
+    "people:barundi",
+    "country:TZ",
+    "country:CD"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burundian_cuisine",
+    "https://www.chefspencil.com/the-top-10-foods-in-burundi/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:urwarwa",
+   "name_english": "Banana beer",
+   "name_local": "Urwarwa",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "celebrations",
+   "story": "Beer of fermented banana juice, often with sorghum flour.",
+   "origin_claimed_by": [
+    "people:barundi",
+    "people:banyarwanda"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burundian_cuisine",
+    "https://www.chefspencil.com/the-top-10-foods-in-burundi/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ibiharage",
+   "people_id": "people:barundi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ubugali",
+   "people_id": "people:barundi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:isombe",
+   "people_id": "people:barundi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ndagala",
+   "people_id": "people:barundi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:brochettes-rw",
+   "people_id": "people:barundi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:urwarwa",
+   "people_id": "people:barundi",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

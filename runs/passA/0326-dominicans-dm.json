@@ -1,0 +1,132 @@
+{
+ "peoples": [
+  {
+   "id": "people:dominicans-dm",
+   "name_english": "Dominicans (Dominica)",
+   "name_own_language": "Dominicans",
+   "also_known_as": [
+    "Dominica Creoles",
+    "Kwéyòl people"
+   ],
+   "language": "English, Dominican Creole French (Kwéyòl)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Creole majority of the island of Dominica, of mainly African descent with French and British influence.",
+   "food_philosophy": "Ground provisions, river and sea fish, crab and greens with coconut.",
+   "meal_customs": "",
+   "festival_foods": [
+    "callaloo in Creole season (October) and Jounen Kwéyòl"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dominica_cuisine",
+    "https://discoverdominica.com/blog/a-taste-of-the-island-dominicas-delicious-culinary-experiences",
+    "https://www.dom767.com/dompedia/national-dish-of-dominica",
+    "https://www.secretflying.com/guides/dominica/food/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:callaloo-dominica",
+   "name_english": "Callaloo soup",
+   "name_local": "Callaloo",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "national dish, Creole season",
+   "story": "Dasheen-leaf soup with coconut milk, okra and often crab; national dish since 2013.",
+   "origin_claimed_by": [
+    "people:dominicans-dm"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dominica_cuisine",
+    "https://discoverdominica.com/blog/a-taste-of-the-island-dominicas-delicious-culinary-experiences",
+    "https://www.dom767.com/dompedia/national-dish-of-dominica"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mountain-chicken",
+   "name_english": "Mountain chicken",
+   "name_local": "Kwapo",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "formerly festive",
+   "story": "Giant ditch frog, the former national dish; now protected as critically endangered.",
+   "origin_claimed_by": [
+    "people:dominicans-dm"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dominica_cuisine",
+    "https://www.dom767.com/dompedia/national-dish-of-dominica"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bakes-dominica",
+   "name_english": "Bakes",
+   "name_local": "Bakes",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "breakfast",
+   "story": "Fried dough bread, often with saltfish.",
+   "origin_claimed_by": [
+    "people:dominicans-dm"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.secretflying.com/guides/dominica/food/",
+    "https://en.wikipedia.org/wiki/Dominica_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:provisions",
+   "name_english": "Provisions",
+   "name_local": "Ground provisions",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Boiled yams, dasheen, plantain and sweet potato.",
+   "origin_claimed_by": [
+    "people:dominicans-dm"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.secretflying.com/guides/dominica/food/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:callaloo-dominica",
+   "people_id": "people:dominicans-dm",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mountain-chicken",
+   "people_id": "people:dominicans-dm",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bakes-dominica",
+   "people_id": "people:dominicans-dm",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:provisions",
+   "people_id": "people:dominicans-dm",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

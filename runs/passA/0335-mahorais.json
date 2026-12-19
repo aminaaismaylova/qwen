@@ -1,0 +1,111 @@
+{
+ "peoples": [
+  {
+   "id": "people:mahorais",
+   "name_english": "Mahorais",
+   "name_own_language": "Maore / Mahorais",
+   "also_known_as": [
+    "Shimaore speakers"
+   ],
+   "language": "Shimaore, Kibushi (Malagasy), French",
+   "religion_main": "Islam (Sunni)",
+   "history_short": "People of Mayotte (French department; claimed by Comoros), of Swahili-Comorian and Malagasy heritage.",
+   "food_philosophy": "Rice, cassava, banana and coconut with fish; Comorian and Malagasy roots.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Culture_of_Mayotte",
+    "https://www.flycorsair.com/en/destination/mayotte/gastronomy",
+    "https://www.travelwithhello.com/blog/mayotte-food-dining-guide",
+    "https://en.wikipedia.org/wiki/Comorian_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mataba",
+   "name_english": "Mataba",
+   "name_local": "Mataba",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "daily",
+   "story": "Pounded cassava leaves cooked in coconut milk.",
+   "origin_claimed_by": [
+    "people:mahorais",
+    "country:KM"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.travelwithhello.com/blog/mayotte-food-dining-guide",
+    "https://en.wikipedia.org/wiki/Comorian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mtsolola",
+   "name_english": "Mtsolola",
+   "name_local": "Mtsolola",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Cassava (or green banana) and fish cooked in coconut milk.",
+   "origin_claimed_by": [
+    "people:mahorais",
+    "country:KM"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.flycorsair.com/en/destination/mayotte/gastronomy"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:romazava",
+   "name_english": "Romazava",
+   "name_local": "Romazava",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Meat broth with leafy greens, the national dish of Madagascar.",
+   "origin_claimed_by": [
+    "country:MG"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.travelwithhello.com/blog/mayotte-food-dining-guide"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mataba",
+   "people_id": "people:mahorais",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mtsolola",
+   "people_id": "people:mahorais",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:romazava",
+   "people_id": "people:mahorais",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pilau",
+   "people_id": "people:mahorais",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

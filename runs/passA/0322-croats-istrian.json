@@ -1,0 +1,95 @@
+{
+ "peoples": [
+  {
+   "id": "people:croats-istrian",
+   "name_english": "Istrians",
+   "name_own_language": "Istrijani",
+   "also_known_as": [
+    "Istrian Croats"
+   ],
+   "language": "Croatian (Chakavian), Istro-Venetian, Italian",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Croats of the Istrian peninsula, a region shared for centuries with Italian-speaking communities.",
+   "food_philosophy": "Olive oil, wine, truffles and hand-made pasta; Venetian-Italian influence.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Croatian_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Croatian_dishes",
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes",
+    "https://www.easyjet.com/en/traveller/croatia/istria-peninsula/pula/the-hidden-foodie-haven-of-istria"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:croats"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:istrian-fritaja",
+   "name_english": "Fritaja",
+   "name_local": "Fritaja",
+   "name_local_script": "",
+   "category": "egg dish",
+   "occasion": "spring",
+   "story": "Eggs scrambled with wild asparagus or truffles.",
+   "origin_claimed_by": [
+    "people:croats-istrian"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Croatian_dishes",
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes",
+    "https://www.easyjet.com/en/traveller/croatia/istria-peninsula/pula/the-hidden-foodie-haven-of-istria"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:istrian-supa",
+   "name_english": "Supa",
+   "name_local": "Supa",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "winter, guests",
+   "story": "Warm red wine with olive oil, sugar and pepper, drunk with toasted bread from a shared jug (bukaleta).",
+   "origin_claimed_by": [
+    "people:croats-istrian"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Croatian_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Croatian_dishes"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:fuzi",
+   "people_id": "people:croats-istrian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:manestra",
+   "people_id": "people:croats-istrian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:istrian-fritaja",
+   "people_id": "people:croats-istrian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:istrian-supa",
+   "people_id": "people:croats-istrian",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

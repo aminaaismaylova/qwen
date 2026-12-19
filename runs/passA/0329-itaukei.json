@@ -1,0 +1,142 @@
+{
+ "peoples": [
+  {
+   "id": "people:itaukei",
+   "name_english": "iTaukei",
+   "name_own_language": "iTaukei",
+   "also_known_as": [
+    "Indigenous Fijians"
+   ],
+   "language": "Fijian (Na Vosa Vakaviti)",
+   "religion_main": "Christianity (Methodist, Catholic)",
+   "history_short": "Indigenous Melanesian-Polynesian people of Fiji, organised in vanua (land-based communities) under chiefs.",
+   "food_philosophy": "Taro, cassava, coconut and fish; earth-oven cooking for special occasions.",
+   "meal_customs": "Yaqona (kava) is drunk at welcome ceremonies and gatherings.",
+   "festival_foods": [
+    "lovo at births, weddings and welcomes",
+    "yaqona ceremonies"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fijian_cuisine",
+    "https://www.intrepidtravel.com/en/fiji/what-to-eat-in-fiji",
+    "https://www.klook.com/blog/fiji-food-traditional-prices"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:lovo",
+   "name_english": "Lovo",
+   "name_local": "Lovo",
+   "name_local_script": "",
+   "category": "earth oven",
+   "occasion": "births, weddings, welcomes",
+   "story": "Meat, fish and root crops wrapped in leaves and cooked on hot stones underground.",
+   "origin_claimed_by": [
+    "people:itaukei"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fijian_cuisine",
+    "https://www.intrepidtravel.com/en/fiji/what-to-eat-in-fiji",
+    "https://www.klook.com/blog/fiji-food-traditional-prices"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kokoda",
+   "name_english": "Kokoda",
+   "name_local": "Kokoda",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Raw fish cured in lime juice with coconut cream, tomato and chilli.",
+   "origin_claimed_by": [
+    "people:itaukei"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fijian_cuisine",
+    "https://www.intrepidtravel.com/en/fiji/what-to-eat-in-fiji",
+    "https://www.klook.com/blog/fiji-food-traditional-prices"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rourou",
+   "name_english": "Rourou",
+   "name_local": "Rourou",
+   "name_local_script": "",
+   "category": "side",
+   "occasion": "everyday",
+   "story": "Taro leaves stewed in coconut milk.",
+   "origin_claimed_by": [
+    "people:itaukei"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fijian_cuisine",
+    "https://www.intrepidtravel.com/en/fiji/what-to-eat-in-fiji"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:yaqona",
+   "name_english": "Kava",
+   "name_local": "Yaqona",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "ceremonies, gatherings",
+   "story": "Drink of pounded kava root mixed with water, served in coconut shells.",
+   "origin_claimed_by": [
+    "people:itaukei",
+    "country:TO",
+    "country:VU",
+    "country:WS"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fijian_cuisine",
+    "https://www.intrepidtravel.com/en/fiji/what-to-eat-in-fiji"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:lovo",
+   "people_id": "people:itaukei",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kokoda",
+   "people_id": "people:itaukei",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rourou",
+   "people_id": "people:itaukei",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:palusami",
+   "people_id": "people:itaukei",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:yaqona",
+   "people_id": "people:itaukei",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

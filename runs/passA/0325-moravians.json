@@ -1,0 +1,135 @@
+{
+ "peoples": [
+  {
+   "id": "people:moravians",
+   "name_english": "Moravians",
+   "name_own_language": "Moravané",
+   "also_known_as": [],
+   "language": "Czech (Moravian dialects)",
+   "religion_main": "Christianity (Catholic), non-religious",
+   "history_short": "People of Moravia, eastern Czechia; some declare Moravian nationality in the census, most identify as Czech.",
+   "food_philosophy": "Pork, goose, game and sheep cheese; wine country in the south, plum brandy everywhere.",
+   "meal_customs": "",
+   "festival_foods": [
+    "koláče at weddings and feasts"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moravian_cuisine",
+    "https://www.visitczechia.com/en-us/news/2022/05/n-czech-regional-specialities",
+    "https://www.msk.cz/en/tourism/cuisine/moravian-silesian-gastronomy-7192/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:valassky-frgal",
+   "name_english": "Wallachian frgál",
+   "name_local": "Valašský frgál",
+   "name_local_script": "",
+   "category": "sweet",
+   "occasion": "feasts",
+   "story": "Large flat round cake with fruit or poppy-seed filling; EU protected since 2013.",
+   "origin_claimed_by": [
+    "people:moravians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moravian_cuisine",
+    "https://www.visitczechia.com/en-us/news/2022/05/n-czech-regional-specialities"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:moravsky-vrabec",
+   "name_english": "Moravian sparrow",
+   "name_local": "Moravský vrabec",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "Sundays",
+   "story": "Pieces of pork roasted with garlic and caraway (no sparrow in it).",
+   "origin_claimed_by": [
+    "people:moravians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moravian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:olomoucke-tvaruzky",
+   "name_english": "Olomouc cheese",
+   "name_local": "Olomoucké tvarůžky",
+   "name_local_script": "",
+   "category": "cheese",
+   "occasion": "snack",
+   "story": "Strong-smelling ripened soft cheese from Loštice.",
+   "origin_claimed_by": [
+    "people:moravians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moravian_cuisine",
+    "https://www.visitczechia.com/en-us/news/2022/05/n-czech-regional-specialities"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:slivovice",
+   "name_english": "Plum brandy",
+   "name_local": "Slivovice",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "celebrations",
+   "story": "Plum brandy distilled at home and in local distilleries.",
+   "origin_claimed_by": [
+    "people:moravians",
+    "country:RS",
+    "country:SK"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moravian_cuisine",
+    "https://www.msk.cz/en/tourism/cuisine/moravian-silesian-gastronomy-7192/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:valassky-frgal",
+   "people_id": "people:moravians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:moravsky-vrabec",
+   "people_id": "people:moravians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:olomoucke-tvaruzky",
+   "people_id": "people:moravians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:slivovice",
+   "people_id": "people:moravians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kolache",
+   "people_id": "people:moravians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

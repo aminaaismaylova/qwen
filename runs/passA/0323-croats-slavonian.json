@@ -1,0 +1,113 @@
+{
+ "peoples": [
+  {
+   "id": "people:croats-slavonian",
+   "name_english": "Slavonians",
+   "name_own_language": "Slavonci",
+   "also_known_as": [
+    "Slavonian Croats"
+   ],
+   "language": "Croatian (Shtokavian, Slavonian dialect)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Croats of the Pannonian plain of eastern Croatia; strong Hungarian influence in the kitchen.",
+   "food_philosophy": "Pork, paprika and river fish cooked slowly in cauldrons over fire.",
+   "meal_customs": "Pig-slaughter (kolinje) in winter is a family feast.",
+   "festival_foods": [
+    "kulen after the winter kolinje"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Croatian_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Croatian_dishes",
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes",
+    "https://hr.gaultmillau.com/en/news/tradicionalna-hrvatska-jela-dio-drugi--slavonija"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:croats"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kulen",
+   "name_english": "Kulen",
+   "name_local": "Kulen",
+   "name_local_script": "",
+   "category": "charcuterie",
+   "occasion": "year-round",
+   "story": "Paprika-spiced pork sausage cured for months; EU protected.",
+   "origin_claimed_by": [
+    "people:croats-slavonian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Croatian_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Croatian_dishes",
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes",
+    "https://hr.gaultmillau.com/en/news/tradicionalna-hrvatska-jela-dio-drugi--slavonija"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:cobanac",
+   "name_english": "Čobanac",
+   "name_local": "Čobanac",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "outdoor gatherings",
+   "story": "Spicy shepherd's stew of several meats cooked in a cauldron.",
+   "origin_claimed_by": [
+    "people:croats-slavonian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Croatian_dishes",
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes",
+    "https://hr.gaultmillau.com/en/news/tradicionalna-hrvatska-jela-dio-drugi--slavonija"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fis-paprikas",
+   "name_english": "Fiš paprikaš",
+   "name_local": "Fiš paprikaš",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "river gatherings",
+   "story": "Spicy paprika stew of carp, catfish and pike, served with noodles.",
+   "origin_claimed_by": [
+    "people:croats-slavonian",
+    "country:HU"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Croatian_dishes",
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes",
+    "https://hr.gaultmillau.com/en/news/tradicionalna-hrvatska-jela-dio-drugi--slavonija"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kulen",
+   "people_id": "people:croats-slavonian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:cobanac",
+   "people_id": "people:croats-slavonian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fis-paprikas",
+   "people_id": "people:croats-slavonian",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,90 @@
+{
+ "peoples": [
+  {
+   "id": "people:croats-zagorje",
+   "name_english": "Zagorci",
+   "name_own_language": "Zagorci",
+   "also_known_as": [
+    "People of Hrvatsko zagorje"
+   ],
+   "language": "Croatian (Kajkavian)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Kajkavian-speaking Croats of the hills north of Zagreb.",
+   "food_philosophy": "Peasant cooking of cheese, flour, poultry, buckwheat and corn.",
+   "meal_customs": "Turkey with mlinci is the dish of Sunday and holiday tables.",
+   "festival_foods": [
+    "purica s mlincima at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://glashrvatske.hrt.hr/en/traditions/zagorje-s-culinary-delights-strukli-and-mlinci-1874204",
+    "https://www.htz.hr/sites/default/files/2023-09/Okusi%20Zagorja%20-%20ENG.pdf",
+    "https://en.wikipedia.org/wiki/Zagorski_%C5%A1trukli",
+    "https://www.timeout.com/croatia/restaurants/zagrebs-local-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:croats"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:purica-s-mlincima",
+   "name_english": "Turkey with mlinci",
+   "name_local": "Purica s mlincima",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "Christmas, Sundays",
+   "story": "Roast turkey served with mlinci, baked pasta sheets soaked in the roasting juices.",
+   "origin_claimed_by": [
+    "people:croats-zagorje"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://glashrvatske.hrt.hr/en/traditions/zagorje-s-culinary-delights-strukli-and-mlinci-1874204",
+    "https://www.htz.hr/sites/default/files/2023-09/Okusi%20Zagorja%20-%20ENG.pdf",
+    "https://www.timeout.com/croatia/restaurants/zagrebs-local-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:zlevka",
+   "name_english": "Corn cake",
+   "name_local": "Kukuruzna zlevka",
+   "name_local_script": "",
+   "category": "sweet",
+   "occasion": "everyday",
+   "story": "Baked cake of cornmeal and fresh cheese.",
+   "origin_claimed_by": [
+    "people:croats-zagorje"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.htz.hr/sites/default/files/2023-09/Okusi%20Zagorja%20-%20ENG.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:strukli",
+   "people_id": "people:croats-zagorje",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:purica-s-mlincima",
+   "people_id": "people:croats-zagorje",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zlevka",
+   "people_id": "people:croats-zagorje",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

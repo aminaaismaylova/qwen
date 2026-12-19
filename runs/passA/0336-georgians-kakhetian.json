@@ -1,0 +1,80 @@
+{
+ "peoples": [
+  {
+   "id": "people:georgians-kakhetian",
+   "name_english": "Kakhetians",
+   "name_own_language": "კახელები Kakhelebi",
+   "also_known_as": [],
+   "language": "Georgian (Kakhetian dialect)",
+   "religion_main": "Christianity (Georgian Orthodox)",
+   "history_short": "Georgians of Kakheti in the east, the heart of Georgian winemaking.",
+   "food_philosophy": "Meat-based cuisine, fire-grilled meat and qvevri wine.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georgian_cuisine",
+    "https://theculturetrip.com/asia/georgia/articles/a-regional-guide-to-georgia"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:georgians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mtsvadi",
+   "name_english": "Mtsvadi",
+   "name_local": "Mtsvadi",
+   "name_local_script": "მწვადი",
+   "category": "grill",
+   "occasion": "feasts (supra)",
+   "story": "Meat grilled on skewers over vine cuttings.",
+   "origin_claimed_by": [
+    "people:georgians-kakhetian",
+    "people:georgians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georgian_cuisine",
+    "https://theculturetrip.com/asia/georgia/articles/a-regional-guide-to-georgia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tonis-puri",
+   "name_english": "Tonis puri",
+   "name_local": "Tonis puri",
+   "name_local_script": "თონის პური",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Bread baked on the walls of a round clay tone oven.",
+   "origin_claimed_by": [
+    "people:georgians-kakhetian",
+    "people:georgians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georgian_cuisine",
+    "https://theculturetrip.com/asia/georgia/articles/a-regional-guide-to-georgia"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mtsvadi",
+   "people_id": "people:georgians-kakhetian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tonis-puri",
+   "people_id": "people:georgians-kakhetian",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

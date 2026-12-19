@@ -1,0 +1,156 @@
+{
+ "peoples": [
+  {
+   "id": "people:reunionese",
+   "name_english": "Réunionese",
+   "name_own_language": "Réunionnais / Kréol",
+   "also_known_as": [
+    "Créoles réunionnais"
+   ],
+   "language": "French, Réunion Creole",
+   "religion_main": "Christianity (Catholic), Hinduism, Islam",
+   "history_short": "Mixed people of Réunion Island in the Indian Ocean: African, Malagasy, Indian (Malbar), Chinese, Muslim (Zarab) and European heritage.",
+   "food_philosophy": "Cari and rougail with rice and grains, from many traditions on one island.",
+   "meal_customs": "",
+   "festival_foods": [
+    "picnic caris on Sundays"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_R%C3%A9union",
+    "https://en.reunion.fr/discover/gastronomy/",
+    "https://france.fr/en/article/reunion-gastronomy-essentials"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cari-reunionnais",
+   "name_english": "Cari",
+   "name_local": "Kari",
+   "name_local_script": "",
+   "category": "curry",
+   "occasion": "daily",
+   "story": "Meat or fish stew with turmeric, ginger and tomato, served with rice and lentils.",
+   "origin_claimed_by": [
+    "people:reunionese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_R%C3%A9union",
+    "https://en.reunion.fr/discover/gastronomy/",
+    "https://france.fr/en/article/reunion-gastronomy-essentials"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rougail-saucisses",
+   "name_english": "Sausage rougail",
+   "name_local": "Rougail saucisses",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "emblem dish",
+   "story": "Smoked sausage simmered in spicy tomato sauce.",
+   "origin_claimed_by": [
+    "people:reunionese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_R%C3%A9union",
+    "https://en.reunion.fr/discover/gastronomy/",
+    "https://france.fr/en/article/reunion-gastronomy-essentials"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:achards",
+   "name_english": "Achards",
+   "name_local": "Zasar",
+   "name_local_script": "",
+   "category": "pickle",
+   "occasion": "daily",
+   "story": "Pickled cabbage, beans and carrots with turmeric.",
+   "origin_claimed_by": [
+    "people:reunionese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.reunion.fr/discover/gastronomy/",
+    "https://france.fr/en/article/reunion-gastronomy-essentials"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:samoussa",
+   "name_english": "Samoussa",
+   "name_local": "Samoussa",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "aperitif",
+   "story": "Small fried triangles sold by street vendors.",
+   "origin_claimed_by": [
+    "people:reunionese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://france.fr/en/article/reunion-gastronomy-essentials",
+    "https://en.wikipedia.org/wiki/Cuisine_of_R%C3%A9union"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bouchons-reunion",
+   "name_english": "Bouchons",
+   "name_local": "Bouchon",
+   "name_local_script": "",
+   "category": "dumpling",
+   "occasion": "aperitif",
+   "story": "Steamed pork dumplings of Chinese inspiration.",
+   "origin_claimed_by": [
+    "people:reunionese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://france.fr/en/article/reunion-gastronomy-essentials",
+    "https://en.wikipedia.org/wiki/Cuisine_of_R%C3%A9union"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cari-reunionnais",
+   "people_id": "people:reunionese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rougail-saucisses",
+   "people_id": "people:reunionese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:achards",
+   "people_id": "people:reunionese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:samoussa",
+   "people_id": "people:reunionese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bouchons-reunion",
+   "people_id": "people:reunionese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

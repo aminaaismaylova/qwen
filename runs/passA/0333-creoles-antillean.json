@@ -1,0 +1,154 @@
+{
+ "peoples": [
+  {
+   "id": "people:creoles-antillean",
+   "name_english": "Antillean Creoles",
+   "name_own_language": "Kréyòl / Antillais",
+   "also_known_as": [
+    "Guadeloupeans",
+    "Martinicans"
+   ],
+   "language": "French, Antillean Creole",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Creole people of Guadeloupe and Martinique, mainly of African descent with European and Indian heritage.",
+   "food_philosophy": "Creole cooking blending African, French, Indian and Caribbean roots; spice, citrus and fresh fish.",
+   "meal_customs": "",
+   "festival_foods": [
+    "matoutou (crab fricassée) at Easter and Pentecost"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.france.fr/fr/article/glossaire-culinaire-outre-mer/",
+    "https://www.martinique.org/en/about/culture/gastronomy",
+    "https://www.routard.com/guide/guadeloupe/59/cuisineetboissons.htm",
+    "https://www.frs-express.com/en/news/top-5-des-plats-des-antilles-a-gouter-absolument"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:colombo",
+   "name_english": "Colombo",
+   "name_local": "Colombo",
+   "name_local_script": "",
+   "category": "curry",
+   "occasion": "everyday",
+   "story": "Mild curry stew brought by Indian indentured workers.",
+   "origin_claimed_by": [
+    "people:creoles-antillean"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.france.fr/fr/article/glossaire-culinaire-outre-mer/",
+    "https://www.frs-express.com/en/news/top-5-des-plats-des-antilles-a-gouter-absolument"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:accras",
+   "name_english": "Accras",
+   "name_local": "Accras",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "aperitif",
+   "story": "Salt-cod fritters with Creole seasoning.",
+   "origin_claimed_by": [
+    "people:creoles-antillean"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.frs-express.com/en/news/top-5-des-plats-des-antilles-a-gouter-absolument",
+    "https://www.france.fr/fr/article/glossaire-culinaire-outre-mer/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:boudin-creole",
+   "name_english": "Creole blood sausage",
+   "name_local": "Boudin créole",
+   "name_local_script": "",
+   "category": "sausage",
+   "occasion": "festive, aperitif",
+   "story": "Spiced blood sausage, a full day's work to make.",
+   "origin_claimed_by": [
+    "people:creoles-antillean"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.routard.com/guide/guadeloupe/59/cuisineetboissons.htm",
+    "https://www.frs-express.com/en/news/top-5-des-plats-des-antilles-a-gouter-absolument"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:court-bouillon-antillais",
+   "name_english": "Fish court-bouillon",
+   "name_local": "Court-bouillon de poisson",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Fish poached in a herb, tomato and lime broth.",
+   "origin_claimed_by": [
+    "people:creoles-antillean"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.routard.com/guide/guadeloupe/59/cuisineetboissons.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:matoutou",
+   "name_english": "Crab fricassée",
+   "name_local": "Matoutou / matété",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "Easter, Pentecost",
+   "story": "Spicy land-crab fricassée with rice.",
+   "origin_claimed_by": [
+    "people:creoles-antillean"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.france.fr/fr/article/glossaire-culinaire-outre-mer/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:colombo",
+   "people_id": "people:creoles-antillean",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:accras",
+   "people_id": "people:creoles-antillean",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:boudin-creole",
+   "people_id": "people:creoles-antillean",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:court-bouillon-antillais",
+   "people_id": "people:creoles-antillean",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:matoutou",
+   "people_id": "people:creoles-antillean",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

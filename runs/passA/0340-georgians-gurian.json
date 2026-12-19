@@ -1,0 +1,55 @@
+{
+ "peoples": [
+  {
+   "id": "people:georgians-gurian",
+   "name_english": "Gurians",
+   "name_own_language": "გურულები Gurulebi",
+   "also_known_as": [],
+   "language": "Georgian (Gurian dialect)",
+   "religion_main": "Christianity (Georgian Orthodox)",
+   "history_short": "Georgians of Guria in the west, by the Black Sea.",
+   "food_philosophy": "Poultry, cornbread and walnuts.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georgian_cuisine",
+    "https://theculturetrip.com/asia/georgia/articles/a-regional-guide-to-georgia"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:georgians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mchadi",
+   "name_english": "Mchadi",
+   "name_local": "Mchadi",
+   "name_local_script": "მჭადი",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Thick cornmeal flatbread.",
+   "origin_claimed_by": [
+    "people:georgians-gurian",
+    "people:georgians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georgian_cuisine",
+    "https://theculturetrip.com/asia/georgia/articles/a-regional-guide-to-georgia"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mchadi",
+   "people_id": "people:georgians-gurian",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

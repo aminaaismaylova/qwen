@@ -1,0 +1,80 @@
+{
+ "peoples": [
+  {
+   "id": "people:georgians-megrelian",
+   "name_english": "Megrelians",
+   "name_own_language": "მეგრელები Megrelebi / Margali",
+   "also_known_as": [
+    "Mingrelians"
+   ],
+   "language": "Megrelian (Kartvelian), Georgian",
+   "religion_main": "Christianity (Georgian Orthodox)",
+   "history_short": "People of Samegrelo in western Georgia who speak Megrelian; most identify as Georgian, some as a distinct people.",
+   "food_philosophy": "Spicy cooking with cornmeal porridge, sulguni cheese and walnut sauces.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georgian_cuisine",
+    "https://theculturetrip.com/asia/georgia/articles/a-regional-guide-to-georgia"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:georgians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:elarji",
+   "name_english": "Elarji",
+   "name_local": "Elarji",
+   "name_local_script": "ელარჯი",
+   "category": "staple",
+   "occasion": "daily, guests",
+   "story": "Cornmeal porridge (gomi) with stretched sulguni cheese.",
+   "origin_claimed_by": [
+    "people:georgians-megrelian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georgian_cuisine",
+    "https://theculturetrip.com/asia/georgia/articles/a-regional-guide-to-georgia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:megruli-khachapuri",
+   "name_english": "Megrelian khachapuri",
+   "name_local": "Megruli khachapuri",
+   "name_local_script": "მეგრული ხაჭაპური",
+   "category": "bread",
+   "occasion": "supra",
+   "story": "Cheese bread with extra cheese on top.",
+   "origin_claimed_by": [
+    "people:georgians-megrelian"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georgian_cuisine",
+    "https://www.nationalgeographic.com/travel/article/rediscovering-khachapuri-georgias-must-try-classic"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:elarji",
+   "people_id": "people:georgians-megrelian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:megruli-khachapuri",
+   "people_id": "people:georgians-megrelian",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -441,8 +441,8 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1034,PEOPLE,people:bissa,minority people in Burkina Faso,pending,2026-12-18T09:30:47+00:00,0,
 1035,PEOPLE,people:samo,minority people in Burkina Faso,pending,2026-12-18T09:30:47+00:00,0,
 1036,PEOPLE,people:dyula,minority people in Burkina Faso,done,2026-12-18T09:30:47+00:00,0,
-1037,PEOPLE,people:hutu,majority people in Burundi,pending,2026-12-18T09:30:47+00:00,0,
-1038,PEOPLE,people:tutsi,minority people in Burundi,pending,2026-12-18T09:30:47+00:00,0,
+1037,PEOPLE,people:barundi,majority people in Burundi (replaces hutu/tutsi items; user decision),done,2026-12-18T09:30:47+00:00,0,
+1038,PEOPLE,people:tutsi,covered by people:barundi (user decision; no card),done,2026-12-18T09:30:47+00:00,0,
 1039,PEOPLE,people:twa,indigenous people in Burundi,done,2026-12-18T09:30:47+00:00,0,
 1040,PEOPLE,people:cape-verdeans,majority people in Cabo Verde,done,2026-12-18T09:30:47+00:00,0,
 1041,PEOPLE,people:badiu,majority people in Cabo Verde,done,2026-12-18T09:30:47+00:00,0,people:cape-verdeans
@@ -631,9 +631,9 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1471,PEOPLE,people:malinke,minority people in Cote d'Ivoire,done,2026-12-18T09:42:35+00:00,0,
 1472,PEOPLE,people:kulango,minority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,
 1473,PEOPLE,people:croats-dalmatian,majority people in Croatia,done,2026-12-18T09:42:35+00:00,0,people:croats
-1475,PEOPLE,people:croats-istrian,majority people in Croatia,pending,2026-12-18T09:42:35+00:00,0,people:croats
-1477,PEOPLE,people:croats-slavonian,majority people in Croatia,pending,2026-12-18T09:42:35+00:00,0,people:croats
-1479,PEOPLE,people:croats-zagorje,majority people in Croatia,pending,2026-12-18T09:42:35+00:00,0,people:croats
+1475,PEOPLE,people:croats-istrian,majority people in Croatia,done,2026-12-18T09:42:35+00:00,0,people:croats
+1477,PEOPLE,people:croats-slavonian,majority people in Croatia,done,2026-12-18T09:42:35+00:00,0,people:croats
+1479,PEOPLE,people:croats-zagorje,majority people in Croatia,done,2026-12-18T09:42:35+00:00,0,people:croats
 1481,PEOPLE,people:italians-istrian,minority people in Croatia,done,2026-12-18T09:42:35+00:00,0,people:italians
 1483,PEOPLE,people:rusyns-pannonian,minority people in Croatia,done,2026-12-18T09:42:35+00:00,0,
 1484,PEOPLE,people:cubans,majority people in Cuba,pending,2026-12-18T09:42:35+00:00,1,
@@ -645,7 +645,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1490,PEOPLE,people:turkish-cypriots,minority people in Cyprus,done,2026-12-18T09:42:35+00:00,0,
 1491,PEOPLE,people:maronites-cypriot,minority people in Cyprus,pending,2026-12-18T09:42:35+00:00,0,
 1492,PEOPLE,people:latins-cypriot,minority people in Cyprus,pending,2026-12-18T09:42:35+00:00,0,
-1493,PEOPLE,people:moravians,majority people in Czechia,pending,2026-12-18T09:42:35+00:00,0,
+1493,PEOPLE,people:moravians,majority people in Czechia,done,2026-12-18T09:42:35+00:00,0,
 1494,PEOPLE,people:poles-zaolzie,minority people in Czechia,pending,2026-12-18T09:42:35+00:00,0,people:poles
 1496,PEOPLE,people:danes,majority people in Denmark,done,2026-12-18T09:49:53+00:00,0,
 1497,PEOPLE,people:germans-south-jutland,minority people in Denmark,pending,2026-12-18T09:49:53+00:00,0,people:germans
@@ -654,7 +654,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1502,PEOPLE,people:somalis,majority people in Djibouti,done,2026-12-18T09:49:53+00:00,0,
 1503,PEOPLE,people:afar,majority people in Djibouti,done,2026-12-18T09:49:53+00:00,0,
 1504,PEOPLE,people:arabs-yemeni,diaspora people in Djibouti,pending,2026-12-18T09:49:53+00:00,1,people:arabs
-1506,PEOPLE,people:dominicans-dm,majority people in Dominica,pending,2026-12-18T09:49:53+00:00,0,
+1506,PEOPLE,people:dominicans-dm,majority people in Dominica,done,2026-12-18T09:49:53+00:00,0,
 1507,PEOPLE,people:kalinago,indigenous people in Dominica,done,2026-12-18T09:49:53+00:00,0,
 1508,PEOPLE,people:cocolos,minority people in Dominican Republic,pending,2026-12-18T09:49:53+00:00,0,
 1509,PEOPLE,people:samana-americans,minority people in Dominican Republic,pending,2026-12-18T09:49:53+00:00,0,
@@ -691,7 +691,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1543,PEOPLE,people:annobonese,minority people in Equatorial Guinea,pending,2026-12-18T09:49:53+00:00,0,
 1544,PEOPLE,people:ndowe,minority people in Equatorial Guinea,pending,2026-12-18T09:49:53+00:00,0,
 1545,PEOPLE,people:fernandinos,minority people in Equatorial Guinea,pending,2026-12-18T09:49:53+00:00,0,
-1546,PEOPLE,people:tigrinya,majority people in Eritrea,pending,2026-12-18T09:49:53+00:00,0,
+1546,PEOPLE,people:tigrinya,majority people in Eritrea,done,2026-12-18T09:49:53+00:00,0,
 1547,PEOPLE,people:tigre,minority people in Eritrea,pending,2026-12-18T09:49:53+00:00,0,
 1548,PEOPLE,people:saho,minority people in Eritrea,pending,2026-12-18T09:49:53+00:00,0,
 1549,PEOPLE,people:bilen,minority people in Eritrea,pending,2026-12-18T09:49:53+00:00,0,
@@ -699,7 +699,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1551,PEOPLE,people:nara,minority people in Eritrea,pending,2026-12-18T09:49:53+00:00,0,
 1552,PEOPLE,people:hedareb,minority people in Eritrea,pending,2026-12-18T09:49:53+00:00,0,
 1553,PEOPLE,people:rashaida,minority people in Eritrea,done,2026-12-18T09:49:53+00:00,0,
-1554,PEOPLE,people:estonians,majority people in Estonia,pending,2026-12-18T09:49:53+00:00,0,
+1554,PEOPLE,people:estonians,majority people in Estonia,done,2026-12-18T09:49:53+00:00,0,
 1555,PEOPLE,people:finns,minority people in Estonia,done,2026-12-18T09:49:53+00:00,0,
 1556,PEOPLE,people:setos,indigenous people in Estonia,pending,2026-12-18T09:49:53+00:00,0,
 1557,PEOPLE,people:russians-old-believers,minority people in Estonia,done,2026-12-18T09:49:53+00:00,0,people:russians
@@ -720,7 +720,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1573,PEOPLE,people:hema,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),pending,2026-12-18T10:09:39+00:00,0,
 1574,PEOPLE,people:lendu,minority people in Democratic Republic of the Congo (status contested; linked as minority by user decision),pending,2026-12-18T10:09:39+00:00,0,
 1575,PEOPLE,people:swazi,majority people in Eswatini,done,2026-12-18T10:13:31+00:00,0,
-1576,PEOPLE,people:itaukei,majority people in Fiji,pending,2026-12-18T10:13:31+00:00,0,
+1576,PEOPLE,people:itaukei,majority people in Fiji,done,2026-12-18T10:13:31+00:00,0,
 1577,PEOPLE,people:rotumans,indigenous people in Fiji,pending,2026-12-18T10:13:31+00:00,0,
 1578,PEOPLE,people:banabans,minority people in Fiji,done,2026-12-18T10:13:31+00:00,0,
 1579,PEOPLE,people:tuvaluans,minority people in Fiji,done,2026-12-18T10:13:31+00:00,0,
@@ -733,16 +733,16 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1586,PEOPLE,people:roma-kale,minority people in Finland,pending,2026-12-18T10:13:31+00:00,0,people:roma
 1588,PEOPLE,people:tatars-finnish,minority people in Finland,pending,2026-12-18T10:13:31+00:00,0,people:tatars
 1590,PEOPLE,people:russians-old-finnish,minority people in Finland,pending,2026-12-18T10:13:31+00:00,0,people:russians
-1593,PEOPLE,people:french-norman,majority people in France,pending,2026-12-18T10:13:31+00:00,0,people:french
-1595,PEOPLE,people:french-burgundian,majority people in France,pending,2026-12-18T10:13:31+00:00,0,people:french
-1597,PEOPLE,people:french-lyonnais,majority people in France,pending,2026-12-18T10:13:31+00:00,0,people:french
+1593,PEOPLE,people:french-norman,majority people in France,done,2026-12-18T10:13:31+00:00,0,people:french
+1595,PEOPLE,people:french-burgundian,majority people in France,done,2026-12-18T10:13:31+00:00,0,people:french
+1597,PEOPLE,people:french-lyonnais,majority people in France,done,2026-12-18T10:13:31+00:00,0,people:french
 1599,PEOPLE,people:bretons,minority people in France,pending,2026-12-18T10:13:31+00:00,0,
 1600,PEOPLE,people:alsatians,minority people in France,pending,2026-12-18T10:13:31+00:00,0,
 1601,PEOPLE,people:occitans,minority people in France,pending,2026-12-18T10:13:31+00:00,1,
 1602,PEOPLE,people:corsicans,minority people in France,pending,2026-12-18T10:13:31+00:00,0,
-1603,PEOPLE,people:creoles-antillean,majority people in France,pending,2026-12-18T10:13:31+00:00,0,
-1604,PEOPLE,people:reunionese,majority people in France,pending,2026-12-18T10:13:31+00:00,0,
-1605,PEOPLE,people:mahorais,majority people in France,pending,2026-12-18T10:13:31+00:00,0,
+1603,PEOPLE,people:creoles-antillean,majority people in France,done,2026-12-18T10:13:31+00:00,0,
+1604,PEOPLE,people:reunionese,majority people in France,done,2026-12-18T10:13:31+00:00,0,
+1605,PEOPLE,people:mahorais,majority people in France,done,2026-12-18T10:13:31+00:00,0,
 1606,PEOPLE,people:kanak,indigenous people in France,pending,2026-12-18T10:13:31+00:00,0,
 1607,PEOPLE,people:maohi,indigenous people in France,pending,2026-12-18T10:13:31+00:00,0,
 1608,PEOPLE,people:myene,minority people in Gabon,pending,2026-12-18T10:13:31+00:00,0,
@@ -757,11 +757,11 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1617,PEOPLE,people:manjago,minority people in Gambia,done,2026-12-18T10:13:31+00:00,0,
 1618,PEOPLE,people:bambara,minority people in Gambia,done,2026-12-18T10:13:31+00:00,0,
 1619,PEOPLE,people:aku,minority people in Gambia,pending,2026-12-18T10:13:31+00:00,0,
-1620,PEOPLE,people:georgians-kakhetian,majority people in Georgia,pending,2026-12-18T10:13:31+00:00,0,people:georgians
-1622,PEOPLE,people:georgians-imeretian,majority people in Georgia,pending,2026-12-18T10:13:31+00:00,0,people:georgians
-1624,PEOPLE,people:georgians-megrelian,majority people in Georgia,pending,2026-12-18T10:13:31+00:00,0,people:georgians
-1626,PEOPLE,people:georgians-svan,majority people in Georgia,pending,2026-12-18T10:13:31+00:00,0,people:georgians
-1628,PEOPLE,people:georgians-gurian,majority people in Georgia,pending,2026-12-18T10:13:31+00:00,0,people:georgians
+1620,PEOPLE,people:georgians-kakhetian,majority people in Georgia,done,2026-12-18T10:13:31+00:00,0,people:georgians
+1622,PEOPLE,people:georgians-imeretian,majority people in Georgia,done,2026-12-18T10:13:31+00:00,0,people:georgians
+1624,PEOPLE,people:georgians-megrelian,majority people in Georgia,done,2026-12-18T10:13:31+00:00,0,people:georgians
+1626,PEOPLE,people:georgians-svan,majority people in Georgia,done,2026-12-18T10:13:31+00:00,0,people:georgians
+1628,PEOPLE,people:georgians-gurian,majority people in Georgia,done,2026-12-18T10:13:31+00:00,0,people:georgians
 1630,PEOPLE,people:georgians-adjarian,majority people in Georgia,pending,2026-12-18T10:13:31+00:00,0,people:georgians
 1632,PEOPLE,people:abkhaz,indigenous people in Georgia,pending,2026-12-18T10:13:31+00:00,0,
 1633,PEOPLE,people:ossetians,indigenous people in Georgia,done,2026-12-18T10:13:31+00:00,0,

@@ -1,0 +1,62 @@
+{
+ "peoples": [
+  {
+   "id": "people:georgians-imeretian",
+   "name_english": "Imeretians",
+   "name_own_language": "იმერლები Imerlebi",
+   "also_known_as": [],
+   "language": "Georgian (Imeretian dialect)",
+   "religion_main": "Christianity (Georgian Orthodox)",
+   "history_short": "Georgians of Imereti in west-central Georgia (Kutaisi).",
+   "food_philosophy": "Walnuts and fresh cheeses such as sulguni and chkinti.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georgian_cuisine",
+    "https://theculturetrip.com/asia/georgia/articles/a-regional-guide-to-georgia",
+    "https://www.nationalgeographic.com/travel/article/rediscovering-khachapuri-georgias-must-try-classic"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:georgians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:imeruli-khachapuri",
+   "name_english": "Imeretian khachapuri",
+   "name_local": "Imeruli khachapuri",
+   "name_local_script": "იმერული ხაჭაპური",
+   "category": "bread",
+   "occasion": "daily, supra",
+   "story": "Round cheese-filled bread, the most widespread khachapuri.",
+   "origin_claimed_by": [
+    "people:georgians-imeretian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georgian_cuisine",
+    "https://theculturetrip.com/asia/georgia/articles/a-regional-guide-to-georgia",
+    "https://www.nationalgeographic.com/travel/article/rediscovering-khachapuri-georgias-must-try-classic"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:imeruli-khachapuri",
+   "people_id": "people:georgians-imeretian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khachapuri",
+   "people_id": "people:georgians-imeretian",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,153 @@
+{
+ "peoples": [
+  {
+   "id": "people:french-norman",
+   "name_english": "Normans",
+   "name_own_language": "Normands",
+   "also_known_as": [],
+   "language": "French, Norman (Normaund)",
+   "religion_main": "Christianity (Catholic), non-religious",
+   "history_short": "People of Normandy in north-west France, a region named after the Norse settlers of the 10th century.",
+   "food_philosophy": "The 'four Cs': cream, camembert, cider and calvados; apples and seafood.",
+   "meal_customs": "The trou normand, a glass of calvados between courses, makes room for more.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://us.france.fr/en/normandy/article/discover-cuisine-normandy-0",
+    "https://www.frenchentree.com/living-in-france/local-life/food-recipes/typical-dishes-of-normandy/",
+    "https://www.caenlamer-tourisme.com/experiences/top-8-culinary-specialities-to-try/",
+    "https://theculturetrip.com/europe/france/articles/10-traditional-normandy-dishes-you-need-to-try-in-france"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:french"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tripes-a-la-mode-de-caen",
+   "name_english": "Tripe Caen-style",
+   "name_local": "Tripes à la mode de Caen",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "festive",
+   "story": "Beef tripe and offal stewed for about fifteen hours with cider and calvados; a guild keeps the recipe.",
+   "origin_claimed_by": [
+    "people:french-norman"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.caenlamer-tourisme.com/experiences/top-8-culinary-specialities-to-try/",
+    "https://theculturetrip.com/europe/france/articles/10-traditional-normandy-dishes-you-need-to-try-in-france"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:teurgoule",
+   "name_english": "Teurgoule",
+   "name_local": "Teurgoule",
+   "name_local_script": "",
+   "category": "dessert",
+   "occasion": "Sundays, fairs",
+   "story": "Cinnamon rice pudding baked for hours, eaten with fallue bread.",
+   "origin_claimed_by": [
+    "people:french-norman"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.frenchentree.com/living-in-france/local-life/food-recipes/typical-dishes-of-normandy/",
+    "https://www.caenlamer-tourisme.com/experiences/top-8-culinary-specialities-to-try/",
+    "https://theculturetrip.com/europe/france/articles/10-traditional-normandy-dishes-you-need-to-try-in-france"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sole-normande",
+   "name_english": "Sole Normandy-style",
+   "name_local": "Sole normande",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "festive",
+   "story": "Sole baked with mussels, shrimp, mushrooms and cream sauce.",
+   "origin_claimed_by": [
+    "people:french-norman"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.frenchentree.com/living-in-france/local-life/food-recipes/typical-dishes-of-normandy/",
+    "https://theculturetrip.com/europe/france/articles/10-traditional-normandy-dishes-you-need-to-try-in-france"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:camembert",
+   "name_english": "Camembert",
+   "name_local": "Camembert de Normandie",
+   "name_local_script": "",
+   "category": "cheese",
+   "occasion": "daily",
+   "story": "Soft-ripened cow's milk cheese.",
+   "origin_claimed_by": [
+    "people:french-norman"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://us.france.fr/en/normandy/article/discover-cuisine-normandy-0",
+    "https://theculturetrip.com/europe/france/articles/10-traditional-normandy-dishes-you-need-to-try-in-france"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:calvados",
+   "name_english": "Calvados",
+   "name_local": "Calvados",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "trou normand",
+   "story": "Apple brandy distilled from cider.",
+   "origin_claimed_by": [
+    "people:french-norman"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://us.france.fr/en/normandy/article/discover-cuisine-normandy-0",
+    "https://theculturetrip.com/europe/france/articles/10-traditional-normandy-dishes-you-need-to-try-in-france"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tripes-a-la-mode-de-caen",
+   "people_id": "people:french-norman",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:teurgoule",
+   "people_id": "people:french-norman",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sole-normande",
+   "people_id": "people:french-norman",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:camembert",
+   "people_id": "people:french-norman",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:calvados",
+   "people_id": "people:french-norman",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

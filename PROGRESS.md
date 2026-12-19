@@ -98,3 +98,10 @@ umbrella (needs_split) entries last. Queue is capped: newly found peoples go to 
 | A14 | Dungans, Maasai, Akha, Alawites, Yao (East Africa), Ngoni, Tumbuka, Sena, Peranakan Chinese, Songhai, Gagauz, Buryats, Tuvans, Ndau, Makonde, Mon, Nama, Lozi, Afrikaners, Javanese Surinamese | 83 | 3 | 4% | no dishes: Alawites, Sena; thin: Ngoni, Ndau, Makonde, Tuvans |
 | A15 | Mehri, Afro-Arabs of the Gulf, Ajam of the Gulf, Gilbertese, Vhavenda, Acholi, Andorrans, Ovimbundu, Antiguans and Barbudans, Bahamians, Bahraini Arabs, Barbadians (Bajans), Walloons, Belizean Mestizos, Belizean Kriols, Fon, Ngalop, Sharchops, Afro-Brazilians, Bruneian Malays | 113 | 0 | 0% | no dishes: Mehri, Afro-Arabs of the Gulf |
 | A16 | Badiu, Bamileke, Beti-Pahuin, Québécois, Banda, Shandong Han, Sichuanese, Hunanese, Wu Chinese, Huizhou people, Paisas, Cundiboyacenses, Costeños, Vallunos, Santandereanos, Costa Ricans, Welsh, Baoulé, Dalmatians | 148 | 0 | 0% | Hutu held for a decision; thin: Banda |
+
+## Pass A decisions (asked and approved)
+
+- Burundi: one people:barundi card for all Kirundi speakers; the hutu and tutsi items are closed and their BI links replaced (runs/fix-barundi.py). Twa stay separate. Same rule as Banyarwanda.
+- Mayotte: Mahorais card uses "Mayotte (French department; claimed by Comoros)".
+- Megrelians and Svans: children of people:georgians, with the note "most identify as Georgian, some as a distinct people".
+| A17 | Barundi, Istrians, Slavonians, Zagorci, Moravians, Dominicans (Dominica), Tigrinya, Estonians, iTaukei, Normans, Burgundians, Lyonnais, Antillean Creoles, Réunionese, Mahorais, Kakhetians, Imeretians, Megrelians, Svans, Gurians | 170 | 0 | 0% | Barundi replaces hutu/tutsi (user decision); Mayotte note per decision |

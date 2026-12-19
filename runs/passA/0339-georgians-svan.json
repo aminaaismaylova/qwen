@@ -1,0 +1,100 @@
+{
+ "peoples": [
+  {
+   "id": "people:georgians-svan",
+   "name_english": "Svans",
+   "name_own_language": "შვანი Shvan / სვანები Svanebi",
+   "also_known_as": [],
+   "language": "Svan (Kartvelian), Georgian",
+   "religion_main": "Christianity (Georgian Orthodox)",
+   "history_short": "Highland people of Svaneti in the Caucasus who speak Svan; most identify as Georgian, some as a distinct people.",
+   "food_philosophy": "Mountain food of meat-filled breads, cheese and spiced Svanetian salt.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georgian_cuisine",
+    "https://theculturetrip.com/asia/georgia/articles/a-regional-guide-to-georgia"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:georgians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kubdari",
+   "name_english": "Kubdari",
+   "name_local": "Kubdari",
+   "name_local_script": "კუბდარი",
+   "category": "bread",
+   "occasion": "festivals, guests",
+   "story": "Bread filled with spiced chopped meat.",
+   "origin_claimed_by": [
+    "people:georgians-svan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georgian_cuisine",
+    "https://theculturetrip.com/asia/georgia/articles/a-regional-guide-to-georgia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tashmijabi",
+   "name_english": "Tashmijabi",
+   "name_local": "Tashmijabi",
+   "name_local_script": "თაშმიჯაბი",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Mashed potato stretched with sulguni cheese.",
+   "origin_claimed_by": [
+    "people:georgians-svan"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://theculturetrip.com/asia/georgia/articles/a-regional-guide-to-georgia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:svanetian-salt",
+   "name_english": "Svanetian salt",
+   "name_local": "Svanuri marili",
+   "name_local_script": "სვანური მარილი",
+   "category": "condiment",
+   "occasion": "daily",
+   "story": "Salt ground with garlic, blue fenugreek, coriander and other spices.",
+   "origin_claimed_by": [
+    "people:georgians-svan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://theculturetrip.com/asia/georgia/articles/a-regional-guide-to-georgia"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kubdari",
+   "people_id": "people:georgians-svan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tashmijabi",
+   "people_id": "people:georgians-svan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:svanetian-salt",
+   "people_id": "people:georgians-svan",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

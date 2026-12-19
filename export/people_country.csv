@@ -323,8 +323,6 @@ people:tuareg,country:BF,far north (Oudalan),minority,source
 people:bissa,country:BF,"south-east (Garango, Tenkodogo)",minority,general_knowledge
 people:samo,country:BF,north-west (Tougan),minority,general_knowledge
 people:dyula,country:BF,"Bobo-Dioulasso, trading towns",minority,general_knowledge
-people:hutu,country:BI,nationwide; c. 85%,majority,source
-people:tutsi,country:BI,nationwide; c. 14-15%,minority,source
 people:twa,country:BI,nationwide; under 1%,indigenous,source
 people:cape-verdeans,country:CV,all islands; Creole majority,majority,source
 people:badiu,country:CV,interior of Santiago island,majority,source
@@ -2200,3 +2198,4 @@ people:arabs-yemeni,country:US,"Dearborn and Hamtramck, Michigan; New York",dias
 people:armenians,country:US,"Glendale and Los Angeles, Boston area, Fresno",diaspora,general_knowledge
 people:haitians,country:US,Miami and New York,diaspora,general_knowledge
 people:hmong,country:US,"Minnesota, Wisconsin, California (since 1975)",diaspora,source
+people:barundi,country:BI,"nationwide; all Kirundi speakers (shared food tradition, no ethnic split recorded)",majority,source

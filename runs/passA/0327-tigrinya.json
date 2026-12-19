@@ -1,0 +1,163 @@
+{
+ "peoples": [
+  {
+   "id": "people:tigrinya",
+   "name_english": "Tigrinya",
+   "name_own_language": "ብሄረ ትግርኛ Bihere Tigrinya",
+   "also_known_as": [
+    "Biher-Tigrinya",
+    "Kebessa highlanders"
+   ],
+   "language": "Tigrinya",
+   "religion_main": "Christianity (Eritrean Orthodox), Islam",
+   "history_short": "Largest people of Eritrea, living mainly on the central highland plateau (kebessa); closely related to Tigrayans in Ethiopia.",
+   "food_philosophy": "Injera with stews (tsebhi), berbere and spiced butter; many fasting days with plant-based food.",
+   "meal_customs": "Food is eaten by hand from a shared tray; the coffee ceremony lasts an hour with three servings.",
+   "festival_foods": [
+    "coffee ceremony",
+    "tsebhi on feast days"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eritrean_cuisine",
+    "https://en.wikipedia.org/wiki/Culture_of_Eritrea",
+    "https://www.worldtravelguide.net/guides/africa/eritrea/food-and-drink/",
+    "https://www.tasteatlas.com/best-rated-dishes-in-eritrea"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:injera",
+   "name_english": "Injera",
+   "name_local": "Taita / injera",
+   "name_local_script": "ጣይታ / እንጀራ",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Sour fermented teff flatbread.",
+   "origin_claimed_by": [
+    "people:tigrinya",
+    "country:ET",
+    "country:ER"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eritrean_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:zigni",
+   "name_english": "Zigni",
+   "name_local": "Zigni",
+   "name_local_script": "ዝግኒ",
+   "category": "stew",
+   "occasion": "feasts, daily",
+   "story": "Meat stew with onions, tomato and berbere.",
+   "origin_claimed_by": [
+    "people:tigrinya",
+    "country:ER",
+    "country:ET"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eritrean_cuisine",
+    "https://www.tasteatlas.com/best-rated-dishes-in-eritrea"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:shiro",
+   "name_english": "Shiro",
+   "name_local": "Shiro",
+   "name_local_script": "ሽሮ",
+   "category": "stew",
+   "occasion": "fasting days",
+   "story": "Thick stew of spiced chickpea or bean flour.",
+   "origin_claimed_by": [
+    "country:ER",
+    "country:ET"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eritrean_cuisine",
+    "https://www.tasteatlas.com/best-rated-dishes-in-eritrea"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kitcha-fitfit",
+   "name_english": "Kitcha fitfit",
+   "name_local": "Kitcha fitfit",
+   "name_local_script": "ቂጫ ፍትፍት",
+   "category": "breakfast",
+   "occasion": "breakfast",
+   "story": "Torn thin wheat bread mixed with spiced butter and berbere, often with yogurt.",
+   "origin_claimed_by": [
+    "people:tigrinya",
+    "country:ER"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eritrean_cuisine",
+    "https://www.tasteatlas.com/best-rated-dishes-in-eritrea"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:eritrean-coffee-ceremony",
+   "name_english": "Coffee ceremony",
+   "name_local": "Bun",
+   "name_local_script": "ቡን",
+   "category": "drink",
+   "occasion": "daily, guests",
+   "story": "Beans roasted, ground and brewed in a jebena, served in three rounds.",
+   "origin_claimed_by": [
+    "country:ER",
+    "country:ET"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eritrean_cuisine",
+    "https://en.wikipedia.org/wiki/Culture_of_Eritrea"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:injera",
+   "people_id": "people:tigrinya",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:zigni",
+   "people_id": "people:tigrinya",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:shiro",
+   "people_id": "people:tigrinya",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kitcha-fitfit",
+   "people_id": "people:tigrinya",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:eritrean-coffee-ceremony",
+   "people_id": "people:tigrinya",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

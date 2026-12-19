@@ -1,0 +1,179 @@
+{
+ "peoples": [
+  {
+   "id": "people:estonians",
+   "name_english": "Estonians",
+   "name_own_language": "Eestlased",
+   "also_known_as": [],
+   "language": "Estonian",
+   "religion_main": "Non-religious majority; Lutheran and Orthodox Christianity",
+   "history_short": "Finnic people of Estonia on the Baltic coast.",
+   "food_philosophy": "Rye bread is respected above all, with potatoes, barley, dairy and Baltic fish.",
+   "meal_customs": "",
+   "festival_foods": [
+    "verivorst and sült at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Estonian_cuisine",
+    "https://visitestonia.com/en/five-classic-foods-to-try-in-estonia",
+    "https://www.bradtguides.com/everything-you-need-to-know-about-food-in-estonia/",
+    "https://www.trafalgar.com/real-word/first-timers-guide-estonian-food/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:rukkileib",
+   "name_english": "Estonian rye bread",
+   "name_local": "Rukkileib",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Dark sour rye bread served with nearly every meal.",
+   "origin_claimed_by": [
+    "people:estonians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Estonian_cuisine",
+    "https://www.bradtguides.com/everything-you-need-to-know-about-food-in-estonia/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:verivorst",
+   "name_english": "Blood sausage",
+   "name_local": "Verivorst",
+   "name_local_script": "",
+   "category": "sausage",
+   "occasion": "Christmas",
+   "story": "Sausage of pig's blood, barley and pork, served with lingonberry jam.",
+   "origin_claimed_by": [
+    "people:estonians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Estonian_cuisine",
+    "https://www.trafalgar.com/real-word/first-timers-guide-estonian-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mulgipuder",
+   "name_english": "Mulgi porridge",
+   "name_local": "Mulgipuder",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Potato and barley mash from Mulgimaa with bacon and onions.",
+   "origin_claimed_by": [
+    "people:estonians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Estonian_cuisine",
+    "https://visitestonia.com/en/five-classic-foods-to-try-in-estonia",
+    "https://www.bradtguides.com/everything-you-need-to-know-about-food-in-estonia/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kama",
+   "name_english": "Kama",
+   "name_local": "Kama",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "snack, dessert",
+   "story": "Roasted barley, rye, oat and pea flour mixed with kefir or sour milk.",
+   "origin_claimed_by": [
+    "people:estonians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Estonian_cuisine",
+    "https://visitestonia.com/en/five-classic-foods-to-try-in-estonia",
+    "https://www.bradtguides.com/everything-you-need-to-know-about-food-in-estonia/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sult",
+   "name_english": "Meat jelly",
+   "name_local": "Sült",
+   "name_local_script": "",
+   "category": "cold dish",
+   "occasion": "Christmas",
+   "story": "Pork set in its own jelly.",
+   "origin_claimed_by": [
+    "people:estonians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Estonian_cuisine",
+    "https://www.bradtguides.com/everything-you-need-to-know-about-food-in-estonia/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kiluvoileib",
+   "name_english": "Sprat sandwich",
+   "name_local": "Kiluvõileib",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "gatherings",
+   "story": "Rye bread with marinated Baltic sprat, egg and herbs.",
+   "origin_claimed_by": [
+    "people:estonians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://visitestonia.com/en/five-classic-foods-to-try-in-estonia",
+    "https://www.bradtguides.com/everything-you-need-to-know-about-food-in-estonia/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:rukkileib",
+   "people_id": "people:estonians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:verivorst",
+   "people_id": "people:estonians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mulgipuder",
+   "people_id": "people:estonians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kama",
+   "people_id": "people:estonians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sult",
+   "people_id": "people:estonians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kiluvoileib",
+   "people_id": "people:estonians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
