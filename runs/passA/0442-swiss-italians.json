@@ -1,0 +1,131 @@
+{
+ "peoples": [
+  {
+   "id": "people:swiss-italians",
+   "name_english": "Italian-speaking Swiss",
+   "name_own_language": "Svizzeri italiani / Ticinesi",
+   "also_known_as": [],
+   "language": "Italian, Lombard (Ticinese)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Italian-speaking Swiss of Ticino and southern Graubünden.",
+   "food_philosophy": "Polenta, chestnuts and potatoes were the old staples; grottos serve cured meats, risotto and polenta.",
+   "meal_customs": "Lugano's Carnival opens with saffron risotto and luganighe in the square.",
+   "festival_foods": [
+    "risotto at Carnival"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.ticino.ch/en/things-to-do/gastronomy/recipes",
+    "https://www.ticino.ch/en/cosa-fare/gastronomia/grotti",
+    "https://www.nationalgeographic.com/travel/article/where-to-eat-ticino-switzerland-italian-canton",
+    "https://www.ticino.ch/en/commons/details/Risotto-ticinese/95042.html"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:swiss"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:polenta-ticinese",
+   "name_english": "Ticino polenta",
+   "name_local": "Polenta",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Coarse maize polenta stirred about two hours over fire, often with braised beef.",
+   "origin_claimed_by": [
+    "people:swiss-italians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.ticino.ch/en/things-to-do/gastronomy/recipes",
+    "https://www.ticino.ch/en/cosa-fare/gastronomia/grotti",
+    "https://www.nationalgeographic.com/travel/article/where-to-eat-ticino-switzerland-italian-canton"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:risotto-luganighe",
+   "name_english": "Risotto with luganighe",
+   "name_local": "Risotto con luganighe",
+   "name_local_script": "",
+   "category": "rice",
+   "occasion": "Carnival, grotto",
+   "story": "Risotto with local pork sausages.",
+   "origin_claimed_by": [
+    "people:swiss-italians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.ticino.ch/en/cosa-fare/gastronomia/grotti",
+    "https://www.ticino.ch/en/commons/details/Risotto-ticinese/95042.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:torta-di-pane",
+   "name_english": "Bread cake",
+   "name_local": "Torta di pane",
+   "name_local_script": "",
+   "category": "cake",
+   "occasion": "everyday",
+   "story": "Cake made from leftover bread.",
+   "origin_claimed_by": [
+    "people:swiss-italians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.ticino.ch/en/things-to-do/gastronomy/recipes",
+    "https://www.ticino.ch/en/cosa-fare/gastronomia/grotti"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:busecca",
+   "name_english": "Busecca",
+   "name_local": "Busecca",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "grotto",
+   "story": "Tripe soup served in grottos.",
+   "origin_claimed_by": [
+    "people:swiss-italians",
+    "people:lombards"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.ticino.ch/en/cosa-fare/gastronomia/grotti"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:polenta-ticinese",
+   "people_id": "people:swiss-italians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:risotto-luganighe",
+   "people_id": "people:swiss-italians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:torta-di-pane",
+   "people_id": "people:swiss-italians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:busecca",
+   "people_id": "people:swiss-italians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

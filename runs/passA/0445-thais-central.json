@@ -1,0 +1,130 @@
+{
+ "peoples": [
+  {
+   "id": "people:thais-central",
+   "name_english": "Central Thais",
+   "name_own_language": "คนไทยภาคกลาง Khon Thai Phak Klang",
+   "also_known_as": [
+    "Siamese"
+   ],
+   "language": "Thai (Central)",
+   "religion_main": "Buddhism (Theravada)",
+   "history_short": "Thais of the central plains around Bangkok and Ayutthaya; royal cooking shaped the region's food.",
+   "food_philosophy": "Balance of sweet, sour, salty and spicy; jasmine rice with curries, soups and stir-fries; carved garnishes.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.tatlerasia.com/dining/food/central-thai-cuisine-all-the-flavours-of-a-kingdom-on-one-table",
+    "https://en.wikipedia.org/wiki/Thai_cuisine",
+    "https://www.lonelyplanet.com/articles/must-try-dishes-in-bangkok",
+    "https://www.tasteatlas.com/best-dishes-in-bangkok"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:thais"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tom-yum",
+   "name_english": "Tom yum",
+   "name_local": "ต้มยำ",
+   "name_local_script": "ต้มยำ",
+   "category": "soup",
+   "occasion": "everyday",
+   "story": "Hot and sour soup with lemongrass, galangal and lime leaf.",
+   "origin_claimed_by": [
+    "people:thais-central"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tatlerasia.com/dining/food/central-thai-cuisine-all-the-flavours-of-a-kingdom-on-one-table",
+    "https://www.lonelyplanet.com/articles/must-try-dishes-in-bangkok"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kaeng-khiao-wan",
+   "name_english": "Green curry",
+   "name_local": "Kaeng khiao wan",
+   "name_local_script": "แกงเขียวหวาน",
+   "category": "curry",
+   "occasion": "everyday",
+   "story": "Coconut curry named for its 'sweet green' colour, from central Thailand.",
+   "origin_claimed_by": [
+    "people:thais-central"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tatlerasia.com/dining/food/central-thai-cuisine-all-the-flavours-of-a-kingdom-on-one-table",
+    "https://en.wikipedia.org/wiki/Thai_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:massaman",
+   "name_english": "Massaman curry",
+   "name_local": "Kaeng matsaman",
+   "name_local_script": "แกงมัสมั่น",
+   "category": "curry",
+   "occasion": "festive",
+   "story": "Rich curry of Persian-Muslim influence; its origin in the south or centre is unclear.",
+   "origin_claimed_by": [
+    "people:thais-central",
+    "people:thais-southern"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.tatlerasia.com/dining/food/central-thai-cuisine-all-the-flavours-of-a-kingdom-on-one-table",
+    "https://www.tasteatlas.com/best-dishes-in-bangkok"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:phat-kaphrao",
+   "name_english": "Holy basil stir-fry",
+   "name_local": "Phat kaphrao",
+   "name_local_script": "ผัดกะเพรา",
+   "category": "stir-fry",
+   "occasion": "everyday",
+   "story": "Minced meat fried with holy basil and chilli.",
+   "origin_claimed_by": [
+    "people:thais-central"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/must-try-dishes-in-bangkok"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tom-yum",
+   "people_id": "people:thais-central",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kaeng-khiao-wan",
+   "people_id": "people:thais-central",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:massaman",
+   "people_id": "people:thais-central",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:phat-kaphrao",
+   "people_id": "people:thais-central",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

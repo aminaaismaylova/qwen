@@ -1443,29 +1443,29 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2432,PEOPLE,people:tornedalians,minority people in Sweden,pending,2026-12-18T18:57:24+00:00,0,
 2433,PEOPLE,people:sweden-finns,minority people in Sweden,pending,2026-12-18T18:57:24+00:00,0,people:finns
 2435,PEOPLE,people:swiss-german,majority people in Switzerland,done,2026-12-18T18:57:24+00:00,0,people:swiss
-2437,PEOPLE,people:swiss-romands,majority people in Switzerland,pending,2026-12-18T18:57:24+00:00,0,people:swiss
-2439,PEOPLE,people:swiss-italians,majority people in Switzerland,pending,2026-12-18T18:57:24+00:00,0,people:swiss
+2437,PEOPLE,people:swiss-romands,majority people in Switzerland,done,2026-12-18T18:57:24+00:00,0,people:swiss
+2439,PEOPLE,people:swiss-italians,majority people in Switzerland,done,2026-12-18T18:57:24+00:00,0,people:swiss
 2441,PEOPLE,people:romansh,indigenous people in Switzerland,pending,2026-12-18T18:57:24+00:00,0,
 2443,PEOPLE,people:ismailis,minority people in Syria,pending,2026-12-18T18:57:24+00:00,0,
 2445,PEOPLE,people:yaghnobi,indigenous people in Tajikistan,pending,2026-12-18T18:57:24+00:00,0,
-2446,PEOPLE,people:sukuma,majority people in Tanzania,pending,2026-12-18T18:57:24+00:00,0,
-2447,PEOPLE,people:nyamwezi,majority people in Tanzania,pending,2026-12-18T18:57:24+00:00,0,
+2446,PEOPLE,people:sukuma,majority people in Tanzania,done,2026-12-18T18:57:24+00:00,0,
+2447,PEOPLE,people:nyamwezi,majority people in Tanzania,done,2026-12-18T18:57:24+00:00,0,
 2448,PEOPLE,people:chagga,minority people in Tanzania,pending,2026-12-18T18:57:24+00:00,0,
 2449,PEOPLE,people:haya,minority people in Tanzania,pending,2026-12-18T18:57:24+00:00,0,
 2450,PEOPLE,people:hadza,indigenous people in Tanzania,pending,2026-12-18T18:57:24+00:00,0,
 2451,PEOPLE,people:barabaig,indigenous people in Tanzania,pending,2026-12-18T18:57:24+00:00,0,
 2452,PEOPLE,people:iraqw,minority people in Tanzania,pending,2026-12-18T18:57:24+00:00,0,
 2453,PEOPLE,people:indian-tanzanians,minority people in Tanzania,pending,2026-12-18T18:57:24+00:00,1,
-2454,PEOPLE,people:thais-central,majority people in Thailand,pending,2026-12-18T18:57:24+00:00,0,people:thais
-2456,PEOPLE,people:isan,majority people in Thailand,pending,2026-12-18T18:57:24+00:00,0,
-2457,PEOPLE,people:thais-northern,majority people in Thailand,pending,2026-12-18T18:57:24+00:00,0,people:thais
-2459,PEOPLE,people:thais-southern,majority people in Thailand,pending,2026-12-18T18:57:24+00:00,0,people:thais
+2454,PEOPLE,people:thais-central,majority people in Thailand,done,2026-12-18T18:57:24+00:00,0,people:thais
+2456,PEOPLE,people:isan,majority people in Thailand,done,2026-12-18T18:57:24+00:00,0,
+2457,PEOPLE,people:thais-northern,majority people in Thailand,done,2026-12-18T18:57:24+00:00,0,people:thais
+2459,PEOPLE,people:thais-southern,majority people in Thailand,done,2026-12-18T18:57:24+00:00,0,people:thais
 2461,PEOPLE,people:malays-pattani,minority people in Thailand,pending,2026-12-18T18:57:24+00:00,0,people:malays
 2463,PEOPLE,people:thai-chinese,minority people in Thailand,pending,2026-12-18T18:57:24+00:00,0,
 2464,PEOPLE,people:mien,indigenous people in Thailand,pending,2026-12-18T18:57:24+00:00,0,
 2465,PEOPLE,people:moken,indigenous people in Thailand,pending,2026-12-18T18:57:24+00:00,0,
-2466,PEOPLE,people:tetum,majority people in Timor-Leste,pending,2026-12-18T18:57:25+00:00,0,
-2467,PEOPLE,people:mambai,majority people in Timor-Leste,pending,2026-12-18T18:57:25+00:00,0,
+2466,PEOPLE,people:tetum,majority people in Timor-Leste,done,2026-12-18T18:57:25+00:00,0,
+2467,PEOPLE,people:mambai,majority people in Timor-Leste,done,2026-12-18T18:57:25+00:00,0,
 2468,PEOPLE,people:makasae,minority people in Timor-Leste,pending,2026-12-18T18:57:25+00:00,0,
 2469,PEOPLE,people:bunak,minority people in Timor-Leste,pending,2026-12-18T18:57:25+00:00,0,
 2470,PEOPLE,people:kemak,minority people in Timor-Leste,pending,2026-12-18T18:57:25+00:00,0,
@@ -1473,15 +1473,15 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2472,PEOPLE,people:baikeno,minority people in Timor-Leste,pending,2026-12-18T18:57:25+00:00,0,
 2473,PEOPLE,people:chinese-timorese,minority people in Timor-Leste,pending,2026-12-18T18:57:25+00:00,0,
 2474,PEOPLE,people:mina-guin,minority people in Togo,pending,2026-12-18T18:57:25+00:00,0,
-2475,PEOPLE,people:kabye,majority people in Togo,pending,2026-12-18T18:57:25+00:00,0,
+2475,PEOPLE,people:kabye,majority people in Togo,done,2026-12-18T18:57:25+00:00,0,
 2476,PEOPLE,people:tem,minority people in Togo,pending,2026-12-18T18:57:25+00:00,0,
 2477,PEOPLE,people:moba,minority people in Togo,pending,2026-12-18T18:57:25+00:00,0,
 2478,PEOPLE,people:bassar,minority people in Togo,pending,2026-12-18T18:57:25+00:00,0,
-2479,PEOPLE,people:indo-trinidadians,majority people in Trinidad and Tobago,pending,2026-12-18T19:06:06+00:00,0,
-2480,PEOPLE,people:afro-trinidadians,majority people in Trinidad and Tobago,pending,2026-12-18T19:06:06+00:00,0,
+2479,PEOPLE,people:indo-trinidadians,majority people in Trinidad and Tobago,done,2026-12-18T19:06:06+00:00,0,
+2480,PEOPLE,people:afro-trinidadians,majority people in Trinidad and Tobago,done,2026-12-18T19:06:06+00:00,0,
 2481,PEOPLE,people:dougla-mixed,minority people in Trinidad and Tobago,pending,2026-12-18T19:06:06+00:00,0,
 2482,PEOPLE,people:chinese-trinidadians,minority people in Trinidad and Tobago,pending,2026-12-18T19:06:06+00:00,0,
-2483,PEOPLE,people:arabs-tunisian,majority people in Tunisia,pending,2026-12-18T19:06:06+00:00,0,
+2483,PEOPLE,people:arabs-tunisian,majority people in Tunisia,done,2026-12-18T19:06:06+00:00,0,
 2484,PEOPLE,people:amazigh-tunisian,indigenous people in Tunisia,pending,2026-12-18T19:06:06+00:00,0,people:amazigh
 2486,PEOPLE,people:jews-tunisian,minority people in Tunisia,pending,2026-12-18T19:06:06+00:00,0,
 2487,PEOPLE,people:black-tunisians,minority people in Tunisia,pending,2026-12-18T19:06:06+00:00,0,
@@ -1491,12 +1491,12 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 2491,PEOPLE,people:arabs-hatay,minority people in Turkey,pending,2026-12-18T19:06:06+00:00,0,
 2492,PEOPLE,people:georgians-turkish,minority people in Turkey,pending,2026-12-18T19:06:06+00:00,0,people:georgians
 2494,PEOPLE,people:greeks-rum,minority people in Turkey,pending,2026-12-18T19:06:06+00:00,0,people:greeks
-2496,PEOPLE,people:baganda,majority people in Uganda,pending,2026-12-18T19:06:06+00:00,0,
-2497,PEOPLE,people:banyankole,majority people in Uganda,pending,2026-12-18T19:06:06+00:00,0,
-2498,PEOPLE,people:basoga,majority people in Uganda,pending,2026-12-18T19:06:06+00:00,0,
-2499,PEOPLE,people:bakiga,majority people in Uganda,pending,2026-12-18T19:06:06+00:00,0,
-2500,PEOPLE,people:iteso,majority people in Uganda,pending,2026-12-18T19:06:06+00:00,0,
-2501,PEOPLE,people:langi,majority people in Uganda,pending,2026-12-18T19:06:06+00:00,0,
+2496,PEOPLE,people:baganda,majority people in Uganda,done,2026-12-18T19:06:06+00:00,0,
+2497,PEOPLE,people:banyankole,majority people in Uganda,done,2026-12-18T19:06:06+00:00,0,
+2498,PEOPLE,people:basoga,majority people in Uganda,done,2026-12-18T19:06:06+00:00,0,
+2499,PEOPLE,people:bakiga,majority people in Uganda,done,2026-12-18T19:06:06+00:00,0,
+2500,PEOPLE,people:iteso,majority people in Uganda,done,2026-12-18T19:06:06+00:00,0,
+2501,PEOPLE,people:langi,majority people in Uganda,done,2026-12-18T19:06:06+00:00,0,
 2502,PEOPLE,people:bagisu,minority people in Uganda,pending,2026-12-18T19:06:06+00:00,0,
 2503,PEOPLE,people:lugbara,minority people in Uganda,pending,2026-12-18T19:06:06+00:00,0,
 2504,PEOPLE,people:banyoro,minority people in Uganda,pending,2026-12-18T19:06:06+00:00,0,

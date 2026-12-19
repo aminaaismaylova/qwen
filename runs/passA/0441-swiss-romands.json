@@ -1,0 +1,151 @@
+{
+ "peoples": [
+  {
+   "id": "people:swiss-romands",
+   "name_english": "Swiss Romands",
+   "name_own_language": "Romands",
+   "also_known_as": [],
+   "language": "French",
+   "religion_main": "Christianity (Protestant, Catholic)",
+   "history_short": "French-speaking Swiss of western Switzerland (Romandy): Geneva, Vaud, Neuchâtel, Jura, and parts of Fribourg and Valais.",
+   "food_philosophy": "Cheese, wine, leeks and sausages; fondue is the communal winter meal.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.myswitzerland.com/en-ae/planning/about-switzerland/custom-and-tradition/typical-food/",
+    "https://www.vd.ch/culture/patrimoine-mobilier-non-cantonal-et-immateriel/inventaire-cantonal-du-patrimoine-immateriel/pratiques-sociales/toute-lannee/repas-vaudois",
+    "https://www.loisirs.ch/dossier/les-meilleures-specialites-romandes-a-gouter-cet-hiver/",
+    "https://lausanne-tourisme.ch/en/guide/eat-fondue"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:swiss"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:fondue-moitie-moitie",
+   "name_english": "Half-and-half fondue",
+   "name_local": "Fondue moitié-moitié",
+   "name_local_script": "",
+   "category": "cheese",
+   "occasion": "winter, communal",
+   "story": "Gruyère and Vacherin Fribourgeois melted with wine.",
+   "origin_claimed_by": [
+    "people:swiss-romands"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myswitzerland.com/en-ae/planning/about-switzerland/custom-and-tradition/typical-food/",
+    "https://www.loisirs.ch/dossier/les-meilleures-specialites-romandes-a-gouter-cet-hiver/",
+    "https://lausanne-tourisme.ch/en/guide/eat-fondue"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:raclette",
+   "name_english": "Raclette",
+   "name_local": "Raclette",
+   "name_local_script": "",
+   "category": "cheese",
+   "occasion": "winter",
+   "story": "Half-wheel of cheese melted and scraped onto potatoes, from the Valais.",
+   "origin_claimed_by": [
+    "people:swiss-romands"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.myswitzerland.com/en-ae/planning/about-switzerland/custom-and-tradition/typical-food/",
+    "https://www.loisirs.ch/dossier/les-meilleures-specialites-romandes-a-gouter-cet-hiver/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:papet-vaudois",
+   "name_english": "Papet vaudois",
+   "name_local": "Papet vaudois",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Leeks and potatoes with Vaud sausage.",
+   "origin_claimed_by": [
+    "people:swiss-romands"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.vd.ch/culture/patrimoine-mobilier-non-cantonal-et-immateriel/inventaire-cantonal-du-patrimoine-immateriel/pratiques-sociales/toute-lannee/repas-vaudois",
+    "https://www.loisirs.ch/dossier/les-meilleures-specialites-romandes-a-gouter-cet-hiver/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:malakoff",
+   "name_english": "Malakoff",
+   "name_local": "Malakoff",
+   "name_local_script": "",
+   "category": "cheese",
+   "occasion": "everyday",
+   "story": "Fried cheese ball.",
+   "origin_claimed_by": [
+    "people:swiss-romands"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.loisirs.ch/dossier/les-meilleures-specialites-romandes-a-gouter-cet-hiver/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:gateau-du-vully",
+   "name_english": "Vully cake",
+   "name_local": "Gâteau du Vully",
+   "name_local_script": "",
+   "category": "cake",
+   "occasion": "everyday",
+   "story": "Yeast cake topped with sugar and cream, or a savoury bacon version.",
+   "origin_claimed_by": [
+    "people:swiss-romands"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.loisirs.ch/dossier/les-meilleures-specialites-romandes-a-gouter-cet-hiver/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:fondue-moitie-moitie",
+   "people_id": "people:swiss-romands",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:raclette",
+   "people_id": "people:swiss-romands",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:papet-vaudois",
+   "people_id": "people:swiss-romands",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:malakoff",
+   "people_id": "people:swiss-romands",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gateau-du-vully",
+   "people_id": "people:swiss-romands",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

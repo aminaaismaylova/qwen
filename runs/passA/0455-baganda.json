@@ -1,0 +1,129 @@
+{
+ "peoples": [
+  {
+   "id": "people:baganda",
+   "name_english": "Baganda",
+   "name_own_language": "Baganda",
+   "also_known_as": [],
+   "language": "Luganda, English",
+   "religion_main": "Christianity, Islam",
+   "history_short": "Largest people of Uganda, of the Buganda kingdom around Kampala.",
+   "food_philosophy": "Steamed green bananas (matooke) with sauces; steaming in banana leaves.",
+   "meal_customs": "Luwombo is served at weddings, introductions and naming ceremonies.",
+   "festival_foods": [
+    "luwombo at ceremonies"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ugandan_cuisine",
+    "https://www.monitor.co.ug/uganda/lifestyle/dining-recipes/wrapped-in-tradition-ewaffe-keeps-art-of-luwombo-alive-5552068",
+    "https://www.remitly.com/blog/lifestyle-culture/traditional-ugandan-dishes/",
+    "https://yourcommonwealth.org/?p=2306"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:matooke",
+   "name_english": "Matooke",
+   "name_local": "Matooke",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Green cooking bananas steamed and mashed.",
+   "origin_claimed_by": [
+    "people:baganda",
+    "country:UG"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ugandan_cuisine",
+    "https://yourcommonwealth.org/?p=2306"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:luwombo",
+   "name_english": "Luwombo",
+   "name_local": "Luwombo",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "ceremonies",
+   "story": "Meat or fish steamed in banana leaves with groundnut sauce, from the Kabaka's kitchen (1887).",
+   "origin_claimed_by": [
+    "people:baganda"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ugandan_cuisine",
+    "https://www.monitor.co.ug/uganda/lifestyle/dining-recipes/wrapped-in-tradition-ewaffe-keeps-art-of-luwombo-alive-5552068",
+    "https://www.remitly.com/blog/lifestyle-culture/traditional-ugandan-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:binyebwa",
+   "name_english": "Groundnut sauce",
+   "name_local": "Binyebwa",
+   "name_local_script": "",
+   "category": "sauce",
+   "occasion": "daily",
+   "story": "Roasted groundnut sauce with tomato and onion.",
+   "origin_claimed_by": [
+    "people:baganda"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.remitly.com/blog/lifestyle-culture/traditional-ugandan-dishes/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:katogo",
+   "name_english": "Katogo",
+   "name_local": "Katogo",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "breakfast",
+   "story": "Green bananas with offal or beans.",
+   "origin_claimed_by": [
+    "people:baganda"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.remitly.com/blog/lifestyle-culture/traditional-ugandan-dishes/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:matooke",
+   "people_id": "people:baganda",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:luwombo",
+   "people_id": "people:baganda",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:binyebwa",
+   "people_id": "people:baganda",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:katogo",
+   "people_id": "people:baganda",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

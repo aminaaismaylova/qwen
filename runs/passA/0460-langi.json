@@ -1,0 +1,59 @@
+{
+ "peoples": [
+  {
+   "id": "people:langi",
+   "name_english": "Langi",
+   "name_own_language": "Lango",
+   "also_known_as": [],
+   "language": "Leb Lango, English",
+   "religion_main": "Christianity",
+   "history_short": "Nilotic people of Lango in northern Uganda.",
+   "food_philosophy": "Millet bread and cassava with sesame and greens.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amalakwang",
+    "https://www.ugandabudgetsafaris.com/blog/traditional-foods-from-different-tribes-in-uganda/",
+    "https://en.wikipedia.org/wiki/Lango_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kwete",
+   "name_english": "Kwete",
+   "name_local": "Kwete",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Boiled cassava or yams.",
+   "origin_claimed_by": [
+    "people:langi"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.ugandabudgetsafaris.com/blog/traditional-foods-from-different-tribes-in-uganda/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:malakwang",
+   "people_id": "people:langi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kwete",
+   "people_id": "people:langi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,143 @@
+{
+ "peoples": [
+  {
+   "id": "people:arabs-tunisian",
+   "name_english": "Tunisians",
+   "name_own_language": "التونسيون at-Tūnisiyyūn",
+   "also_known_as": [],
+   "language": "Tunisian Arabic, French",
+   "religion_main": "Islam (Sunni, Maliki)",
+   "history_short": "Arabic-speaking majority of Tunisia, of mixed Amazigh, Arab, Andalusian and Mediterranean heritage.",
+   "food_philosophy": "Couscous, harissa, olive oil and seafood; the hottest cooking of the Maghreb.",
+   "meal_customs": "",
+   "festival_foods": [
+    "lablabi in winter"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunisian_cuisine",
+    "https://www.lonelyplanet.com:443/articles/7-typical-tunisian-dishes-you-must-try",
+    "https://willflyforfood.net/tunisian-food"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:arabs"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:harissa",
+   "name_english": "Harissa",
+   "name_local": "Harīsa",
+   "name_local_script": "هريسة",
+   "category": "condiment",
+   "occasion": "daily",
+   "story": "Chilli, garlic and spice paste; on UNESCO's list since 2022.",
+   "origin_claimed_by": [
+    "people:arabs-tunisian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunisian_cuisine",
+    "https://willflyforfood.net/tunisian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:brik",
+   "name_english": "Brik",
+   "name_local": "Brīk",
+   "name_local_script": "بريك",
+   "category": "pastry",
+   "occasion": "Ramadan, snack",
+   "story": "Fried thin pastry with egg, tuna and capers.",
+   "origin_claimed_by": [
+    "people:arabs-tunisian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunisian_cuisine",
+    "https://www.lonelyplanet.com:443/articles/7-typical-tunisian-dishes-you-must-try",
+    "https://willflyforfood.net/tunisian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:lablabi",
+   "name_english": "Lablabi",
+   "name_local": "Lablābī",
+   "name_local_script": "لبلابي",
+   "category": "soup",
+   "occasion": "winter",
+   "story": "Chickpea soup with garlic and cumin over bread.",
+   "origin_claimed_by": [
+    "people:arabs-tunisian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com:443/articles/7-typical-tunisian-dishes-you-must-try",
+    "https://willflyforfood.net/tunisian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ojja",
+   "name_english": "Ojja",
+   "name_local": "ʿUjja",
+   "name_local_script": "عجة",
+   "category": "eggs",
+   "occasion": "everyday",
+   "story": "Eggs in spicy tomato sauce, often with merguez.",
+   "origin_claimed_by": [
+    "people:arabs-tunisian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunisian_cuisine",
+    "https://www.lonelyplanet.com:443/articles/7-typical-tunisian-dishes-you-must-try",
+    "https://willflyforfood.net/tunisian-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:couscous",
+   "people_id": "people:arabs-tunisian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:harissa",
+   "people_id": "people:arabs-tunisian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:brik",
+   "people_id": "people:arabs-tunisian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:lablabi",
+   "people_id": "people:arabs-tunisian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ojja",
+   "people_id": "people:arabs-tunisian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:molokhia",
+   "people_id": "people:arabs-tunisian",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

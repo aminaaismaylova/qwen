@@ -1,0 +1,52 @@
+{
+ "peoples": [
+  {
+   "id": "people:bakiga",
+   "name_english": "Bakiga",
+   "name_own_language": "Bakiga",
+   "also_known_as": [],
+   "language": "Rukiga, English",
+   "religion_main": "Christianity",
+   "history_short": "Highland farmers of Kigezi in south-western Uganda.",
+   "food_philosophy": "Sorghum and potatoes of the terraced hills; obushera is their marker food.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.ugandabudgetsafaris.com/blog/traditional-foods-from-different-tribes-in-uganda/",
+    "https://www.proquest.com/docview/1535599068"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:obushera",
+   "name_english": "Obushera",
+   "name_local": "Obushera",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "everyday",
+   "story": "Sorghum drink of Kigezi.",
+   "origin_claimed_by": [
+    "people:bakiga"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.proquest.com/docview/1535599068"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:obushera",
+   "people_id": "people:bakiga",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

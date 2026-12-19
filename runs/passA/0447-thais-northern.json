@@ -1,0 +1,165 @@
+{
+ "peoples": [
+  {
+   "id": "people:thais-northern",
+   "name_english": "Northern Thais",
+   "name_own_language": "คนเมือง Khon Mueang",
+   "also_known_as": [
+    "Lanna",
+    "Tai Yuan"
+   ],
+   "language": "Northern Thai (Kham Mueang), Thai",
+   "religion_main": "Buddhism (Theravada)",
+   "history_short": "People of the former Lanna kingdom around Chiang Mai.",
+   "food_philosophy": "Sticky rice, herb sausages, chilli dips and mild curries; shared khantoke meals.",
+   "meal_customs": "",
+   "festival_foods": [
+    "khantoke for guests and festivals"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/th/en/article/dining-out/11-must-try-northern-thai-dishes-in-chiang-mai",
+    "https://www.sbs.com.au/food/article/about-northern-thai-food/szhg59nv8",
+    "https://guide.michelin.com/th/en/article/features/10-northern-thai-dishes-you-should-know",
+    "https://thethaiger.com/guides/tasting-the-northern-thai-food-a-guide-to-regional-specialties-in-thai-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:thais"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:khao-soi",
+   "name_english": "Khao soi",
+   "name_local": "ข้าวซอย",
+   "name_local_script": "ข้าวซอย",
+   "category": "noodles",
+   "occasion": "everyday",
+   "story": "Coconut curry noodle soup topped with crisp noodles, linked to Chin Haw (Yunnanese Hui) traders.",
+   "origin_claimed_by": [
+    "people:thais-northern",
+    "people:hui"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/th/en/article/dining-out/11-must-try-northern-thai-dishes-in-chiang-mai",
+    "https://www.sbs.com.au/food/article/about-northern-thai-food/szhg59nv8"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sai-ua",
+   "name_english": "Sai ua",
+   "name_local": "ไส้อั่ว",
+   "name_local_script": "ไส้อั่ว",
+   "category": "sausage",
+   "occasion": "everyday",
+   "story": "Grilled pork sausage with lemongrass and chilli.",
+   "origin_claimed_by": [
+    "people:thais-northern"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/th/en/article/dining-out/11-must-try-northern-thai-dishes-in-chiang-mai",
+    "https://thethaiger.com/guides/tasting-the-northern-thai-food-a-guide-to-regional-specialties-in-thai-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:nam-phrik-ong",
+   "name_english": "Nam phrik ong",
+   "name_local": "น้ำพริกอ่อง",
+   "name_local_script": "น้ำพริกอ่อง",
+   "category": "dip",
+   "occasion": "daily",
+   "story": "Tomato and pork chilli dip.",
+   "origin_claimed_by": [
+    "people:thais-northern"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/th/en/article/dining-out/11-must-try-northern-thai-dishes-in-chiang-mai",
+    "https://guide.michelin.com/th/en/article/features/10-northern-thai-dishes-you-should-know"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:nam-phrik-num",
+   "name_english": "Nam phrik num",
+   "name_local": "น้ำพริกหนุ่ม",
+   "name_local_script": "น้ำพริกหนุ่ม",
+   "category": "dip",
+   "occasion": "daily",
+   "story": "Grilled green chilli dip with pork crackling.",
+   "origin_claimed_by": [
+    "people:thais-northern"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/th/en/article/dining-out/11-must-try-northern-thai-dishes-in-chiang-mai",
+    "https://guide.michelin.com/th/en/article/features/10-northern-thai-dishes-you-should-know"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kaeng-hang-le",
+   "name_english": "Hang le curry",
+   "name_local": "แกงฮังเล",
+   "name_local_script": "แกงฮังเล",
+   "category": "curry",
+   "occasion": "festive",
+   "story": "Pork curry with ginger, tamarind and turmeric, of Burmese origin.",
+   "origin_claimed_by": [
+    "people:thais-northern",
+    "country:MM"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/th/en/article/dining-out/11-must-try-northern-thai-dishes-in-chiang-mai",
+    "https://guide.michelin.com/th/en/article/features/10-northern-thai-dishes-you-should-know"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:khao-soi",
+   "people_id": "people:thais-northern",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sai-ua",
+   "people_id": "people:thais-northern",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:nam-phrik-ong",
+   "people_id": "people:thais-northern",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:nam-phrik-num",
+   "people_id": "people:thais-northern",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kaeng-hang-le",
+   "people_id": "people:thais-northern",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khao-niao",
+   "people_id": "people:thais-northern",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,88 @@
+{
+ "peoples": [
+  {
+   "id": "people:kabye",
+   "name_english": "Kabye",
+   "name_own_language": "Kabɩyɛ",
+   "also_known_as": [
+    "Kabre"
+   ],
+   "language": "Kabiye, French",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Farmers of the Kara highlands of northern Togo; known for the Evala wrestling initiation.",
+   "food_philosophy": "Millet, sorghum and yams grown on dry terraced hills.",
+   "meal_customs": "Sorghum beer is shared at births, marriages and funerals.",
+   "festival_foods": [
+    "tchoukoutou at rites"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kabye_people",
+    "https://atlasobscura.com/foods/tchoukoutou-togo-beer",
+    "https://en.wikipedia.org/wiki/Togolese_cuisine",
+    "https://www.routard.com/guide/togo/1576/cuisine_et_boissons.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tchoukoutou",
+   "name_english": "Tchoukoutou",
+   "name_local": "Tchoukoutou",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "rites, social",
+   "story": "Home-brewed sorghum or millet beer.",
+   "origin_claimed_by": [
+    "country:TG",
+    "country:BJ"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://atlasobscura.com/foods/tchoukoutou-togo-beer"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:akoume",
+   "name_english": "Akoumé",
+   "name_local": "Akoumé",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Paste of maize (or millet) eaten with sauces.",
+   "origin_claimed_by": [
+    "country:TG"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.routard.com/guide/togo/1576/cuisine_et_boissons.htm"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tchoukoutou",
+   "people_id": "people:kabye",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:akoume",
+   "people_id": "people:kabye",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fufu",
+   "people_id": "people:kabye",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

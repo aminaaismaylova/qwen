@@ -1,0 +1,143 @@
+{
+ "peoples": [
+  {
+   "id": "people:isan",
+   "name_english": "Isan",
+   "name_own_language": "คนอีสาน Khon Isan",
+   "also_known_as": [
+    "Thai Lao"
+   ],
+   "language": "Isan (Lao), Thai",
+   "religion_main": "Buddhism (Theravada)",
+   "history_short": "Lao-speaking people of north-east Thailand.",
+   "food_philosophy": "Sticky rice with grilled meat, salads and fermented fish (pla ra).",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/northeast-thailand-food-isaan-dishes",
+    "https://guide.michelin.com/th/en/article/features/10-must-try-isaan-dishes-and-where-to-find-them-in-bangkok",
+    "https://guide.michelin.com/th/en/article/features/why-northeastern-thai-fermented-food-is-an-undiscovered-delicacy",
+    "https://guide.michelin.com/th/en/article/features/what-is-larb-the-unsung-hero-of-thailand-s-isan-cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pla-ra",
+   "name_english": "Pla ra",
+   "name_local": "ปลาร้า",
+   "name_local_script": "ปลาร้า",
+   "category": "condiment",
+   "occasion": "daily",
+   "story": "Freshwater fish fermented with salt and rice bran.",
+   "origin_claimed_by": [
+    "people:isan",
+    "people:lao"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/northeast-thailand-food-isaan-dishes",
+    "https://guide.michelin.com/th/en/article/features/why-northeastern-thai-fermented-food-is-an-undiscovered-delicacy"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:som-tam",
+   "name_english": "Papaya salad",
+   "name_local": "Som tam",
+   "name_local_script": "ส้มตำ",
+   "category": "salad",
+   "occasion": "daily",
+   "story": "Pounded green papaya; the Isan style uses pla ra.",
+   "origin_claimed_by": [
+    "people:isan",
+    "people:lao"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/northeast-thailand-food-isaan-dishes",
+    "https://guide.michelin.com/th/en/article/features/10-must-try-isaan-dishes-and-where-to-find-them-in-bangkok"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kai-yang",
+   "name_english": "Grilled chicken",
+   "name_local": "Kai yang",
+   "name_local_script": "ไก่ย่าง",
+   "category": "grill",
+   "occasion": "everyday",
+   "story": "Marinated flattened chicken grilled over charcoal.",
+   "origin_claimed_by": [
+    "people:isan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/northeast-thailand-food-isaan-dishes",
+    "https://guide.michelin.com/th/en/article/features/10-must-try-isaan-dishes-and-where-to-find-them-in-bangkok"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sai-krok-isan",
+   "name_english": "Isan fermented sausage",
+   "name_local": "Sai krok Isan",
+   "name_local_script": "ไส้กรอกอีสาน",
+   "category": "sausage",
+   "occasion": "everyday",
+   "story": "Sour fermented pork and rice sausage.",
+   "origin_claimed_by": [
+    "people:isan"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/th/en/article/features/10-must-try-isaan-dishes-and-where-to-find-them-in-bangkok",
+    "https://guide.michelin.com/th/en/article/features/why-northeastern-thai-fermented-food-is-an-undiscovered-delicacy"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pla-ra",
+   "people_id": "people:isan",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:som-tam",
+   "people_id": "people:isan",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:larb",
+   "people_id": "people:isan",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kai-yang",
+   "people_id": "people:isan",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khao-niao",
+   "people_id": "people:isan",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sai-krok-isan",
+   "people_id": "people:isan",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

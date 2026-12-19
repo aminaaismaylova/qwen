@@ -1,0 +1,126 @@
+{
+ "peoples": [
+  {
+   "id": "people:tetum",
+   "name_english": "Tetum",
+   "name_own_language": "Tetun",
+   "also_known_as": [],
+   "language": "Tetum, Portuguese, Indonesian",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Austronesian people of central and southern Timor; Tetum is a national language of Timor-Leste.",
+   "food_philosophy": "Rice and maize with fish, sauces and bamboo-cooked meats; Portuguese influence.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Timor-Leste",
+    "https://www.aciar.gov.au/sites/default/files/2020-12/CookingTimor-Leste_web-72dpi_3.pdf",
+    "https://timorleste.tl/eat-drink",
+    "https://www.sbs.com.au/food/article/you-could-learn-a-lot-about-barbecuing-from-timor-leste/63sh5wtbv"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:batar-daan",
+   "name_english": "Batar da'an",
+   "name_local": "Batar da'an",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "everyday",
+   "story": "Corn, mung beans and pumpkin.",
+   "origin_claimed_by": [
+    "country:TL"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Timor-Leste",
+    "https://timorleste.tl/eat-drink"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:budu-tl",
+   "name_english": "Budu",
+   "name_local": "Budu",
+   "name_local_script": "",
+   "category": "condiment",
+   "occasion": "daily",
+   "story": "Tomato, mint, lime and onion relish.",
+   "origin_claimed_by": [
+    "country:TL"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Timor-Leste"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ikan-sabuko",
+   "name_english": "Ikan sabuko",
+   "name_local": "Ikan sabuko",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Mackerel marinated with tamarind, basil and chilli, then grilled.",
+   "origin_claimed_by": [
+    "country:TL"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Timor-Leste",
+    "https://www.aciar.gov.au/sites/default/files/2020-12/CookingTimor-Leste_web-72dpi_3.pdf"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tukir",
+   "name_english": "Tukir",
+   "name_local": "Tukir",
+   "name_local_script": "",
+   "category": "meat",
+   "occasion": "festive",
+   "story": "Goat or fish cooked inside bamboo over fire.",
+   "origin_claimed_by": [
+    "country:TL"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Timor-Leste",
+    "https://www.sbs.com.au/food/article/you-could-learn-a-lot-about-barbecuing-from-timor-leste/63sh5wtbv"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:batar-daan",
+   "people_id": "people:tetum",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:budu-tl",
+   "people_id": "people:tetum",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ikan-sabuko",
+   "people_id": "people:tetum",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tukir",
+   "people_id": "people:tetum",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

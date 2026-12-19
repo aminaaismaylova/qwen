@@ -1,0 +1,33 @@
+{
+ "peoples": [
+  {
+   "id": "people:mambai",
+   "name_english": "Mambai",
+   "name_own_language": "Mambae",
+   "also_known_as": [],
+   "language": "Mambai, Tetum",
+   "religion_main": "Christianity (Catholic), traditional",
+   "history_short": "Austronesian people of the central highlands of Timor-Leste.",
+   "food_philosophy": "Maize and rice, as in Timorese cooking generally.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Timor-Leste"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:batar-daan",
+   "people_id": "people:mambai",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

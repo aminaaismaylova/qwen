@@ -1,0 +1,35 @@
+{
+ "peoples": [
+  {
+   "id": "people:nyamwezi",
+   "name_english": "Nyamwezi",
+   "name_own_language": "Wanyamwezi",
+   "also_known_as": [],
+   "language": "Nyamwezi, Swahili",
+   "religion_main": "Christianity, Islam, traditional religion",
+   "history_short": "People of west-central Tanzania around Tabora, historically long-distance caravan traders.",
+   "food_philosophy": "Ugali of maize, sorghum or millet, as among the related Sukuma.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nyamwezi_people",
+    "https://encyclopedia.com/food/encyclopedias-almanacs-transcripts-and-maps/east-africa",
+    "https://en.wikipedia.org/wiki/Ugali"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:ugali",
+   "people_id": "people:nyamwezi",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,40 @@
+{
+ "peoples": [
+  {
+   "id": "people:basoga",
+   "name_english": "Basoga",
+   "name_own_language": "Basoga",
+   "also_known_as": [],
+   "language": "Lusoga, English",
+   "religion_main": "Christianity, Islam",
+   "history_short": "People of Busoga in eastern Uganda, 'the food basket of Uganda'.",
+   "food_philosophy": "Sweet potatoes (embooli) are the staple in hard times, with matooke.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/basoga",
+    "https://www.ugandabudgetsafaris.com/blog/traditional-foods-from-different-tribes-in-uganda/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:matooke",
+   "people_id": "people:basoga",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:luwombo",
+   "people_id": "people:basoga",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,87 @@
+{
+ "peoples": [
+  {
+   "id": "people:banyankole",
+   "name_english": "Banyankole",
+   "name_own_language": "Banyankore",
+   "also_known_as": [],
+   "language": "Runyankore, English",
+   "religion_main": "Christianity",
+   "history_short": "People of Ankole in south-western Uganda, historically Bahima herders and Bairu farmers.",
+   "food_philosophy": "Long-horned Ankole cattle give butterfat-rich milk and ghee; millet bread and matooke.",
+   "meal_customs": "Eshabwe is made for ceremonies.",
+   "festival_foods": [
+    "eshabwe at ceremonies"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.monitor.co.ug/uganda/special-reports/uganda-50/eshabwe-a-dish-from-ankole-s-long-horned-cattle-1515176",
+    "https://en.wikipedia.org/wiki/Eshabwe",
+    "https://atlasobscura.com/places/igongo-cultural-centre"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:eshabwe",
+   "name_english": "Eshabwe",
+   "name_local": "Eshabwe",
+   "name_local_script": "",
+   "category": "sauce",
+   "occasion": "ceremonies",
+   "story": "Ghee whipped into a white sauce.",
+   "origin_claimed_by": [
+    "people:banyankole"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.monitor.co.ug/uganda/special-reports/uganda-50/eshabwe-a-dish-from-ankole-s-long-horned-cattle-1515176",
+    "https://en.wikipedia.org/wiki/Eshabwe",
+    "https://atlasobscura.com/places/igongo-cultural-centre"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:akaro",
+   "name_english": "Millet bread",
+   "name_local": "Akaro",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Stiff millet porridge.",
+   "origin_claimed_by": [
+    "people:banyankole"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eshabwe",
+    "https://atlasobscura.com/places/igongo-cultural-centre"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:eshabwe",
+   "people_id": "people:banyankole",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:akaro",
+   "people_id": "people:banyankole",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:matooke",
+   "people_id": "people:banyankole",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

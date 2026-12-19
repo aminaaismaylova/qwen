@@ -1,0 +1,36 @@
+{
+ "peoples": [
+  {
+   "id": "people:sukuma",
+   "name_english": "Sukuma",
+   "name_own_language": "Basukuma",
+   "also_known_as": [],
+   "language": "Sukuma, Swahili",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Tanzania's largest people, farmers and cattle-keepers south of Lake Victoria; closely related to the Nyamwezi.",
+   "food_philosophy": "Maize and sorghum; ugali counts as men's food and is eaten at breakfast.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ugali",
+    "https://en.wikipedia.org/wiki/Sukuma_people",
+    "https://en.wikipedia.org/wiki/Nyamwezi_people",
+    "https://encyclopedia.com/food/encyclopedias-almanacs-transcripts-and-maps/east-africa"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:ugali",
+   "people_id": "people:sukuma",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

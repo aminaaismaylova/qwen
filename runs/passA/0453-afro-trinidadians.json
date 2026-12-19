@@ -1,0 +1,134 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-trinidadians",
+   "name_english": "Afro-Trinidadians",
+   "name_own_language": "Afro-Trinbagonians",
+   "also_known_as": [],
+   "language": "English, Trinidadian Creole",
+   "religion_main": "Christianity, Orisha (Shango), Spiritual Baptist",
+   "history_short": "Trinidadians and Tobagonians of African descent.",
+   "food_philosophy": "Creole one-pot dishes, coconut, provisions and seafood.",
+   "meal_customs": "",
+   "festival_foods": [
+    "callaloo for Sunday lunch"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine",
+    "https://roughguides.com/trinidad-tobago/eating-drinking/",
+    "https://www.chefspencil.com/top-25-foods-in-trinidad-and-tobago-with-pictures/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:callaloo-tt",
+   "name_english": "Trinidad callaloo",
+   "name_local": "Callaloo",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "Sunday",
+   "story": "Dasheen leaves with okra and coconut milk, eaten with coo-coo.",
+   "origin_claimed_by": [
+    "people:afro-trinidadians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine",
+    "https://www.chefspencil.com/top-25-foods-in-trinidad-and-tobago-with-pictures/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pelau",
+   "name_english": "Pelau",
+   "name_local": "Pelau",
+   "name_local_script": "",
+   "category": "rice",
+   "occasion": "gatherings",
+   "story": "Rice and pigeon peas with meat browned in burnt sugar.",
+   "origin_claimed_by": [
+    "people:afro-trinidadians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine",
+    "https://roughguides.com/trinidad-tobago/eating-drinking/",
+    "https://www.chefspencil.com/top-25-foods-in-trinidad-and-tobago-with-pictures/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bake-and-shark",
+   "name_english": "Bake and shark",
+   "name_local": "Bake and shark",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "beach",
+   "story": "Fried bread with fried shark, linked to Maracas beach.",
+   "origin_claimed_by": [
+    "people:afro-trinidadians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine",
+    "https://roughguides.com/trinidad-tobago/eating-drinking/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:souse-tt",
+   "name_english": "Souse",
+   "name_local": "Souse",
+   "name_local_script": "",
+   "category": "pickle",
+   "occasion": "weekends",
+   "story": "Pig's feet pickled with lime, pepper and onion.",
+   "origin_claimed_by": [
+    "people:afro-trinidadians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:callaloo-tt",
+   "people_id": "people:afro-trinidadians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pelau",
+   "people_id": "people:afro-trinidadians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:oil-down",
+   "people_id": "people:afro-trinidadians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bake-and-shark",
+   "people_id": "people:afro-trinidadians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:souse-tt",
+   "people_id": "people:afro-trinidadians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

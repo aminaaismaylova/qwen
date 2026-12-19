@@ -1,0 +1,133 @@
+{
+ "peoples": [
+  {
+   "id": "people:indo-trinidadians",
+   "name_english": "Indo-Trinidadians",
+   "name_own_language": "Indo-Trinbagonians",
+   "also_known_as": [],
+   "language": "English, Trinidadian Hindustani (heritage)",
+   "religion_main": "Hinduism, Islam, Christianity",
+   "history_short": "Descendants of Indian indentured labourers brought 1845–1917, about a third of Trinidad and Tobago.",
+   "food_philosophy": "Indian curries and breads made Caribbean; street food that became national.",
+   "meal_customs": "Divali meals of curried channa and aloo, mango, bhaji and paratha.",
+   "festival_foods": [
+    "Divali meal"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine",
+    "https://en.wikipedia.org/wiki/Doubles_(food)",
+    "https://lifeintrinidadandtobago.com/articles/food-drinks/must-try-indo-trinbagonian-delicacies/",
+    "https://worldnomads.com/explore/caribbean/trinidad-and-tobago/indo-caribbean-culture-in-trinidad-and-tobago"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:doubles",
+   "name_english": "Doubles",
+   "name_local": "Doubles",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "breakfast",
+   "story": "Two bara breads with curried chickpeas.",
+   "origin_claimed_by": [
+    "people:indo-trinidadians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Doubles_(food)",
+    "https://lifeintrinidadandtobago.com/articles/food-drinks/must-try-indo-trinbagonian-delicacies/",
+    "https://worldnomads.com/explore/caribbean/trinidad-and-tobago/indo-caribbean-culture-in-trinidad-and-tobago"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:curry-duck",
+   "name_english": "Curry duck",
+   "name_local": "Curry duck",
+   "name_local_script": "",
+   "category": "curry",
+   "occasion": "gatherings",
+   "story": "Duck curry with roti or rice, a competition favourite.",
+   "origin_claimed_by": [
+    "people:indo-trinidadians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:aloo-pie",
+   "name_english": "Aloo pie",
+   "name_local": "Aloo pie",
+   "name_local_script": "",
+   "category": "street food",
+   "occasion": "everyday",
+   "story": "Fried dough stuffed with curried potato.",
+   "origin_claimed_by": [
+    "people:indo-trinidadians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://lifeintrinidadandtobago.com/articles/food-drinks/must-try-indo-trinbagonian-delicacies/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:paratha-buss-up-shut",
+   "name_english": "Paratha roti",
+   "name_local": "Buss-up-shut",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "Divali, everyday",
+   "story": "Flaky torn roti.",
+   "origin_claimed_by": [
+    "people:indo-trinidadians"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:doubles",
+   "people_id": "people:indo-trinidadians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:roti-wrap",
+   "people_id": "people:indo-trinidadians",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:curry-duck",
+   "people_id": "people:indo-trinidadians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:aloo-pie",
+   "people_id": "people:indo-trinidadians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:paratha-buss-up-shut",
+   "people_id": "people:indo-trinidadians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

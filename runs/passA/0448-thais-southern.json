@@ -1,0 +1,138 @@
+{
+ "peoples": [
+  {
+   "id": "people:thais-southern",
+   "name_english": "Southern Thais",
+   "name_own_language": "คนใต้ Khon Tai",
+   "also_known_as": [
+    "Pak Tai"
+   ],
+   "language": "Southern Thai, Thai",
+   "religion_main": "Buddhism (Theravada), Islam",
+   "history_short": "Thais of the peninsula from Chumphon south.",
+   "food_philosophy": "The hottest Thai cooking: turmeric, dry curries, sour curries and fermented fish.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/en/article/features/5-Dishes-To-Know-In-Southern-Thai-Cuisine",
+    "https://en.wikipedia.org/wiki/Kaeng_som",
+    "https://theculturetrip.com/asia/thailand/articles/the-best-dishes-from-southern-thailand",
+    "https://thethaiger.com/travel/the-best-southern-thai-food-you-have-to-try"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:thais"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kaeng-tai-pla",
+   "name_english": "Kaeng tai pla",
+   "name_local": "แกงไตปลา",
+   "name_local_script": "แกงไตปลา",
+   "category": "curry",
+   "occasion": "everyday",
+   "story": "Very hot curry of fermented fish entrails.",
+   "origin_claimed_by": [
+    "people:thais-southern"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/en/article/features/5-Dishes-To-Know-In-Southern-Thai-Cuisine",
+    "https://thethaiger.com/travel/the-best-southern-thai-food-you-have-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:khua-kling",
+   "name_english": "Khua kling",
+   "name_local": "คั่วกลิ้ง",
+   "name_local_script": "คั่วกลิ้ง",
+   "category": "curry",
+   "occasion": "everyday",
+   "story": "Dry-fried curry of minced meat with turmeric.",
+   "origin_claimed_by": [
+    "people:thais-southern"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/en/article/features/5-Dishes-To-Know-In-Southern-Thai-Cuisine",
+    "https://theculturetrip.com/asia/thailand/articles/the-best-dishes-from-southern-thailand"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kaeng-som-tai",
+   "name_english": "Southern sour curry",
+   "name_local": "Kaeng som (kaeng lueang)",
+   "name_local_script": "แกงส้ม",
+   "category": "curry",
+   "occasion": "everyday",
+   "story": "Turmeric fish sour curry without coconut milk.",
+   "origin_claimed_by": [
+    "people:thais-southern"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kaeng_som",
+    "https://theculturetrip.com/asia/thailand/articles/the-best-dishes-from-southern-thailand",
+    "https://thethaiger.com/travel/the-best-southern-thai-food-you-have-to-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:khao-yam",
+   "name_english": "Rice salad",
+   "name_local": "Khao yam",
+   "name_local_script": "ข้าวยำ",
+   "category": "salad",
+   "occasion": "breakfast",
+   "story": "Rice with herbs, grated coconut and budu sauce.",
+   "origin_claimed_by": [
+    "people:thais-southern",
+    "country:MY"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://guide.michelin.com/en/article/features/5-Dishes-To-Know-In-Southern-Thai-Cuisine",
+    "https://theculturetrip.com/asia/thailand/articles/the-best-dishes-from-southern-thailand"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kaeng-tai-pla",
+   "people_id": "people:thais-southern",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khua-kling",
+   "people_id": "people:thais-southern",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kaeng-som-tai",
+   "people_id": "people:thais-southern",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:khao-yam",
+   "people_id": "people:thais-southern",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:massaman",
+   "people_id": "people:thais-southern",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

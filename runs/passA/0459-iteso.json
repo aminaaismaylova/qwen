@@ -1,0 +1,85 @@
+{
+ "peoples": [
+  {
+   "id": "people:iteso",
+   "name_english": "Iteso",
+   "name_own_language": "Iteso",
+   "also_known_as": [
+    "Teso"
+   ],
+   "language": "Ateso, English",
+   "religion_main": "Christianity",
+   "history_short": "Nilotic people of Teso in eastern Uganda and western Kenya.",
+   "food_philosophy": "Atap of finger millet, now often cassava; millet is also brewed as ajon.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.monitor.co.ug/uganda/magazines/life/only-the-finest-millet-will-do-1531014?view=htmlamp",
+    "https://www.monitor.co.ug/uganda/special-reports/uganda-64/when-the-north-east-and-west-become-one-1524608",
+    "https://en.wikipedia.org/wiki/Teso_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:atap",
+   "name_english": "Atap",
+   "name_local": "Atap",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Stiff porridge of millet (now often cassava) stirred into boiling water.",
+   "origin_claimed_by": [
+    "people:iteso"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.monitor.co.ug/uganda/magazines/life/only-the-finest-millet-will-do-1531014?view=htmlamp",
+    "https://www.monitor.co.ug/uganda/special-reports/uganda-64/when-the-north-east-and-west-become-one-1524608"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:ajon",
+   "name_english": "Ajon",
+   "name_local": "Ajon",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "social",
+   "story": "Millet beer drunk through straws.",
+   "origin_claimed_by": [
+    "people:iteso"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.monitor.co.ug/uganda/magazines/life/only-the-finest-millet-will-do-1531014?view=htmlamp"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:atap",
+   "people_id": "people:iteso",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:ajon",
+   "people_id": "people:iteso",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:malakwang",
+   "people_id": "people:iteso",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
