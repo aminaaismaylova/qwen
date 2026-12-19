@@ -1,0 +1,52 @@
+{
+ "peoples": [
+  {
+   "id": "people:mikmaq",
+   "name_english": "Mi'kmaq",
+   "name_own_language": "Mi'kmaq / L'nu",
+   "also_known_as": [],
+   "language": "Mi'kmaw, English, French",
+   "religion_main": "Christianity (Catholic), traditional beliefs",
+   "history_short": "Indigenous people of the Maritimes, Gaspé and Newfoundland.",
+   "food_philosophy": "Seafood (lobster, squid, seal, porpoise), game and roots.",
+   "meal_customs": "Luskinikn at gatherings.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.msvu.ca/academics/professional-studies-at-the-mount/bsc-applied-human-nutrition/student-research-and-volunteer-opportunities/breakfast-and-beyond-program/breakfast-and-beyond-program-original-recipes-tes-project-collaboration-baked-luskinikn/",
+    "https://signalhfx.ca/photo-essay-learning-mikmaw-history-through-food/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:luskinikn",
+   "name_english": "Luskinikn",
+   "name_local": "Luskinikn",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "daily, gatherings",
+   "story": "Baked or pan-fried bannock ('luski', 'four-cents'), traditional in Mi'kmaw homes since settler contact.",
+   "origin_claimed_by": [
+    "people:mikmaq"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.msvu.ca/academics/professional-studies-at-the-mount/bsc-applied-human-nutrition/student-research-and-volunteer-opportunities/breakfast-and-beyond-program/breakfast-and-beyond-program-original-recipes-tes-project-collaboration-baked-luskinikn/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:luskinikn",
+   "people_id": "people:mikmaq",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

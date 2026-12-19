@@ -1,0 +1,34 @@
+{
+ "peoples": [
+  {
+   "id": "people:haida",
+   "name_english": "Haida",
+   "name_own_language": "X̱aaydaG",
+   "also_known_as": [],
+   "language": "X̱aad Kíl, English",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "People of Haida Gwaii (British Columbia) and southern Alaska.",
+   "food_philosophy": "Sea food above all; the k'aaw harvest grounds the community.",
+   "meal_customs": "Food is shared at feasts.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://seagardens.net/herring-gardens",
+    "https://aeic-iaac.gc.ca/050/documents_staticpost/cearref_21799/83896/Haida_Marine_Study_-_Vol_1.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:herring-roe-on-kelp",
+   "people_id": "people:haida",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,34 @@
+{
+ "peoples": [
+  {
+   "id": "people:dene",
+   "name_english": "Dene",
+   "name_own_language": "Dene",
+   "also_known_as": [],
+   "language": "Dene languages, English",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Athabaskan peoples of the Northwest Territories and northern prairies.",
+   "food_philosophy": "Caribou and moose dried as dry meat.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/P%C3%A2ns%C3%A2w%C3%A2n",
+    "https://rla.sd81.bc.ca/wp-content/RLA/Aboriginal/animals/drymeat.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:dry-meat",
+   "people_id": "people:dene",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

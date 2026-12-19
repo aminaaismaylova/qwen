@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:bamum",
+   "name_english": "Bamum",
+   "name_own_language": "Pamom",
+   "also_known_as": [
+    "Bamoun"
+   ],
+   "language": "Shüpamom, French",
+   "religion_main": "Islam, Christianity",
+   "history_short": "Grassfields people of the Bamum kingdom, capital Foumban, ruled by a sultan in a line traced to 1394; Sultan Njoya created the Bamum script.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kingdom_of_Bamum",
+    "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/bamun"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

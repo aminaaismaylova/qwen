@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:tikar",
+   "name_english": "Tikar",
+   "name_own_language": "Tikar",
+   "also_known_as": [],
+   "language": "Tikar, French",
+   "religion_main": "Christianity, Islam, traditional religion",
+   "history_short": "People of the Mbam plain of central Cameroon; several Grassfields dynasties claim Tikar origin.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tikar_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

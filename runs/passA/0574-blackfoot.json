@@ -1,0 +1,63 @@
+{
+ "peoples": [
+  {
+   "id": "people:blackfoot",
+   "name_english": "Blackfoot",
+   "name_own_language": "Niitsitapi",
+   "also_known_as": [
+    "Siksikaitsitapi"
+   ],
+   "language": "Blackfoot, English",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Confederacy of Siksika, Kainai and Piikani of Alberta and Montana.",
+   "food_philosophy": "Bison and saskatoon berries, the most important plant food.",
+   "meal_customs": "Saskatoons are used in ceremonies.",
+   "festival_foods": [
+    "berry soup at ceremonies"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://glenbow.org/blackfoot/EN/html/picking_saskatoon_berries.htm",
+    "https://www.galtmuseum.com/ethnobotany-1/saskatoon"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:saskatoon-berry-soup",
+   "name_english": "Saskatoon berry soup",
+   "name_local": "",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "ceremonies",
+   "story": "Soup of saskatoon berries, used in ceremonies.",
+   "origin_claimed_by": [
+    "people:blackfoot"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://glenbow.org/blackfoot/EN/html/picking_saskatoon_berries.htm",
+    "https://www.galtmuseum.com/ethnobotany-1/saskatoon"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pemmican",
+   "people_id": "people:blackfoot",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:saskatoon-berry-soup",
+   "people_id": "people:blackfoot",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

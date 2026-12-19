@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:coast-salish",
+   "name_english": "Coast Salish",
+   "name_own_language": "Coast Salish",
+   "also_known_as": [],
+   "language": "Salishan languages, English",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Peoples of the Salish Sea (British Columbia and Washington).",
+   "food_philosophy": "Salmon as relatives owed respect; roasted over alder; herring roe.",
+   "meal_customs": "First Salmon ceremony.",
+   "festival_foods": [
+    "First Salmon ceremony"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://knowbc.com/limited/Books/Indian-Fishing/Cooking-and-Preserving-Fish",
+    "https://en.wikipedia.org/wiki/Coast_Salish_people_and_salmon",
+    "https://seagardens.net/herring-gardens"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:alder-roasted-salmon",
+   "name_english": "Alder-roasted salmon",
+   "name_local": "",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "feasts",
+   "story": "Salmon split and roasted on sticks over alder fire.",
+   "origin_claimed_by": [
+    "people:coast-salish"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://knowbc.com/limited/Books/Indian-Fishing/Cooking-and-Preserving-Fish"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:herring-roe-on-kelp",
+   "name_english": "Herring roe on kelp",
+   "name_local": "K'aaw (Haida)",
+   "name_local_script": "",
+   "category": "seafood",
+   "occasion": "spring harvest",
+   "story": "Herring eggs gathered on kelp or boughs placed in the water before spawning.",
+   "origin_claimed_by": [
+    "people:haida",
+    "people:coast-salish"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://seagardens.net/herring-gardens"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:alder-roasted-salmon",
+   "people_id": "people:coast-salish",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:herring-roe-on-kelp",
+   "people_id": "people:coast-salish",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

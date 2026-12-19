@@ -1,0 +1,105 @@
+{
+ "peoples": [
+  {
+   "id": "people:acadians",
+   "name_english": "Acadians",
+   "name_own_language": "Acadiens",
+   "also_known_as": [],
+   "language": "French (Acadian), English",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Descendants of 17th-century French settlers of Acadia (Maritimes), deported 1755–64; today in New Brunswick, Nova Scotia and PEI.",
+   "food_philosophy": "Potatoes, stewed meats and seafood.",
+   "meal_customs": "Poutine râpée at Christmas; 15 August National Acadian Day.",
+   "festival_foods": [
+    "poutine râpée at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Acadian_cuisine",
+    "https://tourismnewbrunswick.ca/story/9-acadian-foods-you-have-to-try-in-new-brunswick",
+    "https://www.atlasobscura.com/foods/poutine-rapee"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:poutine-rapee",
+   "name_english": "Poutine râpée",
+   "name_local": "Poutine râpée",
+   "name_local_script": "",
+   "category": "dumpling",
+   "occasion": "Christmas",
+   "story": "Boiled dumpling of grated and mashed potato around seasoned pork.",
+   "origin_claimed_by": [
+    "people:acadians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Acadian_cuisine",
+    "https://tourismnewbrunswick.ca/story/9-acadian-foods-you-have-to-try-in-new-brunswick",
+    "https://www.atlasobscura.com/foods/poutine-rapee"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:rapure",
+   "name_english": "Râpure",
+   "name_local": "Râpure / rappie pie",
+   "name_local_script": "",
+   "category": "bake",
+   "occasion": "everyday",
+   "story": "Grated potato baked with chicken or salt pork.",
+   "origin_claimed_by": [
+    "people:acadians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Acadian_cuisine",
+    "https://tourismnewbrunswick.ca/story/9-acadian-foods-you-have-to-try-in-new-brunswick"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fricot",
+   "name_english": "Fricot",
+   "name_local": "Fricot",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday",
+   "story": "Chicken (or other meat) stew with potatoes and dumplings.",
+   "origin_claimed_by": [
+    "people:acadians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Acadian_cuisine",
+    "https://tourismnewbrunswick.ca/story/9-acadian-foods-you-have-to-try-in-new-brunswick"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:poutine-rapee",
+   "people_id": "people:acadians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:rapure",
+   "people_id": "people:acadians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fricot",
+   "people_id": "people:acadians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

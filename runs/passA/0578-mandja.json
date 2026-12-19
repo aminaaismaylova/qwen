@@ -1,0 +1,34 @@
+{
+ "peoples": [
+  {
+   "id": "people:mandja",
+   "name_english": "Mandja",
+   "name_own_language": "Mandja",
+   "also_known_as": [],
+   "language": "Mandja, Sango, French",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "People of central Central African Republic.",
+   "food_philosophy": "Cassava flour paste (gozo) is the foundation.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "https://www.chefadora.com/cuisines/central-african-republic"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:gozo",
+   "people_id": "people:mandja",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

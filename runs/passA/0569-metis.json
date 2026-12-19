@@ -1,0 +1,81 @@
+{
+ "peoples": [
+  {
+   "id": "people:metis",
+   "name_english": "Métis",
+   "name_own_language": "Michif / Métis",
+   "also_known_as": [],
+   "language": "Michif, French, English, Cree",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Indigenous people of the Red River and the prairies, of mixed First Nations and European ancestry.",
+   "food_philosophy": "Buffalo, fish and berries; pemmican for travel; bannock as daily bread.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.metismuseum.ca/media/document.php/14522.Traditional Metis Foods revised May 2018.pdf",
+    "https://thecanadianencyclopedia.ca/en/article/indigenous-cuisines-in-canada",
+    "https://thecanadianencyclopedia.ca/index.php/en/article/bannock"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pemmican",
+   "name_english": "Pemmican",
+   "name_local": "Pimîhkân",
+   "name_local_script": "",
+   "category": "preserved meat",
+   "occasion": "travel, winter",
+   "story": "Dried pounded meat mixed with fat (and berries), which never froze solid.",
+   "origin_claimed_by": [
+    "people:metis",
+    "people:cree",
+    "people:blackfoot"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.metismuseum.ca/media/document.php/14522.Traditional Metis Foods revised May 2018.pdf",
+    "https://thecanadianencyclopedia.ca/en/article/indigenous-cuisines-in-canada"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bannock",
+   "name_english": "Bannock",
+   "name_local": "Bannock / galette",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Flat quick bread baked, pan-cooked or fried; blends Scottish and Indigenous traditions.",
+   "origin_claimed_by": [
+    "people:metis",
+    "country:CA"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://thecanadianencyclopedia.ca/en/article/indigenous-cuisines-in-canada",
+    "https://thecanadianencyclopedia.ca/index.php/en/article/bannock"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pemmican",
+   "people_id": "people:metis",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bannock",
+   "people_id": "people:metis",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

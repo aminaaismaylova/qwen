@@ -1,0 +1,83 @@
+{
+ "peoples": [
+  {
+   "id": "people:inuit",
+   "name_english": "Inuit",
+   "name_own_language": "ᐃᓄᐃᑦ Inuit",
+   "also_known_as": [],
+   "language": "Inuktitut, English, French",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Indigenous people of Arctic Canada (Inuit Nunangat), also Greenland and Alaska.",
+   "food_philosophy": "Country food from sea mammals, caribou and fish, shared in the community.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://thecanadianencyclopedia.ca/en/article/indigenous-cuisines-in-canada",
+    "https://www.encyclopedia.com/food/encyclopedias-almanacs-transcripts-and-maps/canada-aboriginals"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:muktuk",
+   "name_english": "Muktuk",
+   "name_local": "ᒪᒃᑕᖅ maktaaq",
+   "name_local_script": "",
+   "category": "whale",
+   "occasion": "delicacy",
+   "story": "Whale skin and blubber, eaten raw.",
+   "origin_claimed_by": [
+    "people:inuit",
+    "people:inupiat"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://thecanadianencyclopedia.ca/en/article/indigenous-cuisines-in-canada",
+    "https://www.encyclopedia.com/food/encyclopedias-almanacs-transcripts-and-maps/canada-aboriginals"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:igunaq",
+   "name_english": "Igunaq",
+   "name_local": "Igunaq",
+   "name_local_script": "",
+   "category": "fermented meat",
+   "occasion": "winter",
+   "story": "Meat cached to ferment, with the texture of soft aged cheese.",
+   "origin_claimed_by": [
+    "people:inuit"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://thecanadianencyclopedia.ca/en/article/indigenous-cuisines-in-canada"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:muktuk",
+   "people_id": "people:inuit",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:igunaq",
+   "people_id": "people:inuit",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bannock",
+   "people_id": "people:inuit",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

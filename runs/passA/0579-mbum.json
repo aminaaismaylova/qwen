@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:mbum",
+   "name_english": "Mbum",
+   "name_own_language": "Mbum",
+   "also_known_as": [
+    "Mboum"
+   ],
+   "language": "Mbum, Fulfulde, French",
+   "religion_main": "Islam, traditional religion",
+   "history_short": "Early people of the Adamawa plateau; Ngaoundéré was once a Mbum capital.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mbum_language",
+    "https://www.blogs.uni-mainz.de/fb07-adamawa/files/2019/10/Beyer_The-Mbum-of-Ngaoundere.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

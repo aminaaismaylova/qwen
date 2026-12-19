@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:tupuri",
+   "name_english": "Tupuri",
+   "name_own_language": "Tupuri",
+   "also_known_as": [],
+   "language": "Tupuri, Fulfulde, French",
+   "religion_main": "Traditional religion, Christianity",
+   "history_short": "People east of Kaélé (Far North Cameroon) and around Fianga (Chad), led by the Wang Doré.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tupuri_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

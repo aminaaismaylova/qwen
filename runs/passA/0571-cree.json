@@ -1,0 +1,68 @@
+{
+ "peoples": [
+  {
+   "id": "people:cree",
+   "name_english": "Cree",
+   "name_own_language": "ᓀᐦᐃᔭᐤ Nēhiyawak",
+   "also_known_as": [],
+   "language": "Cree, English, French",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Largest First Nation of Canada, from Quebec to Alberta.",
+   "food_philosophy": "Moose, caribou, waterfowl and fish, dried over the fire.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/P%C3%A2ns%C3%A2w%C3%A2n",
+    "https://rla.sd81.bc.ca/wp-content/RLA/Aboriginal/animals/drymeat.html",
+    "https://www.encyclopedia.com/food/encyclopedias-almanacs-transcripts-and-maps/canada-aboriginals"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:dry-meat",
+   "name_english": "Dry meat",
+   "name_local": "Pânsâwân",
+   "name_local_script": "",
+   "category": "preserved meat",
+   "occasion": "year-round",
+   "story": "Meat sliced paper-thin, dried and smoked on pole racks.",
+   "origin_claimed_by": [
+    "people:cree",
+    "people:dene",
+    "people:metis"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/P%C3%A2ns%C3%A2w%C3%A2n",
+    "https://rla.sd81.bc.ca/wp-content/RLA/Aboriginal/animals/drymeat.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:dry-meat",
+   "people_id": "people:cree",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pemmican",
+   "people_id": "people:cree",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bannock",
+   "people_id": "people:cree",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

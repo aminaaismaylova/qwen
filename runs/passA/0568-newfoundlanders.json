@@ -1,0 +1,80 @@
+{
+ "peoples": [
+  {
+   "id": "people:newfoundlanders",
+   "name_english": "Newfoundlanders",
+   "name_own_language": "Newfoundlanders / Newfies",
+   "also_known_as": [],
+   "language": "Newfoundland English",
+   "religion_main": "Christianity",
+   "history_short": "People of Newfoundland, mostly of English West Country and Irish descent.",
+   "food_philosophy": "Salt-preserved fish and meat, root vegetables.",
+   "meal_customs": "Sunday dinner is Jiggs dinner.",
+   "festival_foods": [
+    "Jiggs dinner on Sundays"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://thecanadianencyclopedia.ca/en/article/jiggs-dinner",
+    "https://thecanadianencyclopedia.ca/en/article/fish-and-brewis",
+    "https://newfoundlandlabrador.com/trip-ideas/travel-stories/5-foods-you-must-experience-in-nl"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:jiggs-dinner",
+   "name_english": "Jiggs dinner",
+   "name_local": "Jiggs dinner",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "Sunday",
+   "story": "Salt beef boiled with cabbage, potato, turnip and carrot.",
+   "origin_claimed_by": [
+    "people:newfoundlanders"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://thecanadianencyclopedia.ca/en/article/jiggs-dinner",
+    "https://newfoundlandlabrador.com/trip-ideas/travel-stories/5-foods-you-must-experience-in-nl"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fish-and-brewis",
+   "name_english": "Fish and brewis",
+   "name_local": "Fish and brewis",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Salt cod with soaked hard bread, topped with scrunchions (fried salt pork).",
+   "origin_claimed_by": [
+    "people:newfoundlanders"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://thecanadianencyclopedia.ca/en/article/fish-and-brewis",
+    "https://newfoundlandlabrador.com/trip-ideas/travel-stories/5-foods-you-must-experience-in-nl"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:jiggs-dinner",
+   "people_id": "people:newfoundlanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fish-and-brewis",
+   "people_id": "people:newfoundlanders",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

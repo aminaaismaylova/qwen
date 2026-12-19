@@ -1,0 +1,54 @@
+{
+ "peoples": [
+  {
+   "id": "people:bakweri",
+   "name_english": "Bakweri",
+   "name_own_language": "Vakpe",
+   "also_known_as": [
+    "Kpe"
+   ],
+   "language": "Mokpwe, English",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "People of the slopes of Mount Cameroon around Buea, south-west Cameroon.",
+   "food_philosophy": "Cocoyam and palm nuts; foods steamed in wrapper leaves.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cameroonian_cuisine",
+    "https://www.peopleandplants.org/traditional-foodways/cameroon"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kwacoco",
+   "name_english": "Kwacoco and banga soup",
+   "name_local": "Kwacoco",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "festive, everyday",
+   "story": "Grated cocoyam steamed in banana leaves, served with palm-nut (banga) soup.",
+   "origin_claimed_by": [
+    "people:bakweri"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cameroonian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kwacoco",
+   "people_id": "people:bakweri",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

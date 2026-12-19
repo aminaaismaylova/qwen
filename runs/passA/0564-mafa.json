@@ -1,0 +1,57 @@
+{
+ "peoples": [
+  {
+   "id": "people:mafa",
+   "name_english": "Mafa",
+   "name_own_language": "Mafa",
+   "also_known_as": [
+    "Matakam"
+   ],
+   "language": "Mafa (Chadic), Fulfulde, French",
+   "religion_main": "Traditional religion, Christianity",
+   "history_short": "Chadic people of the Mandara Mountains, Far North Cameroon.",
+   "food_philosophy": "Red sorghum and millet from terraced fields; millet beer brewed by women.",
+   "meal_customs": "Millet beer is central to social life and women's income.",
+   "festival_foods": [
+    "zoum (millet beer)"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://munin.uit.no/handle/10037/1627",
+    "https://dice.missouri.edu/assets/docs/afro-asiatic/Mafa.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:zoum",
+   "name_english": "Zoum",
+   "name_local": "Zoum",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "gatherings",
+   "story": "Sour millet beer brewed by Mafa women.",
+   "origin_claimed_by": [
+    "people:mafa"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://munin.uit.no/handle/10037/1627",
+    "https://dice.missouri.edu/assets/docs/afro-asiatic/Mafa.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:zoum",
+   "people_id": "people:mafa",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

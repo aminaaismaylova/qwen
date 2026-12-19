@@ -1,0 +1,37 @@
+{
+ "peoples": [
+  {
+   "id": "people:trinidadians",
+   "name_english": "Trinidadians and Tobagonians",
+   "name_own_language": "Trinis",
+   "also_known_as": [],
+   "language": "English, Trinidadian English",
+   "religion_main": "Christianity, Hinduism, Islam",
+   "history_short": "People of Trinidad and Tobago and diaspora (Toronto since the 1960s–70s); Indo- and Afro-Trinidadian cards cover the subgroups.",
+   "food_philosophy": "Roti and doubles are comfort food tied to home.",
+   "meal_customs": "Caribana (Toronto Caribbean Carnival) since 1967.",
+   "festival_foods": [
+    "Carnival"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://muse.jhu.edu/article/549126",
+    "https://en.wikipedia.org/wiki/Trinidadian_and_Tobagonian_Canadians",
+    "https://streetsoftoronto.com/food/heres-where-to-find-the-best-trinidad-doubles-in-toronto/"
+   ],
+   "needs_split": true,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:doubles",
+   "people_id": "people:trinidadians",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}
