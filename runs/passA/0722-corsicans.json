@@ -1,0 +1,99 @@
+{
+ "peoples": [
+  {
+   "id": "people:corsicans",
+   "name_english": "Corsicans",
+   "name_own_language": "Corsi",
+   "also_known_as": [],
+   "language": "Corsican, French",
+   "religion_main": "Catholicism",
+   "history_short": "Islanders of Corsica.",
+   "food_philosophy": "Chestnut, sheep and goat cheese, pork charcuterie.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.france.fr/en/article/corsican-cuisine/",
+    "https://en.wikipedia.org/wiki/Brocciu",
+    "https://en.wikipedia.org/wiki/Cuisine_of_Corsica"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:brocciu",
+   "name_english": "Brocciu",
+   "name_local": "Brocciu",
+   "name_local_script": "Brocciu",
+   "category": "cheese",
+   "occasion": "daily",
+   "story": "Whey and milk cheese, the only Corsican AOC cheese.",
+   "origin_claimed_by": [
+    "people:corsicans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brocciu"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:figatellu",
+   "name_english": "Figatellu",
+   "name_local": "Figatellu",
+   "name_local_script": "Figatellu",
+   "category": "sausage",
+   "occasion": "winter",
+   "story": "Smoked pork-liver sausage.",
+   "origin_claimed_by": [
+    "people:corsicans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_Corsica"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fiadone",
+   "name_english": "Fiadone",
+   "name_local": "Fiadone",
+   "name_local_script": "Fiadone",
+   "category": "dessert",
+   "occasion": "festive",
+   "story": "Brocciu cake with eggs, sugar and lemon zest.",
+   "origin_claimed_by": [
+    "people:corsicans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://france.fr/en/article/corsican-culinary-specialities"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:brocciu",
+   "people_id": "people:corsicans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:figatellu",
+   "people_id": "people:corsicans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fiadone",
+   "people_id": "people:corsicans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

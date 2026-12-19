@@ -1,0 +1,57 @@
+{
+ "peoples": [
+  {
+   "id": "people:ga",
+   "name_english": "Ga",
+   "name_own_language": "Gã",
+   "also_known_as": [],
+   "language": "Ga, English",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "People of the Accra coast.",
+   "food_philosophy": "Fermented maize; Homowo ('hooting at hunger') harvest festival.",
+   "meal_customs": "Kpokpoi sprinkled for the ancestors.",
+   "festival_foods": [
+    "kpokpoi at Homowo"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Homowo",
+    "https://www.graphic.com.gh/news/general-news/ghana-news-reason-for-kpokpoi-sprinkling-during-homowo.html",
+    "https://www.citinewsroom.com/2024/08/1075187/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kpokpoi",
+   "name_english": "Kpokpoi",
+   "name_local": "Kpokpoi",
+   "name_local_script": "Kpokpoi",
+   "category": "maize",
+   "occasion": "Homowo",
+   "story": "Steamed fermented cornmeal with palm-nut soup and smoked fish.",
+   "origin_claimed_by": [
+    "people:ga"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Homowo",
+    "https://www.graphic.com.gh/news/general-news/ghana-news-reason-for-kpokpoi-sprinkling-during-homowo.html",
+    "https://www.citinewsroom.com/2024/08/1075187/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kpokpoi",
+   "people_id": "people:ga",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

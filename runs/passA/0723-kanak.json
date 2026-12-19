@@ -1,0 +1,54 @@
+{
+ "peoples": [
+  {
+   "id": "people:kanak",
+   "name_english": "Kanak",
+   "name_own_language": "Kanak",
+   "also_known_as": [],
+   "language": "Kanak languages, French",
+   "religion_main": "Christianity, custom",
+   "history_short": "Indigenous Melanesian people of New Caledonia (French special collectivity).",
+   "food_philosophy": "Yam and taro; communal cooking in earth ovens.",
+   "meal_customs": "Bougna is shared at gatherings.",
+   "festival_foods": [
+    "new yam festival"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.newcaledonia.travel/pro/promoting-the-archipelago/thematic-fact-sheets/caledonian-cuisine/",
+    "https://en.wikipedia.org/wiki/Kanak_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bougna",
+   "name_english": "Bougna",
+   "name_local": "Bougna",
+   "name_local_script": "Bougna",
+   "category": "earth-oven dish",
+   "occasion": "customary gatherings",
+   "story": "Meat or fish with yam, taro and sweet potato in coconut milk, wrapped in banana leaves on hot stones.",
+   "origin_claimed_by": [
+    "people:kanak"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.newcaledonia.travel/pro/promoting-the-archipelago/thematic-fact-sheets/caledonian-cuisine/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bougna",
+   "people_id": "people:kanak",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

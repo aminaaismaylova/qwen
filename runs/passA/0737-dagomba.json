@@ -1,0 +1,34 @@
+{
+ "peoples": [
+  {
+   "id": "people:dagomba",
+   "name_english": "Dagomba",
+   "name_own_language": "Dagbamba",
+   "also_known_as": [],
+   "language": "Dagbani, English",
+   "religion_main": "Sunni Islam",
+   "history_short": "People of the Dagbon kingdom, Tamale, Northern Ghana.",
+   "food_philosophy": "Millet and maize staples, tuo zaafi.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dagomba_people",
+    "https://ghanaculture.gov.gh/northern-region/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:tuo-zaafi",
+   "people_id": "people:dagomba",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

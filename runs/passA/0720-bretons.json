@@ -1,0 +1,99 @@
+{
+ "peoples": [
+  {
+   "id": "people:bretons",
+   "name_english": "Bretons",
+   "name_own_language": "Bretoned",
+   "also_known_as": [],
+   "language": "Breton, Gallo, French",
+   "religion_main": "Catholicism",
+   "history_short": "Celtic people of Brittany.",
+   "food_philosophy": "Buckwheat, butter, seafood; galettes and crêpes.",
+   "meal_customs": "Crêperies at the heart of daily life.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.france.fr/en/article/breton-cuisine/",
+    "https://www.connexionfrance.com/magazine/what-has-been-voted-frances-favourite-regional-dish/170151"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:galette-bretonne",
+   "name_english": "Buckwheat galette",
+   "name_local": "Krampouezhenn gwinizh-du",
+   "name_local_script": "Galette de sarrasin",
+   "category": "savoury pancake",
+   "occasion": "daily",
+   "story": "Thin buckwheat pancake filled with ham, egg, cheese or andouille.",
+   "origin_claimed_by": [
+    "people:bretons"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.france.fr/en/article/breton-cuisine/",
+    "https://www.connexionfrance.com/magazine/what-has-been-voted-frances-favourite-regional-dish/170151"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kig-ha-farz",
+   "name_english": "Kig ha farz",
+   "name_local": "Kig ha farz",
+   "name_local_script": "Kig ha farz",
+   "category": "boiled dinner",
+   "occasion": "Sunday",
+   "story": "Boiled pork and vegetables with buckwheat pudding.",
+   "origin_claimed_by": [
+    "people:bretons"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.france.fr/en/article/breton-cuisine/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kouign-amann",
+   "name_english": "Kouign-amann",
+   "name_local": "Kouign-amann",
+   "name_local_script": "Kouign-amann",
+   "category": "pastry",
+   "occasion": "snack",
+   "story": "Layered butter-and-sugar cake from Douarnenez.",
+   "origin_claimed_by": [
+    "people:bretons"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.france.fr/en/article/breton-cuisine/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:galette-bretonne",
+   "people_id": "people:bretons",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kig-ha-farz",
+   "people_id": "people:bretons",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kouign-amann",
+   "people_id": "people:bretons",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

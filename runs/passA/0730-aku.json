@@ -1,0 +1,30 @@
+{
+ "peoples": [
+  {
+   "id": "people:aku",
+   "name_english": "Aku",
+   "name_own_language": "Aku",
+   "also_known_as": [
+    "Gambian Creoles"
+   ],
+   "language": "Krio, English",
+   "religion_main": "Christianity",
+   "history_short": "Creole community of Banjul, related to Sierra Leone Krio.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gambian_Creole_people",
+    "https://en.wikipedia.org/wiki/Gambian_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:krio"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

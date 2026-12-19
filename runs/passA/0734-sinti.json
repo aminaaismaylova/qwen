@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:sinti",
+   "name_english": "Sinti",
+   "name_own_language": "Sinti",
+   "also_known_as": [],
+   "language": "Sintitikes, German",
+   "religion_main": "Christianity",
+   "history_short": "Romani group long settled in German-speaking lands.",
+   "food_philosophy": "Cooking shaped by German influence.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.pastemagazine.com/food/i-am-the-first-generation/"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:roma"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

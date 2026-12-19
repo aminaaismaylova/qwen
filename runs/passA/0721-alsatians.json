@@ -1,0 +1,102 @@
+{
+ "peoples": [
+  {
+   "id": "people:alsatians",
+   "name_english": "Alsatians",
+   "name_own_language": "Elsässer",
+   "also_known_as": [],
+   "language": "Alsatian (Alemannic), French",
+   "religion_main": "Catholicism, Lutheranism",
+   "history_short": "Alemannic-speaking people of Alsace.",
+   "food_philosophy": "Germanic-style cooking with pork in many forms, sauerkraut, Riesling.",
+   "meal_customs": "",
+   "festival_foods": [
+    "bredele at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://france.fr/en/article/alsatian-cuisine",
+    "https://en.wikipedia.org/wiki/Alsatian_cuisine",
+    "https://en.wikipedia.org/wiki/Choucroute_garnie"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:choucroute-garnie",
+   "name_english": "Choucroute garnie",
+   "name_local": "Sürkrüt",
+   "name_local_script": "Choucroute garnie",
+   "category": "sauerkraut dish",
+   "occasion": "winter",
+   "story": "Sauerkraut with sausages, salted meats and potatoes.",
+   "origin_claimed_by": [
+    "people:alsatians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Choucroute_garnie"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:flammekueche",
+   "name_english": "Flammekueche",
+   "name_local": "Flammekueche",
+   "name_local_script": "Flammekueche",
+   "category": "flatbread",
+   "occasion": "evening",
+   "story": "Thin dough with cream, onions and lardons.",
+   "origin_claimed_by": [
+    "people:alsatians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://france.fr/en/article/alsatian-cuisine",
+    "https://en.wikipedia.org/wiki/Alsatian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:baeckeoffe",
+   "name_english": "Baeckeoffe",
+   "name_local": "Baeckeoffe",
+   "name_local_script": "Baeckeoffe",
+   "category": "casserole",
+   "occasion": "Monday",
+   "story": "Meats and potatoes marinated in white wine, baked in a sealed pot.",
+   "origin_claimed_by": [
+    "people:alsatians"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alsatian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:choucroute-garnie",
+   "people_id": "people:alsatians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:flammekueche",
+   "people_id": "people:alsatians",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:baeckeoffe",
+   "people_id": "people:alsatians",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

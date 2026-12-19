@@ -1,0 +1,57 @@
+{
+ "peoples": [
+  {
+   "id": "people:maohi",
+   "name_english": "Mā'ohi (Tahitians)",
+   "name_own_language": "Mā'ohi",
+   "also_known_as": [
+    "Tahitians"
+   ],
+   "language": "Tahitian, French",
+   "religion_main": "Christianity",
+   "history_short": "Polynesian people of French Polynesia.",
+   "food_philosophy": "Raw fish with coconut milk; earth oven (ahimaa) for pig.",
+   "meal_customs": "",
+   "festival_foods": [
+    "tama'ara'a feast"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://us.france.fr/en/tahiti-french-polynesia/article/overseas-specialties",
+    "https://www.whats4eats.com/?p=1894"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:poisson-cru",
+   "name_english": "Poisson cru (e'ia ota)",
+   "name_local": "Ia ota",
+   "name_local_script": "Ia ota",
+   "category": "raw fish",
+   "occasion": "daily",
+   "story": "Raw tuna with lime and coconut milk.",
+   "origin_claimed_by": [
+    "people:maohi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://us.france.fr/en/tahiti-french-polynesia/article/overseas-specialties",
+    "https://www.whats4eats.com/?p=1894"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:poisson-cru",
+   "people_id": "people:maohi",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

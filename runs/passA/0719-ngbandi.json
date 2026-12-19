@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:ngbandi",
+   "name_english": "Ngbandi",
+   "name_own_language": "Ngbandi",
+   "also_known_as": [],
+   "language": "Ngbandi, Lingala, French",
+   "religion_main": "Christianity",
+   "history_short": "Ubangian people of the upper Ubangi river (north DR Congo, CAR).",
+   "food_philosophy": "Farmers of maize and cassava.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ngbandi_people",
+    "https://minorityrights.org/communities/ngbandi/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

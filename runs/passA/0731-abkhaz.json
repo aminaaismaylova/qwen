@@ -1,0 +1,80 @@
+{
+ "peoples": [
+  {
+   "id": "people:abkhaz",
+   "name_english": "Abkhaz",
+   "name_own_language": "Apsua",
+   "also_known_as": [
+    "Abkhazians"
+   ],
+   "language": "Abkhaz, Russian",
+   "religion_main": "Christianity, Islam, Abkhaz traditional religion",
+   "history_short": "North-west Caucasian people of Abkhazia (disputed status).",
+   "food_philosophy": "Cornmeal porridge with cheese; salt-based adjika with meat, beans and dairy; fresh herbs at every meal.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://abkhazworld.com/aw/abkhazians/culture/654-abkhazian-cuisine",
+    "https://jam-news.net/secrets-from-sukhum/",
+    "https://www.themoscowtimes.com/2021/11/27/spice-things-up-with-adjika-a75684"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:abysta",
+   "name_english": "Abysta",
+   "name_local": "Abysta",
+   "name_local_script": "Абыста",
+   "category": "porridge",
+   "occasion": "daily",
+   "story": "Thick unsalted cornmeal porridge with cheese pressed inside.",
+   "origin_claimed_by": [
+    "people:abkhaz"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://abkhazworld.com/aw/abkhazians/culture/654-abkhazian-cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:adjika",
+   "name_english": "Adjika",
+   "name_local": "Adzhyka",
+   "name_local_script": "Аџьыка",
+   "category": "condiment",
+   "occasion": "daily",
+   "story": "Salt paste with chillies and herbs, no tomato in the Abkhaz form.",
+   "origin_claimed_by": [
+    "people:abkhaz",
+    "people:georgians-megrelian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://jam-news.net/secrets-from-sukhum/",
+    "https://www.themoscowtimes.com/2021/11/27/spice-things-up-with-adjika-a75684"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:abysta",
+   "people_id": "people:abkhaz",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:adjika",
+   "people_id": "people:abkhaz",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

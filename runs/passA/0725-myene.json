@@ -1,0 +1,37 @@
+{
+ "peoples": [
+  {
+   "id": "people:myene",
+   "name_english": "Myene",
+   "name_own_language": "Myene",
+   "also_known_as": [
+    "Mpongwe",
+    "Orungu",
+    "Nkomi"
+   ],
+   "language": "Myene, French",
+   "religion_main": "Christianity",
+   "history_short": "Coastal Bantu people of Estuaire and Ogooué-Maritime.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Myene_people"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:nyembwe-chicken",
+   "people_id": "people:myene",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

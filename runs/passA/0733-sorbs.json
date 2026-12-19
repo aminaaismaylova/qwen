@@ -1,0 +1,31 @@
+{
+ "peoples": [
+  {
+   "id": "people:sorbs",
+   "name_english": "Sorbs",
+   "name_own_language": "Serbja",
+   "also_known_as": [
+    "Wends"
+   ],
+   "language": "Upper and Lower Sorbian, German",
+   "religion_main": "Catholicism, Lutheranism",
+   "history_short": "Slavic people of Lusatia, eastern Germany.",
+   "food_philosophy": "Easter is the main feast; decorated eggs.",
+   "meal_customs": "",
+   "festival_foods": [
+    "Easter eggs"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.domowina.de/en/lusatian-sorbs/intangible-cultural-heritage/",
+    "https://www.dailyexcelsior.com/?p=1964624"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

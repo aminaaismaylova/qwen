@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:punu",
+   "name_english": "Punu",
+   "name_own_language": "Bapunu",
+   "also_known_as": [],
+   "language": "Yipunu, French",
+   "religion_main": "Christianity",
+   "history_short": "People of southern Gabon and Congo, known for white-faced masks.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Gabon",
+    "https://joshuaproject.net/index.php/countries/GB?page=2"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:adangbe",
+   "name_english": "Adangbe",
+   "name_own_language": "Dangme",
+   "also_known_as": [
+    "Krobo",
+    "Ada"
+   ],
+   "language": "Dangme, English",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Dangme-speaking peoples of south-east Ghana (Krobo, Ada, Shai).",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Homowo"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

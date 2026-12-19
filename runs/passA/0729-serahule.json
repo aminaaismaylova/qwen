@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:serahule",
+   "name_english": "Serahule",
+   "name_own_language": "Serahuli",
+   "also_known_as": [
+    "Soninke (Gambia)"
+   ],
+   "language": "Soninke, English",
+   "religion_main": "Sunni Islam",
+   "history_short": "Soninke of eastern Gambia (Basse, Upper River).",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Soninke_people"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:soninke"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

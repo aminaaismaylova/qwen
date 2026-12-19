@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:nzebi",
+   "name_english": "Nzebi",
+   "name_own_language": "Banzebi",
+   "also_known_as": [
+    "Njabi"
+   ],
+   "language": "Inzebi, French",
+   "religion_main": "Christianity",
+   "history_short": "People of south-central Gabon and Congo.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Gabon",
+    "https://joshuaproject.net/index.php/countries/GB?page=2"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

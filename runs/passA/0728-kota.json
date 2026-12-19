@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:kota",
+   "name_english": "Kota",
+   "name_own_language": "Bakota",
+   "also_known_as": [],
+   "language": "Ikota, French",
+   "religion_main": "Catholicism",
+   "history_short": "Bantu people of north-east Gabon (Makokou) and Congo.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kota_people_(Gabon)"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}
