@@ -1,0 +1,118 @@
+{
+ "peoples": [
+  {
+   "id": "people:beti-pahuin",
+   "name_english": "Beti-Pahuin",
+   "name_own_language": "Beti",
+   "also_known_as": [
+    "Ewondo",
+    "Eton",
+    "Bulu",
+    "Fang (related)",
+    "Pahouin"
+   ],
+   "language": "Beti languages (Ewondo, Eton, Bulu), French",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Forest peoples of Cameroon's Centre and South regions (Ewondo, Eton, Bulu and others), related to the Fang of Gabon and Equatorial Guinea.",
+   "food_philosophy": "Forest leaves, peanuts, palm nuts and cassava, cooked in leaf packets.",
+   "meal_customs": "Leaf-wrapped dishes are cooked in big batches and shared with the extended family.",
+   "festival_foods": [
+    "okok",
+    "nnam owondo at family gatherings"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://wipo.int/ip-development/en/docs/scoping-study-cameroon.pdf",
+    "https://fr.vikidia.org/wiki/Okok",
+    "https://www.afrik.com/cameroun-gastronomie-le-nnam-owondo-le-totem-des-beti",
+    "https://www.chefspencil.com/most-popular-foods-in-cameroon/",
+    "https://mythologicalafricans.substack.com/p/food-culture-in-cameroon-f07f4bb0bdf3"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:okok",
+   "name_english": "Okok",
+   "name_local": "Okok",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday, family gatherings",
+   "story": "Shredded Gnetum leaves cooked with ground peanuts and palm-nut juice, sometimes in leaf packets; the Eton version adds sugar.",
+   "origin_claimed_by": [
+    "people:beti-pahuin"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://fr.vikidia.org/wiki/Okok",
+    "https://wipo.int/ip-development/en/docs/scoping-study-cameroon.pdf"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sanga",
+   "name_english": "Sanga",
+   "name_local": "Sanga",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "harvest season",
+   "story": "Black nightshade leaves cooked with palm-nut juice and fresh corn.",
+   "origin_claimed_by": [
+    "people:beti-pahuin"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://wipo.int/ip-development/en/docs/scoping-study-cameroon.pdf",
+    "https://www.chefspencil.com/most-popular-foods-in-cameroon/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:nnam-owondo",
+   "name_english": "Nnam owondo",
+   "name_local": "Nnam owondo",
+   "name_local_script": "",
+   "category": "side",
+   "occasion": "family gatherings",
+   "story": "Crushed peanuts steamed in leaves, sometimes with fish or meat; called the 'totem of the Beti'.",
+   "origin_claimed_by": [
+    "people:beti-pahuin"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.afrik.com/cameroun-gastronomie-le-nnam-owondo-le-totem-des-beti"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:okok",
+   "people_id": "people:beti-pahuin",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:gnetum-leaves",
+   "people_id": "people:beti-pahuin",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sanga",
+   "people_id": "people:beti-pahuin",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:nnam-owondo",
+   "people_id": "people:beti-pahuin",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,109 @@
+{
+ "peoples": [
+  {
+   "id": "people:han-huizhou",
+   "name_english": "Huizhou people",
+   "name_own_language": "徽州人 Huīzhōu rén",
+   "also_known_as": [
+    "Huizhounese",
+    "Hui cuisine people"
+   ],
+   "language": "Hui Chinese, Mandarin",
+   "religion_main": "Folk religion, Confucian heritage",
+   "history_short": "Han Chinese of historic Huizhou (southern Anhui, around Huangshan), known for its merchants; Hui cuisine is one of the eight great cuisines.",
+   "food_philosophy": "Mountain cooking of wild herbs, bamboo shoots and game; stewing, smoking and steaming rather than stir-frying.",
+   "meal_customs": "",
+   "festival_foods": [
+    "stinky mandarin fish pickled for Spring Festival"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anhui_cuisine",
+    "https://www.travelchinaguide.com/anhui-cuisine.htm",
+    "https://sbs.com.au/food/article/anhui-where-stinky-fish-hairy-tofu-and-the-wild-herbs-are/f8icv2cj3",
+    "https://govt.chinadaily.com.cn/s/202103/22/WS60584ddf498e7a02c6f6a0d4/stinky-mandarin-fish.html"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:han"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:chou-gui-yu",
+   "name_english": "Stinky mandarin fish",
+   "name_local": "Chòu guìyú",
+   "name_local_script": "臭鳜鱼",
+   "category": "main",
+   "occasion": "Spring Festival",
+   "story": "Mandarin fish lightly fermented in brine, then braised.",
+   "origin_claimed_by": [
+    "people:han-huizhou"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://sbs.com.au/food/article/anhui-where-stinky-fish-hairy-tofu-and-the-wild-herbs-are/f8icv2cj3",
+    "https://govt.chinadaily.com.cn/s/202103/22/WS60584ddf498e7a02c6f6a0d4/stinky-mandarin-fish.html"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mao-doufu",
+   "name_english": "Hairy tofu",
+   "name_local": "Máo dòufu",
+   "name_local_script": "毛豆腐",
+   "category": "snack",
+   "occasion": "everyday",
+   "story": "Tofu fermented until covered in white mycelium, then pan-fried.",
+   "origin_claimed_by": [
+    "people:han-huizhou"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anhui_cuisine",
+    "https://www.travelchinaguide.com/anhui-cuisine.htm",
+    "https://sbs.com.au/food/article/anhui-where-stinky-fish-hairy-tofu-and-the-wild-herbs-are/f8icv2cj3"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:wenzheng-bamboo-shoots",
+   "name_english": "Stewed Wenzheng Mountain bamboo shoots",
+   "name_local": "Wènzhèngshān sǔn",
+   "name_local_script": "问政山笋",
+   "category": "main",
+   "occasion": "spring",
+   "story": "Local bamboo shoots stewed with ham.",
+   "origin_claimed_by": [
+    "people:han-huizhou"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.travelchinaguide.com/anhui-cuisine.htm"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:chou-gui-yu",
+   "people_id": "people:han-huizhou",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mao-doufu",
+   "people_id": "people:han-huizhou",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:wenzheng-bamboo-shoots",
+   "people_id": "people:han-huizhou",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

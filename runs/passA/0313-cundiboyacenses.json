@@ -1,0 +1,83 @@
+{
+ "peoples": [
+  {
+   "id": "people:cundiboyacenses",
+   "name_english": "Cundiboyacenses",
+   "name_own_language": "Cundiboyacenses",
+   "also_known_as": [
+    "Rolos (Bogotá)",
+    "Boyacenses"
+   ],
+   "language": "Spanish",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the Andean highlands of Cundinamarca and Boyacá, including Bogotá; the old Muisca homeland.",
+   "food_philosophy": "Cold-climate food of native potatoes, maize and herbs.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colombian_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-in-colombia",
+    "https://theculturetrip.com/south-america/colombia/articles/10-traditional-foods-you-have-to-try-in-colombia",
+    "https://www.eltiempo.com/cultura/gastronomia/comida-tipica-de-la-region-andina-746802"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:colombians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ajiaco",
+   "name_english": "Ajiaco santafereño",
+   "name_local": "Ajiaco",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "Sundays, family meals",
+   "story": "Chicken soup of three potatoes, corn and guasca herb, served with cream and capers.",
+   "origin_claimed_by": [
+    "people:cundiboyacenses"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colombian_cuisine",
+    "https://theculturetrip.com/south-america/colombia/articles/10-traditional-foods-you-have-to-try-in-colombia",
+    "https://www.eltiempo.com/cultura/gastronomia/comida-tipica-de-la-region-andina-746802"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:arepa-boyacense",
+   "name_english": "Boyacá arepa",
+   "name_local": "Arepa boyacense",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "snack",
+   "story": "Sweet maize arepa filled with cheese.",
+   "origin_claimed_by": [
+    "people:cundiboyacenses"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colombian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ajiaco",
+   "people_id": "people:cundiboyacenses",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:arepa-boyacense",
+   "people_id": "people:cundiboyacenses",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

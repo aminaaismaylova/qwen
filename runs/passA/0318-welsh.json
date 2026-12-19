@@ -1,0 +1,185 @@
+{
+ "peoples": [
+  {
+   "id": "people:welsh",
+   "name_english": "Welsh",
+   "name_own_language": "Cymry",
+   "also_known_as": [
+    "Welsh people"
+   ],
+   "language": "Welsh (Cymraeg), English",
+   "religion_main": "Christianity (Nonconformist heritage), non-religious",
+   "history_short": "Celtic people of Wales; Welsh is spoken by about a sixth of the population.",
+   "food_philosophy": "Simple filling food of farm and coast: lamb, leeks, cheese, oats and seaweed.",
+   "meal_customs": "Tea with bara brith and Welsh cakes.",
+   "festival_foods": [
+    "cawl on St David's Day"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Welsh_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Welsh_dishes",
+    "https://wales.com/visit/food-drink/essential-welsh-eats",
+    "https://www.visitwales.com/things-do/food-and-drink/welsh-food-and-recipes"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cawl",
+   "name_english": "Cawl",
+   "name_local": "Cawl",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "winter, St David's Day",
+   "story": "Lamb or bacon stew with leeks, swede and potatoes, often called the national dish.",
+   "origin_claimed_by": [
+    "people:welsh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Welsh_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Welsh_dishes",
+    "https://wales.com/visit/food-drink/essential-welsh-eats",
+    "https://www.visitwales.com/things-do/food-and-drink/welsh-food-and-recipes"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:bara-brith",
+   "name_english": "Bara brith",
+   "name_local": "Bara brith",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "teatime",
+   "story": "'Speckled bread': fruit loaf with dried fruit soaked in tea.",
+   "origin_claimed_by": [
+    "people:welsh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Welsh_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Welsh_dishes",
+    "https://wales.com/visit/food-drink/essential-welsh-eats"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:welsh-rarebit",
+   "name_english": "Welsh rarebit",
+   "name_local": "Caws pobi",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "everyday",
+   "story": "Toast topped with a seasoned cheese sauce and grilled.",
+   "origin_claimed_by": [
+    "people:welsh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Welsh_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Welsh_dishes",
+    "https://wales.com/visit/food-drink/essential-welsh-eats"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:laverbread",
+   "name_english": "Laverbread",
+   "name_local": "Bara lawr",
+   "name_local_script": "",
+   "category": "side",
+   "occasion": "breakfast",
+   "story": "Laver seaweed cooked for hours to a purée, eaten with cockles and bacon.",
+   "origin_claimed_by": [
+    "people:welsh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Welsh_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Welsh_dishes",
+    "https://wales.com/visit/food-drink/essential-welsh-eats"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:welsh-cakes",
+   "name_english": "Welsh cakes",
+   "name_local": "Picau ar y maen",
+   "name_local_script": "",
+   "category": "sweet",
+   "occasion": "teatime",
+   "story": "Small currant cakes cooked on a bakestone.",
+   "origin_claimed_by": [
+    "people:welsh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Welsh_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Welsh_dishes",
+    "https://wales.com/visit/food-drink/essential-welsh-eats"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:glamorgan-sausage",
+   "name_english": "Glamorgan sausage",
+   "name_local": "Selsig Morgannwg",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Meatless sausage of cheese, leek and breadcrumbs.",
+   "origin_claimed_by": [
+    "people:welsh"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Welsh_cuisine",
+    "https://en.wikipedia.org/wiki/List_of_Welsh_dishes"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cawl",
+   "people_id": "people:welsh",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:bara-brith",
+   "people_id": "people:welsh",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:welsh-rarebit",
+   "people_id": "people:welsh",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:laverbread",
+   "people_id": "people:welsh",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:welsh-cakes",
+   "people_id": "people:welsh",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:glamorgan-sausage",
+   "people_id": "people:welsh",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

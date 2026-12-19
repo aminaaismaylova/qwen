@@ -1,0 +1,130 @@
+{
+ "peoples": [
+  {
+   "id": "people:han-hunanese",
+   "name_english": "Hunanese",
+   "name_own_language": "湖南人 Húnán rén",
+   "also_known_as": [
+    "Xiang people"
+   ],
+   "language": "Xiang Chinese, Southwestern Mandarin",
+   "religion_main": "Folk religion, Buddhism, Taoism",
+   "history_short": "Han Chinese of Hunan province; Xiang cuisine is one of the eight great cuisines.",
+   "food_philosophy": "Hot and sour (xiang la) rather than numbing: fresh and pickled chilli, smoked and cured meats.",
+   "meal_customs": "Jars of chopped chilli are on almost every table.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hunan_cuisine",
+    "https://www.travelchinaguide.com/hunan-food.htm",
+    "https://www.npr.org/2007/02/28/7623888/chairman-maos-red-braised-pork",
+    "https://govt.chinadaily.com.cn/a/201707/20/WS5b77ea85498e855160e88f0a.html"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:han"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:duo-jiao-yu-tou",
+   "name_english": "Steamed fish head with chopped chilli",
+   "name_local": "Duòjiāo yútóu",
+   "name_local_script": "剁椒鱼头",
+   "category": "main",
+   "occasion": "banquets, everyday",
+   "story": "Bighead carp head steamed under salted chopped chilli.",
+   "origin_claimed_by": [
+    "people:han-hunanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hunan_cuisine",
+    "https://www.travelchinaguide.com/hunan-food.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:mao-hong-shao-rou",
+   "name_english": "Chairman Mao's red-braised pork",
+   "name_local": "Máoshì hóngshāoròu",
+   "name_local_script": "毛氏红烧肉",
+   "category": "main",
+   "occasion": "family meals",
+   "story": "Pork belly braised with sugar and spices, linked to Mao Zedong; Hunan set an official standard in 2010s.",
+   "origin_claimed_by": [
+    "people:han-hunanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.travelchinaguide.com/hunan-food.htm",
+    "https://www.npr.org/2007/02/28/7623888/chairman-maos-red-braised-pork"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:la-wei-he-zheng",
+   "name_english": "Steamed cured meats",
+   "name_local": "Làwèi hézhēng",
+   "name_local_script": "腊味合蒸",
+   "category": "main",
+   "occasion": "winter, New Year",
+   "story": "Smoked and cured pork, chicken and fish steamed together.",
+   "origin_claimed_by": [
+    "people:han-hunanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hunan_cuisine",
+    "https://www.travelchinaguide.com/hunan-food.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:duo-jiao",
+   "name_english": "Chopped salted chilli",
+   "name_local": "Duòjiāo",
+   "name_local_script": "剁椒",
+   "category": "condiment",
+   "occasion": "daily",
+   "story": "Fermented chopped red chilli, the base of many Hunan dishes.",
+   "origin_claimed_by": [
+    "people:han-hunanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hunan_cuisine",
+    "https://govt.chinadaily.com.cn/a/201707/20/WS5b77ea85498e855160e88f0a.html"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:duo-jiao-yu-tou",
+   "people_id": "people:han-hunanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:mao-hong-shao-rou",
+   "people_id": "people:han-hunanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:la-wei-he-zheng",
+   "people_id": "people:han-hunanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:duo-jiao",
+   "people_id": "people:han-hunanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

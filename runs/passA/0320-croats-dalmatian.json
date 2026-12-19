@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:croats-dalmatian",
+   "name_english": "Dalmatians",
+   "name_own_language": "Dalmatinci",
+   "also_known_as": [
+    "Dalmatian Croats"
+   ],
+   "language": "Croatian (Chakavian and Shtokavian dialects)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Croats of the Dalmatian coast and islands (Split, Zadar, Šibenik, Dubrovnik).",
+   "food_philosophy": "Mediterranean: olive oil, fish, wild greens, wine and slow-cooking under the peka.",
+   "meal_customs": "Peka must be ordered ahead because it cooks for hours under embers.",
+   "festival_foods": [
+    "pašticada at weddings and feast days"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Croatian_cuisine",
+    "https://www.inyourpocket.com/croatia/split/articles/dalmatian-cuisine-top-local-dishes-to-try-in-split",
+    "https://www.greatbritishchefs.com/features/croatia-food-guide",
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:croats"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:soparnik",
+   "name_english": "Soparnik",
+   "name_local": "Soparnik",
+   "name_local_script": "",
+   "category": "pie",
+   "occasion": "Lent, feast days",
+   "story": "Thin pie of Swiss chard, onion and garlic from Poljica, with EU protected status.",
+   "origin_claimed_by": [
+    "people:croats-dalmatian"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.inyourpocket.com/croatia/split/articles/dalmatian-cuisine-top-local-dishes-to-try-in-split",
+    "https://www.greatbritishchefs.com/features/croatia-food-guide",
+    "https://guide.michelin.com/en/article/features/a-taste-of-tradition-exploring-croatia-s-regional-dishes"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pasticada",
+   "people_id": "people:croats-dalmatian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:peka",
+   "people_id": "people:croats-dalmatian",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:brudet",
+   "people_id": "people:croats-dalmatian",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:soparnik",
+   "people_id": "people:croats-dalmatian",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

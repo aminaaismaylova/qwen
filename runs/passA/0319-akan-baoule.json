@@ -1,0 +1,107 @@
+{
+ "peoples": [
+  {
+   "id": "people:akan-baoule",
+   "name_english": "Baoulé",
+   "name_own_language": "Baoulé",
+   "also_known_as": [
+    "Baule"
+   ],
+   "language": "Baoulé (Akan), French",
+   "religion_main": "Christianity, traditional religion, Islam",
+   "history_short": "Akan people of central Côte d'Ivoire (Bouaké, Yamoussoukro); by tradition they migrated from Ghana under Queen Abla Pokou.",
+   "food_philosophy": "Yam country: pounded yam or plantain foutou with palm-nut and other sauces.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ivorian_cuisine",
+    "https://www.chefspencil.com/top-24-foods-from-ivory-coast/",
+    "https://www.afrik.com/cote-d-ivoire-le-foutou-specialite-tres-appreciee",
+    "https://www.untourism.int/fr/africa/african-gastronomy/cote-d-ivoire"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:akan"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:kedjenou",
+   "name_english": "Kedjenou",
+   "name_local": "Kédjénou",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "everyday, guests",
+   "story": "Chicken and vegetables cooked in a sealed pot that is shaken instead of stirred; the name is Baoulé.",
+   "origin_claimed_by": [
+    "people:akan-baoule"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ivorian_cuisine",
+    "https://www.chefspencil.com/top-24-foods-from-ivory-coast/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:foutou",
+   "name_english": "Foutou",
+   "name_local": "Foutou",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Pounded yam, plantain or cassava, eaten with sauces.",
+   "origin_claimed_by": [
+    "people:akan-baoule",
+    "country:CI"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ivorian_cuisine",
+    "https://www.afrik.com/cote-d-ivoire-le-foutou-specialite-tres-appreciee"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sauce-graine",
+   "name_english": "Palm-nut sauce",
+   "name_local": "Sauce graine",
+   "name_local_script": "",
+   "category": "sauce",
+   "occasion": "everyday",
+   "story": "Palm-nut pulp sauce with meat or fish, the usual partner of foutou.",
+   "origin_claimed_by": [
+    "country:CI"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.chefspencil.com/top-24-foods-from-ivory-coast/",
+    "https://www.afrik.com/cote-d-ivoire-le-foutou-specialite-tres-appreciee"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:kedjenou",
+   "people_id": "people:akan-baoule",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:foutou",
+   "people_id": "people:akan-baoule",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sauce-graine",
+   "people_id": "people:akan-baoule",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

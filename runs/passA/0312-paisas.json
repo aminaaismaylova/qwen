@@ -1,0 +1,81 @@
+{
+ "peoples": [
+  {
+   "id": "people:paisas",
+   "name_english": "Paisas",
+   "name_own_language": "Paisas",
+   "also_known_as": [
+    "Antioqueños"
+   ],
+   "language": "Spanish (Paisa dialect)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the Paisa region (Antioquia, Caldas, Risaralda, Quindío), shaped by the 19th-century Antioqueño colonisation.",
+   "food_philosophy": "Filling farm food: beans, pork, maize arepas.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colombian_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-in-colombia",
+    "https://theculturetrip.com/south-america/colombia/articles/10-traditional-foods-you-have-to-try-in-colombia"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:colombians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:bandeja-paisa",
+   "name_english": "Bandeja paisa",
+   "name_local": "Bandeja paisa",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday (lunch)",
+   "story": "Platter of beans, rice, ground meat, chicharrón, chorizo, fried egg, plantain, arepa and avocado.",
+   "origin_claimed_by": [
+    "people:paisas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colombian_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-in-colombia",
+    "https://theculturetrip.com/south-america/colombia/articles/10-traditional-foods-you-have-to-try-in-colombia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:arepa-antioquena",
+   "name_english": "Antioquian arepa",
+   "name_local": "Arepa paisa",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Thin plain white-maize arepa eaten with every meal.",
+   "origin_claimed_by": [
+    "people:paisas"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colombian_cuisine"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:bandeja-paisa",
+   "people_id": "people:paisas",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:arepa-antioquena",
+   "people_id": "people:paisas",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

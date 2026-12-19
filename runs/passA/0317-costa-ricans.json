@@ -1,0 +1,160 @@
+{
+ "peoples": [
+  {
+   "id": "people:costa-ricans",
+   "name_english": "Costa Ricans",
+   "name_own_language": "Ticos",
+   "also_known_as": [
+    "Costarricenses"
+   ],
+   "language": "Spanish",
+   "religion_main": "Christianity (Catholic, Evangelical)",
+   "history_short": "Majority mestizo and European-descended people of Costa Rica's Central Valley and provinces.",
+   "food_philosophy": "Rice and beans every day, with Lizano sauce, fresh fruit and coffee.",
+   "meal_customs": "Families gather in December to make tamales together.",
+   "festival_foods": [
+    "tamales at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-costa-rica",
+    "https://www.civitatis.com/blog/en/costa-rica-food/",
+    "https://www.frommers.com/destinations/costa-rica/in-depth/food--drink"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:gallo-pinto",
+   "name_english": "Gallo pinto",
+   "name_local": "Gallo pinto",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "breakfast",
+   "story": "Fried rice and beans with onion, peppers and Lizano sauce; disputed with Nicaragua.",
+   "origin_claimed_by": [
+    "people:costa-ricans",
+    "country:NI"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-costa-rica",
+    "https://www.civitatis.com/blog/en/costa-rica-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:casado",
+   "name_english": "Casado",
+   "name_local": "Casado",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "lunch",
+   "story": "Plate of rice, beans, salad, plantain and a meat or fish.",
+   "origin_claimed_by": [
+    "people:costa-ricans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-costa-rica",
+    "https://www.civitatis.com/blog/en/costa-rica-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:olla-de-carne",
+   "name_english": "Olla de carne",
+   "name_local": "Olla de carne",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "weekends",
+   "story": "Beef stew with yuca, corn, plantain, taro and other root vegetables.",
+   "origin_claimed_by": [
+    "people:costa-ricans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-costa-rica",
+    "https://www.civitatis.com/blog/en/costa-rica-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chifrijo",
+   "name_english": "Chifrijo",
+   "name_local": "Chifrijo",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "bar food",
+   "story": "Bowl of rice, beans, fried pork, pico de gallo and tortilla chips.",
+   "origin_claimed_by": [
+    "people:costa-ricans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-costa-rica",
+    "https://www.civitatis.com/blog/en/costa-rica-food/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tamal-costarricense",
+   "name_english": "Costa Rican tamal",
+   "name_local": "Tamal",
+   "name_local_script": "",
+   "category": "wrapped",
+   "occasion": "Christmas",
+   "story": "Maize dough with pork, rice and vegetables wrapped in banana leaf and boiled.",
+   "origin_claimed_by": [
+    "people:costa-ricans"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-costa-rica",
+    "https://www.civitatis.com/blog/en/costa-rica-food/",
+    "https://www.frommers.com/destinations/costa-rica/in-depth/food--drink"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:gallo-pinto",
+   "people_id": "people:costa-ricans",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:casado",
+   "people_id": "people:costa-ricans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:olla-de-carne",
+   "people_id": "people:costa-ricans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chifrijo",
+   "people_id": "people:costa-ricans",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tamal-costarricense",
+   "people_id": "people:costa-ricans",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

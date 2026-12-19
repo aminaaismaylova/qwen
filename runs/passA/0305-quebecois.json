@@ -1,0 +1,187 @@
+{
+ "peoples": [
+  {
+   "id": "people:quebecois",
+   "name_english": "Québécois",
+   "name_own_language": "Québécois",
+   "also_known_as": [
+    "French Canadians of Quebec",
+    "Canadiens français"
+   ],
+   "language": "French (Quebec French)",
+   "religion_main": "Christianity (Catholic heritage)",
+   "history_short": "Francophone majority of Quebec, descended mainly from 17th–18th-century settlers of New France.",
+   "food_philosophy": "Hearty winter food from farm and forest; maple season and the sugar shack are a spring ritual.",
+   "meal_customs": "Large family meals at the Christmas and New Year réveillon; spring outings to the cabane à sucre.",
+   "festival_foods": [
+    "tourtière at the réveillon",
+    "maple taffy on snow at the sugar shack",
+    "pea soup"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quebec_cuisine",
+    "https://www.thecanadianencyclopedia.ca/en/article/comfort-foods-from-canada",
+    "https://www.quebec-cite.com/fr/ou-manger-restaurants/cuisine-traditionnelle/",
+    "https://www.buzzfeed.com/gabisandler/best-french-canadian-food"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:poutine",
+   "name_english": "Poutine",
+   "name_local": "Poutine",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "everyday",
+   "story": "Fries with fresh cheese curds and gravy, first served in rural Quebec in the late 1950s.",
+   "origin_claimed_by": [
+    "people:quebecois"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quebec_cuisine",
+    "https://www.thecanadianencyclopedia.ca/en/article/comfort-foods-from-canada"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tourtiere",
+   "name_english": "Tourtière",
+   "name_local": "Tourtière",
+   "name_local_script": "",
+   "category": "pie",
+   "occasion": "Christmas réveillon",
+   "story": "Spiced meat pie; the Lac-Saint-Jean version is a deep pie of cubed meats and potatoes.",
+   "origin_claimed_by": [
+    "people:quebecois"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quebec_cuisine",
+    "https://www.quebec-cite.com/fr/ou-manger-restaurants/cuisine-traditionnelle/"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pouding-chomeur",
+   "name_english": "Pouding chômeur",
+   "name_local": "Pouding chômeur",
+   "name_local_script": "",
+   "category": "dessert",
+   "occasion": "everyday",
+   "story": "'Poor man's pudding': cake batter baked in brown-sugar or maple syrup, from the Depression era.",
+   "origin_claimed_by": [
+    "people:quebecois"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quebec_cuisine",
+    "https://www.buzzfeed.com/gabisandler/best-french-canadian-food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:tire-sur-la-neige",
+   "name_english": "Maple taffy on snow",
+   "name_local": "Tire sur la neige",
+   "name_local_script": "",
+   "category": "sweet",
+   "occasion": "sugar season (spring)",
+   "story": "Boiled maple syrup poured on snow and rolled onto a stick.",
+   "origin_claimed_by": [
+    "people:quebecois",
+    "people:anishinaabe"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quebec_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:soupe-aux-pois",
+   "name_english": "Pea soup",
+   "name_local": "Soupe aux pois",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "sugar shack, winter",
+   "story": "Yellow pea soup with salt pork.",
+   "origin_claimed_by": [
+    "people:quebecois"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quebec_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:pate-chinois",
+   "name_english": "Pâté chinois",
+   "name_local": "Pâté chinois",
+   "name_local_script": "",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Layered ground beef, corn and mashed potato.",
+   "origin_claimed_by": [
+    "people:quebecois"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quebec_cuisine",
+    "https://www.buzzfeed.com/gabisandler/best-french-canadian-food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:poutine",
+   "people_id": "people:quebecois",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tourtiere",
+   "people_id": "people:quebecois",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pouding-chomeur",
+   "people_id": "people:quebecois",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:tire-sur-la-neige",
+   "people_id": "people:quebecois",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:soupe-aux-pois",
+   "people_id": "people:quebecois",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pate-chinois",
+   "people_id": "people:quebecois",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:maple-sugar",
+   "people_id": "people:quebecois",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,48 @@
+{
+ "peoples": [
+  {
+   "id": "people:badiu",
+   "name_english": "Badiu",
+   "name_own_language": "Badiu",
+   "also_known_as": [
+    "Santiaguenses",
+    "Badius"
+   ],
+   "language": "Cape Verdean Creole (Santiago variety, Kriolu)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Creole people of Santiago island, Cape Verde, seen as the island community closest to its African roots (batuku, funaná, tabanka).",
+   "food_philosophy": "Corn is the heart of the table: cachupa stew and xerém porridge, with beans, fish and pork.",
+   "meal_customs": "Cachupa simmers for hours and is reheated (cachupa guisada) for breakfast the next day.",
+   "festival_foods": [
+    "xerém de festa at weddings and feasts"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine",
+    "https://en.wikipedia.org/wiki/Cachupa",
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/typical-cape-green-food/",
+    "https://en.wikipedia.org/wiki/Arts_and_culture_in_Santiago,_Cape_Verde"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:cape-verdeans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:cachupa",
+   "people_id": "people:badiu",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:xerem",
+   "people_id": "people:badiu",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

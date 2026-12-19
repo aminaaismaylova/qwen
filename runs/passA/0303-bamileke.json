@@ -1,0 +1,117 @@
+{
+ "peoples": [
+  {
+   "id": "people:bamileke",
+   "name_english": "Bamileke",
+   "name_own_language": "Bamiléké",
+   "also_known_as": [
+    "Grassfields peoples of the West Region"
+   ],
+   "language": "Grassfields Bantu languages (Ghomálá', Fe'fe', Medumba, Yemba and others), French",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "Grassfields peoples of Cameroon's West Region, organised in chiefdoms (fondoms); large communities in Douala and Yaoundé.",
+   "food_philosophy": "Taro, plantain and maize with palm oil sauces; food marks every rite of the chiefdom and the family.",
+   "meal_customs": "Dishes are eaten by hand from shared plates; guests bring food to funerals and to visits to a newborn.",
+   "festival_foods": [
+    "taro with yellow sauce at funerals, weddings and chief inductions",
+    "kondré",
+    "raffia (palm) wine",
+    "nkui at visits to new mothers"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://wipo.int/ip-development/en/docs/scoping-study-cameroon.pdf",
+    "https://www.camer.be/amp/71107/11:1/cameroun-la-recette-du-dimanche-le-taro-pile-et-sa-sauce-jaune-cameroon.html",
+    "https://fr.vikidia.org/wiki/Taro_%C3%A0_la_sauce_jaune",
+    "https://en.wikipedia.org/wiki/Cameroonian_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:taro-sauce-jaune",
+   "name_english": "Taro with yellow sauce",
+   "name_local": "Taro pilé, sauce jaune",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "funerals, weddings, Sundays",
+   "story": "Pounded taro shaped into balls, served with a yellow palm-oil and limestone (kanwa) sauce; the north-west version is achu.",
+   "origin_claimed_by": [
+    "people:bamileke",
+    "country:CM"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.camer.be/amp/71107/11:1/cameroun-la-recette-du-dimanche-le-taro-pile-et-sa-sauce-jaune-cameroon.html",
+    "https://fr.vikidia.org/wiki/Taro_%C3%A0_la_sauce_jaune",
+    "https://en.wikipedia.org/wiki/Cameroonian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kondre",
+   "name_english": "Kondré",
+   "name_local": "Kondré",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "ceremonies, chief inductions",
+   "story": "Plantains stewed with pork or goat and spices; the ceremonial dish of Bamileke feasts.",
+   "origin_claimed_by": [
+    "people:bamileke"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://wipo.int/ip-development/en/docs/scoping-study-cameroon.pdf",
+    "https://en.wikipedia.org/wiki/Cameroonian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:nkui",
+   "name_english": "Nkui",
+   "name_local": "Nkui",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "visits to newborns",
+   "story": "Thick slimy soup of tree bark and spices with corn fufu, offered to new mothers.",
+   "origin_claimed_by": [
+    "people:bamileke"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://wipo.int/ip-development/en/docs/scoping-study-cameroon.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:taro-sauce-jaune",
+   "people_id": "people:bamileke",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kondre",
+   "people_id": "people:bamileke",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:nkui",
+   "people_id": "people:bamileke",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:palm-wine",
+   "people_id": "people:bamileke",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,158 @@
+{
+ "peoples": [
+  {
+   "id": "people:han-wu",
+   "name_english": "Wu Chinese",
+   "name_own_language": "吴人 Wú rén",
+   "also_known_as": [
+    "Jiangnan people",
+    "Shanghainese",
+    "Suzhounese",
+    "Hangzhounese"
+   ],
+   "language": "Wu Chinese (Shanghainese, Suzhounese and others), Mandarin",
+   "religion_main": "Folk religion, Buddhism",
+   "history_short": "Han Chinese of the Lower Yangtze (southern Jiangsu, Zhejiang, Shanghai), speaking Wu varieties.",
+   "food_philosophy": "Jiangnan cooking: freshwater fish and crab, soy and sugar braises ('nong you chi jiang'), refined and gently sweet.",
+   "meal_customs": "",
+   "festival_foods": [
+    "hairy crab season in autumn"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shanghai_cuisine",
+    "https://theculturetrip.com/asia/china/articles/10-traditional-shanghainese-dishes-you-must-try",
+    "https://www.sbs.com.au/food/article/2018/12/18/11-legendary-dishes-out-shanghai",
+    "https://en.wikipedia.org/wiki/Chinese_regional_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:han"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:xiaolongbao",
+   "name_english": "Xiaolongbao",
+   "name_local": "Xiǎolóngbāo",
+   "name_local_script": "小笼包",
+   "category": "dumpling",
+   "occasion": "breakfast, snack",
+   "story": "Soup-filled steamed buns, the Shanghai style from Nanxiang.",
+   "origin_claimed_by": [
+    "people:han-wu"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shanghai_cuisine",
+    "https://theculturetrip.com/asia/china/articles/10-traditional-shanghainese-dishes-you-must-try",
+    "https://www.sbs.com.au/food/article/2018/12/18/11-legendary-dishes-out-shanghai"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hong-shao-rou",
+   "name_english": "Red-braised pork belly",
+   "name_local": "Hóngshāoròu",
+   "name_local_script": "红烧肉",
+   "category": "main",
+   "occasion": "home cooking",
+   "story": "Thick pork belly braised in soy, sugar and Shaoxing wine.",
+   "origin_claimed_by": [
+    "people:han-wu",
+    "people:han-hunanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shanghai_cuisine",
+    "https://theculturetrip.com/asia/china/articles/10-traditional-shanghainese-dishes-you-must-try"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:squirrel-mandarin-fish",
+   "name_english": "Squirrel-shaped mandarin fish",
+   "name_local": "Sōngshǔ guìyú",
+   "name_local_script": "松鼠鳜鱼",
+   "category": "main",
+   "occasion": "banquets",
+   "story": "Deboned scored mandarin fish fried and dressed in sweet-sour sauce (Suzhou).",
+   "origin_claimed_by": [
+    "people:han-wu"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.sbs.com.au/food/article/2018/12/18/11-legendary-dishes-out-shanghai"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dongpo-pork",
+   "name_english": "Dongpo pork",
+   "name_local": "Dōngpō ròu",
+   "name_local_script": "东坡肉",
+   "category": "main",
+   "occasion": "banquets",
+   "story": "Braised pork belly squares named after the Song poet Su Dongpo (Hangzhou).",
+   "origin_claimed_by": [
+    "people:han-wu"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.sbs.com.au/food/article/2018/12/18/11-legendary-dishes-out-shanghai"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:west-lake-vinegar-fish",
+   "name_english": "West Lake fish in vinegar",
+   "name_local": "Xīhú cùyú",
+   "name_local_script": "西湖醋鱼",
+   "category": "main",
+   "occasion": "banquets",
+   "story": "Poached grass carp in sweet vinegar sauce from Hangzhou, dating to the Southern Song.",
+   "origin_claimed_by": [
+    "people:han-wu"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.sbs.com.au/food/article/2018/12/18/11-legendary-dishes-out-shanghai"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:xiaolongbao",
+   "people_id": "people:han-wu",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hong-shao-rou",
+   "people_id": "people:han-wu",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:squirrel-mandarin-fish",
+   "people_id": "people:han-wu",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dongpo-pork",
+   "people_id": "people:han-wu",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:west-lake-vinegar-fish",
+   "people_id": "people:han-wu",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

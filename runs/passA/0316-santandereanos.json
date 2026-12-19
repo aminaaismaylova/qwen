@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:santandereanos",
+   "name_english": "Santandereanos",
+   "name_own_language": "Santandereanos",
+   "also_known_as": [],
+   "language": "Spanish",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of the Santander departments in north-east Colombia.",
+   "food_philosophy": "Hearty highland food: mute soup, goat dishes and roasted ants.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colombian_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-in-colombia",
+    "https://theculturetrip.com/south-america/colombia/articles/10-traditional-foods-you-have-to-try-in-colombia"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:colombians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mute-santandereano",
+   "name_english": "Mute santandereano",
+   "name_local": "Mute",
+   "name_local_script": "",
+   "category": "soup",
+   "occasion": "weekends",
+   "story": "Thick soup of hominy maize, tripe and vegetables.",
+   "origin_claimed_by": [
+    "people:santandereanos"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colombian_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:hormigas-culonas",
+   "name_english": "Roasted big-bottomed ants",
+   "name_local": "Hormigas culonas",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "spring harvest",
+   "story": "Queen leafcutter ants, roasted and salted.",
+   "origin_claimed_by": [
+    "people:santandereanos"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colombian_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-in-colombia",
+    "https://theculturetrip.com/south-america/colombia/articles/10-traditional-foods-you-have-to-try-in-colombia"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mute-santandereano",
+   "people_id": "people:santandereanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:hormigas-culonas",
+   "people_id": "people:santandereanos",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

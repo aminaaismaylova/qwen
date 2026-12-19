@@ -1,0 +1,159 @@
+{
+ "peoples": [
+  {
+   "id": "people:han-sichuanese",
+   "name_english": "Sichuanese",
+   "name_own_language": "四川人 Sìchuān rén",
+   "also_known_as": [
+    "Chuan people",
+    "Bashu people"
+   ],
+   "language": "Sichuanese Mandarin",
+   "religion_main": "Folk religion, Buddhism, Taoism",
+   "history_short": "Han Chinese of Sichuan and Chongqing; Chuan cuisine is among the 'Four Great Traditions'.",
+   "food_philosophy": "Mala (numbing-hot) flavour from Sichuan pepper and chilli, fermented broad-bean paste and many compound flavours.",
+   "meal_customs": "Shared hot pot is the social meal.",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sichuan_cuisine",
+    "https://www.travelchinaguide.com/sichuan-food.htm",
+    "https://www.chinahighlights.com/travelguide/chinese-food/chuan-cuisine.htm",
+    "https://www.tasteatlas.com/most-popular-dishes-in-sichuan"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:han"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mapo-tofu",
+   "name_english": "Mapo tofu",
+   "name_local": "Mápó dòufu",
+   "name_local_script": "麻婆豆腐",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Tofu in chilli bean paste with minced meat and Sichuan pepper.",
+   "origin_claimed_by": [
+    "people:han-sichuanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sichuan_cuisine",
+    "https://www.travelchinaguide.com/sichuan-food.htm",
+    "https://www.chinahighlights.com/travelguide/chinese-food/chuan-cuisine.htm",
+    "https://www.tasteatlas.com/most-popular-dishes-in-sichuan"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kung-pao-chicken",
+   "name_english": "Kung pao chicken",
+   "name_local": "Gōngbǎo jīdīng",
+   "name_local_script": "宫保鸡丁",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Diced chicken stir-fried with peanuts and dried chillies.",
+   "origin_claimed_by": [
+    "people:han-sichuanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sichuan_cuisine",
+    "https://www.travelchinaguide.com/sichuan-food.htm",
+    "https://www.tasteatlas.com/most-popular-dishes-in-sichuan"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:twice-cooked-pork",
+   "name_english": "Twice-cooked pork",
+   "name_local": "Huíguō ròu",
+   "name_local_script": "回锅肉",
+   "category": "main",
+   "occasion": "family meals, festivals",
+   "story": "Boiled pork belly sliced and stir-fried with bean paste and leeks or peppers.",
+   "origin_claimed_by": [
+    "people:han-sichuanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sichuan_cuisine",
+    "https://www.travelchinaguide.com/sichuan-food.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:sichuan-hot-pot",
+   "name_english": "Sichuan hot pot",
+   "name_local": "Sìchuān huǒguō",
+   "name_local_script": "四川火锅",
+   "category": "main",
+   "occasion": "social meals",
+   "story": "Shared pot of red chilli-oil broth for cooking meat and vegetables at the table.",
+   "origin_claimed_by": [
+    "people:han-sichuanese",
+    "country:CN"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sichuan_cuisine",
+    "https://www.travelchinaguide.com/sichuan-food.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fish-fragrant-pork",
+   "name_english": "Fish-fragrant shredded pork",
+   "name_local": "Yúxiāng ròusī",
+   "name_local_script": "鱼香肉丝",
+   "category": "main",
+   "occasion": "everyday",
+   "story": "Shredded pork in the 'fish-fragrant' sauce of pickled chilli, garlic, ginger and vinegar.",
+   "origin_claimed_by": [
+    "people:han-sichuanese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sichuan_cuisine",
+    "https://www.travelchinaguide.com/sichuan-food.htm"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mapo-tofu",
+   "people_id": "people:han-sichuanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kung-pao-chicken",
+   "people_id": "people:han-sichuanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:twice-cooked-pork",
+   "people_id": "people:han-sichuanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sichuan-hot-pot",
+   "people_id": "people:han-sichuanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fish-fragrant-pork",
+   "people_id": "people:han-sichuanese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

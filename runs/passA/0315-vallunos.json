@@ -1,0 +1,141 @@
+{
+ "peoples": [
+  {
+   "id": "people:vallunos",
+   "name_english": "Vallunos",
+   "name_own_language": "Vallecaucanos / Vallunos",
+   "also_known_as": [
+    "Caleños"
+   ],
+   "language": "Spanish",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "People of Valle del Cauca (Cali), with strong Afro-Colombian and Pacific influence.",
+   "food_philosophy": "Hen sancocho, cheese breads, and drinks of lulo, pineapple and maize.",
+   "meal_customs": "Sancocho de gallina is cooked for family gatherings.",
+   "festival_foods": [
+    "sancocho de gallina"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.elpais.com.co/turismo/cual-es-la-comida-tipica-del-valle-del-cauca-que-debe-probar-si-va-hasta-alli-1421.html",
+    "https://www.colombia.com/gastronomia/noticias/platos-tipicos-de-la-gastronomia-de-la-ciudad-de-cali-491887",
+    "https://www.rtvcnoticias.com/actualidad/cultura/comida-tipica-cali-cop16",
+    "https://en.wikipedia.org/wiki/Colombian_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:colombians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pandebono",
+   "name_english": "Pandebono",
+   "name_local": "Pandebono",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "breakfast, snack",
+   "story": "Cheese bread of corn and cassava starch.",
+   "origin_claimed_by": [
+    "people:vallunos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.elpais.com.co/turismo/cual-es-la-comida-tipica-del-valle-del-cauca-que-debe-probar-si-va-hasta-alli-1421.html",
+    "https://www.colombia.com/gastronomia/noticias/platos-tipicos-de-la-gastronomia-de-la-ciudad-de-cali-491887",
+    "https://www.rtvcnoticias.com/actualidad/cultura/comida-tipica-cali-cop16"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:champus",
+   "name_english": "Champús",
+   "name_local": "Champús",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "everyday, festivals",
+   "story": "Thick sour drink of maize, lulo, pineapple and spices.",
+   "origin_claimed_by": [
+    "people:vallunos",
+    "country:EC"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.elpais.com.co/turismo/cual-es-la-comida-tipica-del-valle-del-cauca-que-debe-probar-si-va-hasta-alli-1421.html",
+    "https://www.colombia.com/gastronomia/noticias/platos-tipicos-de-la-gastronomia-de-la-ciudad-de-cali-491887",
+    "https://www.rtvcnoticias.com/actualidad/cultura/comida-tipica-cali-cop16"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:aborrajados",
+   "name_english": "Aborrajados",
+   "name_local": "Aborrajados",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "everyday",
+   "story": "Ripe plantain filled with cheese and guava paste, battered and fried.",
+   "origin_claimed_by": [
+    "people:vallunos"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.elpais.com.co/turismo/cual-es-la-comida-tipica-del-valle-del-cauca-que-debe-probar-si-va-hasta-alli-1421.html",
+    "https://www.rtvcnoticias.com/actualidad/cultura/comida-tipica-cali-cop16"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:manjar-blanco",
+   "name_english": "Manjar blanco",
+   "name_local": "Manjar blanco",
+   "name_local_script": "",
+   "category": "dessert",
+   "occasion": "Christmas",
+   "story": "Milk, sugar and rice cooked to a thick sweet paste.",
+   "origin_claimed_by": [
+    "people:vallunos"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.colombia.com/gastronomia/noticias/platos-tipicos-de-la-gastronomia-de-la-ciudad-de-cali-491887",
+    "https://www.rtvcnoticias.com/actualidad/cultura/comida-tipica-cali-cop16"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sancocho",
+   "people_id": "people:vallunos",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:pandebono",
+   "people_id": "people:vallunos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:champus",
+   "people_id": "people:vallunos",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:aborrajados",
+   "people_id": "people:vallunos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:manjar-blanco",
+   "people_id": "people:vallunos",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

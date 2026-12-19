@@ -1,0 +1,130 @@
+{
+ "peoples": [
+  {
+   "id": "people:han-shandong",
+   "name_english": "Shandong Han",
+   "name_own_language": "山东人 Shāndōng rén",
+   "also_known_as": [
+    "Lu cuisine people"
+   ],
+   "language": "Mandarin (Jilu and Jiaoliao dialects)",
+   "religion_main": "Folk religion, Confucian heritage",
+   "history_short": "Han Chinese of Shandong province, home of Confucius; Lu cuisine shaped the imperial and Beijing kitchen.",
+   "food_philosophy": "Lu cuisine: salty-umami flavours, clear and milky stocks as seasoning, quick high-heat cooking and seafood on the coast.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shandong_cuisine",
+    "https://www.travelchinaguide.com/shandong-cuisine.htm",
+    "https://www.chinahighlights.com/travelguide/chinese-food/lu-cuisine.htm",
+    "https://en.wikipedia.org/wiki/Chinese_regional_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:han"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:sweet-sour-yellow-river-carp",
+   "name_english": "Sweet and sour Yellow River carp",
+   "name_local": "Tángcù Huánghé lǐyú",
+   "name_local_script": "糖醋黄河鲤鱼",
+   "category": "main",
+   "occasion": "banquets",
+   "story": "Scored whole carp fried crisp and covered in sweet-sour sauce.",
+   "origin_claimed_by": [
+    "people:han-shandong"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.travelchinaguide.com/shandong-cuisine.htm",
+    "https://www.chinahighlights.com/travelguide/chinese-food/lu-cuisine.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:dezhou-braised-chicken",
+   "name_english": "Dezhou braised chicken",
+   "name_local": "Dézhōu pájī",
+   "name_local_script": "德州扒鸡",
+   "category": "main",
+   "occasion": "everyday, travel food",
+   "story": "Whole spiced braised chicken from Dezhou.",
+   "origin_claimed_by": [
+    "people:han-shandong"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.travelchinaguide.com/shandong-cuisine.htm",
+    "https://www.chinahighlights.com/travelguide/chinese-food/lu-cuisine.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:scallion-sea-cucumber",
+   "name_english": "Braised sea cucumber with scallion",
+   "name_local": "Cōngshāo hǎishēn",
+   "name_local_script": "葱烧海参",
+   "category": "main",
+   "occasion": "banquets",
+   "story": "Sea cucumber braised with fried scallion oil.",
+   "origin_claimed_by": [
+    "people:han-shandong"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.travelchinaguide.com/shandong-cuisine.htm",
+    "https://www.chinahighlights.com/travelguide/chinese-food/lu-cuisine.htm"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:nine-turn-intestines",
+   "name_english": "Nine-turn intestines",
+   "name_local": "Jiǔzhuǎn dàcháng",
+   "name_local_script": "九转大肠",
+   "category": "main",
+   "occasion": "banquets",
+   "story": "Pork intestines braised in a sweet, sour, salty brown sauce.",
+   "origin_claimed_by": [
+    "people:han-shandong"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.travelchinaguide.com/shandong-cuisine.htm",
+    "https://www.chinahighlights.com/travelguide/chinese-food/lu-cuisine.htm"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:sweet-sour-yellow-river-carp",
+   "people_id": "people:han-shandong",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:dezhou-braised-chicken",
+   "people_id": "people:han-shandong",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:scallion-sea-cucumber",
+   "people_id": "people:han-shandong",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:nine-turn-intestines",
+   "people_id": "people:han-shandong",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

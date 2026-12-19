@@ -1,0 +1,64 @@
+{
+ "peoples": [
+  {
+   "id": "people:costenos",
+   "name_english": "Costeños",
+   "name_own_language": "Costeños",
+   "also_known_as": [
+    "Caribbean Colombians"
+   ],
+   "language": "Spanish (Caribbean dialect)",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Mixed-heritage people of Colombia's Caribbean coast (Barranquilla, Cartagena, Santa Marta and the savannahs).",
+   "food_philosophy": "Coconut, fish, plantain, yuca and fried maize snacks.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colombian_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-in-colombia",
+    "https://theculturetrip.com/south-america/colombia/articles/10-traditional-foods-you-have-to-try-in-colombia"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:colombians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:arepa-de-huevo",
+   "name_english": "Arepa de huevo",
+   "name_local": "Arepa de huevo",
+   "name_local_script": "",
+   "category": "snack",
+   "occasion": "street food",
+   "story": "Deep-fried maize arepa with an egg cooked inside.",
+   "origin_claimed_by": [
+    "people:costenos"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colombian_cuisine",
+    "https://www.lonelyplanet.com/articles/what-to-eat-in-colombia",
+    "https://theculturetrip.com/south-america/colombia/articles/10-traditional-foods-you-have-to-try-in-colombia"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:arepa-de-huevo",
+   "people_id": "people:costenos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:sancocho",
+   "people_id": "people:costenos",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

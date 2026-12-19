@@ -1,0 +1,35 @@
+{
+ "peoples": [
+  {
+   "id": "people:banda",
+   "name_english": "Banda",
+   "name_own_language": "Banda",
+   "also_known_as": [],
+   "language": "Banda languages, Sango",
+   "religion_main": "Christianity, traditional religion",
+   "history_short": "One of the largest peoples of the Central African Republic, living in the centre and east of the country.",
+   "food_philosophy": "Farmers of cassava, maize, peanuts, sweet potatoes and yams.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Banda_people",
+    "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+    "https://www.countryreports.org/country/CentralAfricanRepublic/recipes.htm"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:gozo",
+   "people_id": "people:banda",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

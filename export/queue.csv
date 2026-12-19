@@ -445,7 +445,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1038,PEOPLE,people:tutsi,minority people in Burundi,pending,2026-12-18T09:30:47+00:00,0,
 1039,PEOPLE,people:twa,indigenous people in Burundi,done,2026-12-18T09:30:47+00:00,0,
 1040,PEOPLE,people:cape-verdeans,majority people in Cabo Verde,done,2026-12-18T09:30:47+00:00,0,
-1041,PEOPLE,people:badiu,majority people in Cabo Verde,pending,2026-12-18T09:30:47+00:00,0,people:cape-verdeans
+1041,PEOPLE,people:badiu,majority people in Cabo Verde,done,2026-12-18T09:30:47+00:00,0,people:cape-verdeans
 1042,PEOPLE,people:cham,minority people in Cambodia,done,2026-12-18T09:30:47+00:00,0,
 1043,PEOPLE,people:han-teochew,minority people in Cambodia,done,2026-12-18T09:30:47+00:00,0,people:han
 1044,PEOPLE,people:kuy,indigenous people in Cambodia,pending,2026-12-18T09:30:47+00:00,0,
@@ -455,8 +455,8 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1048,PEOPLE,people:bunong,indigenous people in Cambodia,pending,2026-12-18T09:30:47+00:00,0,
 1049,PEOPLE,people:brao,indigenous people in Cambodia,pending,2026-12-18T09:30:47+00:00,0,
 1050,PEOPLE,people:kreung,indigenous people in Cambodia,pending,2026-12-18T09:30:47+00:00,0,
-1051,PEOPLE,people:bamileke,majority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0,
-1052,PEOPLE,people:beti-pahuin,majority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0,
+1051,PEOPLE,people:bamileke,majority people in Cameroon,done,2026-12-18T09:30:47+00:00,0,
+1052,PEOPLE,people:beti-pahuin,majority people in Cameroon,done,2026-12-18T09:30:47+00:00,0,
 1053,PEOPLE,people:duala,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0,
 1054,PEOPLE,people:bassa,minority people in Cameroon,done,2026-12-18T09:30:47+00:00,0,
 1055,PEOPLE,people:manyu,minority people in Cameroon,pending,2026-12-18T09:30:47+00:00,0,
@@ -474,7 +474,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1067,PEOPLE,people:kanuri,minority people in Cameroon,done,2026-12-18T09:30:47+00:00,0,
 1068,PEOPLE,people:hausa,minority people in Cameroon,done,2026-12-18T09:30:47+00:00,0,
 1069,PEOPLE,people:anglo-canadians,majority people in Canada,pending,2026-12-18T09:30:47+00:00,1,
-1070,PEOPLE,people:quebecois,majority people in Canada,pending,2026-12-18T09:30:47+00:00,0,
+1070,PEOPLE,people:quebecois,majority people in Canada,done,2026-12-18T09:30:47+00:00,0,
 1071,PEOPLE,people:acadians,minority people in Canada,pending,2026-12-18T09:30:47+00:00,0,
 1072,PEOPLE,people:newfoundlanders,minority people in Canada,pending,2026-12-18T09:30:47+00:00,0,
 1073,PEOPLE,people:metis,indigenous people in Canada,pending,2026-12-18T09:30:47+00:00,0,
@@ -490,7 +490,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1083,PEOPLE,people:jamaicans,diaspora people in Canada,done,2026-12-18T09:30:47+00:00,0,
 1084,PEOPLE,people:trinidadians,diaspora people in Canada,pending,2026-12-18T09:30:47+00:00,0,
 1085,PEOPLE,people:icelanders,diaspora people in Canada,done,2026-12-18T09:30:47+00:00,0,
-1086,PEOPLE,people:banda,majority people in Central African Republic,pending,2026-12-18T09:30:47+00:00,0,
+1086,PEOPLE,people:banda,majority people in Central African Republic,done,2026-12-18T09:30:47+00:00,0,
 1087,PEOPLE,people:mandja,minority people in Central African Republic,pending,2026-12-18T09:30:47+00:00,0,
 1088,PEOPLE,people:sara,minority people in Central African Republic,done,2026-12-18T09:30:47+00:00,0,
 1089,PEOPLE,people:mbum,minority people in Central African Republic,pending,2026-12-18T09:30:47+00:00,0,
@@ -518,11 +518,11 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1112,PEOPLE,people:atacameno,indigenous people in Chile,pending,2026-12-18T09:30:47+00:00,0,
 1113,PEOPLE,people:palestinians,diaspora people in Chile,done,2026-12-18T09:30:47+00:00,0,
 1114,PEOPLE,people:han-northern,majority people in China,pending,2026-12-18T09:30:47+00:00,1,people:han
-1115,PEOPLE,people:han-shandong,majority people in China,pending,2026-12-18T09:30:47+00:00,0,people:han
-1116,PEOPLE,people:han-sichuanese,majority people in China,pending,2026-12-18T09:30:47+00:00,0,people:han
-1117,PEOPLE,people:han-hunanese,majority people in China,pending,2026-12-18T09:30:47+00:00,0,people:han
-1118,PEOPLE,people:han-wu,majority people in China,pending,2026-12-18T09:30:47+00:00,0,people:han
-1119,PEOPLE,people:han-huizhou,majority people in China,pending,2026-12-18T09:30:47+00:00,0,people:han
+1115,PEOPLE,people:han-shandong,majority people in China,done,2026-12-18T09:30:47+00:00,0,people:han
+1116,PEOPLE,people:han-sichuanese,majority people in China,done,2026-12-18T09:30:47+00:00,0,people:han
+1117,PEOPLE,people:han-hunanese,majority people in China,done,2026-12-18T09:30:47+00:00,0,people:han
+1118,PEOPLE,people:han-wu,majority people in China,done,2026-12-18T09:30:47+00:00,0,people:han
+1119,PEOPLE,people:han-huizhou,majority people in China,done,2026-12-18T09:30:47+00:00,0,people:han
 1123,PEOPLE,people:zhuang,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0,
 1124,PEOPLE,people:hui,minority people in China,pending,2026-12-18T09:30:47+00:00,0,
 1125,PEOPLE,people:manchus,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0,
@@ -572,11 +572,11 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1169,PEOPLE,people:hezhen,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0,
 1170,PEOPLE,people:lhoba,indigenous people in China,pending,2026-12-18T09:30:47+00:00,0,
 1171,PEOPLE,people:tatars-volga,minority people in China,done,2026-12-18T09:30:47+00:00,0,people:tatars
-1172,PEOPLE,people:paisas,majority people in Colombia,pending,2026-12-18T09:30:47+00:00,0,people:colombians
-1173,PEOPLE,people:cundiboyacenses,majority people in Colombia,pending,2026-12-18T09:30:47+00:00,0,people:colombians
-1174,PEOPLE,people:costenos,majority people in Colombia,pending,2026-12-18T09:30:47+00:00,0,people:colombians
-1175,PEOPLE,people:vallunos,majority people in Colombia,pending,2026-12-18T09:30:47+00:00,0,people:colombians
-1176,PEOPLE,people:santandereanos,majority people in Colombia,pending,2026-12-18T09:30:47+00:00,0,people:colombians
+1172,PEOPLE,people:paisas,majority people in Colombia,done,2026-12-18T09:30:47+00:00,0,people:colombians
+1173,PEOPLE,people:cundiboyacenses,majority people in Colombia,done,2026-12-18T09:30:47+00:00,0,people:colombians
+1174,PEOPLE,people:costenos,majority people in Colombia,done,2026-12-18T09:30:47+00:00,0,people:colombians
+1175,PEOPLE,people:vallunos,majority people in Colombia,done,2026-12-18T09:30:47+00:00,0,people:colombians
+1176,PEOPLE,people:santandereanos,majority people in Colombia,done,2026-12-18T09:30:47+00:00,0,people:colombians
 1177,PEOPLE,people:llaneros,minority people in Colombia,pending,2026-12-18T09:30:47+00:00,0,people:colombians
 1178,PEOPLE,people:afro-colombians,minority people in Colombia,pending,2026-12-18T09:30:47+00:00,0,
 1179,PEOPLE,people:raizales,indigenous people in Colombia,pending,2026-12-18T09:30:47+00:00,0,
@@ -596,7 +596,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1193,PEOPLE,people:mbochi,minority people in Congo (Republic of the Congo),pending,2026-12-18T09:30:47+00:00,0,
 1194,PEOPLE,people:sangha,minority people in Congo (Republic of the Congo),pending,2026-12-18T09:30:47+00:00,0,
 1197,PEOPLE,people:vili,minority people in Congo (Republic of the Congo),pending,2026-12-18T09:30:47+00:00,0,
-1198,PEOPLE,people:costa-ricans,majority people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0,
+1198,PEOPLE,people:costa-ricans,majority people in Costa Rica,done,2026-12-18T09:30:47+00:00,0,
 1199,PEOPLE,people:afro-costa-ricans,minority people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0,
 1200,PEOPLE,people:bribri,indigenous people in Costa Rica,done,2026-12-18T09:30:47+00:00,0,
 1201,PEOPLE,people:cabecar,indigenous people in Costa Rica,pending,2026-12-18T09:30:47+00:00,0,
@@ -614,13 +614,13 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1431,PEOPLE,people:roma,parent entry (shared culture of its children),done,2026-12-18T09:38:14+00:00,0,
 1435,PEOPLE,people:jews,parent entry (shared culture of its children),pending,2026-12-18T09:38:14+00:00,0,
 1439,PEOPLE,people:kurds,parent entry (shared culture of its children),done,2026-12-18T09:38:14+00:00,0,
-1443,PEOPLE,people:welsh,parent entry (shared culture of its children),pending,2026-12-18T09:38:14+00:00,0,
+1443,PEOPLE,people:welsh,parent entry (shared culture of its children),done,2026-12-18T09:38:14+00:00,0,
 1444,PEOPLE,people:maya,parent entry (shared culture of its children),pending,2026-12-18T09:38:14+00:00,0,
 1447,PEOPLE,people:mennonites,parent entry (shared culture of its children),pending,2026-12-18T09:38:14+00:00,0,
 1448,PEOPLE,people:georgians,parent entry (shared culture of its children),done,2026-12-18T09:38:14+00:00,0,
 1450,PEOPLE,people:malays,parent entry (shared culture of its children),done,2026-12-18T09:38:14+00:00,0,
 1454,PEOPLE,people:colombians,parent entry (shared culture of its children),pending,2026-12-18T09:38:14+00:00,0,
-1460,PEOPLE,people:akan-baoule,majority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,people:akan
+1460,PEOPLE,people:akan-baoule,majority people in Cote d'Ivoire,done,2026-12-18T09:42:35+00:00,0,people:akan
 1461,PEOPLE,people:akan,parent entry (shared culture of its children),pending,2026-12-18T09:42:35+00:00,0,
 1462,PEOPLE,people:akan-agni,minority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,people:akan
 1464,PEOPLE,people:akan-abron,minority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,people:akan
@@ -630,7 +630,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 1470,PEOPLE,people:gouro,minority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,
 1471,PEOPLE,people:malinke,minority people in Cote d'Ivoire,done,2026-12-18T09:42:35+00:00,0,
 1472,PEOPLE,people:kulango,minority people in Cote d'Ivoire,pending,2026-12-18T09:42:35+00:00,0,
-1473,PEOPLE,people:croats-dalmatian,majority people in Croatia,pending,2026-12-18T09:42:35+00:00,0,people:croats
+1473,PEOPLE,people:croats-dalmatian,majority people in Croatia,done,2026-12-18T09:42:35+00:00,0,people:croats
 1475,PEOPLE,people:croats-istrian,majority people in Croatia,pending,2026-12-18T09:42:35+00:00,0,people:croats
 1477,PEOPLE,people:croats-slavonian,majority people in Croatia,pending,2026-12-18T09:42:35+00:00,0,people:croats
 1479,PEOPLE,people:croats-zagorje,majority people in Croatia,pending,2026-12-18T09:42:35+00:00,0,people:croats
