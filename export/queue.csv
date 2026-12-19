@@ -257,7 +257,7 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 452,PEOPLE,people:kolla,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
 453,PEOPLE,people:wichi,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
 454,PEOPLE,people:quechua,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
-455,PEOPLE,people:mocovi,Indigenous people of Argentina,pending,2026-12-18T09:15:23+00:00,0,
+455,PEOPLE,people:mocovi,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
 456,PEOPLE,people:huarpe,Indigenous people of Argentina,done,2026-12-18T09:15:23+00:00,0,
 457,PEOPLE,people:tehuelche,Indigenous people of Patagonia,done,2026-12-18T09:15:23+00:00,0,
 458,PEOPLE,people:italians,major diaspora in Argentina,pending,2026-12-18T09:15:23+00:00,1,
@@ -315,14 +315,14 @@ id,mode,item,reason,status,added_at,needs_split,parent_id
 710,PEOPLE,people:talysh,Indigenous people of south-east Azerbaijan,done,2026-12-18T09:23:29+00:00,0,
 711,PEOPLE,people:avars,Avar communities of north-west Azerbaijan,done,2026-12-18T09:23:29+00:00,0,
 712,PEOPLE,people:tsakhurs,Indigenous people of north-west Azerbaijan,done,2026-12-18T09:23:29+00:00,0,
-713,PEOPLE,people:georgians-ingiloy,Ingiloy Georgians of Azerbaijan,pending,2026-12-18T09:23:29+00:00,0,people:georgians
+713,PEOPLE,people:georgians-ingiloy,Ingiloy Georgians of Azerbaijan,done,2026-12-18T09:23:29+00:00,0,people:georgians
 714,PEOPLE,people:jews-mountain,Mountain Jews of Quba,done,2026-12-18T09:23:29+00:00,0,people:jews
-715,PEOPLE,people:tats,Tat people of Azerbaijan,pending,2026-12-18T09:23:29+00:00,0,
+715,PEOPLE,people:tats,Tat people of Azerbaijan,done,2026-12-18T09:23:29+00:00,0,
 716,PEOPLE,people:udi,Udi people of Azerbaijan,done,2026-12-18T09:23:29+00:00,0,
-717,PEOPLE,people:khinalugs,Khinalug people of the Shahdag area,pending,2026-12-18T09:23:29+00:00,0,
+717,PEOPLE,people:khinalugs,Khinalug people of the Shahdag area,done,2026-12-18T09:23:29+00:00,0,
 718,PEOPLE,people:turks-meskhetian,Meskhetian Turks in Azerbaijan,done,2026-12-18T09:23:29+00:00,0,people:turks
 719,PEOPLE,people:afro-bahamians,majority people of the Bahamas,done,2026-12-18T09:23:29+00:00,0,
-720,PEOPLE,people:white-bahamians,European-descended Bahamians,pending,2026-12-18T09:23:29+00:00,0,
+720,PEOPLE,people:white-bahamians,European-descended Bahamians,done,2026-12-18T09:23:29+00:00,0,
 721,PEOPLE,people:haitians,Haitian community in the Bahamas,done,2026-12-18T09:23:29+00:00,0,
 722,PEOPLE,people:baharna,Indigenous Shia Arab people of Bahrain,done,2026-12-18T09:23:29+00:00,0,
 723,PEOPLE,people:arabs-bahraini,Sunni Arab Bahrainis,done,2026-12-18T09:23:29+00:00,0,people:arabs

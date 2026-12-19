@@ -7,14 +7,17 @@
    "also_known_as": [],
    "language": "English, Bahamian English",
    "religion_main": "Christianity (Protestant)",
-   "history_short": "Bahamians of mainly Loyalist and Eleutheran Adventurer descent, in Abaco, Eleuthera and Spanish Wells.",
+   "history_short": "Bahamians of European (mainly English, Scottish, Irish) descent: Eleutheran settlers from the 1640s–50s and Loyalists from 1783; Spanish Wells and parts of Abaco remain majority white.",
    "food_philosophy": "",
    "meal_customs": "",
    "festival_foods": [],
-   "confidence": "low",
-   "sources": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/White_people_in_the_Bahamas",
+    "https://en.wikipedia.org/wiki/Spanish_Wells"
+   ],
    "needs_split": false,
-   "basis": "general_knowledge"
+   "basis": "source"
   }
  ],
  "people_country": [],

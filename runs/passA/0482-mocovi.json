@@ -11,10 +11,13 @@
    "food_philosophy": "",
    "meal_customs": "",
    "festival_foods": [],
-   "confidence": "low",
-   "sources": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mocovi",
+    "https://ri.conicet.gov.ar/items/51e0c05d-4521-4c07-ac35-316e5d2677ab/full"
+   ],
    "needs_split": false,
-   "basis": "general_knowledge"
+   "basis": "source"
   }
  ],
  "people_country": [],

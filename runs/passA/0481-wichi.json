@@ -26,45 +26,7 @@
   }
  ],
  "people_country": [],
- "dishes": [
-  {
-   "id": "dish:aloja-algarroba",
-   "name_english": "Aloja",
-   "name_local": "Aloja",
-   "name_local_script": "",
-   "category": "drink",
-   "occasion": "algarroba season, gatherings",
-   "story": "Lightly fermented drink of algarroba pods, left 24–48 hours.",
-   "origin_claimed_by": [
-    "people:wichi",
-    "country:AR"
-   ],
-   "confidence": "medium",
-   "sources": [
-    "https://journalofethnicfoods.biomedcentral.com/track/pdf/10.1186/s42779-019-0028-0",
-    "https://www.argentina.gob.ar/noticias/wichi-lahak-el-calendario-cultural-para-rescatar-y-revalorizar-saberes-ancestrales"
-   ],
-   "basis": "source"
-  },
-  {
-   "id": "dish:sabalo-chaco",
-   "name_english": "Pilcomayo sábalo",
-   "name_local": "Wahát (fish)",
-   "name_local_script": "",
-   "category": "fish",
-   "occasion": "fishing season",
-   "story": "Sábalo fish from the Pilcomayo, roasted or boiled; central in the fishing season.",
-   "origin_claimed_by": [
-    "people:wichi"
-   ],
-   "confidence": "medium",
-   "sources": [
-    "https://journalofethnicfoods.biomedcentral.com/track/pdf/10.1186/s42779-019-0028-0",
-    "https://www.argentina.gob.ar/sites/default/files/2020/09/recetario_alimentos_que_nos_dan_vida.pdf"
-   ],
-   "basis": "source"
-  }
- ],
+ "dishes": [],
  "dish_people": [
   {
    "dish_id": "dish:aloja-algarroba",

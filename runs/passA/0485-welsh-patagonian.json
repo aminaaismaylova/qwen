@@ -28,46 +28,7 @@
   }
  ],
  "people_country": [],
- "dishes": [
-  {
-   "id": "dish:torta-negra-galesa",
-   "name_english": "Welsh black cake",
-   "name_local": "Torta negra galesa",
-   "name_local_script": "",
-   "category": "cake",
-   "occasion": "tea, weddings",
-   "story": "Dense dark fruit cake with rum, which keeps for months.",
-   "origin_claimed_by": [
-    "people:welsh-patagonian"
-   ],
-   "confidence": "high",
-   "sources": [
-    "https://core.ac.uk/download/217197735.pdf",
-    "https://www.redalyc.org/journal/1809/180978701006/180978701006.pdf",
-    "https://www.interpatagonia.com/cultura-galesa/index_i.html",
-    "https://nomadicsamuel.com/travel-blog/what-welsh-tea-and-welsh-cakes-in-patagonia-is-actually-like"
-   ],
-   "basis": "source"
-  },
-  {
-   "id": "dish:te-gales",
-   "name_english": "Welsh tea",
-   "name_local": "Té galés",
-   "name_local_script": "",
-   "category": "meal",
-   "occasion": "afternoon",
-   "story": "Tea with scones, breads, jams and many cakes, a tourist tradition in Gaiman.",
-   "origin_claimed_by": [
-    "people:welsh-patagonian"
-   ],
-   "confidence": "high",
-   "sources": [
-    "https://www.interpatagonia.com/cultura-galesa/index_i.html",
-    "https://nomadicsamuel.com/travel-blog/what-welsh-tea-and-welsh-cakes-in-patagonia-is-actually-like"
-   ],
-   "basis": "source"
-  }
- ],
+ "dishes": [],
  "dish_people": [
   {
    "dish_id": "dish:torta-negra-galesa",

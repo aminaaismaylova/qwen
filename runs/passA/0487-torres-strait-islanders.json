@@ -25,63 +25,7 @@
   }
  ],
  "people_country": [],
- "dishes": [
-  {
-   "id": "dish:kup-murri",
-   "name_english": "Kup murri",
-   "name_local": "Kup mauri",
-   "name_local_script": "",
-   "category": "earth oven",
-   "occasion": "feasts",
-   "story": "Meat and root vegetables wrapped and cooked in an earth oven with hot stones.",
-   "origin_claimed_by": [
-    "people:torres-strait-islanders"
-   ],
-   "confidence": "high",
-   "sources": [
-    "https://www.sbs.com.au/food/article/nornie-bero-torres-strait-cuisine/9y2mwxxk9",
-    "https://www.sbs.com.au/food/article/five-dishes-to-try-on-thursday-island/c86ri7lj4",
-    "https://www.olivemagazine.com/guides/cook-like-a-local-torres-strait/"
-   ],
-   "basis": "source"
-  },
-  {
-   "id": "dish:sop-sop",
-   "name_english": "Sop sop",
-   "name_local": "Sop sop",
-   "name_local_script": "",
-   "category": "stew",
-   "occasion": "communal meals",
-   "story": "Pumpkin, taro and other root vegetables cooked in coconut milk.",
-   "origin_claimed_by": [
-    "people:torres-strait-islanders"
-   ],
-   "confidence": "high",
-   "sources": [
-    "https://www.sbs.com.au/food/article/nornie-bero-torres-strait-cuisine/9y2mwxxk9",
-    "https://www.sbs.com.au/food/article/five-dishes-to-try-on-thursday-island/c86ri7lj4"
-   ],
-   "basis": "source"
-  },
-  {
-   "id": "dish:namas",
-   "name_english": "Namas",
-   "name_local": "Namas",
-   "name_local_script": "",
-   "category": "raw fish",
-   "occasion": "everyday",
-   "story": "Raw fish cured in lime/vinegar with coconut, linked to Japanese pearl divers.",
-   "origin_claimed_by": [
-    "people:torres-strait-islanders"
-   ],
-   "confidence": "high",
-   "sources": [
-    "https://www.sbs.com.au/food/article/five-dishes-to-try-on-thursday-island/c86ri7lj4",
-    "https://www.olivemagazine.com/guides/cook-like-a-local-torres-strait/"
-   ],
-   "basis": "source"
-  }
- ],
+ "dishes": [],
  "dish_people": [
   {
    "dish_id": "dish:kup-murri",

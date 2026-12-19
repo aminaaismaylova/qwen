@@ -27,46 +27,7 @@
   }
  ],
  "people_country": [],
- "dishes": [
-  {
-   "id": "dish:nappi",
-   "name_english": "Nappi",
-   "name_local": "Nappi",
-   "name_local_script": "",
-   "category": "fermented paste",
-   "occasion": "daily",
-   "story": "Fermented fish or shrimp paste used to flavour hill-tract cooking.",
-   "origin_claimed_by": [
-    "people:marma",
-    "people:rakhine"
-   ],
-   "confidence": "high",
-   "sources": [
-    "https://en.banglapedia.org/index.php/Marma,_The",
-    "https://thefinancialexpress.com.bd/food/chakma-marma-garo-and-more-what-do-their-traditional-dishes-taste-like-and-where-can-you-try-them",
-    "https://journalofethnicfoods.biomedcentral.com/articles/10.1186/s42779-024-00231-9"
-   ],
-   "basis": "source"
-  },
-  {
-   "id": "dish:mundi",
-   "name_english": "Mundi",
-   "name_local": "Mundi",
-   "name_local_script": "",
-   "category": "noodles",
-   "occasion": "everyday",
-   "story": "Rice noodles in a light soup with nappi and toppings; popular across Bandarban.",
-   "origin_claimed_by": [
-    "people:marma"
-   ],
-   "confidence": "high",
-   "sources": [
-    "https://www.dhakatribune.com/bangladesh/nation/197930/mundi-a-popular-ethnic-food-of-bandarban",
-    "https://thefinancialexpress.com.bd/food/chakma-marma-garo-and-more-what-do-their-traditional-dishes-taste-like-and-where-can-you-try-them"
-   ],
-   "basis": "source"
-  }
- ],
+ "dishes": [],
  "dish_people": [
   {
    "dish_id": "dish:nappi",

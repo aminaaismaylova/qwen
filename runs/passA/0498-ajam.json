@@ -21,25 +21,7 @@
   }
  ],
  "people_country": [],
- "dishes": [
-  {
-   "id": "dish:pishoo",
-   "name_english": "Pishoo",
-   "name_local": "Pishoo",
-   "name_local_script": "",
-   "category": "dessert",
-   "occasion": "sweet",
-   "story": "Jelly of rose water (golab) and agar agar.",
-   "origin_claimed_by": [
-    "people:ajam"
-   ],
-   "confidence": "medium",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Ajam_of_Bahrain"
-   ],
-   "basis": "source"
-  }
- ],
+ "dishes": [],
  "dish_people": [
   {
    "dish_id": "dish:mahyawa",

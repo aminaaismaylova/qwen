@@ -26,30 +26,7 @@
   }
  ],
  "people_country": [],
- "dishes": [
-  {
-   "id": "dish:guanaco-meat",
-   "name_english": "Guanaco meat",
-   "name_local": "Guanaco",
-   "name_local_script": "",
-   "category": "meat",
-   "occasion": "staple",
-   "story": "Guanaco eaten roasted, dried or raw (fat, entrails, blood); a Slow Food Ark of Taste product today.",
-   "origin_claimed_by": [
-    "people:tehuelche",
-    "country:AR",
-    "country:CL"
-   ],
-   "confidence": "medium",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Tehuelche_people",
-    "https://precolombino.cl/wp/en/culturas-americanas/pueblos-originarios-de-chile/tehuelche/",
-    "https://revele.uncoma.edu.ar/index.php/desdelapatagonia/article/download/2302/pdf/59986",
-    "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/patagonia-guanaco/"
-   ],
-   "basis": "source"
-  }
- ],
+ "dishes": [],
  "dish_people": [
   {
    "dish_id": "dish:guanaco-meat",

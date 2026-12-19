@@ -24,28 +24,7 @@
   }
  ],
  "people_country": [],
- "dishes": [
-  {
-   "id": "dish:taiwanese-beef-noodle-soup",
-   "name_english": "Taiwanese beef noodle soup",
-   "name_local": "Niúròu miàn",
-   "name_local_script": "牛肉麵",
-   "category": "noodles",
-   "occasion": "everyday",
-   "story": "Braised beef and noodles in soup, shaped by post-1949 mainland arrivals.",
-   "origin_claimed_by": [
-    "people:han-taiwanese",
-    "people:waishengren",
-    "country:TW"
-   ],
-   "confidence": "high",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Taiwanese_beef_noodle_soup",
-    "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-taiwan"
-   ],
-   "basis": "source"
-  }
- ],
+ "dishes": [],
  "dish_people": [
   {
    "dish_id": "dish:taiwanese-beef-noodle-soup",

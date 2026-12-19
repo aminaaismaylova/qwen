@@ -6,15 +6,18 @@
    "name_own_language": "ინგილოები ingiloebi",
    "also_known_as": [],
    "language": "Georgian (Ingilo dialect), Azerbaijani",
-   "religion_main": "Christianity (Orthodox), Islam",
-   "history_short": "Georgians of the Qakh, Zaqatala and Balakan districts; most identify as Georgian.",
+   "religion_main": "Islam (Sunni); Christian (Georgian Orthodox) minority in Qakh",
+   "history_short": "Georgian-speaking people of Saingilo (Qakh, Zaqatala, Balakan); the label is contested, and some Christian Georgians in Qakh reject it.",
    "food_philosophy": "",
    "meal_customs": "",
    "festival_foods": [],
-   "confidence": "low",
-   "sources": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ingiloy_people",
+    "https://jam-news.net/georgians-in-azerbaijan-between-identity-and-alienation/"
+   ],
    "needs_split": false,
-   "basis": "general_knowledge",
+   "basis": "source",
    "parent_id": "people:georgians"
   }
  ],

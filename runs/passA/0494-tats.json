@@ -7,14 +7,17 @@
    "also_known_as": [],
    "language": "Tat, Azerbaijani",
    "religion_main": "Islam (Shia)",
-   "history_short": "Iranian-speaking people of Absheron, Quba, Shamakhi and Ismayilli (e.g. Lahij); Mountain Jews (Juhuro) have their own card.",
+   "history_short": "Iranian-speaking people of Absheron, Quba, Shamakhi and Ismayilli (e.g. Lahij) and southern Dagestan; Mountain Jews (Juhuro) have their own card.",
    "food_philosophy": "",
    "meal_customs": "",
    "festival_foods": [],
-   "confidence": "low",
-   "sources": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tat_people_(Caucasus)",
+    "https://www.eki.ee/books/redbook/tats.shtml"
+   ],
    "needs_split": false,
-   "basis": "general_knowledge"
+   "basis": "source"
   }
  ],
  "people_country": [],

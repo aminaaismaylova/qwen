@@ -6,15 +6,18 @@
    "name_own_language": "Kätš xalq",
    "also_known_as": [],
    "language": "Khinalug, Azerbaijani",
-   "religion_main": "Islam (Sunni)",
-   "history_short": "People of the high mountain village of Khinalug (Quba district), with their own language.",
+   "religion_main": "Islam (Sunni, Shafi'i)",
+   "history_short": "People of the high mountain village of Khinalug / Kətş (Quba district), with their own language; at times identify as Azerbaijanis. Village and transhumance route are UNESCO World Heritage (2023).",
    "food_philosophy": "",
    "meal_customs": "",
    "festival_foods": [],
-   "confidence": "low",
-   "sources": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Khinalug_people",
+    "https://en.wikipedia.org/wiki/Khinalug"
+   ],
    "needs_split": false,
-   "basis": "general_knowledge"
+   "basis": "source"
   }
  ],
  "people_country": [],

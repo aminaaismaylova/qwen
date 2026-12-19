@@ -21,25 +21,7 @@
   }
  ],
  "people_country": [],
- "dishes": [
-  {
-   "id": "dish:udi-grapes",
-   "name_english": "Udi community grapes",
-   "name_local": "",
-   "name_local_script": "",
-   "category": "fruit / wine",
-   "occasion": "harvest",
-   "story": "Old local grape varieties of Nij, some vines about 100 years old; a Slow Food Ark of Taste product.",
-   "origin_claimed_by": [
-    "people:udi"
-   ],
-   "confidence": "medium",
-   "sources": [
-    "https://www.fondazioneslowfood.com/en/?p=97820"
-   ],
-   "basis": "source"
-  }
- ],
+ "dishes": [],
  "dish_people": [
   {
    "dish_id": "dish:udi-grapes",
