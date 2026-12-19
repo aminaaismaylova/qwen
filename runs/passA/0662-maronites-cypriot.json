@@ -1,0 +1,28 @@
+{
+ "peoples": [
+  {
+   "id": "people:maronites-cypriot",
+   "name_english": "Maronite Cypriots",
+   "name_own_language": "Maronites",
+   "also_known_as": [],
+   "language": "Cypriot Maronite Arabic (Sanna), Greek",
+   "religion_main": "Maronite Catholicism",
+   "history_short": "Ethnoreligious group from the Levant settled since the Middle Ages; villages Kormakitis, Asomatos, Agia Marina, Karpaseia.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maronite_Cypriots",
+    "https://en.wikipedia.org/wiki/Kormakitis",
+    "https://publications.gov.cy/assets/user/publications/2012/2012_389/MARONITES_2012_EN.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

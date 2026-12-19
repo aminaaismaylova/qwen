@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:chachi",
+   "name_english": "Chachi",
+   "name_own_language": "Chachi",
+   "also_known_as": [
+    "Cayapas"
+   ],
+   "language": "Cha'palaa, Spanish",
+   "religion_main": "Indigenous religion, Catholicism",
+   "history_short": "People of Esmeraldas rivers.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.ifad.org/documents/38714170/40258424/ecuador_en.pdf/30e151b1-f1e6-4560-890d-230b8dcb6914",
+    "https://minorityrights.org/country/ecuador/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

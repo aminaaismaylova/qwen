@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:cocolos",
+   "name_english": "Cocolos",
+   "name_own_language": "Cocolos",
+   "also_known_as": [],
+   "language": "English, Spanish",
+   "religion_main": "Methodism, Anglicanism",
+   "history_short": "Descendants of migrants from the British Caribbean in San Pedro de Macorís; Guloya dance is UNESCO heritage.",
+   "food_philosophy": "Wheat and corn flour, coconut and fish.",
+   "meal_customs": "",
+   "festival_foods": [
+    "guavaberry at Christmas"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cocolo",
+    "https://www.dominicancooking.com/cocolo-food-culture",
+    "https://www.diariolibre.com/gastroclub/sabores-cocolos-y-arabes-en-la-gastronomia-nacional-HM8259180"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:yaniqueque",
+   "name_english": "Yaniqueque (Johnny cake)",
+   "name_local": "Yaniqueque",
+   "name_local_script": "Yaniqueque",
+   "category": "fried bread",
+   "occasion": "snack",
+   "story": "Crisp fried flour pastry from the Johnny cake.",
+   "origin_claimed_by": [
+    "people:cocolos"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.diariolibre.com/gastroclub/sabores-cocolos-y-arabes-en-la-gastronomia-nacional-HM8259180",
+    "https://www.dominicancooking.com/cocolo-food-culture"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:fungi-cocolo",
+   "name_english": "Fungí",
+   "name_local": "Fungí",
+   "name_local_script": "Fungí",
+   "category": "maize",
+   "occasion": "daily",
+   "story": "Cornmeal and okra mash brought by Cocolo families.",
+   "origin_claimed_by": [
+    "people:cocolos"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.diariolibre.com/gastroclub/sabores-cocolos-y-arabes-en-la-gastronomia-nacional-HM8259180"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:yaniqueque",
+   "people_id": "people:cocolos",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:fungi-cocolo",
+   "people_id": "people:cocolos",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

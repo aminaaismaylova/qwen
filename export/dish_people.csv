@@ -1880,3 +1880,17 @@ dish:sauce-graine,people:akan-agni,false,source
 dish:foutou,people:akan-abron,false,general_knowledge
 dish:locossoukeu,people:bete,true,source
 dish:ajiaco,people:afro-cubans,false,general_knowledge
+dish:schnusch,people:germans-south-jutland,true,source
+dish:mattak,people:inuit-kalaallit,true,source
+dish:kiviak,people:inuit-kalaallit,true,source
+dish:skerpikjot,people:faroese,true,source
+dish:raest-fish,people:faroese,true,source
+dish:yaniqueque,people:cocolos,true,source
+dish:fungi-cocolo,people:cocolos,true,source
+dish:coconut-fish,people:samana-americans,false,source
+dish:ayampaco,people:shuar,true,source
+dish:nijiamanch,people:shuar,true,source
+dish:chicha-de-chonta,people:shuar,true,source
+dish:nijiamanch,people:achuar,false,general_knowledge
+dish:chicha-de-chonta,people:waorani,false,source
+dish:cassava-bread,people:siona,false,source

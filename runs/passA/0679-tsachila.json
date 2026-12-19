@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:tsachila",
+   "name_english": "Tsáchila",
+   "name_own_language": "Tsa'chila",
+   "also_known_as": [
+    "Colorados"
+   ],
+   "language": "Tsafiki, Spanish",
+   "religion_main": "Indigenous religion",
+   "history_short": "People of Santo Domingo de los Tsáchilas.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.ifad.org/documents/38714170/40258424/ecuador_en.pdf/30e151b1-f1e6-4560-890d-230b8dcb6914",
+    "https://minorityrights.org/country/ecuador/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

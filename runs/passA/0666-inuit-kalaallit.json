@@ -1,0 +1,79 @@
+{
+ "peoples": [
+  {
+   "id": "people:inuit-kalaallit",
+   "name_english": "Kalaallit (Greenlanders)",
+   "name_own_language": "Kalaallit",
+   "also_known_as": [
+    "Greenlandic Inuit"
+   ],
+   "language": "Greenlandic, Danish",
+   "religion_main": "Lutheranism",
+   "history_short": "Inuit of Greenland; community in Denmark.",
+   "food_philosophy": "Sea mammals, fish and birds (kalaalimernit, 'Greenlandic food').",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greenlandic_cuisine",
+    "https://en.wikipedia.org/wiki/Kiviak",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4634599"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:inuit"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:mattak",
+   "name_english": "Mattak",
+   "name_local": "Mattak",
+   "name_local_script": "Mattak",
+   "category": "raw whale skin",
+   "occasion": "feasts",
+   "story": "Raw skin and blubber of narwhal or beluga.",
+   "origin_claimed_by": [
+    "people:inuit"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greenlandic_cuisine"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:kiviak",
+   "name_english": "Kiviak",
+   "name_local": "Kiviak",
+   "name_local_script": "Kiviak",
+   "category": "fermented bird",
+   "occasion": "winter",
+   "story": "Little auks fermented whole in a sealskin.",
+   "origin_claimed_by": [
+    "people:inuit-kalaallit"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kiviak"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:mattak",
+   "people_id": "people:inuit-kalaallit",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:kiviak",
+   "people_id": "people:inuit-kalaallit",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

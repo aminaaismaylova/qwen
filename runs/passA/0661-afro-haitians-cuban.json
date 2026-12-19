@@ -1,0 +1,32 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-haitians-cuban",
+   "name_english": "Haitian Cubans",
+   "name_own_language": "Ayisyen-kiben",
+   "also_known_as": [
+    "Haitian Cubans"
+   ],
+   "language": "Haitian Creole (patuá), Spanish",
+   "religion_main": "Vodou, Catholicism",
+   "history_short": "Descendants of Haitian migrants in eastern Cuba (Santiago, Camagüey); Tumba Francesa is UNESCO heritage.",
+   "food_philosophy": "Food in ritual: offerings to the marassa and the Manyé Mort table for ancestors.",
+   "meal_customs": "",
+   "festival_foods": [
+    "Manyé Mort ancestor table"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://islandluminous.fiu.edu/part07-slide07.html",
+    "https://en.wikipedia.org/wiki/Haitian_Cuban"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:haitians"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

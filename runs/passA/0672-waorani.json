@@ -1,0 +1,37 @@
+{
+ "peoples": [
+  {
+   "id": "people:waorani",
+   "name_english": "Waorani",
+   "name_own_language": "Waorani",
+   "also_known_as": [
+    "Huaorani"
+   ],
+   "language": "Wao Tededo, Spanish",
+   "religion_main": "Indigenous religion, Christianity",
+   "history_short": "Amazonian people of Orellana, Pastaza and Napo.",
+   "food_philosophy": "Around 80 wild plant species eaten; hunting.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.ifad.org/documents/38714170/40258424/ecuador_en.pdf/30e151b1-f1e6-4560-890d-230b8dcb6914",
+    "https://minorityrights.org/country/ecuador/",
+    "https://amazonfrontlines.org/chronicles/amazonian-diet/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:chicha-de-chonta",
+   "people_id": "people:waorani",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

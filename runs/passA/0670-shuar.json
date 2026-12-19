@@ -1,0 +1,103 @@
+{
+ "peoples": [
+  {
+   "id": "people:shuar",
+   "name_english": "Shuar",
+   "name_own_language": "Shuar",
+   "also_known_as": [],
+   "language": "Shuar Chicham, Spanish",
+   "religion_main": "Indigenous religion, Christianity",
+   "history_short": "Jivaroan people of the Ecuadorian Amazon (Morona Santiago, Zamora) and Peru.",
+   "food_philosophy": "Yuca, chonta palm and river fish; leaf-wrapped cooking.",
+   "meal_customs": "Chicha shared at gatherings.",
+   "festival_foods": [
+    "Fiesta de la Chonta"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.eloriente.com/articulo/ayampaco-el-plato-prehispanico-de-los-shuar/16836",
+    "https://en.wikipedia.org/wiki/Cauim",
+    "https://dialnet.unirioja.es/descarga/articulo/9566397.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:ayampaco",
+   "name_english": "Ayampaco",
+   "name_local": "Yunkurak",
+   "name_local_script": "Yunkurak",
+   "category": "leaf-wrapped",
+   "occasion": "daily, festive",
+   "story": "Fish, chicken or palm heart wrapped in bijao leaves and roasted.",
+   "origin_claimed_by": [
+    "people:shuar"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.eloriente.com/articulo/ayampaco-el-plato-prehispanico-de-los-shuar/16836"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:nijiamanch",
+   "name_english": "Nijiamanch (chicha de yuca)",
+   "name_local": "Nijiamanch",
+   "name_local_script": "Nijiamanch",
+   "category": "fermented drink",
+   "occasion": "daily, festive",
+   "story": "Fermented cassava drink.",
+   "origin_claimed_by": [
+    "people:shuar",
+    "people:achuar"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cauim"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:chicha-de-chonta",
+   "name_english": "Chicha de chonta",
+   "name_local": "Chicha de chonta",
+   "name_local_script": "Chicha de chonta",
+   "category": "fermented drink",
+   "occasion": "Fiesta de la Chonta",
+   "story": "Peach-palm fruit chicha.",
+   "origin_claimed_by": [
+    "people:shuar",
+    "people:waorani"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://dialnet.unirioja.es/descarga/articulo/9566397.pdf"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:ayampaco",
+   "people_id": "people:shuar",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:nijiamanch",
+   "people_id": "people:shuar",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:chicha-de-chonta",
+   "people_id": "people:shuar",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

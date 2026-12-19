@@ -1,0 +1,28 @@
+{
+ "peoples": [
+  {
+   "id": "people:poles-zaolzie",
+   "name_english": "Poles of Zaolzie",
+   "name_own_language": "Polacy na Zaolziu",
+   "also_known_as": [],
+   "language": "Polish (Cieszyn Silesian dialect), Czech",
+   "religion_main": "Catholicism, Lutheranism",
+   "history_short": "Polish minority of the Czech part of Cieszyn Silesia.",
+   "food_philosophy": "Silesian cooking: kluski, poppy seed and knödel dishes.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://culture.pl/en/article/in-search-of-lost-culinary-identity",
+    "https://en.wikipedia.org/wiki/Silesian_cuisine"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:poles"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

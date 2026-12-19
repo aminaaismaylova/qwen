@@ -1,0 +1,80 @@
+{
+ "peoples": [
+  {
+   "id": "people:faroese",
+   "name_english": "Faroese",
+   "name_own_language": "Føroyingar",
+   "also_known_as": [],
+   "language": "Faroese, Danish",
+   "religion_main": "Lutheranism",
+   "history_short": "North Atlantic islanders of the Faroe Islands (self-governing within the Danish Realm).",
+   "food_philosophy": "Drying and ræst fermentation of lamb and fish in wind-swept sheds.",
+   "meal_customs": "Skerpikjøt at celebrations.",
+   "festival_foods": [
+    "skerpikjøt"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Faroese_cuisine",
+    "https://www.faroeislands.fo/arts-culture/food",
+    "https://um.dk/japan/en/about-denmark/faroe-islands/gastronomy/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:skerpikjot",
+   "name_english": "Skerpikjøt",
+   "name_local": "Skerpikjøt",
+   "name_local_script": "Skerpikjøt",
+   "category": "dried mutton",
+   "occasion": "celebrations",
+   "story": "Wind-dried mutton, the most prized lamb dish.",
+   "origin_claimed_by": [
+    "people:faroese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Faroese_cuisine",
+    "https://www.faroeislands.fo/arts-culture/food"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:raest-fish",
+   "name_english": "Ræst fish with garnatálg",
+   "name_local": "Ræstur fiskur",
+   "name_local_script": "Ræstur fiskur",
+   "category": "fermented fish",
+   "occasion": "daily",
+   "story": "Semi-dried fermented fish with tallow and potatoes.",
+   "origin_claimed_by": [
+    "people:faroese"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Faroese_cuisine",
+    "https://www.faroeislands.fo/arts-culture/food"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:skerpikjot",
+   "people_id": "people:faroese",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:raest-fish",
+   "people_id": "people:faroese",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,35 @@
+{
+ "peoples": [
+  {
+   "id": "people:samana-americans",
+   "name_english": "Samaná Americans",
+   "name_own_language": "Samaná Americans",
+   "also_known_as": [],
+   "language": "Samaná English, Spanish",
+   "religion_main": "Methodism",
+   "history_short": "Descendants of free African Americans who settled Samaná in the 1820s.",
+   "food_philosophy": "Coconut cooking: fish and rice with coconut.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://acento.com.do/cultura/pescado-con-coco-tradicion-con-un-sabor-unico-de-samana-8976281.html",
+    "https://en.wikipedia.org/wiki/Samaná_English"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:african-americans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:coconut-fish",
+   "people_id": "people:samana-americans",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

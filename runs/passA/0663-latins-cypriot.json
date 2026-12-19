@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:latins-cypriot",
+   "name_english": "Latin Cypriots",
+   "name_own_language": "Latins",
+   "also_known_as": [],
+   "language": "Greek, English",
+   "religion_main": "Roman Catholicism",
+   "history_short": "Latin-rite Catholic community recognised as a religious group since 1960, origins traced to 1192.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://publications.gov.cy/assets/user/publications/LATINS/Latins_EN/LATINS_EN.pdf",
+    "https://en.wikipedia.org/wiki/Catholic_Church_in_Cyprus"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

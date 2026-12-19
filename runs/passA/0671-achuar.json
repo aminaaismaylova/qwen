@@ -1,0 +1,35 @@
+{
+ "peoples": [
+  {
+   "id": "people:achuar",
+   "name_english": "Achuar",
+   "name_own_language": "Achuar",
+   "also_known_as": [],
+   "language": "Achuar, Spanish",
+   "religion_main": "Indigenous religion",
+   "history_short": "Jivaroan people of Pastaza (Ecuador) and Peru.",
+   "food_philosophy": "Hunting, fishing, gardens and gathering.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.ifad.org/documents/38714170/40258424/ecuador_en.pdf/30e151b1-f1e6-4560-890d-230b8dcb6914",
+    "https://minorityrights.org/country/ecuador/",
+    "https://amazonfrontlines.org/chronicles/amazonian-diet/"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [
+  {
+   "dish_id": "dish:nijiamanch",
+   "people_id": "people:achuar",
+   "is_origin_claim": false,
+   "basis": "general_knowledge"
+  }
+ ],
+ "new_queue": []
+}

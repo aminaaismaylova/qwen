@@ -1,0 +1,55 @@
+{
+ "peoples": [
+  {
+   "id": "people:germans-south-jutland",
+   "name_english": "Germans of North Schleswig",
+   "name_own_language": "Nordschleswiger",
+   "also_known_as": [
+    "Deutsche Minderheit"
+   ],
+   "language": "German, Danish, Sønderjysk",
+   "religion_main": "Lutheranism",
+   "history_short": "German minority of about 15,000 in Sønderjylland, Denmark.",
+   "food_philosophy": "Schnüsch vegetable stew is a signature dish.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://fuen.org/en/article/Kalender-2024-Die-FUEN-laedt-zur-kulinarischen-Reise-durch-die-Minderheitenkueche-Europas",
+    "https://yeni.org/minority-cook-blog"
+   ],
+   "needs_split": false,
+   "basis": "source",
+   "parent_id": "people:germans"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:schnusch",
+   "name_english": "Schnüsch",
+   "name_local": "Schnüsch",
+   "name_local_script": "Schnüsch",
+   "category": "vegetable stew",
+   "occasion": "summer",
+   "story": "Crunchy, colourful vegetable stew with milk and butter.",
+   "origin_claimed_by": [
+    "people:germans-south-jutland"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://fuen.org/en/article/Kalender-2024-Die-FUEN-laedt-zur-kulinarischen-Reise-durch-die-Minderheitenkueche-Europas"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:schnusch",
+   "people_id": "people:germans-south-jutland",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

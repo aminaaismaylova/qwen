@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:andoa",
+   "name_english": "Andoa",
+   "name_own_language": "Andoa",
+   "also_known_as": [],
+   "language": "Kichwa, Spanish",
+   "religion_main": "Indigenous religion",
+   "history_short": "Small Amazonian nationality of Pastaza.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.ifad.org/documents/38714170/40258424/ecuador_en.pdf/30e151b1-f1e6-4560-890d-230b8dcb6914"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}
