@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:guajajara",
+   "name_english": "Guajajara",
+   "name_own_language": "Tenetehar",
+   "also_known_as": [
+    "Tenetehara"
+   ],
+   "language": "Tenetehara (Tupi-Guarani), Portuguese",
+   "religion_main": "Traditional beliefs, Christianity",
+   "history_short": "One of Brazil's largest Indigenous peoples, in 11 Indigenous Lands of Maranhão.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://pib.socioambiental.org/en/povo/Guajajara",
+    "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/guajajara"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

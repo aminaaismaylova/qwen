@@ -1,0 +1,102 @@
+{
+ "peoples": [
+  {
+   "id": "people:macuxi",
+   "name_english": "Macuxi",
+   "name_own_language": "Makushi",
+   "also_known_as": [
+    "Makuxi"
+   ],
+   "language": "Macuxi (Carib), Portuguese, English",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Carib people of the savannas and hills of north-east Roraima, Brazil, and Guyana.",
+   "food_philosophy": "Peppers above all: daily pepper broth with fish or game, cassava breads and drinks.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://periodicos.unb.br/index.php/repam/article/download/56186/44667/230537",
+    "https://www.brasildefato.com.br/2020/12/03/damurida-cariru-caxiri-gerimu-e-tucupi-conheca-a-original-culinaria-de-roraima"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:damurida",
+   "name_english": "Damurida",
+   "name_local": "Tuma",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "daily",
+   "story": "Hot broth of fish or game with varied peppers, greens (cariru) and black tucupi.",
+   "origin_claimed_by": [
+    "people:macuxi",
+    "country:BR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://periodicos.unb.br/index.php/repam/article/download/56186/44667/230537",
+    "https://www.brasildefato.com.br/2020/12/03/damurida-cariru-caxiri-gerimu-e-tucupi-conheca-a-original-culinaria-de-roraima"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:caxiri",
+   "name_english": "Caxiri",
+   "name_local": "Caxiri",
+   "name_local_script": "",
+   "category": "drink",
+   "occasion": "gatherings",
+   "story": "Fermented manioc drink (also of sweet potato or cará).",
+   "origin_claimed_by": [
+    "people:macuxi"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.brasildefato.com.br/2020/12/03/damurida-cariru-caxiri-gerimu-e-tucupi-conheca-a-original-culinaria-de-roraima"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:beiju",
+   "name_english": "Beiju",
+   "name_local": "Beiju",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "daily",
+   "story": "Flatbread of manioc starch or flour.",
+   "origin_claimed_by": [
+    "country:BR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.brasildefato.com.br/2020/12/03/damurida-cariru-caxiri-gerimu-e-tucupi-conheca-a-original-culinaria-de-roraima"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:damurida",
+   "people_id": "people:macuxi",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:caxiri",
+   "people_id": "people:macuxi",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:beiju",
+   "people_id": "people:macuxi",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

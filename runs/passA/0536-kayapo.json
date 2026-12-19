@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:kayapo",
+   "name_english": "Kayapó",
+   "name_own_language": "Mẽbêngôkre",
+   "also_known_as": [],
+   "language": "Mẽbêngôkre (Jê), Portuguese",
+   "religion_main": "Traditional beliefs",
+   "history_short": "Jê people of Pará and Mato Grosso along the Xingu.",
+   "food_philosophy": "Manioc, sweet potato, maize, sugar cane and bananas from diverse gardens; meat is widely shared.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://dice.missouri.edu/assets/docs/je/Kayapo.pdf",
+    "https://revistas.usp.br/eav/es/article/download/240777/217192/781301"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

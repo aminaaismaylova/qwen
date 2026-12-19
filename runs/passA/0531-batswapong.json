@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:batswapong",
+   "name_english": "Batswapong",
+   "name_own_language": "Batswapong",
+   "also_known_as": [],
+   "language": "Setswapong, Setswana",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "People of the Tswapong area in Central District, Botswana, culturally distinct from the Batswana.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Botswana"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

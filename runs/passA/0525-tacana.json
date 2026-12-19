@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:tacana",
+   "name_english": "Tacana",
+   "name_own_language": "Tacana",
+   "also_known_as": [],
+   "language": "Tacana, Spanish",
+   "religion_main": "Christianity (Catholic), traditional beliefs",
+   "history_short": "Indigenous people of the Andean foothills and Amazon floodplain of La Paz department, Bolivia.",
+   "food_philosophy": "Fish, game and gardens (cassava, peanuts, beans); primate meat given as gifts of honour and reciprocity.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://link.springer.com/content/pdf/10.1007%2F978-3-030-27504-4_17.pdf",
+    "https://edepot.wur.nl/572483"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

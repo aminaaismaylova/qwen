@@ -1,0 +1,62 @@
+{
+ "peoples": [
+  {
+   "id": "people:pataxo",
+   "name_english": "Pataxó",
+   "name_own_language": "Pataxó",
+   "also_known_as": [],
+   "language": "Portuguese, Patxohã (revived)",
+   "religion_main": "Traditional beliefs, Christianity",
+   "history_short": "People of southern Bahia (Porto Seguro, Monte Pascoal) and northern Minas Gerais.",
+   "food_philosophy": "Fish with cassava and puba flour at almost every meal; achiote and patioba leaf flavour the cooking.",
+   "meal_customs": "",
+   "festival_foods": [
+    "Awê ritual"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://pib.socioambiental.org/en/Povo:Pataxó",
+    "https://www.band.com.br/receitas/noticias/como-e-a-alimentacao-de-uma-comunidade-indigena-na-bahia-202408141126",
+    "https://www.newworlder.com/?p=17965"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:peixe-na-patioba",
+   "name_english": "Fish in patioba leaf",
+   "name_local": "Peixe na patioba",
+   "name_local_script": "",
+   "category": "fish",
+   "occasion": "everyday",
+   "story": "Fish wrapped in patioba palm leaf and cooked over the fire.",
+   "origin_claimed_by": [
+    "people:pataxo"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.band.com.br/receitas/noticias/como-e-a-alimentacao-de-uma-comunidade-indigena-na-bahia-202408141126",
+    "https://www.newworlder.com/?p=17965"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:peixe-na-patioba",
+   "people_id": "people:pataxo",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:farinha",
+   "people_id": "people:pataxo",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

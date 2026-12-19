@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:wayei",
+   "name_english": "Wayeyi",
+   "name_own_language": "Bayei",
+   "also_known_as": [
+    "Wayeyi"
+   ],
+   "language": "Shiyeyi, Setswana",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Riverine people who moved from western Zambia to the Okavango, Chobe and Linyanti.",
+   "food_philosophy": "Farming, fishing, hunting and gathering; women fish with conical baskets in shallow water; water lily (mweende) among food plants.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.101lasttribes.com/tribes/okavango.html",
+    "https://core.ac.uk/download/14510553.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

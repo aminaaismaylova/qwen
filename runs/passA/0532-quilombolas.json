@@ -1,0 +1,78 @@
+{
+ "peoples": [
+  {
+   "id": "people:quilombolas",
+   "name_english": "Quilombolas",
+   "name_own_language": "Quilombolas",
+   "also_known_as": [],
+   "language": "Portuguese",
+   "religion_main": "Christianity, Afro-Brazilian religions",
+   "history_short": "Communities descended from quilombos founded by people who escaped slavery, across Brazil.",
+   "food_philosophy": "Food expresses memory, ancestry and Black resistance; recipes pass down generations; local crops and roots.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.e-publicacoes.uerj.br/demetra/article/download/79342/51524/325889",
+    "https://elle.com.br/elle-a-table/o-que-e-a-culinaria-quilombola",
+    "https://revistas.ufpr.br/guaju/article/download/74415/42911/312865"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:cocada",
+   "name_english": "Cocada",
+   "name_local": "Cocada",
+   "name_local_script": "",
+   "category": "sweet",
+   "occasion": "everyday, festivals",
+   "story": "Coconut sweet cooked with sugar.",
+   "origin_claimed_by": [
+    "people:afro-brazilians",
+    "country:BR"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://elle.com.br/elle-a-table/o-que-e-a-culinaria-quilombola"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:xinxim-de-camarao",
+   "name_english": "Shrimp xinxim",
+   "name_local": "Xinxim de camarão",
+   "name_local_script": "",
+   "category": "stew",
+   "occasion": "festive",
+   "story": "Shrimp in a sauce of dried shrimp, peanuts, cashews and dendê.",
+   "origin_claimed_by": [
+    "people:afro-brazilians",
+    "country:BR"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://elle.com.br/elle-a-table/o-que-e-a-culinaria-quilombola"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:cocada",
+   "people_id": "people:quilombolas",
+   "is_origin_claim": false,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:xinxim-de-camarao",
+   "people_id": "people:quilombolas",
+   "is_origin_claim": false,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

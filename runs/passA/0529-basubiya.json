@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:basubiya",
+   "name_english": "Basubiya",
+   "name_own_language": "Basubiya / Ikuhane",
+   "also_known_as": [
+    "Subia",
+    "Veekuhane"
+   ],
+   "language": "Chikuhane, Setswana",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Riverine people of the Chobe and Linyanti, historically agriculturists under the Lozi; most live in Namibia.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ethnic_groups_in_Botswana"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

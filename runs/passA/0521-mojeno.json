@@ -1,0 +1,31 @@
+{
+ "peoples": [
+  {
+   "id": "people:mojeno",
+   "name_english": "Mojeño",
+   "name_own_language": "Mojeño / Trinitario, Ignaciano",
+   "also_known_as": [
+    "Moxos"
+   ],
+   "language": "Mojeño (Arawak), Spanish",
+   "religion_main": "Christianity (Catholic), traditional beliefs",
+   "history_short": "Arawak people of the Llanos de Moxos, Beni, Bolivia; 'Bolivia's water culture'.",
+   "food_philosophy": "Hunted food is divided in equal shares; maize was grown mainly for drink and celebrations; citrus, banana, sugar cane and coffee entered later.",
+   "meal_customs": "",
+   "festival_foods": [
+    "maize drink at celebrations"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://dice.missouri.edu/assets/docs/awarak/Mojo.pdf",
+    "https://bolivia.wcs.org/en-us/Informative-resources/News-room/articleType/ArticleView/articleId/10605/Culinary-art-inspired-by-the-biological-and-cultural-richness-of-the-Bolivian-Amazon.aspx"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:terena",
+   "name_english": "Terena",
+   "name_own_language": "Terena",
+   "also_known_as": [],
+   "language": "Terena (Arawak), Portuguese",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Arawak people of Mato Grosso do Sul, Brazil; Terena People's Council since 2012.",
+   "food_philosophy": "Agriculture is a base of life; food sharing tied to reciprocity.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://seer.ufrgs.br/index.php/EspacoAmerindio/article/download/150324/98273/692164",
+    "https://corteidh.or.cr/sitios/observaciones/OC-32/11_APIB_otros.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

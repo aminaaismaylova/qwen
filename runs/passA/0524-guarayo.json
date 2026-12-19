@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:guarayo",
+   "name_english": "Guarayo",
+   "name_own_language": "Gwarayu",
+   "also_known_as": [],
+   "language": "Guarayu (Tupi-Guarani), Spanish",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Tupi-Guarani people of Guarayos province, Santa Cruz, Bolivia; one crop has an essential ceremonial role.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "low",
+   "sources": [
+    "https://core.ac.uk/download/527933002.pdf"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

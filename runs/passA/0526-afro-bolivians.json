@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:afro-bolivians",
+   "name_english": "Afro-Bolivians",
+   "name_own_language": "Afrobolivianos",
+   "also_known_as": [],
+   "language": "Spanish, Afro-Bolivian Spanish",
+   "religion_main": "Christianity (Catholic)",
+   "history_short": "Descendants of enslaved Africans, mainly in the Yungas (Tocaña, Coroico), farming coca, coffee and citrus; saya is their emblem.",
+   "food_philosophy": "",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://minorityrights.org/communities/afro-bolivians/",
+    "https://en.wikipedia.org/wiki/Afro-Bolivian"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

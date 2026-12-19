@@ -1,0 +1,29 @@
+{
+ "peoples": [
+  {
+   "id": "people:xavante",
+   "name_english": "Xavante",
+   "name_own_language": "A'uwẽ",
+   "also_known_as": [],
+   "language": "Xavante (Jê), Portuguese",
+   "religion_main": "Traditional beliefs, Christianity",
+   "history_short": "Jê people of eastern Mato Grosso.",
+   "food_philosophy": "Maize and wild starchy roots are central symbols of identity; bought food increasing.",
+   "meal_customs": "Maize and wild roots are ceremonial foods.",
+   "festival_foods": [
+    "maize and wild roots at ceremonies"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://ethnobiology.org/xavante-uw-ceremonial-foods-maize-and-wild-starchy-root-vegetables",
+    "https://revistas.ufpr.br/guaju/article/download/76818/42912"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

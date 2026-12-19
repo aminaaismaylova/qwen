@@ -1,0 +1,80 @@
+{
+ "peoples": [
+  {
+   "id": "people:kaingang",
+   "name_english": "Kaingang",
+   "name_own_language": "Kanhgág",
+   "also_known_as": [],
+   "language": "Kaingang, Portuguese",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Jê people of southern Brazil (São Paulo to Rio Grande do Sul).",
+   "food_philosophy": "Araucaria pine nuts (pinhão) are central and a marker of identity; beans, lard, emi, fuvá and kumi are main dishes.",
+   "meal_customs": "Pinhão harvest April–August: men climb the trees, women gather the seeds.",
+   "festival_foods": [
+    "pinhão harvest"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://raca.fiocruz.br/index.php/raca/article/download/216/137/997",
+    "https://www.ufrgs.br/jornal/ensinamentos-geracionais-ajudam-na-preservacao-da-culinaria-tradicional-indigena/",
+    "https://atlasobscura.com/foods/pinhao-araucaria-angustifolia"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:pinhao",
+   "name_english": "Pinhão",
+   "name_local": "Pinhão",
+   "name_local_script": "",
+   "category": "nut",
+   "occasion": "autumn–winter",
+   "story": "Araucaria seeds, boiled or roasted, central to Kaingang diet.",
+   "origin_claimed_by": [
+    "people:kaingang",
+    "country:BR"
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://raca.fiocruz.br/index.php/raca/article/download/216/137/997",
+    "https://atlasobscura.com/foods/pinhao-araucaria-angustifolia"
+   ],
+   "basis": "source"
+  },
+  {
+   "id": "dish:emi-kaingang",
+   "name_english": "Emi",
+   "name_local": "Emi",
+   "name_local_script": "",
+   "category": "bread",
+   "occasion": "everyday",
+   "story": "Traditional Kaingang dish named among community main foods.",
+   "origin_claimed_by": [
+    "people:kaingang"
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.ufrgs.br/jornal/ensinamentos-geracionais-ajudam-na-preservacao-da-culinaria-tradicional-indigena/"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:pinhao",
+   "people_id": "people:kaingang",
+   "is_origin_claim": true,
+   "basis": "source"
+  },
+  {
+   "dish_id": "dish:emi-kaingang",
+   "people_id": "people:kaingang",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

@@ -1,0 +1,27 @@
+{
+ "peoples": [
+  {
+   "id": "people:kgalagadi",
+   "name_english": "Bakgalagadi",
+   "name_own_language": "Bakgalagadi",
+   "also_known_as": [],
+   "language": "Sekgalagadi, Setswana",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Sotho-Tswana people of the Kalahari, Botswana, among the earliest Bantu settlers there.",
+   "food_philosophy": "Cattle herding and farming with hunting and gathering in the desert.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kgalagadi_people",
+    "https://101lasttribes.com/tribes/kgalagadi.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}

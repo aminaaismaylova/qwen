@@ -1,0 +1,55 @@
+{
+ "peoples": [
+  {
+   "id": "people:tsimane",
+   "name_english": "Tsimane",
+   "name_own_language": "Tsimane'",
+   "also_known_as": [
+    "Chimane"
+   ],
+   "language": "Tsimane', Spanish",
+   "religion_main": "Traditional beliefs, Christianity",
+   "history_short": "Forager-horticulturalists of the Beni lowlands, Bolivia.",
+   "food_philosophy": "Plantains and maize from swidden fields, fish and game; fermented manioc chicha.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.nationalgeographic.com/culture/article/bolivian-amazon-dwellers-eat-all-the-jungle-offers",
+    "https://www.nationalgeographic.com/photography/article/we-are-what-we-eat-foraging-in-the-amazon-rainforest"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [
+  {
+   "id": "dish:tsimane-roast-plantain",
+   "name_english": "Fire-roasted plantain",
+   "name_local": "",
+   "name_local_script": "",
+   "category": "staple",
+   "occasion": "daily",
+   "story": "Plantain cooked over open flames, the main daily food.",
+   "origin_claimed_by": [
+    "people:tsimane"
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.nationalgeographic.com/culture/article/bolivian-amazon-dwellers-eat-all-the-jungle-offers",
+    "https://www.nationalgeographic.com/photography/article/we-are-what-we-eat-foraging-in-the-amazon-rainforest"
+   ],
+   "basis": "source"
+  }
+ ],
+ "dish_people": [
+  {
+   "dish_id": "dish:tsimane-roast-plantain",
+   "people_id": "people:tsimane",
+   "is_origin_claim": true,
+   "basis": "source"
+  }
+ ],
+ "new_queue": []
+}

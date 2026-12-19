@@ -1,0 +1,26 @@
+{
+ "peoples": [
+  {
+   "id": "people:hambukushu",
+   "name_english": "Hambukushu",
+   "name_own_language": "Mbukushu",
+   "also_known_as": [],
+   "language": "Thimbukushu, Setswana",
+   "religion_main": "Christianity, traditional beliefs",
+   "history_short": "Riverine people of the Okavango panhandle, Botswana, also in Namibia, Angola and Zambia.",
+   "food_philosophy": "Mixed farming, fishing and gathering; fish traps and basket fishing.",
+   "meal_customs": "",
+   "festival_foods": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.101lasttribes.com/tribes/okavango.html"
+   ],
+   "needs_split": false,
+   "basis": "source"
+  }
+ ],
+ "people_country": [],
+ "dishes": [],
+ "dish_people": [],
+ "new_queue": []
+}
